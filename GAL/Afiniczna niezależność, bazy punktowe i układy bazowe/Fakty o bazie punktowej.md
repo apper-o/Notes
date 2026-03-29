@@ -1,0 +1,3 @@
+- Każda przestrzeń afiniczna ma bazę punktową
+- Jeśli $\dim H = k$ to baza punktowa przestrzeni $H$ ma $k+1$ punktów
+- Układ $p_0, \ldots, p_k$ punktów w $H$ jest bazą punktową $H$ $\iff$ dla każdego $p \in H$ istnieje dokładnie jeden układ wag $a_0, \ldots, a_k$ takich, że $p = a_0p_0 + \ldots +a_kp_k$.

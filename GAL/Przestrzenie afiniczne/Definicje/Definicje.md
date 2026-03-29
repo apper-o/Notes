@@ -1,0 +1,6 @@
+[[Def. Wektor łączący]]
+[[Def. Warstwa podprzestrzeni]]
+[[Def.  Przestrzeń afiniczna, punkt]]
+[[Def. Podprzestrzeń styczna, równoległość]]
+[[Def. Podprzestrzeń przestrzeni afinicznej]]
+[[Def. Podprzestrzeń rozpięta na układzie punktów]]

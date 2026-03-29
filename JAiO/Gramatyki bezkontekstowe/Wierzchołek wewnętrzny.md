@@ -1,0 +1,1 @@
+to każdy węzeł w drzewie, który ma co najmniej jedno dziecko

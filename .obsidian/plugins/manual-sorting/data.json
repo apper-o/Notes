@@ -1,0 +1,194 @@
+{
+  "customOrder": {
+    "/": {
+      "children": [
+        "AM",
+        "GAL",
+        "JAiO",
+        "Java",
+        "kocham cię..md",
+        "preamble.sty",
+        "TO DO.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "AM": {
+      "children": [
+        "AM/Zbiór zwarty.md",
+        "AM/7. Zbieżność jednostajna",
+        "AM/Pochodne"
+      ],
+      "sortOrder": "custom"
+    },
+    "AM/7. Zbieżność jednostajna": {
+      "children": [
+        "AM/7. Zbieżność jednostajna/Definicje i przykłady",
+        "AM/7. Zbieżność jednostajna/Twierdzenia",
+        "AM/7. Zbieżność jednostajna/Kryteria zbieżności jednostajnej",
+        "AM/7. Zbieżność jednostajna/7. Zbieżność jednostajna.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "AM/7. Zbieżność jednostajna/Definicje i przykłady": {
+      "children": [
+        "AM/7. Zbieżność jednostajna/Definicje i przykłady/Definicje i przykłady.md",
+        "AM/7. Zbieżność jednostajna/Definicje i przykłady/Zbieżność jednostajna.md",
+        "AM/7. Zbieżność jednostajna/Definicje i przykłady/Zbieżność punktowa.md",
+        "AM/7. Zbieżność jednostajna/Definicje i przykłady/Zbieżność jednostajna i punktowa szeregów.md",
+        "AM/7. Zbieżność jednostajna/Definicje i przykłady/Zbieżność jednostajna vs punktowa.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "AM/7. Zbieżność jednostajna/Kryteria zbieżności jednostajnej": {
+      "children": [
+        "AM/7. Zbieżność jednostajna/Kryteria zbieżności jednostajnej/Jednostajny warunek Cauchy'ego.md",
+        "AM/7. Zbieżność jednostajna/Kryteria zbieżności jednostajnej/Kryteria zbieżności jednostajnej.md",
+        "AM/7. Zbieżność jednostajna/Kryteria zbieżności jednostajnej/Kryterium Weierstrassa (majoryzacyjne).md"
+      ],
+      "sortOrder": "custom"
+    },
+    "AM/7. Zbieżność jednostajna/Twierdzenia": {
+      "children": [
+        "AM/7. Zbieżność jednostajna/Twierdzenia/Ciągłość granicy jednostajnie zbieżnego ciągu funkcyjnego.md",
+        "AM/7. Zbieżność jednostajna/Twierdzenia/Twierdzenie Weierstrassa.md",
+        "AM/7. Zbieżność jednostajna/Twierdzenia/Twierdzenie Bernsteina.md",
+        "AM/7. Zbieżność jednostajna/Twierdzenia/Pierwsze twierdzenie Diniego.md",
+        "AM/7. Zbieżność jednostajna/Twierdzenia/Twierdzenia.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "AM/Pochodne": {
+      "children": [
+        "AM/Pochodne/Hierarchia gładkości funkcji.md",
+        "AM/Pochodne/Pochodne.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "GAL": {
+      "children": [
+        "GAL/Afiniczna niezależność, bazy punktowe i układy bazowe",
+        "GAL/Przestrzenie afiniczne"
+      ],
+      "sortOrder": "custom"
+    },
+    "GAL/Afiniczna niezależność, bazy punktowe i układy bazowe": {
+      "children": [
+        "GAL/Afiniczna niezależność, bazy punktowe i układy bazowe/Definicje",
+        "GAL/Afiniczna niezależność, bazy punktowe i układy bazowe/Afiniczna niezależność, bazy punktowe i układy bazowe.md",
+        "GAL/Afiniczna niezależność, bazy punktowe i układy bazowe/Fakty o bazie punktowej.md",
+        "GAL/Afiniczna niezależność, bazy punktowe i układy bazowe/Przestrzeń styczna, a kombinacja afiniczna.md",
+        "GAL/Afiniczna niezależność, bazy punktowe i układy bazowe/Relacja między liniową, a afiniczną niezależnością.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "GAL/Afiniczna niezależność, bazy punktowe i układy bazowe/Definicje": {
+      "children": [
+        "GAL/Afiniczna niezależność, bazy punktowe i układy bazowe/Definicje/Def. Baza punktowa.md",
+        "GAL/Afiniczna niezależność, bazy punktowe i układy bazowe/Definicje/Def. Układ afinicznie zależny i niezależny.md",
+        "GAL/Afiniczna niezależność, bazy punktowe i układy bazowe/Definicje/Def. Układ bazowy.md",
+        "GAL/Afiniczna niezależność, bazy punktowe i układy bazowe/Definicje/Def. Współrzędne barycentryczne.md",
+        "GAL/Afiniczna niezależność, bazy punktowe i układy bazowe/Definicje/Def. Wymiar przestrzeni afinicznej, proste, płaszczyzny.md",
+        "GAL/Afiniczna niezależność, bazy punktowe i układy bazowe/Definicje/Definicje.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "GAL/Przestrzenie afiniczne": {
+      "children": [
+        "GAL/Przestrzenie afiniczne/Definicje",
+        "GAL/Przestrzenie afiniczne/Kombinacje afiniczne",
+        "GAL/Przestrzenie afiniczne/Alternatywne definicje dla przestrzeni afinicznych.md",
+        "GAL/Przestrzenie afiniczne/Przestrzenie afiniczne.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "GAL/Przestrzenie afiniczne/Definicje": {
+      "children": [
+        "GAL/Przestrzenie afiniczne/Definicje/Def. Warstwa podprzestrzeni",
+        "GAL/Przestrzenie afiniczne/Definicje/Def.  Przestrzeń afiniczna, punkt.md",
+        "GAL/Przestrzenie afiniczne/Definicje/Def. Podprzestrzeń przestrzeni afinicznej.md",
+        "GAL/Przestrzenie afiniczne/Definicje/Def. Podprzestrzeń rozpięta na układzie punktów.md",
+        "GAL/Przestrzenie afiniczne/Definicje/Def. Podprzestrzeń styczna, równoległość.md",
+        "GAL/Przestrzenie afiniczne/Definicje/Def. Wektor łączący.md",
+        "GAL/Przestrzenie afiniczne/Definicje/Definicje.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "GAL/Przestrzenie afiniczne/Definicje/Def. Warstwa podprzestrzeni": {
+      "children": [
+        "GAL/Przestrzenie afiniczne/Definicje/Def. Warstwa podprzestrzeni/Def. Warstwa podprzestrzeni.md",
+        "GAL/Przestrzenie afiniczne/Definicje/Def. Warstwa podprzestrzeni/Fakty o warstwach podprzestrzeni.md",
+        "GAL/Przestrzenie afiniczne/Definicje/Def. Warstwa podprzestrzeni/Rozwiązanie układu równań liniowych, a warstwa podprzestrzeni.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "GAL/Przestrzenie afiniczne/Kombinacje afiniczne": {
+      "children": [
+        "GAL/Przestrzenie afiniczne/Kombinacje afiniczne/Definicje",
+        "GAL/Przestrzenie afiniczne/Kombinacje afiniczne/Kombinacja afiniczna z kombinacji afinicznej.md",
+        "GAL/Przestrzenie afiniczne/Kombinacje afiniczne/Kombinacje afiniczne.md",
+        "GAL/Przestrzenie afiniczne/Kombinacje afiniczne/Wektor w kombinacji wtw. gdy wektor łączący w kombinacji.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "GAL/Przestrzenie afiniczne/Kombinacje afiniczne/Definicje": {
+      "children": [
+        "GAL/Przestrzenie afiniczne/Kombinacje afiniczne/Definicje/Def. Kombinacja afiniczna.md",
+        "GAL/Przestrzenie afiniczne/Kombinacje afiniczne/Definicje/Def. Podzbiór zamknięty ze względu na kombinacje afiniczne..md",
+        "GAL/Przestrzenie afiniczne/Kombinacje afiniczne/Definicje/Definicje.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "JAiO": {
+      "children": [
+        "JAiO/Gramatyki bezkontekstowe"
+      ],
+      "sortOrder": "custom"
+    },
+    "JAiO/Gramatyki bezkontekstowe": {
+      "children": [
+        "JAiO/Gramatyki bezkontekstowe/Definicje.md",
+        "JAiO/Gramatyki bezkontekstowe/Drzewo parsowania.md",
+        "JAiO/Gramatyki bezkontekstowe/Drzewo parsowania słowa w.md",
+        "JAiO/Gramatyki bezkontekstowe/Gramatyki bezkontekstowe.md",
+        "JAiO/Gramatyki bezkontekstowe/Język bezkontekstowy.md",
+        "JAiO/Gramatyki bezkontekstowe/Język gramatyki.md",
+        "JAiO/Gramatyki bezkontekstowe/Każdy język regularny jest bezkontekstowy.md",
+        "JAiO/Gramatyki bezkontekstowe/Pasted image 20260327101814.png",
+        "JAiO/Gramatyki bezkontekstowe/Pasted image 20260327110300.png",
+        "JAiO/Gramatyki bezkontekstowe/Plon drzewa.md",
+        "JAiO/Gramatyki bezkontekstowe/Przykłady.md",
+        "JAiO/Gramatyki bezkontekstowe/Składniki.md",
+        "JAiO/Gramatyki bezkontekstowe/Twierdzenia, lematy.md",
+        "JAiO/Gramatyki bezkontekstowe/Wierzchołek wewnętrzny.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "Java": {
+      "children": [
+        "Java/Java OOP"
+      ],
+      "sortOrder": "custom"
+    },
+    "Java/Java OOP": {
+      "children": [
+        "Java/Java OOP/Java OOP.md",
+        "Java/Java OOP/Package.md",
+        "Java/Java OOP/Modules.md",
+        "Java/Java OOP/Constructor.md",
+        "Java/Java OOP/Methods"
+      ],
+      "sortOrder": "custom"
+    },
+    "Java/Java OOP/Methods": {
+      "children": [
+        "Java/Java OOP/Methods/Methods.md",
+        "Java/Java OOP/Methods/Static Method.md",
+        "Java/Java OOP/Methods/Instance Method.md"
+      ],
+      "sortOrder": "custom"
+    }
+  },
+  "sortOrder": "custom",
+  "debugMode": false,
+  "newItemPlacement": "top"
+}

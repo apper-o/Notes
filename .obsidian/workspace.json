@@ -1,0 +1,283 @@
+{
+  "main": {
+    "id": "eaefc28f0e4832f0",
+    "type": "split",
+    "children": [
+      {
+        "id": "5cb969ff9fb9168e",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "f25bec8f03f86eb2",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "AM/7. Zbieżność jednostajna/Twierdzenia/Pierwsze twierdzenie Diniego.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Pierwsze twierdzenie Diniego"
+            }
+          },
+          {
+            "id": "91d673b2a0c3c936",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Java/Java OOP/Constructor.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Constructor"
+            }
+          },
+          {
+            "id": "4761fcd5e5dc6897",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Java/Java OOP/Methods/Methods.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Methods"
+            }
+          },
+          {
+            "id": "0f96d61d08e00fb4",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Java/Java OOP/Methods/Instance Method.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Instance Method"
+            }
+          },
+          {
+            "id": "36099cd2d523d04c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Java/Java OOP/Methods/Static Method.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Static Method"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "08005496eb429b28",
+    "type": "split",
+    "children": [
+      {
+        "id": "2b2604b86fef4a1a",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "10acc50f60bbfa30",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "custom",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "1c01e37971c250d0",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "cf456d71375643ff",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 298.5
+  },
+  "right": {
+    "id": "e45e60192af622fe",
+    "type": "split",
+    "children": [
+      {
+        "id": "bd12145460b5a439",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "6c4f9e307e5725d7",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "365163b5e2a52660",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Untitled.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Untitled"
+            }
+          },
+          {
+            "id": "67693e89cacce3a5",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "8dd1d056c615763c",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "0d3ec72828fbdc00",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Untitled.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Untitled"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "canvas:Create new canvas": false,
+      "graph:Open graph view": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "f25bec8f03f86eb2",
+  "lastOpenFiles": [
+    "Java/Java OOP/Package.md",
+    "Java/Java OOP/Java OOP.md",
+    "AM/7. Zbieżność jednostajna/Twierdzenia/Twierdzenia.md",
+    "Java/Java OOP/Modules.md",
+    "Java/Java OOP/Constructor.md",
+    "Java/Java OOP/Methods/Methods.md",
+    "Java/Java OOP/Methods/Instance Method.md",
+    "Java/Java OOP/Methods/Static Method.md",
+    "Java/Java OOP/Methods",
+    "Java/Java OOP",
+    "AM/7. Zbieżność jednostajna/Twierdzenia/Pierwsze twierdzenie Diniego.md",
+    "AM/Zbiór zwarty.md",
+    "AM/7. Zbieżność jednostajna/Twierdzenia/Twierdzenie Bernsteina.md",
+    "AM/Pochodne/Pochodne.md",
+    "AM/Pochodne/Hierarchia gładkości funkcji.md",
+    "AM/7. Zbieżność jednostajna/Twierdzenia/Twierdzenie Weierstrassa.md",
+    "AM/7. Zbieżność jednostajna/Twierdzenia/Ciągłość granicy jednostajnie zbieżnego ciągu funkcyjnego.md",
+    "AM/7. Zbieżność jednostajna/Definicje i przykłady/Zbieżność punktowa.md",
+    "AM/7. Zbieżność jednostajna/Kryteria zbieżności jednostajnej/Kryteria zbieżności jednostajnej.md",
+    "AM/7. Zbieżność jednostajna/Kryteria zbieżności jednostajnej/Jednostajny warunek Cauchy'ego.md",
+    "AM/7. Zbieżność jednostajna/Kryteria zbieżności jednostajnej/Kryterium Weierstrassa (majoryzacyjne).md",
+    "AM/7. Zbieżność jednostajna/Kryteria zbieżności jednostajnej",
+    "AM/7. Zbieżność jednostajna/Twierdzenia",
+    "AM/7. Zbieżność jednostajna/Twierdzenia.md",
+    "AM/7. Zbieżność jednostajna/7. Zbieżność jednostajna.md",
+    "AM/7. Zbieżność jednostajna/Definicje i przykłady/Definicje i przykłady.md",
+    "AM/7. Zbieżność jednostajna/Definicje i przykłady/Definicje.md",
+    "AM/7. Zbieżność jednostajna/Definicje i przykłady/Zbieżność jednostajna.md",
+    "AM/7. Zbieżność jednostajna/Definicje i przykłady/Zbieżność jednostajna vs punktowa.md",
+    "AM/7. Zbieżność jednostajna/Definicje i przykłady/Zbieżność jednostajna i punktowa szeregów.md",
+    "AM/7. Zbieżność jednostajna/Definicje i przykłady",
+    "GAL/Afiniczna niezależność, bazy punktowe i układy bazowe/Definicje",
+    "GAL/Afiniczna niezależność, bazy punktowe i układy bazowe",
+    "GAL/Przestrzenie afiniczne/Kombinacje afiniczne/Definicje",
+    "GAL/Przestrzenie afiniczne/Kombinacje afiniczne",
+    "GAL/Przestrzenie afiniczne/Definicje/Def. Warstwa podprzestrzeni",
+    "JAiO/Gramatyki bezkontekstowe/Pasted image 20260327101814.png",
+    "JAiO/Gramatyki bezkontekstowe/Pasted image 20260327110300.png",
+    "Pasted image 20260327095952.png"
+  ]
+}

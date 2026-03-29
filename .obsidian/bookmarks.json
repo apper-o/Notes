@@ -1,0 +1,53 @@
+{
+  "items": [
+    {
+      "type": "group",
+      "ctime": 1774729916176,
+      "items": [
+        {
+          "type": "group",
+          "ctime": 1774729916176,
+          "items": [],
+          "title": "AM"
+        },
+        {
+          "type": "group",
+          "ctime": 1774729916176,
+          "items": [],
+          "title": "GAL"
+        },
+        {
+          "type": "group",
+          "ctime": 1774729916176,
+          "items": [],
+          "title": "JAiO"
+        },
+        {
+          "type": "group",
+          "ctime": 1774729916176,
+          "items": [],
+          "title": "Java"
+        },
+        {
+          "type": "file",
+          "ctime": 1774729916176,
+          "path": "kocham cię..md",
+          "subpath": "#^-"
+        },
+        {
+          "type": "file",
+          "ctime": 1774729916176,
+          "path": "preamble.sty",
+          "subpath": "#^-"
+        },
+        {
+          "type": "file",
+          "ctime": 1774729916176,
+          "path": "TO DO.md",
+          "subpath": "#^-"
+        }
+      ],
+      "title": "sortspec"
+    }
+  ]
+}

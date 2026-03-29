@@ -1,0 +1,9 @@
+{
+  "theme": "obsidian",
+  "enabledCssSnippets": [
+    "snippet",
+    "Image Align",
+    "image-align",
+    "href"
+  ]
+}

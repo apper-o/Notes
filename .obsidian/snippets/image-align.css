@@ -1,0 +1,18 @@
+img[alt*="center"] {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+img[alt*="right"] {
+    float: right;
+    clear: right;
+    margin-left: 20px;
+    margin-bottom: 10px;
+    max-width: 50%; /* Zapobiega zdominowaniu tekstu przez obrazek */
+}
+
+/* Opcjonalnie: naprawia wyświetlanie w trybie Live Preview */
+.markdown-source-view.mod-cm6 .cm-content img[alt*="right"] {
+    float: right;
+}

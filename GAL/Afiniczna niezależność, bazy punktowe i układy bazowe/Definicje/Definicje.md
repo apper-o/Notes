@@ -1,0 +1,7 @@
+[[Def. Układ afinicznie zależny i niezależny]]
+[[Def. Baza punktowa]]
+[[Def. Układ afinicznie zależny i niezależny]]
+[[Def. Wymiar przestrzeni afinicznej, proste, płaszczyzny]]
+[[Def. Baza punktowa]]
+[[Def. Współrzędne barycentryczne]]
+[[Def. Układ bazowy]]

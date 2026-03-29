@@ -1,0 +1,1 @@
+to język postaci $L(\mathcal G)$ dla pewnej gramatyki $\mathcal G$

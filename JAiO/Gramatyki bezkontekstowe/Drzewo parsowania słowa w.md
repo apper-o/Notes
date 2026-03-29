@@ -1,0 +1,1 @@
+to drzewo parsowania, którego plonem jest słowo $w$.
