@@ -14,8 +14,11 @@
     },
     "AM": {
       "children": [
+        "AM/Funkcja ciągła na przedziale obustronnie domkniętym.md",
+        "AM/Twierdzenie Bolzano-Weierstrassa.md",
         "AM/Zbiór zwarty.md",
         "AM/7. Zbieżność jednostajna",
+        "AM/Różniczkowanie ciągów funkcyjnych",
         "AM/Pochodne"
       ],
       "sortOrder": "custom"
@@ -62,6 +65,32 @@
       "children": [
         "AM/Pochodne/Hierarchia gładkości funkcji.md",
         "AM/Pochodne/Pochodne.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "AM/Różniczkowanie ciągów funkcyjnych": {
+      "children": [
+        "AM/Różniczkowanie ciągów funkcyjnych/Przypadek rzeczywisty",
+        "AM/Różniczkowanie ciągów funkcyjnych/Różniczkowanie ciągów funkcyjnych.md",
+        "AM/Różniczkowanie ciągów funkcyjnych/Przypadek zespolony.md",
+        "AM/Różniczkowanie ciągów funkcyjnych/Istnienie funkcji pierwotnej.md",
+        "AM/Różniczkowanie ciągów funkcyjnych/Przykłady.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "AM/Różniczkowanie ciągów funkcyjnych/Przypadek rzeczywisty": {
+      "children": [
+        "AM/Różniczkowanie ciągów funkcyjnych/Przypadek rzeczywisty/Przykłady",
+        "AM/Różniczkowanie ciągów funkcyjnych/Przypadek rzeczywisty/Przypadek rzeczywisty.md",
+        "AM/Różniczkowanie ciągów funkcyjnych/Przypadek rzeczywisty/Wniosek z twierdzenia.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "AM/Różniczkowanie ciągów funkcyjnych/Przypadek rzeczywisty/Przykłady": {
+      "children": [
+        "AM/Różniczkowanie ciągów funkcyjnych/Przypadek rzeczywisty/Przykłady/Przykłady.md",
+        "AM/Różniczkowanie ciągów funkcyjnych/Przypadek rzeczywisty/Przykłady/Przykład 1.md",
+        "AM/Różniczkowanie ciągów funkcyjnych/Przypadek rzeczywisty/Przykłady/Przykład 2.md"
       ],
       "sortOrder": "custom"
     },

@@ -1,4 +1,4 @@
 #### [[JAiO/Gramatyki bezkontekstowe/Definicje]] 
 
-#### [[Przykłady]]
+#### [[JAiO/Gramatyki bezkontekstowe/Przykłady]]
 #### [[Twierdzenia, lematy]]

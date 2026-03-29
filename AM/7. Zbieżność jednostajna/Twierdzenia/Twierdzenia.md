@@ -2,3 +2,4 @@
 [[Twierdzenie Weierstrassa]]
 [[Twierdzenie Bernsteina]]
 [[Pierwsze twierdzenie Diniego]]
+[[Drugie twierdzenie Diniego]]
