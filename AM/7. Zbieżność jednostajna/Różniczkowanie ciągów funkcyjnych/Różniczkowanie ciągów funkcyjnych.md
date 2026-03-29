@@ -3,4 +3,4 @@ Cel: pokazać twierdzenie, które pozwalają wnioskować, że funkcja określona
 [[Przypadek rzeczywisty]]
 [[Przypadek zespolony]]
 [[Istnienie funkcji pierwotnej]]
-[[AM/Różniczkowanie ciągów funkcyjnych/Przykłady]]
+[[AM/7. Zbieżność jednostajna/Różniczkowanie ciągów funkcyjnych/Przykłady]]

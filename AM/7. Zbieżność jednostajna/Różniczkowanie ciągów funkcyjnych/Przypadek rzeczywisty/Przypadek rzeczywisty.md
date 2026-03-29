@@ -35,4 +35,4 @@ Dobierając $\eta = \frac{\eps}{1+2|x-x_0|}$ otrzymujemy $|f_n(x)-f_m(x)| < \eps
 
 
 [[Wniosek z twierdzenia]]
-[[AM/Różniczkowanie ciągów funkcyjnych/Przypadek rzeczywisty/Przykłady/Przykłady|Przykłady]]
+[[AM/7. Zbieżność jednostajna/Różniczkowanie ciągów funkcyjnych/Przypadek rzeczywisty/Przykłady/Przykłady|Przykłady]]
