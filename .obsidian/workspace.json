@@ -13,68 +13,26 @@
             "state": {
               "type": "markdown",
               "state": {
+                "file": "AM/7. Zbieżność jednostajna/Twierdzenia/Drugie twierdzenie Diniego.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Drugie twierdzenie Diniego"
+            }
+          },
+          {
+            "id": "f76add915b2ffb69",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
                 "file": "AM/7. Zbieżność jednostajna/Twierdzenia/Pierwsze twierdzenie Diniego.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
               "title": "Pierwsze twierdzenie Diniego"
-            }
-          },
-          {
-            "id": "91d673b2a0c3c936",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Java/Java OOP/Constructor.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Constructor"
-            }
-          },
-          {
-            "id": "4761fcd5e5dc6897",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Java/Java OOP/Methods/Methods.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Methods"
-            }
-          },
-          {
-            "id": "0f96d61d08e00fb4",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Java/Java OOP/Methods/Instance Method.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Instance Method"
-            }
-          },
-          {
-            "id": "36099cd2d523d04c",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Java/Java OOP/Methods/Static Method.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Static Method"
             }
           }
         ]
@@ -240,9 +198,11 @@
   },
   "active": "f25bec8f03f86eb2",
   "lastOpenFiles": [
+    "AM/7. Zbieżność jednostajna/Twierdzenia/Pierwsze twierdzenie Diniego.md",
+    "AM/7. Zbieżność jednostajna/Twierdzenia/Drugie twierdzenie Diniego.md",
+    "AM/7. Zbieżność jednostajna/Twierdzenia/Twierdzenia.md",
     "Java/Java OOP/Package.md",
     "Java/Java OOP/Java OOP.md",
-    "AM/7. Zbieżność jednostajna/Twierdzenia/Twierdzenia.md",
     "Java/Java OOP/Modules.md",
     "Java/Java OOP/Constructor.md",
     "Java/Java OOP/Methods/Methods.md",
@@ -250,7 +210,6 @@
     "Java/Java OOP/Methods/Static Method.md",
     "Java/Java OOP/Methods",
     "Java/Java OOP",
-    "AM/7. Zbieżność jednostajna/Twierdzenia/Pierwsze twierdzenie Diniego.md",
     "AM/Zbiór zwarty.md",
     "AM/7. Zbieżność jednostajna/Twierdzenia/Twierdzenie Bernsteina.md",
     "AM/Pochodne/Pochodne.md",
@@ -269,7 +228,6 @@
     "AM/7. Zbieżność jednostajna/Definicje i przykłady/Definicje.md",
     "AM/7. Zbieżność jednostajna/Definicje i przykłady/Zbieżność jednostajna.md",
     "AM/7. Zbieżność jednostajna/Definicje i przykłady/Zbieżność jednostajna vs punktowa.md",
-    "AM/7. Zbieżność jednostajna/Definicje i przykłady/Zbieżność jednostajna i punktowa szeregów.md",
     "AM/7. Zbieżność jednostajna/Definicje i przykłady",
     "GAL/Afiniczna niezależność, bazy punktowe i układy bazowe/Definicje",
     "GAL/Afiniczna niezależność, bazy punktowe i układy bazowe",
