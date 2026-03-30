@@ -2,6 +2,8 @@
   "customOrder": {
     "/": {
       "children": [
+        "Pasted image 20260329230519.png",
+        "AKSO",
         "AM",
         "GAL",
         "JAiO",
@@ -12,52 +14,44 @@
       ],
       "sortOrder": "custom"
     },
+    "AKSO": {
+      "children": [
+        "AKSO/Architektura von Neumanna",
+        "AKSO/Słowo maszynowe, szyna danych, szyna adresowa",
+        "AKSO/Podstawowe jednostki danych",
+        "AKSO/AKSO.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "AKSO/Architektura von Neumanna": {
+      "children": [
+        "AKSO/Architektura von Neumanna/a.md",
+        "AKSO/Architektura von Neumanna/Architektura von Neumanna.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "AKSO/Podstawowe jednostki danych": {
+      "children": [
+        "AKSO/Podstawowe jednostki danych/Podstawowe jednostki danych.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "AKSO/Słowo maszynowe, szyna danych, szyna adresowa": {
+      "children": [
+        "AKSO/Słowo maszynowe, szyna danych, szyna adresowa/Szyna danych i szyna szyna adresowa.md",
+        "AKSO/Słowo maszynowe, szyna danych, szyna adresowa/Słowo maszynowe, szyna danych, szyna adresowa.md",
+        "AKSO/Słowo maszynowe, szyna danych, szyna adresowa/Słowo maszynowe.md"
+      ],
+      "sortOrder": "custom"
+    },
     "AM": {
       "children": [
+        "AM/AM.md",
         "AM/Funkcja ciągła na przedziale obustronnie domkniętym.md",
         "AM/Twierdzenie Bolzano-Weierstrassa.md",
         "AM/Zbiór zwarty.md",
-        "AM/7. Zbieżność jednostajna",
+        "AM/Zbieżność jednostajna",
         "AM/Pochodne"
-      ],
-      "sortOrder": "custom"
-    },
-    "AM/7. Zbieżność jednostajna": {
-      "children": [
-        "AM/7. Zbieżność jednostajna/Definicje i przykłady",
-        "AM/7. Zbieżność jednostajna/Twierdzenia",
-        "AM/7. Zbieżność jednostajna/Kryteria zbieżności jednostajnej",
-        "AM/7. Zbieżność jednostajna/7. Zbieżność jednostajna.md",
-        "AM/7. Zbieżność jednostajna/Różniczkowanie ciągów funkcyjnych"
-      ],
-      "sortOrder": "custom"
-    },
-    "AM/7. Zbieżność jednostajna/Definicje i przykłady": {
-      "children": [
-        "AM/7. Zbieżność jednostajna/Definicje i przykłady/Definicje i przykłady.md",
-        "AM/7. Zbieżność jednostajna/Definicje i przykłady/Zbieżność jednostajna.md",
-        "AM/7. Zbieżność jednostajna/Definicje i przykłady/Zbieżność punktowa.md",
-        "AM/7. Zbieżność jednostajna/Definicje i przykłady/Zbieżność jednostajna i punktowa szeregów.md",
-        "AM/7. Zbieżność jednostajna/Definicje i przykłady/Zbieżność jednostajna vs punktowa.md"
-      ],
-      "sortOrder": "custom"
-    },
-    "AM/7. Zbieżność jednostajna/Kryteria zbieżności jednostajnej": {
-      "children": [
-        "AM/7. Zbieżność jednostajna/Kryteria zbieżności jednostajnej/Jednostajny warunek Cauchy'ego.md",
-        "AM/7. Zbieżność jednostajna/Kryteria zbieżności jednostajnej/Kryteria zbieżności jednostajnej.md",
-        "AM/7. Zbieżność jednostajna/Kryteria zbieżności jednostajnej/Kryterium Weierstrassa (majoryzacyjne).md"
-      ],
-      "sortOrder": "custom"
-    },
-    "AM/7. Zbieżność jednostajna/Twierdzenia": {
-      "children": [
-        "AM/7. Zbieżność jednostajna/Twierdzenia/Ciągłość granicy jednostajnie zbieżnego ciągu funkcyjnego.md",
-        "AM/7. Zbieżność jednostajna/Twierdzenia/Twierdzenie Weierstrassa.md",
-        "AM/7. Zbieżność jednostajna/Twierdzenia/Twierdzenie Bernsteina.md",
-        "AM/7. Zbieżność jednostajna/Twierdzenia/Pierwsze twierdzenie Diniego.md",
-        "AM/7. Zbieżność jednostajna/Twierdzenia/Drugie twierdzenie Diniego.md",
-        "AM/7. Zbieżność jednostajna/Twierdzenia/Twierdzenia.md"
       ],
       "sortOrder": "custom"
     },
@@ -68,8 +62,74 @@
       ],
       "sortOrder": "custom"
     },
+    "AM/Zbieżność jednostajna": {
+      "children": [
+        "AM/Zbieżność jednostajna/Definicje i przykłady",
+        "AM/Zbieżność jednostajna/Twierdzenia",
+        "AM/Zbieżność jednostajna/Kryteria zbieżności jednostajnej",
+        "AM/Zbieżność jednostajna/Zbieżność jednostajna.md",
+        "AM/Zbieżność jednostajna/Różniczkowanie ciągów funkcyjnych"
+      ],
+      "sortOrder": "custom"
+    },
+    "AM/Zbieżność jednostajna/Definicje i przykłady": {
+      "children": [
+        "AM/Zbieżność jednostajna/Definicje i przykłady/Definicje i przykłady.md",
+        "AM/Zbieżność jednostajna/Definicje i przykłady/Zbieżność jednostajna.md",
+        "AM/Zbieżność jednostajna/Definicje i przykłady/Zbieżność punktowa.md",
+        "AM/Zbieżność jednostajna/Definicje i przykłady/Zbieżność jednostajna i punktowa szeregów.md",
+        "AM/Zbieżność jednostajna/Definicje i przykłady/Zbieżność jednostajna vs punktowa.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "AM/Zbieżność jednostajna/Kryteria zbieżności jednostajnej": {
+      "children": [
+        "AM/Zbieżność jednostajna/Kryteria zbieżności jednostajnej/Jednostajny warunek Cauchy'ego.md",
+        "AM/Zbieżność jednostajna/Kryteria zbieżności jednostajnej/Kryteria zbieżności jednostajnej.md",
+        "AM/Zbieżność jednostajna/Kryteria zbieżności jednostajnej/Kryterium Weierstrassa (majoryzacyjne).md"
+      ],
+      "sortOrder": "custom"
+    },
+    "AM/Zbieżność jednostajna/Różniczkowanie ciągów funkcyjnych": {
+      "children": [
+        "AM/Zbieżność jednostajna/Różniczkowanie ciągów funkcyjnych/Przypadek rzeczywisty",
+        "AM/Zbieżność jednostajna/Różniczkowanie ciągów funkcyjnych/Różniczkowanie ciągów funkcyjnych.md",
+        "AM/Zbieżność jednostajna/Różniczkowanie ciągów funkcyjnych/Przypadek zespolony.md",
+        "AM/Zbieżność jednostajna/Różniczkowanie ciągów funkcyjnych/Istnienie funkcji pierwotnej.md",
+        "AM/Zbieżność jednostajna/Różniczkowanie ciągów funkcyjnych/Przykłady.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "AM/Zbieżność jednostajna/Różniczkowanie ciągów funkcyjnych/Przypadek rzeczywisty": {
+      "children": [
+        "AM/Zbieżność jednostajna/Różniczkowanie ciągów funkcyjnych/Przypadek rzeczywisty/Przykłady",
+        "AM/Zbieżność jednostajna/Różniczkowanie ciągów funkcyjnych/Przypadek rzeczywisty/Przypadek rzeczywisty.md",
+        "AM/Zbieżność jednostajna/Różniczkowanie ciągów funkcyjnych/Przypadek rzeczywisty/Wniosek z twierdzenia.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "AM/Zbieżność jednostajna/Różniczkowanie ciągów funkcyjnych/Przypadek rzeczywisty/Przykłady": {
+      "children": [
+        "AM/Zbieżność jednostajna/Różniczkowanie ciągów funkcyjnych/Przypadek rzeczywisty/Przykłady/Przykłady.md",
+        "AM/Zbieżność jednostajna/Różniczkowanie ciągów funkcyjnych/Przypadek rzeczywisty/Przykłady/Przykład 1.md",
+        "AM/Zbieżność jednostajna/Różniczkowanie ciągów funkcyjnych/Przypadek rzeczywisty/Przykłady/Przykład 2.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "AM/Zbieżność jednostajna/Twierdzenia": {
+      "children": [
+        "AM/Zbieżność jednostajna/Twierdzenia/Ciągłość granicy jednostajnie zbieżnego ciągu funkcyjnego.md",
+        "AM/Zbieżność jednostajna/Twierdzenia/Twierdzenie Weierstrassa.md",
+        "AM/Zbieżność jednostajna/Twierdzenia/Twierdzenie Bernsteina.md",
+        "AM/Zbieżność jednostajna/Twierdzenia/Pierwsze twierdzenie Diniego.md",
+        "AM/Zbieżność jednostajna/Twierdzenia/Drugie twierdzenie Diniego.md",
+        "AM/Zbieżność jednostajna/Twierdzenia/Twierdzenia.md"
+      ],
+      "sortOrder": "custom"
+    },
     "GAL": {
       "children": [
+        "GAL/GAL.md",
         "GAL/Afiniczna niezależność, bazy punktowe i układy bazowe",
         "GAL/Przestrzenie afiniczne"
       ],
@@ -144,26 +204,106 @@
     },
     "JAiO": {
       "children": [
-        "JAiO/Gramatyki bezkontekstowe"
+        "JAiO/Słowa i języki",
+        "JAiO/Automaty",
+        "JAiO/Języki regularne",
+        "JAiO/Podstawienia.md",
+        "JAiO/JAiO.md",
+        "JAiO/Języki bezkontekstowe"
       ],
       "sortOrder": "custom"
     },
-    "JAiO/Gramatyki bezkontekstowe": {
+    "JAiO/Automaty": {
       "children": [
-        "JAiO/Gramatyki bezkontekstowe/Definicje.md",
-        "JAiO/Gramatyki bezkontekstowe/Drzewo parsowania.md",
-        "JAiO/Gramatyki bezkontekstowe/Drzewo parsowania słowa w.md",
-        "JAiO/Gramatyki bezkontekstowe/Gramatyki bezkontekstowe.md",
-        "JAiO/Gramatyki bezkontekstowe/Język bezkontekstowy.md",
-        "JAiO/Gramatyki bezkontekstowe/Język gramatyki.md",
-        "JAiO/Gramatyki bezkontekstowe/Każdy język regularny jest bezkontekstowy.md",
-        "JAiO/Gramatyki bezkontekstowe/Pasted image 20260327101814.png",
-        "JAiO/Gramatyki bezkontekstowe/Pasted image 20260327110300.png",
-        "JAiO/Gramatyki bezkontekstowe/Plon drzewa.md",
-        "JAiO/Gramatyki bezkontekstowe/Przykłady.md",
-        "JAiO/Gramatyki bezkontekstowe/Składniki.md",
-        "JAiO/Gramatyki bezkontekstowe/Twierdzenia, lematy.md",
-        "JAiO/Gramatyki bezkontekstowe/Wierzchołek wewnętrzny.md"
+        "JAiO/Automaty/Automaty.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "JAiO/Języki bezkontekstowe": {
+      "children": [
+        "JAiO/Języki bezkontekstowe/Twierdzenia",
+        "JAiO/Języki bezkontekstowe/Definicje",
+        "JAiO/Języki bezkontekstowe/Operacje na językach bezkontekstowych",
+        "JAiO/Języki bezkontekstowe/Języki bezkontekstowe.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "JAiO/Języki bezkontekstowe/Definicje": {
+      "children": [
+        "JAiO/Języki bezkontekstowe/Definicje/Gramatyki bezkontekstowe",
+        "JAiO/Języki bezkontekstowe/Definicje/Drzewo parsowania.md",
+        "JAiO/Języki bezkontekstowe/Definicje/Plon drzewa.md",
+        "JAiO/Języki bezkontekstowe/Definicje/Wierzchołek wewnętrzny.md",
+        "JAiO/Języki bezkontekstowe/Definicje/Język bezkontekstowy (język gramatyki).md",
+        "JAiO/Języki bezkontekstowe/Definicje/Nieefektywne produkcje.md",
+        "JAiO/Języki bezkontekstowe/Definicje/Definicje.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "JAiO/Języki bezkontekstowe/Definicje/Gramatyki bezkontekstowe": {
+      "children": [
+        "JAiO/Języki bezkontekstowe/Definicje/Gramatyki bezkontekstowe/Gramatyki bezkontekstowe.md",
+        "JAiO/Języki bezkontekstowe/Definicje/Gramatyki bezkontekstowe/Zbiór terminali.md",
+        "JAiO/Języki bezkontekstowe/Definicje/Gramatyki bezkontekstowe/Symbol startowy.md",
+        "JAiO/Języki bezkontekstowe/Definicje/Gramatyki bezkontekstowe/Zbiór produkcji.md",
+        "JAiO/Języki bezkontekstowe/Definicje/Gramatyki bezkontekstowe/Zbiór nieterminali.md",
+        "JAiO/Języki bezkontekstowe/Definicje/Gramatyki bezkontekstowe/Przykłady.md",
+        "JAiO/Języki bezkontekstowe/Definicje/Gramatyki bezkontekstowe/Pasted image 20260327101814.png"
+      ],
+      "sortOrder": "custom"
+    },
+    "JAiO/Języki bezkontekstowe/Operacje na językach bezkontekstowych": {
+      "children": [
+        "JAiO/Języki bezkontekstowe/Operacje na językach bezkontekstowych/Suma, konkatenacja, gwiazdka Kleene'go, odwrócenie.md",
+        "JAiO/Języki bezkontekstowe/Operacje na językach bezkontekstowych/Podstawienia.md",
+        "JAiO/Języki bezkontekstowe/Operacje na językach bezkontekstowych/Przecięcia z językami regularnymi.md",
+        "JAiO/Języki bezkontekstowe/Operacje na językach bezkontekstowych/Przecięcie, suma.md",
+        "JAiO/Języki bezkontekstowe/Operacje na językach bezkontekstowych/Operacje na językach bezkontekstowych.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "JAiO/Języki bezkontekstowe/Twierdzenia": {
+      "children": [
+        "JAiO/Języki bezkontekstowe/Twierdzenia/Pasted image 20260329195623.png",
+        "JAiO/Języki bezkontekstowe/Twierdzenia/Lemat o gramatyce bez nieefektywnych produkcji.md",
+        "JAiO/Języki bezkontekstowe/Twierdzenia/Lemat o pompowaniu",
+        "JAiO/Języki bezkontekstowe/Twierdzenia/Lemat Ogdena",
+        "JAiO/Języki bezkontekstowe/Twierdzenia/Pasted image 20260329193733.png",
+        "JAiO/Języki bezkontekstowe/Twierdzenia/Każdy język regularny jest bezkontekstowy",
+        "JAiO/Języki bezkontekstowe/Twierdzenia/Twierdzenia.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "JAiO/Języki bezkontekstowe/Twierdzenia/Każdy język regularny jest bezkontekstowy": {
+      "children": [
+        "JAiO/Języki bezkontekstowe/Twierdzenia/Każdy język regularny jest bezkontekstowy/Każdy język regularny jest bezkontekstowy.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "JAiO/Języki bezkontekstowe/Twierdzenia/Lemat o pompowaniu": {
+      "children": [
+        "JAiO/Języki bezkontekstowe/Twierdzenia/Lemat o pompowaniu/Lemat o pompowaniu.md",
+        "JAiO/Języki bezkontekstowe/Twierdzenia/Lemat o pompowaniu/Pasted image 20260329205625.png",
+        "JAiO/Języki bezkontekstowe/Twierdzenia/Lemat o pompowaniu/Przykłady.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "JAiO/Języki bezkontekstowe/Twierdzenia/Lemat Ogdena": {
+      "children": [
+        "JAiO/Języki bezkontekstowe/Twierdzenia/Lemat Ogdena/Przykład.md",
+        "JAiO/Języki bezkontekstowe/Twierdzenia/Lemat Ogdena/Lemat Ogdena.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "JAiO/Języki regularne": {
+      "children": [
+        "JAiO/Języki regularne/Języki regularne.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "JAiO/Słowa i języki": {
+      "children": [
+        "JAiO/Słowa i języki/Słowa i języki.md"
       ],
       "sortOrder": "custom"
     },
@@ -188,32 +328,6 @@
         "Java/Java OOP/Methods/Methods.md",
         "Java/Java OOP/Methods/Static Method.md",
         "Java/Java OOP/Methods/Instance Method.md"
-      ],
-      "sortOrder": "custom"
-    },
-    "AM/7. Zbieżność jednostajna/Różniczkowanie ciągów funkcyjnych": {
-      "children": [
-        "AM/7. Zbieżność jednostajna/Różniczkowanie ciągów funkcyjnych/Przypadek rzeczywisty",
-        "AM/7. Zbieżność jednostajna/Różniczkowanie ciągów funkcyjnych/Różniczkowanie ciągów funkcyjnych.md",
-        "AM/7. Zbieżność jednostajna/Różniczkowanie ciągów funkcyjnych/Przypadek zespolony.md",
-        "AM/7. Zbieżność jednostajna/Różniczkowanie ciągów funkcyjnych/Istnienie funkcji pierwotnej.md",
-        "AM/7. Zbieżność jednostajna/Różniczkowanie ciągów funkcyjnych/Przykłady.md"
-      ],
-      "sortOrder": "custom"
-    },
-    "AM/7. Zbieżność jednostajna/Różniczkowanie ciągów funkcyjnych/Przypadek rzeczywisty": {
-      "children": [
-        "AM/7. Zbieżność jednostajna/Różniczkowanie ciągów funkcyjnych/Przypadek rzeczywisty/Przykłady",
-        "AM/7. Zbieżność jednostajna/Różniczkowanie ciągów funkcyjnych/Przypadek rzeczywisty/Przypadek rzeczywisty.md",
-        "AM/7. Zbieżność jednostajna/Różniczkowanie ciągów funkcyjnych/Przypadek rzeczywisty/Wniosek z twierdzenia.md"
-      ],
-      "sortOrder": "custom"
-    },
-    "AM/7. Zbieżność jednostajna/Różniczkowanie ciągów funkcyjnych/Przypadek rzeczywisty/Przykłady": {
-      "children": [
-        "AM/7. Zbieżność jednostajna/Różniczkowanie ciągów funkcyjnych/Przypadek rzeczywisty/Przykłady/Przykłady.md",
-        "AM/7. Zbieżność jednostajna/Różniczkowanie ciągów funkcyjnych/Przypadek rzeczywisty/Przykłady/Przykład 1.md",
-        "AM/7. Zbieżność jednostajna/Różniczkowanie ciągów funkcyjnych/Przypadek rzeczywisty/Przykłady/Przykład 2.md"
       ],
       "sortOrder": "custom"
     }

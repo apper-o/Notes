@@ -1,0 +1,3 @@
+- **Bajt**: na ogół 8 bitów
+- **Oktet**: zawsze 8 bitów
+- **Nibble (półbajt)**: na ogół 4 bity

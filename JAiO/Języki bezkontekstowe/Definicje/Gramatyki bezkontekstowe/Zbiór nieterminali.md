@@ -1,0 +1,1 @@
+Nieterminale to symbole pomocnicze. Działają one jak zmienne, które w procesie generowania tekstu musza zostać ostatecznie zastąpione przez inne symbole.

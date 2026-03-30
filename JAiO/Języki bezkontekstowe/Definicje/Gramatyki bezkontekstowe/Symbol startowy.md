@@ -1,0 +1,1 @@
+Symbol od którego generowany jest język.

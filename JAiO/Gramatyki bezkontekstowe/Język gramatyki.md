@@ -1,1 +1,0 @@
-to zbiór $L(\mathcal G)$ składający się ze wszystkich słów $w$ dla których istnieje przynajmniej jedno drzewo parsowania

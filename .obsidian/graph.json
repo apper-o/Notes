@@ -1,6 +1,6 @@
 {
   "collapse-filter": false,
-  "search": "path:\"AM/\"",
+  "search": "path:\"JAiO/\"",
   "showTags": false,
   "showAttachments": false,
   "hideUnresolved": false,
@@ -13,10 +13,10 @@
   "nodeSizeMultiplier": 1,
   "lineSizeMultiplier": 1,
   "collapse-forces": false,
-  "centerStrength": 0.480794270833333,
-  "repelStrength": 15.4915364583333,
-  "linkStrength": 1,
-  "linkDistance": 269,
-  "scale": 0.1316872427983537,
+  "centerStrength": 0.476399739583333,
+  "repelStrength": 9.7509765625,
+  "linkStrength": 0.519287109375,
+  "linkDistance": 57,
+  "scale": 0.46822130772748033,
   "close": true
 }

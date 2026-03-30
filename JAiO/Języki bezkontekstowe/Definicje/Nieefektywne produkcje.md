@@ -1,0 +1,1 @@
+Produkcje postaci $q \to p$, gdzie $q, p$ są nieterminalami lub $p = \eps$ są produkcjami nieefektywnymi. 

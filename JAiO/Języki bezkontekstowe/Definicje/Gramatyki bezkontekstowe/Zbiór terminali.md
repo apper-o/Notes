@@ -1,0 +1,1 @@
+Terminale to ostateczne, niepodzielne znaki lub słowa, z których składa się gotowy tekst w danym języku.
