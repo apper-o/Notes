@@ -1,4 +1,3 @@
-
 Niech $p_0\dots,p_k$ będą punktami przestrzeni afinicznej $H$. Następujące warunki są równoważne
 1. $H = \text{af}(p_0,\dots , p_k)$
 2. $T(H) = \lin(\overrightarrow{p_0p_1}, \dots, \overrightarrow{p_0p_k})$

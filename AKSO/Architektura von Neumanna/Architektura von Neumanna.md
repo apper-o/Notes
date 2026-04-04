@@ -4,3 +4,4 @@ Poniższy diagram przedstawia klasyczny model procesora według tej architektury
 ![[Pasted image 20260329230519.png#right]]
 
 
+[[Definicje i opisy]]

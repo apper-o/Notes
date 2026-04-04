@@ -1,0 +1,5 @@
+[[Twierdzenie Jordana]]
+[[GAL/Twierdzenie Jordana, baza Jordana/Definicje/Definicje|Definicje]]
+[[Twierdzenie o ilości klatek o danym rozmiarze]]
+[[Sztuczka z przejściem do rozszerzenia ciała]]
+[[Metoda wyznaczania bazy Jordana]]

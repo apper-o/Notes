@@ -1,0 +1,2 @@
+[[Endomorfizm diagonalizowalny]]
+

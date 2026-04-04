@@ -1,0 +1,1 @@
+Niech $p_0, \ldots, p_k$ będzie bazą punktową przestrzeni afinicznej $H$. Współrzędnymi barycentryczymi punktu $p \in H$ w tej bazie punktowej jest układ wag $a_0, \ldots, a_k \in K$ taki, że $p = a_0p_0+ \ldots + a_kp_k$.

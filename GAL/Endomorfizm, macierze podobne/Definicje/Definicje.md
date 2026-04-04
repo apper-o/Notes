@@ -1,0 +1,3 @@
+[[Endomorfizm]]
+
+[[Macierze podobne]]

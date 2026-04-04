@@ -1,0 +1,4 @@
+Jeśli chcemy potęgować macierz $A$ nad ciałem liczb rzeczywistych $\mathbb{R}$, której wielomian charakterystyczny nie rozkłada się na czynniki liniowe nad $\mathbb{R}$, możemy ,,przejść'' do ciała liczb zespolonych $\mathbb{C}$. W tym rozszerzonym ciele możemy sprowadzić macierz $A$ do postaci Jordana i wykonać potęgowanie. Ponieważ wyjściowa macierz była rzeczywista, po wykonaniu obliczeń i powrocie do oryginalnej bazy, ostateczny wynik nadal będzie macierzą o wyrazach z $\mathbb{R}$.
+
+>[!hint] Uwaga
+>Ten sam algorytm można zastosować dla dowolnego ciała bazowego. Wystarczy przejść do odpowiedniego rozszerzenia ciała (tzw. ciała rozkładu wielomianu charakterystycznego), które zawiera nasze ciało wyjściowe, tam znaleźć postać Jordana i wykonać obliczenia. Wynik końcowy zawsze będzie należał do ciała oryginalnego.

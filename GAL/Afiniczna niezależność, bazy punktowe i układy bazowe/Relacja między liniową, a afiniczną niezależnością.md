@@ -2,8 +2,8 @@
 Następujące warunki są równoważne
 1. układ $p_0, \ldots, p_k$ jest afinicznie zależny.
 2. układ $\overrightarrow{p_0p_1}, \ldots, \overrightarrow{p_0p_k}$ jest liniowo zależny.
-\begin{proof}
-    Załóżmy, że $(2)$ nie jest prawdziwe. Wówczas można zakładać
+
+*Dowód.*	Załóżmy, że $(2)$ nie jest prawdziwe. Wówczas można zakładać
 $$ \overrightarrow{p_0p_k} = a_1\overrightarrow{p_0p_1} + \dots + a_{k-1}\overrightarrow{p_0p_{k-1}}, $$
 dla pewnych $a_1, \dots, a_{k-1} \in K$. Niech $a_0 = 1 - a_1 - \dots - a_{k-1}$. Wówczas
 \begin{align*}

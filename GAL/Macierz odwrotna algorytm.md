@@ -1,0 +1,1 @@
+Tylko operacje na wierszach!!
