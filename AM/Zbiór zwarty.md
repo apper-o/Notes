@@ -1,1 +1,1 @@
-Zbiór $K$ $\subset \R$ jest zwarty $\iff$ jest *domknięty* oraz *ograniczony*.
+Zbiór $K$ $\subset \R$ jest zwarty $\iff$ jest *[[domknięty]]* oraz *ograniczony*.

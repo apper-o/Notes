@@ -1,0 +1,1 @@
+Rodzina $\mathcal F \subset C(K)$ jest **zwarta** $\iff$ z dowolnego ciągu funkcji $(f_n) \in \mathcal F$ można wybrać podciąg $(f_{n_i})$ zbieżny jednostajnie na $K$ do pewnej funkcji $f \in \mathcal F$.

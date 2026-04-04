@@ -133,11 +133,13 @@
     },
     "AM/Zbieżność jednostajna": {
       "children": [
+        "AM/Zbieżność jednostajna/Interpretacja geometryczna",
         "AM/Zbieżność jednostajna/Definicje i przykłady",
         "AM/Zbieżność jednostajna/Twierdzenia",
         "AM/Zbieżność jednostajna/Kryteria zbieżności jednostajnej",
+        "AM/Zbieżność jednostajna/Różniczkowanie ciągów funkcyjnych",
         "AM/Zbieżność jednostajna/Zbieżność jednostajna.md",
-        "AM/Zbieżność jednostajna/Różniczkowanie ciągów funkcyjnych"
+        "AM/Zbieżność jednostajna/Twierdzenie Arzeli-Ascoliego"
       ],
       "sortOrder": "custom"
     },
@@ -193,6 +195,26 @@
         "AM/Zbieżność jednostajna/Twierdzenia/Pierwsze twierdzenie Diniego.md",
         "AM/Zbieżność jednostajna/Twierdzenia/Drugie twierdzenie Diniego.md",
         "AM/Zbieżność jednostajna/Twierdzenia/Twierdzenia.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "AM/Zbieżność jednostajna/Twierdzenie Arzeli-Ascoliego": {
+      "children": [
+        "AM/Zbieżność jednostajna/Twierdzenie Arzeli-Ascoliego/Wniosek z twierdzenia Arzeli-Ascoliego.md",
+        "AM/Zbieżność jednostajna/Twierdzenie Arzeli-Ascoliego/Wstępne definicje",
+        "AM/Zbieżność jednostajna/Twierdzenie Arzeli-Ascoliego/Twierdzenie Arzeli-Ascoliego.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "AM/Zbieżność jednostajna/Twierdzenie Arzeli-Ascoliego/Wstępne definicje": {
+      "children": [
+        "AM/Zbieżność jednostajna/Twierdzenie Arzeli-Ascoliego/Wstępne definicje/Rodzina domknięta.md",
+        "AM/Zbieżność jednostajna/Twierdzenie Arzeli-Ascoliego/Wstępne definicje/Rodzina wspólnie ograniczona.md",
+        "AM/Zbieżność jednostajna/Twierdzenie Arzeli-Ascoliego/Wstępne definicje/Rodzina równociągła.md",
+        "AM/Zbieżność jednostajna/Twierdzenie Arzeli-Ascoliego/Wstępne definicje/Rodzina zwarta.md",
+        "AM/Zbieżność jednostajna/Twierdzenie Arzeli-Ascoliego/Wstępne definicje/Zbiór całkowicie ograniczony.md",
+        "AM/Zbieżność jednostajna/Twierdzenie Arzeli-Ascoliego/Wstępne definicje/Wstępne definicje.md",
+        "AM/Zbieżność jednostajna/Twierdzenie Arzeli-Ascoliego/Wstępne definicje/Delta sieć.md"
       ],
       "sortOrder": "custom"
     },
@@ -534,7 +556,7 @@
     },
     "PO/Java OOP": {
       "children": [
-        "PO/Java OOP/Acces modifiers.md",
+        "PO/Java OOP/Access modifiers.md",
         "PO/Java OOP/Java OOP.md",
         "PO/Java OOP/Package.md",
         "PO/Java OOP/Modules.md",
@@ -548,6 +570,16 @@
         "PO/Java OOP/Methods/Methods.md",
         "PO/Java OOP/Methods/Static Method.md",
         "PO/Java OOP/Methods/Instance Method.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "AM/Zbieżność jednostajna/Interpretacja geometryczna": {
+      "children": [
+        "AM/Zbieżność jednostajna/Interpretacja geometryczna/Kule w przestrzeni funkcji.md",
+        "AM/Zbieżność jednostajna/Interpretacja geometryczna/Użycie normy jednostajnej do badania zbieżności.md",
+        "AM/Zbieżność jednostajna/Interpretacja geometryczna/Norma jednostajna.md",
+        "AM/Zbieżność jednostajna/Interpretacja geometryczna/Metryka.md",
+        "AM/Zbieżność jednostajna/Interpretacja geometryczna/Interpretacja geometryczna.md"
       ],
       "sortOrder": "custom"
     }

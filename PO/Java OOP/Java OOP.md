@@ -1,6 +1,11 @@
 [[Package]]
 [[Modules]]
-[[Constructor]]
+#### [[Constructor]]
 [[Methods]]
-[[Acces modifiers]]
+[[Access modifiers]]
 
+#### [[Getters & Setters]]
+
+### [[Static Members]]
+
+### [[Inheritance]]

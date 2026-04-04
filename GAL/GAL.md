@@ -9,7 +9,7 @@
 ---
 #### [[Wartości własne endomorfizmu, wielomian charakterystyczny]]
 ---
-### [[Diagonalizowalność]]
+#### [[Diagonalizowalność]]
 ---
 #### [[Twierdzenie Jordana, baza Jordana]]
 ---

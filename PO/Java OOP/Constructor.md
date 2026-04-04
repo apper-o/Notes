@@ -104,13 +104,31 @@ public class KlientIndywidualny extends Uslugobiorca {
 
 ### Wizualizacja zakresu dostępności
 
-Poniższy diagram obrazuje, jak "głęboko" sięga wzrok programisty lub kompilatora przy poszczególnych modyfikatorach:
-
-### Podsumowanie w tabeli
-
 |**Modyfikator**|**Ta sama klasa**|**Ten sam pakiet**|**Podklasa**|**Reszta świata**|
 |---|---|---|---|---|
 |`public`|Tak|Tak|Tak|Tak|
 |`protected`|Tak|Tak|Tak|Nie|
 |`default`|Tak|Tak|Nie|Nie|
 |`private`|Tak|Nie|Nie|
+
+### Constructor overloading
+Można pisać kilka konstruktorów pod warunkiem, że deklarujemy zostają inne typy zmiennych 
+```java
+public class Robot {
+    String name;
+    String model;
+
+    public Robot() { // dla new Robot();
+        this.name = "Anonymous";
+        this.model = "Unknown";
+    }
+
+    public Robot(String name, String model) { // dla new Robot("", "");
+        this.name = name;
+        this.model = model;
+    }
+}
+```
+
+>[!warning] Konstruktor w konstrukotrze
+>Jeśli chcemy odpalić konstruktor1 z konstruktor2 to musi być to w pierwszej linijce konstruktor2
