@@ -1,0 +1,1 @@
+[[Algorytm  wyznaczania macierzy odwrotnej]]

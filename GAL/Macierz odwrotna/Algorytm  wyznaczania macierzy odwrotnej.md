@@ -1,0 +1,1 @@
+Macierz $A\in M_n(K)$ jest odwracalna $\iff$ macierz blokowa $[A \mid I_n]$ po sprowadzeniu do zredukowanej postaci schodkowej ma postać $[I_n \mid B]$. Wówczas $B = A^{-1}$.

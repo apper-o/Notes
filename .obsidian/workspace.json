@@ -8,20 +8,63 @@
         "type": "tabs",
         "children": [
           {
-            "id": "f76791b73a907f18",
+            "id": "4cfef58195ddcace",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "AKSO/Assembler/Assembler.md",
+                "file": "AM/Rachunek różniczkowy/Arytmetyczne własności pochodnej.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Assembler"
+              "title": "Arytmetyczne własności pochodnej"
+            }
+          },
+          {
+            "id": "e47cf7c40ade98ab",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "AM/Rachunek różniczkowy/Definicje.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Definicje"
+            }
+          },
+          {
+            "id": "35ce9f4ddbd2fcba",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "AM/Rachunek różniczkowy/Własności funkcji różniczkowalnych/Własności funkcji różniczkowalnych.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Własności funkcji różniczkowalnych"
+            }
+          },
+          {
+            "id": "beada2f7519cef16",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "AM/Rachunek różniczkowy/Własności funkcji różniczkowalnych/Własności funkcji różniczkowalnych.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Własności funkcji różniczkowalnych"
             }
           }
-        ]
+        ],
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -182,36 +225,39 @@
       "bases:Create new base": false
     }
   },
-  "active": "f76791b73a907f18",
+  "active": "beada2f7519cef16",
   "lastOpenFiles": [
-    "AKSO/Assembler/Zestaw rozkazów/Instrukcja MOV.md",
-    "AKSO/Assembler/Zestaw rozkazów/Rozkaz LEA.md",
-    "AKSO/Assembler/Zestaw rozkazów/Rozkazy przesłania.md",
-    "AKSO/Assembler/Zestaw rozkazów/Zestaw rozkazów.md",
-    "AKSO/Assembler/Przesyłanie danych z konwersją rozmiaru.md",
-    "AKSO/Assembler/Rozkazy arytmetyczne.md",
-    "AKSO/Assembler/Assembler.md",
-    "AKSO/Assembler/Zestaw rozkazów/Tryby adresowania w x86 (Składnia Intel - NASM)/Tryb stosowy (Stack).md",
-    "AKSO/Assembler/Zestaw rozkazów/Tryby adresowania w x86 (Składnia Intel - NASM)/Tryb pośredni z postinkrementacją lub preinkrementacją rejestrów.md",
-    "AKSO/Assembler/Zestaw rozkazów/Tryby adresowania w x86 (Składnia Intel - NASM)/Tryby adresowania w x86 (Składnia Intel - NASM).md",
-    "AKSO/Assembler/Konwencje notacyjne.md",
-    "AKSO/Assembler/Zestaw rozkazów/Tryby adresowania w x86 (Składnia Intel - NASM)/Tryb rejestrowy (Register).md",
-    "AKSO/Assembler/Zestaw rozkazów/Tryby adresowania w x86 (Składnia Intel - NASM)/Tryb pośredni (Indirect).md",
-    "AKSO/Assembler/Zestaw rozkazów/Tryby adresowania w x86 (Składnia Intel - NASM)/Tryb indeksowany (Indexed).md",
-    "AKSO/Assembler/Zestaw rozkazów/Tryby adresowania w x86 (Składnia Intel - NASM)/Względem licznika rozkazów.md",
-    "AKSO/Assembler/Zestaw rozkazów/Tryby adresowania w x86 (Składnia Intel - NASM)/Tryb natychmiastowy (Immediate).md",
-    "AKSO/Assembler/Zestaw rozkazów/Tryby adresowania w x86 (Składnia Intel - NASM)/Tryb bezpośredni (Direct).md",
-    "AKSO/AKSO.md",
+    "AM/Rachunek różniczkowy/Własności funkcji różniczkowalnych/Lemat Fermata.md",
+    "AM/Rachunek różniczkowy/Własności funkcji różniczkowalnych/Własności funkcji różniczkowalnych.md",
+    "AM/Rachunek różniczkowy/Własności funkcji różniczkowalnych/Ekstremum lokalne.md",
+    "AM/Rachunek różniczkowy/Rachunek różniczkowy.md",
+    "AM/Rachunek różniczkowy/Własności funkcji różniczkowalnych",
+    "AM/Rachunek różniczkowy/Lemat o przybliżeniu liniowym funkcji.md",
+    "AM/Rachunek różniczkowy/Różniczkowalność a ciągłość.md",
+    "AM/Rachunek różniczkowy/Arytmetyczne własności pochodnej.md",
+    "AM/Rachunek różniczkowy/Definicje.md",
+    "AM/Rachunek różniczkowy/Interpretacja geometryczna.md",
+    "AM/Rachunek różniczkowy/Różniczkowalność, iloraz różnicowy.md",
+    "GAL/Diagonalizowalność/Definicje/Definicje.md",
+    "GAL/Macierz odwrotna/Macierz odwrotna.md",
+    "AM/AM.md",
+    "GAL/Macierz odwrotna/Algorytm  wyznaczania macierzy odwrotnej.md",
     "GAL/Wyznacznik/Wyznacznik.md",
-    "GAL/Wyznacznik/Metoda Sarrusa dla macierz 3x3.md",
-    "Images/Sarrus.png",
+    "GAL/Macierz odwrotna",
+    "GAL/Wyznacznik/Wyznacznik macierzy trójkątnych.md",
     "GAL/Wyznacznik/Rozwinięcie Laplace'a.md",
-    "GAL/Wyznacznik/Wzór permutacyjny.md",
+    "GAL/Wyznacznik/Wyznacznik macierzy transponowanej.md",
+    "GAL/Wyznacznik/Wyznacznik a operacje elementarne.md",
+    "GAL/Wyznacznik/Wyznacznik a macierz odwracalna.md",
+    "GAL/Wyznacznik/Wyznacznik a układ równań.md",
+    "GAL/Wyznacznik/Macierz stowarzyszona.md",
+    "GAL/Wyznacznik/Wzory Cramera.md",
+    "Images/Pasted image 20260405185410.png",
+    "GAL/Wyznacznik/Wzór Cauchy'ego.md",
     "GAL/GAL.md",
+    "AKSO/Assembler/Assembler.md",
+    "Images/Sarrus.png",
     "GAL/Wyznacznik",
-    "GAL/Afiniczna niezależność, bazy punktowe i układy bazowe/Afiniczna niezależność, bazy punktowe i układy bazowe.md",
-    "GAL/Twierdzenie Jordana, baza Jordana/Twierdzenie Jordana, baza Jordana.md",
-    "GAL/Twierdzenie Jordana, baza Jordana/Twierdzenie Jordana.md",
     "AM/Zbieżność jednostajna/Interpretacja geometryczna",
     "AM/Zbieżność jednostajna/Twierdzenie Arzeli-Ascoliego/Wstępne definicje",
     "AM/Zbieżność jednostajna/Twierdzenie Arzeli-Ascoliego",
@@ -219,8 +265,6 @@
     "AKSO/Assembler/Zestaw rozkazów/Tryby adresowania w x86 (Składnia Intel - NASM)",
     "AKSO/Assembler/Zestaw rozkazów",
     "AKSO/Tryby adresowania w x86 (Składnia Intel ",
-    "AKSO/Assembler",
-    "AKSO/Arytmetyka procesora",
     "Images/Rejestry8080.png",
     "Images/TheMemHierarchy2.png",
     "Images/TheMemHierarchy1.png",
@@ -228,7 +272,6 @@
     "Images/ClassModifiersSummary.png",
     "Images/ClassModifiers.png",
     "Images/Pasted image 20260402211330.png",
-    "Images/Pasted image 20260329230519.png",
-    "Pasted image 20260329225939.png"
+    "Images/Pasted image 20260329230519.png"
   ]
 }

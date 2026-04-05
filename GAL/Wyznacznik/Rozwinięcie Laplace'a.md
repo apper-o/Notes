@@ -6,3 +6,6 @@ $$\det A = \sum_{i=1}^n(-1)^{n+1} a_{i1} \det A_{i1}$$
 Funkcję $\det: M_n(K) \to K$ nazywamy wyznacznikiem. 
 
 Czasami zamiast pisać $\det A$ piszemy $|A|$.
+
+#### Rozwinięcie względem $i$-tego wiersza / $j$-tej kolumny
+$$\det A = \sum_{k=1}^n (-1)^{i+k}a_{ik} \det A_{ik} = \sum_{k=1}^n (-1)^{k+j}a_{kj} \det A_{kj}$$

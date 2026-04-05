@@ -1,0 +1,3 @@
+[[Ekstremum lokalne]]
+
+[[Lemat Fermata]]

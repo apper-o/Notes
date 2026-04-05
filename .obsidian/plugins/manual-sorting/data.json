@@ -56,6 +56,7 @@
     },
     "AKSO/Assembler": {
       "children": [
+        "AKSO/Assembler/Rozkazy arytmetyczne.md",
         "AKSO/Assembler/Przesyłanie danych z konwersją rozmiaru.md",
         "AKSO/Assembler/Konwencje notacyjne.md",
         "AKSO/Assembler/Kod maszynowy, a Assembler.md",
@@ -131,16 +132,28 @@
         "AM/Funkcja ciągła na przedziale obustronnie domkniętym.md",
         "AM/Twierdzenie Bolzano-Weierstrassa.md",
         "AM/Zbiór zwarty.md",
-        "AM/Zbieżność jednostajna",
-        "AM/Pochodne"
+        "AM/Rachunek różniczkowy",
+        "AM/Zbieżność jednostajna"
       ],
       "sortOrder": "custom"
     },
-    "AM/Pochodne": {
+    "AM/Rachunek różniczkowy": {
       "children": [
-        "AM/Pochodne/Hierarchia gładkości funkcji.md",
-        "AM/Pochodne/Pochodne.md"
+        "AM/Rachunek różniczkowy/Własności funkcji różniczkowalnych",
+        "AM/Rachunek różniczkowy/Własności funkcji różniczkowalnych.md",
+        "AM/Rachunek różniczkowy/Lemat o przybliżeniu liniowym funkcji.md",
+        "AM/Rachunek różniczkowy/Arytmetyczne własności pochodnej.md",
+        "AM/Rachunek różniczkowy/Interpretacja geometryczna.md",
+        "AM/Rachunek różniczkowy/Różniczkowalność a ciągłość.md",
+        "AM/Rachunek różniczkowy/Różniczkowalność, iloraz różnicowy.md",
+        "AM/Rachunek różniczkowy/Definicje.md",
+        "AM/Rachunek różniczkowy/Hierarchia gładkości funkcji.md",
+        "AM/Rachunek różniczkowy/Rachunek różniczkowy.md"
       ],
+      "sortOrder": "custom"
+    },
+    "AM/Rachunek różniczkowy/Własności funkcji różniczkowalnych": {
+      "children": [],
       "sortOrder": "custom"
     },
     "AM/Zbieżność jednostajna": {
@@ -242,6 +255,7 @@
     },
     "GAL": {
       "children": [
+        "GAL/Macierz odwrotna",
         "GAL/Wyznacznik",
         "GAL/Macierz odwrotna algorytm.md",
         "GAL/Twierdzenie Kroneckera-Capellego",
@@ -325,6 +339,13 @@
         "GAL/Endomorfizm, macierze podobne/Własności podobieństwa/Podobieństwo a bazy macierzy przekształcenia.md",
         "GAL/Endomorfizm, macierze podobne/Własności podobieństwa/Podobieństwo jako relacja równoważności.md",
         "GAL/Endomorfizm, macierze podobne/Własności podobieństwa/Własności podobieństwa.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "GAL/Macierz odwrotna": {
+      "children": [
+        "GAL/Macierz odwrotna/Algorytm  wyznaczania macierzy odwrotnej.md",
+        "GAL/Macierz odwrotna/Macierz odwrotna.md"
       ],
       "sortOrder": "custom"
     },
@@ -434,8 +455,26 @@
       ],
       "sortOrder": "custom"
     },
+    "GAL/Wyznacznik": {
+      "children": [
+        "GAL/Wyznacznik/Wzory Cramera.md",
+        "GAL/Wyznacznik/Macierz stowarzyszona.md",
+        "GAL/Wyznacznik/Wyznacznik a układ równań.md",
+        "GAL/Wyznacznik/Wzór Cauchy'ego.md",
+        "GAL/Wyznacznik/Wyznacznik a macierz odwracalna.md",
+        "GAL/Wyznacznik/Wyznacznik a operacje elementarne.md",
+        "GAL/Wyznacznik/Wyznacznik macierzy transponowanej.md",
+        "GAL/Wyznacznik/Wyznacznik macierzy trójkątnych.md",
+        "GAL/Wyznacznik/Metoda Sarrusa dla macierz 3x3.md",
+        "GAL/Wyznacznik/Rozwinięcie Laplace'a.md",
+        "GAL/Wyznacznik/Wyznacznik.md",
+        "GAL/Wyznacznik/Wzór permutacyjny.md"
+      ],
+      "sortOrder": "custom"
+    },
     "Images": {
       "children": [
+        "Images/Pasted image 20260405185410.png",
         "Images/Sarrus.png",
         "Images/Rejestry8080.png",
         "Images/TheMemHierarchy2.png",
@@ -599,15 +638,6 @@
         "PO/Java OOP/Methods/Methods.md",
         "PO/Java OOP/Methods/Static Method.md",
         "PO/Java OOP/Methods/Instance Method.md"
-      ],
-      "sortOrder": "custom"
-    },
-    "GAL/Wyznacznik": {
-      "children": [
-        "GAL/Wyznacznik/Metoda Sarrusa dla macierz 3x3.md",
-        "GAL/Wyznacznik/Rozwinięcie Laplace'a.md",
-        "GAL/Wyznacznik/Wyznacznik.md",
-        "GAL/Wyznacznik/Wzór permutacyjny.md"
       ],
       "sortOrder": "custom"
     }

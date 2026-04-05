@@ -1,6 +1,6 @@
 #### [[Definicje i przykłady]]
 
-#### [[Interpretacja geometryczna]]
+#### [[AM/Zbieżność jednostajna/Interpretacja geometryczna/Interpretacja geometryczna]]
 #### [[AM/Zbieżność jednostajna/Twierdzenia/Twierdzenia|Twierdzenia]]
 #### [[Kryteria zbieżności jednostajnej]]
 

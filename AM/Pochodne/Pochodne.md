@@ -1,1 +1,0 @@
-[[Hierarchia gładkości funkcji]]
