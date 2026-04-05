@@ -56,6 +56,8 @@
     },
     "AKSO/Assembler": {
       "children": [
+        "AKSO/Assembler/Przesyłanie danych z konwersją rozmiaru.md",
+        "AKSO/Assembler/Konwencje notacyjne.md",
         "AKSO/Assembler/Kod maszynowy, a Assembler.md",
         "AKSO/Assembler/Zestaw rozkazów",
         "AKSO/Assembler/Assembler.md"
@@ -64,6 +66,9 @@
     },
     "AKSO/Assembler/Zestaw rozkazów": {
       "children": [
+        "AKSO/Assembler/Zestaw rozkazów/Rozkaz LEA.md",
+        "AKSO/Assembler/Zestaw rozkazów/Instrukcja MOV.md",
+        "AKSO/Assembler/Zestaw rozkazów/Rozkazy przesłania.md",
         "AKSO/Assembler/Zestaw rozkazów/Tryby adresowania w x86 (Składnia Intel - NASM)",
         "AKSO/Assembler/Zestaw rozkazów/Zestaw rozkazów.md"
       ],
@@ -71,7 +76,14 @@
     },
     "AKSO/Assembler/Zestaw rozkazów/Tryby adresowania w x86 (Składnia Intel - NASM)": {
       "children": [
-        "AKSO/Assembler/Zestaw rozkazów/Tryby adresowania w x86 (Składnia Intel - NASM)/Tryb natyczmiastowy (Immediate).md",
+        "AKSO/Assembler/Zestaw rozkazów/Tryby adresowania w x86 (Składnia Intel - NASM)/Tryb pośredni z postinkrementacją lub preinkrementacją rejestrów.md",
+        "AKSO/Assembler/Zestaw rozkazów/Tryby adresowania w x86 (Składnia Intel - NASM)/Tryb stosowy (Stack).md",
+        "AKSO/Assembler/Zestaw rozkazów/Tryby adresowania w x86 (Składnia Intel - NASM)/Względem licznika rozkazów.md",
+        "AKSO/Assembler/Zestaw rozkazów/Tryby adresowania w x86 (Składnia Intel - NASM)/Tryb indeksowany (Indexed).md",
+        "AKSO/Assembler/Zestaw rozkazów/Tryby adresowania w x86 (Składnia Intel - NASM)/Tryb pośredni (Indirect).md",
+        "AKSO/Assembler/Zestaw rozkazów/Tryby adresowania w x86 (Składnia Intel - NASM)/Tryb rejestrowy (Register).md",
+        "AKSO/Assembler/Zestaw rozkazów/Tryby adresowania w x86 (Składnia Intel - NASM)/Tryb bezpośredni (Direct).md",
+        "AKSO/Assembler/Zestaw rozkazów/Tryby adresowania w x86 (Składnia Intel - NASM)/Tryb natychmiastowy (Immediate).md",
         "AKSO/Assembler/Zestaw rozkazów/Tryby adresowania w x86 (Składnia Intel - NASM)/Tryby adresowania w x86 (Składnia Intel - NASM).md"
       ],
       "sortOrder": "custom"
@@ -153,6 +165,16 @@
       ],
       "sortOrder": "custom"
     },
+    "AM/Zbieżność jednostajna/Interpretacja geometryczna": {
+      "children": [
+        "AM/Zbieżność jednostajna/Interpretacja geometryczna/Kule w przestrzeni funkcji.md",
+        "AM/Zbieżność jednostajna/Interpretacja geometryczna/Użycie normy jednostajnej do badania zbieżności.md",
+        "AM/Zbieżność jednostajna/Interpretacja geometryczna/Norma jednostajna.md",
+        "AM/Zbieżność jednostajna/Interpretacja geometryczna/Metryka.md",
+        "AM/Zbieżność jednostajna/Interpretacja geometryczna/Interpretacja geometryczna.md"
+      ],
+      "sortOrder": "custom"
+    },
     "AM/Zbieżność jednostajna/Kryteria zbieżności jednostajnej": {
       "children": [
         "AM/Zbieżność jednostajna/Kryteria zbieżności jednostajnej/Jednostajny warunek Cauchy'ego.md",
@@ -220,6 +242,7 @@
     },
     "GAL": {
       "children": [
+        "GAL/Wyznacznik",
         "GAL/Macierz odwrotna algorytm.md",
         "GAL/Twierdzenie Kroneckera-Capellego",
         "GAL/Wartości własne endomorfizmu, wielomian charakterystyczny",
@@ -360,6 +383,7 @@
     },
     "GAL/Twierdzenie Jordana, baza Jordana": {
       "children": [
+        "GAL/Twierdzenie Jordana, baza Jordana/Macierze o tych samych postaciach Jordana.md",
         "GAL/Twierdzenie Jordana, baza Jordana/Metoda wyznaczania bazy Jordana.md",
         "GAL/Twierdzenie Jordana, baza Jordana/Inna definicja podobieństwa.md",
         "GAL/Twierdzenie Jordana, baza Jordana/Twierdzenie Jordana.md",
@@ -374,8 +398,7 @@
       "children": [
         "GAL/Twierdzenie Jordana, baza Jordana/Definicje/Definicje.md",
         "GAL/Twierdzenie Jordana, baza Jordana/Definicje/Klatka Jordana.md",
-        "GAL/Twierdzenie Jordana, baza Jordana/Definicje/Macierz w postaci Jordana.md",
-        "GAL/Twierdzenie Jordana, baza Jordana/Definicje/Postać Jordana.md"
+        "GAL/Twierdzenie Jordana, baza Jordana/Definicje/Macierz w postaci Jordana.md"
       ],
       "sortOrder": "custom"
     },
@@ -413,6 +436,7 @@
     },
     "Images": {
       "children": [
+        "Images/Sarrus.png",
         "Images/Rejestry8080.png",
         "Images/TheMemHierarchy2.png",
         "Images/TheMemHierarchy1.png",
@@ -452,6 +476,7 @@
     },
     "JAiO/Języki bezkontekstowe/Automaty ze stosem": {
       "children": [
+        "JAiO/Języki bezkontekstowe/Automaty ze stosem/Gramatyki bezkontekstowa a automat ze stosem.md",
         "JAiO/Języki bezkontekstowe/Automaty ze stosem/Definicje",
         "JAiO/Języki bezkontekstowe/Automaty ze stosem/Lemat o PDA z 1 stanem.md",
         "JAiO/Języki bezkontekstowe/Automaty ze stosem/Automaty ze stosem.md"
@@ -460,6 +485,7 @@
     },
     "JAiO/Języki bezkontekstowe/Automaty ze stosem/Definicje": {
       "children": [
+        "JAiO/Języki bezkontekstowe/Automaty ze stosem/Definicje/Postać normalna Chomskyego.md",
         "JAiO/Języki bezkontekstowe/Automaty ze stosem/Definicje/Automaty ze stosem akceptujące przez pusty stos.md",
         "JAiO/Języki bezkontekstowe/Automaty ze stosem/Definicje/Deterministyczne automaty ze stosem.md",
         "JAiO/Języki bezkontekstowe/Automaty ze stosem/Definicje/Tranzycje.md",
@@ -556,6 +582,9 @@
     },
     "PO/Java OOP": {
       "children": [
+        "PO/Java OOP/Getters & Setters.md",
+        "PO/Java OOP/Inheritance.md",
+        "PO/Java OOP/Static Members.md",
         "PO/Java OOP/Access modifiers.md",
         "PO/Java OOP/Java OOP.md",
         "PO/Java OOP/Package.md",
@@ -573,13 +602,12 @@
       ],
       "sortOrder": "custom"
     },
-    "AM/Zbieżność jednostajna/Interpretacja geometryczna": {
+    "GAL/Wyznacznik": {
       "children": [
-        "AM/Zbieżność jednostajna/Interpretacja geometryczna/Kule w przestrzeni funkcji.md",
-        "AM/Zbieżność jednostajna/Interpretacja geometryczna/Użycie normy jednostajnej do badania zbieżności.md",
-        "AM/Zbieżność jednostajna/Interpretacja geometryczna/Norma jednostajna.md",
-        "AM/Zbieżność jednostajna/Interpretacja geometryczna/Metryka.md",
-        "AM/Zbieżność jednostajna/Interpretacja geometryczna/Interpretacja geometryczna.md"
+        "GAL/Wyznacznik/Metoda Sarrusa dla macierz 3x3.md",
+        "GAL/Wyznacznik/Rozwinięcie Laplace'a.md",
+        "GAL/Wyznacznik/Wyznacznik.md",
+        "GAL/Wyznacznik/Wzór permutacyjny.md"
       ],
       "sortOrder": "custom"
     }

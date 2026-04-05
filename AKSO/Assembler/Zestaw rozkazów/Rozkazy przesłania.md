@@ -1,0 +1,2 @@
+#### [[Instrukcja MOV]]
+#### [[Rozkaz LEA]]

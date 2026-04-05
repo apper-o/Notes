@@ -1,0 +1,1 @@
+Adresowanie niejawne (implicit). Instrukcje takie jak `push` (połóż na stos) czy `pop` (zdejmij ze stosu) operują bezpośrednio na pamięci operacyjnej, ale nie wymagają podawania adresu w nawiasach kwadratowych. Sprzętowo i automatycznie wykorzystują oraz modyfikują rejestr wskaźnika stosu (`RSP` w trybie 64-bitowym).

@@ -38,3 +38,4 @@ $$
 Macierz $M(\phi)_{st}^{st}$ ma zatem postać Jordana o:
  * 3 klatkach odpowiadających wartości własnej 1 o rozmiarach 4, 3, 1,
 * 3 klatkach odpowiadających wartości własnej 3 o rozmiarach 3, 3, 2.
+
