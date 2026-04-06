@@ -140,7 +140,6 @@
     "AM/Rachunek różniczkowy": {
       "children": [
         "AM/Rachunek różniczkowy/Własności funkcji różniczkowalnych",
-        "AM/Rachunek różniczkowy/Własności funkcji różniczkowalnych.md",
         "AM/Rachunek różniczkowy/Lemat o przybliżeniu liniowym funkcji.md",
         "AM/Rachunek różniczkowy/Arytmetyczne własności pochodnej.md",
         "AM/Rachunek różniczkowy/Interpretacja geometryczna.md",
@@ -153,7 +152,11 @@
       "sortOrder": "custom"
     },
     "AM/Rachunek różniczkowy/Własności funkcji różniczkowalnych": {
-      "children": [],
+      "children": [
+        "AM/Rachunek różniczkowy/Własności funkcji różniczkowalnych/Ekstremum lokalne.md",
+        "AM/Rachunek różniczkowy/Własności funkcji różniczkowalnych/Lemat Fermata.md",
+        "AM/Rachunek różniczkowy/Własności funkcji różniczkowalnych/Własności funkcji różniczkowalnych.md"
+      ],
       "sortOrder": "custom"
     },
     "AM/Zbieżność jednostajna": {
@@ -170,6 +173,7 @@
     },
     "AM/Zbieżność jednostajna/Definicje i przykłady": {
       "children": [
+        "AM/Zbieżność jednostajna/Definicje i przykłady/Zbieżność niemal jednostajna.md",
         "AM/Zbieżność jednostajna/Definicje i przykłady/Definicje i przykłady.md",
         "AM/Zbieżność jednostajna/Definicje i przykłady/Zbieżność jednostajna.md",
         "AM/Zbieżność jednostajna/Definicje i przykłady/Zbieżność punktowa.md",
