@@ -182,10 +182,10 @@
     },
     "AM/Zbieżność jednostajna": {
       "children": [
-        "AM/Zbieżność jednostajna/Interpretacja geometryczna",
         "AM/Zbieżność jednostajna/Definicje i przykłady",
-        "AM/Zbieżność jednostajna/Twierdzenia",
+        "AM/Zbieżność jednostajna/Interpretacja geometryczna",
         "AM/Zbieżność jednostajna/Kryteria zbieżności jednostajnej",
+        "AM/Zbieżność jednostajna/Twierdzenia",
         "AM/Zbieżność jednostajna/Różniczkowanie ciągów funkcyjnych",
         "AM/Zbieżność jednostajna/Zbieżność jednostajna.md",
         "AM/Zbieżność jednostajna/Twierdzenie Arzeli-Ascoliego"
@@ -194,12 +194,12 @@
     },
     "AM/Zbieżność jednostajna/Definicje i przykłady": {
       "children": [
-        "AM/Zbieżność jednostajna/Definicje i przykłady/Zbieżność niemal jednostajna.md",
         "AM/Zbieżność jednostajna/Definicje i przykłady/Definicje i przykłady.md",
         "AM/Zbieżność jednostajna/Definicje i przykłady/Zbieżność jednostajna.md",
         "AM/Zbieżność jednostajna/Definicje i przykłady/Zbieżność punktowa.md",
-        "AM/Zbieżność jednostajna/Definicje i przykłady/Zbieżność jednostajna i punktowa szeregów.md",
-        "AM/Zbieżność jednostajna/Definicje i przykłady/Zbieżność jednostajna vs punktowa.md"
+        "AM/Zbieżność jednostajna/Definicje i przykłady/Zbieżność jednostajna vs punktowa.md",
+        "AM/Zbieżność jednostajna/Definicje i przykłady/Przykłady.md",
+        "AM/Zbieżność jednostajna/Definicje i przykłady/Zbieżność niemal jednostajna.md"
       ],
       "sortOrder": "custom"
     },
@@ -210,14 +210,6 @@
         "AM/Zbieżność jednostajna/Interpretacja geometryczna/Norma jednostajna.md",
         "AM/Zbieżność jednostajna/Interpretacja geometryczna/Metryka.md",
         "AM/Zbieżność jednostajna/Interpretacja geometryczna/Interpretacja geometryczna.md"
-      ],
-      "sortOrder": "custom"
-    },
-    "AM/Zbieżność jednostajna/Kryteria zbieżności jednostajnej": {
-      "children": [
-        "AM/Zbieżność jednostajna/Kryteria zbieżności jednostajnej/Jednostajny warunek Cauchy'ego.md",
-        "AM/Zbieżność jednostajna/Kryteria zbieżności jednostajnej/Kryteria zbieżności jednostajnej.md",
-        "AM/Zbieżność jednostajna/Kryteria zbieżności jednostajnej/Kryterium Weierstrassa (majoryzacyjne).md"
       ],
       "sortOrder": "custom"
     },
@@ -290,29 +282,7 @@
         "GAL/Twierdzenie Jordana, baza Jordana",
         "GAL/Twierdzenie Cayleya-Hamiltona",
         "GAL/GAL.md",
-        "GAL/Afiniczna niezależność, bazy punktowe i układy bazowe",
         "GAL/Przestrzenie afiniczne"
-      ],
-      "sortOrder": "custom"
-    },
-    "GAL/Afiniczna niezależność, bazy punktowe i układy bazowe": {
-      "children": [
-        "GAL/Afiniczna niezależność, bazy punktowe i układy bazowe/Definicje",
-        "GAL/Afiniczna niezależność, bazy punktowe i układy bazowe/Afiniczna niezależność, bazy punktowe i układy bazowe.md",
-        "GAL/Afiniczna niezależność, bazy punktowe i układy bazowe/Fakty o bazie punktowej.md",
-        "GAL/Afiniczna niezależność, bazy punktowe i układy bazowe/Przestrzeń styczna, a kombinacja afiniczna.md",
-        "GAL/Afiniczna niezależność, bazy punktowe i układy bazowe/Relacja między liniową, a afiniczną niezależnością.md"
-      ],
-      "sortOrder": "custom"
-    },
-    "GAL/Afiniczna niezależność, bazy punktowe i układy bazowe/Definicje": {
-      "children": [
-        "GAL/Afiniczna niezależność, bazy punktowe i układy bazowe/Definicje/Baza punktowa.md",
-        "GAL/Afiniczna niezależność, bazy punktowe i układy bazowe/Definicje/Układ afinicznie zależny i niezależny.md",
-        "GAL/Afiniczna niezależność, bazy punktowe i układy bazowe/Definicje/Układ bazowy.md",
-        "GAL/Afiniczna niezależność, bazy punktowe i układy bazowe/Definicje/Współrzędne barycentryczne.md",
-        "GAL/Afiniczna niezależność, bazy punktowe i układy bazowe/Definicje/Wymiar przestrzeni afinicznej, proste, płaszczyzny.md",
-        "GAL/Afiniczna niezależność, bazy punktowe i układy bazowe/Definicje/Definicje.md"
       ],
       "sortOrder": "custom"
     },
@@ -378,8 +348,31 @@
       "children": [
         "GAL/Przestrzenie afiniczne/Definicje",
         "GAL/Przestrzenie afiniczne/Kombinacje afiniczne",
-        "GAL/Przestrzenie afiniczne/Alternatywne definicje dla przestrzeni afinicznych.md",
+        "GAL/Przestrzenie afiniczne/Afiniczna niezależność, bazy punktowe i układy bazowe",
+        "GAL/Przestrzenie afiniczne/Wymiar przecięcia przestrzeni afinicznych",
         "GAL/Przestrzenie afiniczne/Przestrzenie afiniczne.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "GAL/Przestrzenie afiniczne/Afiniczna niezależność, bazy punktowe i układy bazowe": {
+      "children": [
+        "GAL/Przestrzenie afiniczne/Afiniczna niezależność, bazy punktowe i układy bazowe/Definicje",
+        "GAL/Przestrzenie afiniczne/Afiniczna niezależność, bazy punktowe i układy bazowe/Afiniczna niezależność, bazy punktowe i układy bazowe.md",
+        "GAL/Przestrzenie afiniczne/Afiniczna niezależność, bazy punktowe i układy bazowe/Fakty o bazie punktowej.md",
+        "GAL/Przestrzenie afiniczne/Afiniczna niezależność, bazy punktowe i układy bazowe/Przestrzeń styczna, a kombinacja afiniczna.md",
+        "GAL/Przestrzenie afiniczne/Afiniczna niezależność, bazy punktowe i układy bazowe/Relacja między liniową, a afiniczną niezależnością.md",
+        "GAL/Przestrzenie afiniczne/Afiniczna niezależność, bazy punktowe i układy bazowe/Alternatywne definicje dla przestrzeni afinicznych.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "GAL/Przestrzenie afiniczne/Afiniczna niezależność, bazy punktowe i układy bazowe/Definicje": {
+      "children": [
+        "GAL/Przestrzenie afiniczne/Afiniczna niezależność, bazy punktowe i układy bazowe/Definicje/Baza punktowa.md",
+        "GAL/Przestrzenie afiniczne/Afiniczna niezależność, bazy punktowe i układy bazowe/Definicje/Układ afinicznie zależny i niezależny.md",
+        "GAL/Przestrzenie afiniczne/Afiniczna niezależność, bazy punktowe i układy bazowe/Definicje/Układ bazowy.md",
+        "GAL/Przestrzenie afiniczne/Afiniczna niezależność, bazy punktowe i układy bazowe/Definicje/Współrzędne barycentryczne.md",
+        "GAL/Przestrzenie afiniczne/Afiniczna niezależność, bazy punktowe i układy bazowe/Definicje/Wymiar przestrzeni afinicznej, proste, płaszczyzny.md",
+        "GAL/Przestrzenie afiniczne/Afiniczna niezależność, bazy punktowe i układy bazowe/Definicje/Definicje.md"
       ],
       "sortOrder": "custom"
     },
@@ -417,6 +410,15 @@
         "GAL/Przestrzenie afiniczne/Kombinacje afiniczne/Definicje/Kombinacja afiniczna.md",
         "GAL/Przestrzenie afiniczne/Kombinacje afiniczne/Definicje/Podzbiór zamknięty ze względu na kombinacje afiniczne..md",
         "GAL/Przestrzenie afiniczne/Kombinacje afiniczne/Definicje/Definicje.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "GAL/Przestrzenie afiniczne/Wymiar przecięcia przestrzeni afinicznych": {
+      "children": [
+        "GAL/Przestrzenie afiniczne/Wymiar przecięcia przestrzeni afinicznych/Formuła Grassmanna w przestrzeniach afinicznych.md",
+        "GAL/Przestrzenie afiniczne/Wymiar przecięcia przestrzeni afinicznych/Suma podprzestrzeni afinicznych.md",
+        "GAL/Przestrzenie afiniczne/Wymiar przecięcia przestrzeni afinicznych/Warunek niepustości przekroju.md",
+        "GAL/Przestrzenie afiniczne/Wymiar przecięcia przestrzeni afinicznych/Wymiar przecięcia przestrzeni afinicznych.md"
       ],
       "sortOrder": "custom"
     },
@@ -499,6 +501,7 @@
     },
     "Images": {
       "children": [
+        "Images/zbieznoscjednostajna.png",
         "Images/PochodnaBezCiaglosci.png",
         "Images/LagrangeGeo.png",
         "Images/Pasted image 20260405185410.png",
@@ -665,6 +668,14 @@
         "PO/Java OOP/Methods/Methods.md",
         "PO/Java OOP/Methods/Static Method.md",
         "PO/Java OOP/Methods/Instance Method.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "AM/Zbieżność jednostajna/Kryteria zbieżności jednostajnej": {
+      "children": [
+        "AM/Zbieżność jednostajna/Kryteria zbieżności jednostajnej/Jednostajny warunek Cauchy'ego.md",
+        "AM/Zbieżność jednostajna/Kryteria zbieżności jednostajnej/Kryterium Weierstrassa (majoryzacyjne).md",
+        "AM/Zbieżność jednostajna/Kryteria zbieżności jednostajnej/Kryteria zbieżności jednostajnej.md"
       ],
       "sortOrder": "custom"
     }

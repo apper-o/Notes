@@ -10,7 +10,7 @@ Wówczas
 
 Niech $\eps > 0$ i $\eta > 0$. Na mocy [[Funkcja ciągła na przedziale obustronnie domkniętym|twierdzenia o funkcji ciągłej na przedziale domkniętym]] $f$ jest funkcją jednostajnie ciągłą na $[a,b]$, a więc istnieje taka $\delta > 0$, że 
 $$|f(x)-f(y)| < \eta \quad \text{ dla } |x-y|<\delta \tag{1}$$
-Wyznaczmy przedziały $[x_i, x_{i+1}]$ takie, że $x_{i+1}-x_i = \frac{b-a}{N} < \delta$. Możemy teraz wybrać $n_0$ tak, że dla $n>n_0$ mamy
+Podzielmy $[a,b]$ na $N$ przedziałów o równych długościach $\frac{b-a}{N} < \delta$. Niech $x_0, \ldots, x_N$ oznaczają końce tych przedziałów. Wybierzmy $n_0$ tak, że dla $n > n_0$ mamy
 $$|f_n(x_k) - f(x_k)| < \eta \quad \text{ dla } k=0,1,...,N$$
 Wybierzmy $x \in [x_k,x_{k+1}]$ dla pewnego $k$, a zatem z monotoniczności i nierówności
 $$f(x_k) - \eta \overset{(1)}< f_n(x_k) \le f_n(x) \le f_n(x_{k+1}) \overset{(1)}< f(x_{k+1}) + \eta \tag{2}$$

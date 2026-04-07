@@ -1,1 +1,0 @@
-Szereg funkcji $\Sum

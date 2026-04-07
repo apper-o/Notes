@@ -1,7 +1,7 @@
 
 > [!info] Definicja formalna
 > 
-> Ciąg funkcyjny $f_n(x)$ jest zbieżny **niemal jednostajnie** do funkcji granicznej $f(x)$ na zbiorze $X$ (zwykle $X = \mathbb{R}$), jeżeli jest zbieżny jednostajnie do funkcji $f(x)$ na każdym **zwartym podzbiorze** $K \subset X$.
+> Ciąg funkcyjny $f_n(x)$ jest zbieżny **niemal jednostajnie** do funkcji granicznej $f(x)$ na zbiorze $X$ (zwykle $X = \mathbb{R}$), jeżeli jest zbieżny jednostajnie do funkcji $f(x)$ na każdym **[[Zbiór zwarty|zwartym podzbiorze]]** $K \subset X$.
 
 W przypadku prostej rzeczywistej $\mathbb{R}$, zbiory zwarte to po prostu przedziały domknięte i ograniczone postaci $[-M, M]$, gdzie $M > 0$.
 

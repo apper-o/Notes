@@ -1,4 +1,3 @@
 Aby lepiej to zrozumieć, przyjrzyjmy się, jak wygląda kula w naszej przestrzeni funkcyjnej. Kula otwarta o środku w funkcji $f$ i promieniu $\varepsilon$ to zbiór funkcji: $$B(f, \varepsilon) = \{g \in Y : d(f, g) < \varepsilon\}$$ Rozpisując warunek $d(f, g) < \varepsilon$, otrzymujemy $\sup_{x \in X} |f(x) - g(x)| < \varepsilon$, co oznacza, że dla każdego punktu $x \in X$ musi zajść: $$|g(x) - f(x)| < \varepsilon$$ Po opuszczeniu wartości bezwzględnej dostajemy kluczową nierówność podwójną: $$f(x) - \varepsilon < g(x) < f(x) + \varepsilon \quad \text{dla wszystkich } x \in X$$ **Interpretacja geometryczna:** Funkcja $g$ należy do kuli $B(f, \varepsilon)$ wtedy i tylko wtedy, gdy jej wykres na całej dziedzinie w całości mieści się w otwartym, krzywoliniowym "pasku" o szerokości $2\varepsilon$, otaczającym wykres funkcji $f$. *Zbieżność jednostajna oznacza, że nieważne jak wąski pasek narysujesz wokół funkcji granicznej $f$, od pewnego momentu wszystkie wykresy funkcji $f_n$ całkowicie i bezpowrotnie wpadną do tego paska.*
 
-image
-
+![[zbieznoscjednostajna.png]]
