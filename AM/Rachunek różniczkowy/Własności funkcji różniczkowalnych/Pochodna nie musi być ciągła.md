@@ -1,0 +1,1 @@
+![[PochodnaBezCiaglosci.png]]

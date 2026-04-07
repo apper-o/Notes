@@ -1,3 +1,5 @@
-[[AM/Zbieżność jednostajna/Zbieżność jednostajna|Zbieżność jednostajna]]
-[[Rachunek różniczkowy]]
+#### [[Rachunek różniczkowy]]
+---
+#### [[AM/Zbieżność jednostajna/Zbieżność jednostajna|Zbieżność jednostajna]]
+---
 

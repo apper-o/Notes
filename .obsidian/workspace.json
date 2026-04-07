@@ -4,95 +4,20 @@
     "type": "split",
     "children": [
       {
-        "id": "f180f0de2872bea1",
+        "id": "9e52adbd544f1d2a",
         "type": "tabs",
         "children": [
           {
-            "id": "4cfef58195ddcace",
+            "id": "92deffe0d3bee828",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "AM/Rachunek różniczkowy/Arytmetyczne własności pochodnej.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "Arytmetyczne własności pochodnej"
-            }
-          },
-          {
-            "id": "e47cf7c40ade98ab",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "AM/Rachunek różniczkowy/Definicje.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Definicje"
-            }
-          },
-          {
-            "id": "35ce9f4ddbd2fcba",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "AM/Rachunek różniczkowy/Własności funkcji różniczkowalnych/Własności funkcji różniczkowalnych.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Własności funkcji różniczkowalnych"
-            }
-          },
-          {
-            "id": "beada2f7519cef16",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "AM/Zbieżność jednostajna/Definicje i przykłady/Zbieżność jednostajna.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Zbieżność jednostajna"
-            }
-          },
-          {
-            "id": "b45690cce5b640d5",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "AM/Zbieżność jednostajna/Twierdzenia/Twierdzenia.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Twierdzenia"
-            }
-          },
-          {
-            "id": "9610eef756429828",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "AM/Zbieżność jednostajna/Twierdzenia/Pierwsze twierdzenie Diniego.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Pierwsze twierdzenie Diniego"
+              "title": "New tab"
             }
           }
-        ],
-        "currentTab": 5
+        ]
       }
     ],
     "direction": "vertical"
@@ -253,36 +178,40 @@
       "bases:Create new base": false
     }
   },
-  "active": "9610eef756429828",
+  "active": "92deffe0d3bee828",
   "lastOpenFiles": [
-    "AM/Zbieżność jednostajna/Twierdzenia/Twierdzenia.md",
-    "AM/Zbieżność jednostajna/Twierdzenia/Drugie twierdzenie Diniego.md",
-    "AM/Zbieżność jednostajna/Definicje i przykłady/Zbieżność jednostajna.md",
-    "AM/Zbieżność jednostajna/Kryteria zbieżności jednostajnej/Jednostajny warunek Cauchy'ego.md",
-    "AM/Zbieżność jednostajna/Definicje i przykłady/Zbieżność niemal jednostajna.md",
-    "AM/Rachunek różniczkowy/Własności funkcji różniczkowalnych/Własności funkcji różniczkowalnych.md",
-    "AM/Rachunek różniczkowy/Własności funkcji różniczkowalnych/Lemat Fermata.md",
-    "AM/Rachunek różniczkowy/Własności funkcji różniczkowalnych/Ekstremum lokalne.md",
     "AM/Rachunek różniczkowy/Rachunek różniczkowy.md",
-    "AM/Rachunek różniczkowy/Własności funkcji różniczkowalnych",
-    "AM/Rachunek różniczkowy/Lemat o przybliżeniu liniowym funkcji.md",
-    "AM/Rachunek różniczkowy/Różniczkowalność a ciągłość.md",
-    "AM/Rachunek różniczkowy/Arytmetyczne własności pochodnej.md",
-    "AM/Rachunek różniczkowy/Definicje.md",
-    "AM/Rachunek różniczkowy/Interpretacja geometryczna.md",
-    "AM/Rachunek różniczkowy/Różniczkowalność, iloraz różnicowy.md",
-    "GAL/Diagonalizowalność/Definicje/Definicje.md",
-    "GAL/Macierz odwrotna/Macierz odwrotna.md",
+    "AM/Rachunek różniczkowy/Wzór Taylora/Wzór Taylora.md",
+    "AM/Rachunek różniczkowy/Wzór Taylora/Terminologia.md",
+    "AM/Rachunek różniczkowy/Wzór Taylora/n-ty Wielomian Taylora.md",
+    "AM/Rachunek różniczkowy/Wzór Taylora/Notacja małego \"o\".md",
+    "AM/Rachunek różniczkowy/Wzór Taylora/Notacja dużego \"O\".md",
+    "AM/Rachunek różniczkowy/Wzór Taylora/Wzór Leibniza.md",
+    "AM/Rachunek różniczkowy/Wzór Taylora/Definicja pochodnej wyższych rzędów.md",
+    "AM/Rachunek różniczkowy/Wzór Taylora",
+    "AM/Rachunek różniczkowy/Własności funkcji różniczkowalnych/Własności funkcji różniczkowalnych.md",
+    "AM/Rachunek różniczkowy/Własności funkcji różniczkowalnych/Pochodna nie musi być ciągła.md",
+    "AM/Rachunek różniczkowy/Własności funkcji różniczkowalnych/Własność Darboux pochodnej.md",
+    "Images/PochodnaBezCiągłości.png",
+    "Images/PochodnaBezCiaglosci.png",
+    "AM/Rachunek różniczkowy/Własności funkcji różniczkowalnych/Twierdzenie Rolle'a.md",
+    "AM/Rachunek różniczkowy/Własności funkcji różniczkowalnych/Twierdzenie Cauchy'ego.md",
+    "AM/Rachunek różniczkowy/Własności funkcji różniczkowalnych/Twierdzenie Lagrange'a o wartości średniej.md",
+    "AM/Rachunek różniczkowy/Własności funkcji różniczkowalnych/Ograniczoność pochodnej a warunek Lipschitza.md",
+    "AM/Rachunek różniczkowy/Własności funkcji różniczkowalnych/Wniosek z tw. Lagrange'a - pochodna a monotoniczność.md",
+    "Images/LagrangeGeo.png",
+    "AM/Twierdzenie Weierstrassa o przyjmowaniu kresów.md",
+    "AM/Rachunek różniczkowy/Własności funkcji różniczkowalnych/Lemat Fermata.md",
     "AM/AM.md",
-    "GAL/Macierz odwrotna/Algorytm  wyznaczania macierzy odwrotnej.md",
-    "GAL/Wyznacznik/Wyznacznik.md",
+    "AM/Zbieżność jednostajna/Różniczkowanie ciągów funkcyjnych/Różniczkowanie ciągów funkcyjnych.md",
+    "AM/Zbieżność jednostajna/Twierdzenie Arzeli-Ascoliego/Wniosek z twierdzenia Arzeli-Ascoliego.md",
+    "AM/Zbieżność jednostajna/Różniczkowanie ciągów funkcyjnych/Przypadek rzeczywisty/Przypadek rzeczywisty.md",
+    "AM/Zbieżność jednostajna/Kryteria zbieżności jednostajnej/Kryteria zbieżności jednostajnej.md",
+    "AM/Zbieżność jednostajna/Kryteria zbieżności jednostajnej/Kryterium Weierstrassa (majoryzacyjne).md",
+    "AM/Zbieżność jednostajna/Kryteria zbieżności jednostajnej/Jednostajny warunek Cauchy'ego.md",
+    "AM/Zbieżność jednostajna/Twierdzenia/Twierdzenia.md",
+    "AM/Rachunek różniczkowy/Własności funkcji różniczkowalnych",
     "GAL/Macierz odwrotna",
-    "GAL/Wyznacznik/Wyznacznik macierzy trójkątnych.md",
-    "GAL/Wyznacznik/Rozwinięcie Laplace'a.md",
-    "GAL/Wyznacznik/Wyznacznik macierzy transponowanej.md",
-    "GAL/Wyznacznik/Wyznacznik a operacje elementarne.md",
-    "GAL/Wyznacznik/Wyznacznik a macierz odwracalna.md",
-    "GAL/Wyznacznik/Wyznacznik a układ równań.md",
     "Images/Pasted image 20260405185410.png",
     "Images/Sarrus.png",
     "GAL/Wyznacznik",
@@ -292,14 +221,10 @@
     "JAiO/Języki bezkontekstowe/Automaty ze stosem/Definicje",
     "AKSO/Assembler/Zestaw rozkazów/Tryby adresowania w x86 (Składnia Intel - NASM)",
     "AKSO/Assembler/Zestaw rozkazów",
-    "AKSO/Tryby adresowania w x86 (Składnia Intel ",
     "Images/Rejestry8080.png",
     "Images/TheMemHierarchy2.png",
     "Images/TheMemHierarchy1.png",
     "Images/FetchDecodeExecute.png",
-    "Images/ClassModifiersSummary.png",
-    "Images/ClassModifiers.png",
-    "Images/Pasted image 20260402211330.png",
-    "Images/Pasted image 20260329230519.png"
+    "Images/ClassModifiersSummary.png"
   ]
 }

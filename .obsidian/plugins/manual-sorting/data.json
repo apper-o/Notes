@@ -132,6 +132,7 @@
         "AM/Funkcja ciągła na przedziale obustronnie domkniętym.md",
         "AM/Twierdzenie Bolzano-Weierstrassa.md",
         "AM/Zbiór zwarty.md",
+        "AM/Twierdzenie Weierstrassa o przyjmowaniu kresów.md",
         "AM/Rachunek różniczkowy",
         "AM/Zbieżność jednostajna"
       ],
@@ -139,6 +140,7 @@
     },
     "AM/Rachunek różniczkowy": {
       "children": [
+        "AM/Rachunek różniczkowy/Wzór Taylora",
         "AM/Rachunek różniczkowy/Własności funkcji różniczkowalnych",
         "AM/Rachunek różniczkowy/Lemat o przybliżeniu liniowym funkcji.md",
         "AM/Rachunek różniczkowy/Arytmetyczne własności pochodnej.md",
@@ -153,9 +155,28 @@
     },
     "AM/Rachunek różniczkowy/Własności funkcji różniczkowalnych": {
       "children": [
+        "AM/Rachunek różniczkowy/Własności funkcji różniczkowalnych/Własność Darboux pochodnej.md",
+        "AM/Rachunek różniczkowy/Własności funkcji różniczkowalnych/Pochodna nie musi być ciągła.md",
+        "AM/Rachunek różniczkowy/Własności funkcji różniczkowalnych/Ograniczoność pochodnej a warunek Lipschitza.md",
+        "AM/Rachunek różniczkowy/Własności funkcji różniczkowalnych/Wniosek z tw. Lagrange'a - pochodna a monotoniczność.md",
+        "AM/Rachunek różniczkowy/Własności funkcji różniczkowalnych/Twierdzenie Lagrange'a o wartości średniej.md",
+        "AM/Rachunek różniczkowy/Własności funkcji różniczkowalnych/Twierdzenie Cauchy'ego.md",
+        "AM/Rachunek różniczkowy/Własności funkcji różniczkowalnych/Twierdzenie Rolle'a.md",
         "AM/Rachunek różniczkowy/Własności funkcji różniczkowalnych/Ekstremum lokalne.md",
         "AM/Rachunek różniczkowy/Własności funkcji różniczkowalnych/Lemat Fermata.md",
         "AM/Rachunek różniczkowy/Własności funkcji różniczkowalnych/Własności funkcji różniczkowalnych.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "AM/Rachunek różniczkowy/Wzór Taylora": {
+      "children": [
+        "AM/Rachunek różniczkowy/Wzór Taylora/Definicja pochodnej wyższych rzędów.md",
+        "AM/Rachunek różniczkowy/Wzór Taylora/n-ty Wielomian Taylora.md",
+        "AM/Rachunek różniczkowy/Wzór Taylora/Notacja dużego \"O\".md",
+        "AM/Rachunek różniczkowy/Wzór Taylora/Notacja małego \"o\".md",
+        "AM/Rachunek różniczkowy/Wzór Taylora/Terminologia.md",
+        "AM/Rachunek różniczkowy/Wzór Taylora/Wzór Leibniza.md",
+        "AM/Rachunek różniczkowy/Wzór Taylora/Wzór Taylora.md"
       ],
       "sortOrder": "custom"
     },
@@ -478,6 +499,8 @@
     },
     "Images": {
       "children": [
+        "Images/PochodnaBezCiaglosci.png",
+        "Images/LagrangeGeo.png",
         "Images/Pasted image 20260405185410.png",
         "Images/Sarrus.png",
         "Images/Rejestry8080.png",
