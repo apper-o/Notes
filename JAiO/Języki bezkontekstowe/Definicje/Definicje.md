@@ -3,6 +3,6 @@
 [[Plon drzewa]]
 [[Wierzchołek wewnętrzny]]
 [[Język bezkontekstowy (język gramatyki)]]
-
+[[Postać normalna Chomskyego]]
 
 

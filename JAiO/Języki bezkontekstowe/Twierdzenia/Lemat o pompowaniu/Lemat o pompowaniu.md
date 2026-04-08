@@ -22,6 +22,8 @@ Możemy teraz pompować słowo zamieniając wystąpienia $q^{(1)}$ i $q^{(2)}$
 2. Podstawiając $q^{(1)}$ pod $q^{(2)}$ mamy $w = \text{prefix} \cdot \text{left}^2 \cdot \text{infix} \cdot \text{right}^2 \cdot \text{suffix}$
 Analogicznie możemy $k-$razy podstawić $q^{(1)}$ pod $q^{(2)}$ otrzymując 
 $$w = \text{prefix} \cdot \text{left}^k \cdot \text{infix} \cdot \text{right}^k \cdot \text{suffix}$$
-![[Pasted image 20260329205625.png]]
+![[LematOPompowaniu.png]]
 
-[[JAiO/Języki bezkontekstowe/Twierdzenia/Lemat o pompowaniu/Przykłady|Przykłady]]
+### [[JAiO/Języki bezkontekstowe/Twierdzenia/Lemat o pompowaniu/Przykłady|Przykłady]]
+
+### [[Wzmocniony lemat o pompowaniu]]

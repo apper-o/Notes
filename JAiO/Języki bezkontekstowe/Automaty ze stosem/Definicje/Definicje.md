@@ -1,5 +1,4 @@
 [[Definicja automatu ze stosem]]
 [[Konfiguracje]]
-[[Postać normalna Chomskyego]]
 [[Deterministyczne automaty ze stosem]]
 [[Automaty ze stosem akceptujące przez pusty stos]]

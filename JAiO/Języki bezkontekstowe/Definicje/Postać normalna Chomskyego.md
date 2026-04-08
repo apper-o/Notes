@@ -1,6 +1,8 @@
-Gramatyka jest w **postaci normalnej Chomskyego**, gdy każda jej produkcja jest postaci
+Gramatyka jest w **postaci normalnej Chomskyego** (*CNF - Chomsky Normal Form*), gdy każda jej produkcja jest postaci
 $$X \to a \quad \quad X\to X_1X_2 \quad \quad S \to \eps$$
 gdzie $a\in \Sigma$, $X_1,X_n \in N, X_1\ne S \ne X_2$.
+
+We wzorze $X$ jest dowolnym nieterminalem - a więc też można podstawić $S$ (dlatego taka postać ma sens).
 
 >[!abstract] Lemat
 >Niech $\mathcal G$ będzie gramatyką bezkontekstową. Wówczas istnieje równoważna $\mathcal G$ gramatyka $\mathcal G'$ będąca w postaci normalnej Chomskyego.

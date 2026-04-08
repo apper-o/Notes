@@ -213,29 +213,36 @@
       ],
       "sortOrder": "custom"
     },
+    "AM/Zbieżność jednostajna/Kryteria zbieżności jednostajnej": {
+      "children": [
+        "AM/Zbieżność jednostajna/Kryteria zbieżności jednostajnej/Jednostajny warunek Cauchy'ego.md",
+        "AM/Zbieżność jednostajna/Kryteria zbieżności jednostajnej/Kryterium Weierstrassa (majoryzacyjne).md",
+        "AM/Zbieżność jednostajna/Kryteria zbieżności jednostajnej/Kryteria zbieżności jednostajnej.md"
+      ],
+      "sortOrder": "custom"
+    },
     "AM/Zbieżność jednostajna/Różniczkowanie ciągów funkcyjnych": {
       "children": [
+        "AM/Zbieżność jednostajna/Różniczkowanie ciągów funkcyjnych/Istnienie funkcji pierwotnej",
+        "AM/Zbieżność jednostajna/Różniczkowanie ciągów funkcyjnych/Funkcja pierwotna.md",
         "AM/Zbieżność jednostajna/Różniczkowanie ciągów funkcyjnych/Przypadek rzeczywisty",
         "AM/Zbieżność jednostajna/Różniczkowanie ciągów funkcyjnych/Różniczkowanie ciągów funkcyjnych.md",
         "AM/Zbieżność jednostajna/Różniczkowanie ciągów funkcyjnych/Przypadek zespolony.md",
-        "AM/Zbieżność jednostajna/Różniczkowanie ciągów funkcyjnych/Istnienie funkcji pierwotnej.md",
         "AM/Zbieżność jednostajna/Różniczkowanie ciągów funkcyjnych/Przykłady.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "AM/Zbieżność jednostajna/Różniczkowanie ciągów funkcyjnych/Istnienie funkcji pierwotnej": {
+      "children": [
+        "AM/Zbieżność jednostajna/Różniczkowanie ciągów funkcyjnych/Istnienie funkcji pierwotnej/Istnienie funkcji pierwotnej.md"
       ],
       "sortOrder": "custom"
     },
     "AM/Zbieżność jednostajna/Różniczkowanie ciągów funkcyjnych/Przypadek rzeczywisty": {
       "children": [
-        "AM/Zbieżność jednostajna/Różniczkowanie ciągów funkcyjnych/Przypadek rzeczywisty/Przykłady",
+        "AM/Zbieżność jednostajna/Różniczkowanie ciągów funkcyjnych/Przypadek rzeczywisty/Przykłady.md",
         "AM/Zbieżność jednostajna/Różniczkowanie ciągów funkcyjnych/Przypadek rzeczywisty/Przypadek rzeczywisty.md",
-        "AM/Zbieżność jednostajna/Różniczkowanie ciągów funkcyjnych/Przypadek rzeczywisty/Wniosek z twierdzenia.md"
-      ],
-      "sortOrder": "custom"
-    },
-    "AM/Zbieżność jednostajna/Różniczkowanie ciągów funkcyjnych/Przypadek rzeczywisty/Przykłady": {
-      "children": [
-        "AM/Zbieżność jednostajna/Różniczkowanie ciągów funkcyjnych/Przypadek rzeczywisty/Przykłady/Przykłady.md",
-        "AM/Zbieżność jednostajna/Różniczkowanie ciągów funkcyjnych/Przypadek rzeczywisty/Przykłady/Przykład 1.md",
-        "AM/Zbieżność jednostajna/Różniczkowanie ciągów funkcyjnych/Przypadek rzeczywisty/Przykłady/Przykład 2.md"
+        "AM/Zbieżność jednostajna/Różniczkowanie ciągów funkcyjnych/Przypadek rzeczywisty/Wniosek z twierdzenia - zastosowanie dla szeregów funkcyjnych.md"
       ],
       "sortOrder": "custom"
     },
@@ -501,6 +508,7 @@
     },
     "Images": {
       "children": [
+        "Images/LematOPompowaniu.png",
         "Images/zbieznoscjednostajna.png",
         "Images/PochodnaBezCiaglosci.png",
         "Images/LagrangeGeo.png",
@@ -554,7 +562,6 @@
     },
     "JAiO/Języki bezkontekstowe/Automaty ze stosem/Definicje": {
       "children": [
-        "JAiO/Języki bezkontekstowe/Automaty ze stosem/Definicje/Postać normalna Chomskyego.md",
         "JAiO/Języki bezkontekstowe/Automaty ze stosem/Definicje/Automaty ze stosem akceptujące przez pusty stos.md",
         "JAiO/Języki bezkontekstowe/Automaty ze stosem/Definicje/Deterministyczne automaty ze stosem.md",
         "JAiO/Języki bezkontekstowe/Automaty ze stosem/Definicje/Tranzycje.md",
@@ -572,6 +579,7 @@
         "JAiO/Języki bezkontekstowe/Definicje/Wierzchołek wewnętrzny.md",
         "JAiO/Języki bezkontekstowe/Definicje/Język bezkontekstowy (język gramatyki).md",
         "JAiO/Języki bezkontekstowe/Definicje/Nieefektywne produkcje.md",
+        "JAiO/Języki bezkontekstowe/Definicje/Postać normalna Chomskyego.md",
         "JAiO/Języki bezkontekstowe/Definicje/Definicje.md"
       ],
       "sortOrder": "custom"
@@ -604,7 +612,6 @@
         "JAiO/Języki bezkontekstowe/Twierdzenia/Lemat o gramatyce bez nieefektywnych produkcji.md",
         "JAiO/Języki bezkontekstowe/Twierdzenia/Lemat o pompowaniu",
         "JAiO/Języki bezkontekstowe/Twierdzenia/Lemat Ogdena",
-        "JAiO/Języki bezkontekstowe/Twierdzenia/Pasted image 20260329193733.png",
         "JAiO/Języki bezkontekstowe/Twierdzenia/Każdy język regularny jest bezkontekstowy",
         "JAiO/Języki bezkontekstowe/Twierdzenia/Twierdzenia.md"
       ],
@@ -618,8 +625,8 @@
     },
     "JAiO/Języki bezkontekstowe/Twierdzenia/Lemat o pompowaniu": {
       "children": [
+        "JAiO/Języki bezkontekstowe/Twierdzenia/Lemat o pompowaniu/Wzmocniony lemat o pompowaniu.md",
         "JAiO/Języki bezkontekstowe/Twierdzenia/Lemat o pompowaniu/Lemat o pompowaniu.md",
-        "JAiO/Języki bezkontekstowe/Twierdzenia/Lemat o pompowaniu/Pasted image 20260329205625.png",
         "JAiO/Języki bezkontekstowe/Twierdzenia/Lemat o pompowaniu/Przykłady.md"
       ],
       "sortOrder": "custom"
@@ -668,14 +675,6 @@
         "PO/Java OOP/Methods/Methods.md",
         "PO/Java OOP/Methods/Static Method.md",
         "PO/Java OOP/Methods/Instance Method.md"
-      ],
-      "sortOrder": "custom"
-    },
-    "AM/Zbieżność jednostajna/Kryteria zbieżności jednostajnej": {
-      "children": [
-        "AM/Zbieżność jednostajna/Kryteria zbieżności jednostajnej/Jednostajny warunek Cauchy'ego.md",
-        "AM/Zbieżność jednostajna/Kryteria zbieżności jednostajnej/Kryterium Weierstrassa (majoryzacyjne).md",
-        "AM/Zbieżność jednostajna/Kryteria zbieżności jednostajnej/Kryteria zbieżności jednostajnej.md"
       ],
       "sortOrder": "custom"
     }

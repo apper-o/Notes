@@ -4,4 +4,4 @@
 [[Automaty ze stosem]]
 
 
-
+[[Lemat o pompowaniu]]
