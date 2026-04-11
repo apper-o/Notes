@@ -2,10 +2,13 @@
 [[Modules]]
 #### [[Constructor]]
 [[Methods]]
-[[Access modifiers]]
 
-#### [[Getters & Setters]]
+
+### [[Access modifiers]]
+### [[Getters & Setters]]
 
 ### [[Static Members]]
 
 ### [[Inheritance]]
+
+### [[Keyword "super"]]

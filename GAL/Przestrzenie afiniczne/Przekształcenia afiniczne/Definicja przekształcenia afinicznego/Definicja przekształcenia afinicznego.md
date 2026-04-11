@@ -1,0 +1,78 @@
+>[!theorem] Definicja - twierdzenie
+Niech $H, M$ przestrzenie afiniczne. Funkcja $f:H \to M$ jest **przekształceniem afinicznym**, jeśli spełnia jeden z równoważnych warunków
+>1. dla każdych punktów $p_0, \ldots, p_k \in H$ oraz układu wag $a_0, \ldots a_k \in K$ mamy
+$$f(a_0p_0 + \ldots + a_kp_k) = a_0f(p_0) + \ldots + a_kf(p_k)$$
+>2. istnieje przekształcenie liniowe $\phi: T(H) \to T(M)$ oraz $p_0 \in H$ i $q_0 \in M$ takie, że dla każdego $p\in H$ mamy
+$$f(p)=q_0 + \phi(\overrightarrow{p_0p})$$
+>
+>Przekształcenie liniowe $\phi : T(H) \to T(M)$ z warunku $(2.)$ nazywane jest **pochodną** (albo **przekształceniem wektorów swobodnych**) przekształcenia afinicznego $f$ i oznaczamy $f'$.
+
+[[Przykłady przekształceń afinicznych]]
+
+Możemy też sformułować następującą obserwację, która przyda się w dowodzie
+>[!hint] Równoważne definicje przekształcenia afinicznego
+Niech $H, M$ to przestrzenie afiniczne i niech $\phi: T(H) \to T(M)$ to przekształcenie liniowe. Dla $f : H \to M$ następujące warunki są równoważne
+>
+>1. istnieją $p_0 \in H, q_0\in M$ takie, że dla każdego $p\in H$ mamy
+$$f(p) = q_0 + \phi(\overrightarrow {p_0p})$$
+>2. dla każdego $p\in H$ i $\alpha \in T(H)$
+ $$f(p + \alpha) = f(p) + \phi (\alpha)$$
+ 3. dla każdych $p, p' \in H$
+ >$$\phi(\overrightarrow{pp'}) = \overrightarrow{f(p)f(p')}$$
+ 
+*Dowód obserwacji.*
+
+
+
+
+*Dowód twierdzenia.* 
+$(1) \implies (2)$. Wybieramy $p_0 \in H$. Definiujemy $\phi: T(H) \to T(M)$ jako
+$$\phi(\alpha) = \overrightarrow{f(p_0)f(p_0+\alpha)}$$
+Należy wykazać, że $\phi$ jest liniowe.
+
+Niech $\alpha, \beta \in T(H)$. Wówczas $p_0, \alpha, \beta$ jest kombinacją afiniczną punktów $p_0, p_0 + \alpha, p_0 + \beta$ z wagami $-1, 1,1$. Z założenia (1) dostajemy
+$$f(p_0+\alpha+\beta) = -f(p_0)+f(p_0 + \alpha) + f(p_0 + \beta)$$
+Z definicji $\phi$ mamy
+$$
+\begin{align*}
+\phi(\alpha + \beta) &= \overrightarrow{f(p_0)f(p_0+\alpha+\beta)} \\
+&= f(p_0+\alpha + \beta) - f(p_0) \\ 
+&= -f(p_0)+ f(p_0+\alpha)+f(p_0+\beta) - f(p_0) \\ 
+&= \overrightarrow{f(p_0)f(p_0+\alpha)} + \overrightarrow{f(p_0)f(p_0+\beta)} \\
+&=\phi(\alpha) + \phi(\beta)
+\end{align*}
+$$
+zatem $\phi$ spełnia warunek dodawania wektorów.
+
+Dla każdego $\alpha \in T(H)$ oraz $a \in K$ możemy przedstawić wektor $p_0 + a\alpha$ jako kombinację afiniczną postaci
+$$p_0+a\alpha = a(p_0+\alpha)+(1-a)p_0$$
+otrzymujemy zatem
+$$f(p_0+a\alpha) = af(p_0+\alpha)+(1-a)f(p_0)$$
+Z definicji
+$$
+\begin{align*}
+\phi(a\alpha) &= \overrightarrow{f(p_0)f(p_0+a\alpha)} \\
+&= af(p_0+\alpha) + (1-a)f(p_0)-f(p_0) \\
+&= a(f(p_0+\alpha) - f(p_0)) \\ 
+&= a\phi(\alpha)
+\end{align*}
+$$
+Zatem $\phi$ jest przekształceniem liniowym. Możemy też wykazać, że przyjmując $q_0 = f(p_0)$ mamy 
+$$f(p) = f(p_0 + \overrightarrow{p_0p}) -f(p_0) + f(p_0) = q_0 + \phi(\overrightarrow{p_0p})$$
+
+$(2) \implies (1)$. Zakładamy, że istnieje przekształcenie liniowe $\phi : T(H) \to T(M)$ oraz $s_0 \in H, t_0 \in M$ takie, że dla $p \in H$ mamy 
+$$f(p) = t_0 + \phi(\overrightarrow {s_0p}) \quad \quad \text{ oraz } \quad \quad f(s_0)= t_0$$
+Dla każdych punktów $p_0, \ldots, p_k \in H$ oraz wag $a_0, \ldots, a_k \in K$ mamy
+$$\sum a_i p_i = s_0 - \sum a_is_0 + \sum a_ip_i = s_0 + a_0 \overrightarrow{s_0p_0} + \ldots + a_k\overrightarrow{s_0p_k}$$
+Zatem
+$$
+\begin{align*}
+f(a_0p_0 + \ldots + a_kp_k) &= f(s_0 + a_0\overrightarrow{s_0p_0} + \ldots + a_k\overrightarrow{s_0p_k}) \\
+&\overset{\text{Obs. 2}}{=} t_0 + \phi(a_0\overrightarrow{s_0p_0} + \ldots + \phi(a_k\overrightarrow{s_0p_k}) \\
+&\overset{\text{Obs. 3}}{=} t_0 + a_0\overrightarrow{f(s_0)f(p_0)} + \ldots + a_k\overrightarrow{f(s_0)f(p_k)} \\ 
+&= t_0 + a_0\overrightarrow{t_0f(p_0)} + \ldots + a_k\overrightarrow{t_0f(p_k)} \\ 
+&= a_0(t_0 + \overrightarrow{t_0f(p_0)}) + \ldots + a_k(t_0+\overrightarrow{t_0f(p_k)}) \\
+&= a_0f(p_0)+\ldots + a_kf(p_k)
+\end{align*}
+$$
+$$\qed$$

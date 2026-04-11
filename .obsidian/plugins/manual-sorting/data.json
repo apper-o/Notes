@@ -223,17 +223,18 @@
     },
     "AM/Zbieżność jednostajna/Różniczkowanie ciągów funkcyjnych": {
       "children": [
+        "AM/Zbieżność jednostajna/Różniczkowanie ciągów funkcyjnych/Przypadek zespolony",
         "AM/Zbieżność jednostajna/Różniczkowanie ciągów funkcyjnych/Istnienie funkcji pierwotnej",
-        "AM/Zbieżność jednostajna/Różniczkowanie ciągów funkcyjnych/Funkcja pierwotna.md",
         "AM/Zbieżność jednostajna/Różniczkowanie ciągów funkcyjnych/Przypadek rzeczywisty",
         "AM/Zbieżność jednostajna/Różniczkowanie ciągów funkcyjnych/Różniczkowanie ciągów funkcyjnych.md",
-        "AM/Zbieżność jednostajna/Różniczkowanie ciągów funkcyjnych/Przypadek zespolony.md",
         "AM/Zbieżność jednostajna/Różniczkowanie ciągów funkcyjnych/Przykłady.md"
       ],
       "sortOrder": "custom"
     },
     "AM/Zbieżność jednostajna/Różniczkowanie ciągów funkcyjnych/Istnienie funkcji pierwotnej": {
       "children": [
+        "AM/Zbieżność jednostajna/Różniczkowanie ciągów funkcyjnych/Istnienie funkcji pierwotnej/Funkcja pierwotna.md",
+        "AM/Zbieżność jednostajna/Różniczkowanie ciągów funkcyjnych/Istnienie funkcji pierwotnej/Twierdzenie o funkcji pierwotnej.md",
         "AM/Zbieżność jednostajna/Różniczkowanie ciągów funkcyjnych/Istnienie funkcji pierwotnej/Istnienie funkcji pierwotnej.md"
       ],
       "sortOrder": "custom"
@@ -243,6 +244,20 @@
         "AM/Zbieżność jednostajna/Różniczkowanie ciągów funkcyjnych/Przypadek rzeczywisty/Przykłady.md",
         "AM/Zbieżność jednostajna/Różniczkowanie ciągów funkcyjnych/Przypadek rzeczywisty/Przypadek rzeczywisty.md",
         "AM/Zbieżność jednostajna/Różniczkowanie ciągów funkcyjnych/Przypadek rzeczywisty/Wniosek z twierdzenia - zastosowanie dla szeregów funkcyjnych.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "AM/Zbieżność jednostajna/Różniczkowanie ciągów funkcyjnych/Przypadek zespolony": {
+      "children": [
+        "AM/Zbieżność jednostajna/Różniczkowanie ciągów funkcyjnych/Przypadek zespolony/Terminologia",
+        "AM/Zbieżność jednostajna/Różniczkowanie ciągów funkcyjnych/Przypadek zespolony/Przypadek zespolony.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "AM/Zbieżność jednostajna/Różniczkowanie ciągów funkcyjnych/Przypadek zespolony/Terminologia": {
+      "children": [
+        "AM/Zbieżność jednostajna/Różniczkowanie ciągów funkcyjnych/Przypadek zespolony/Terminologia/Terminologia.md",
+        "AM/Zbieżność jednostajna/Różniczkowanie ciągów funkcyjnych/Przypadek zespolony/Terminologia/Zbiór domknięty w C.md"
       ],
       "sortOrder": "custom"
     },
@@ -357,6 +372,7 @@
         "GAL/Przestrzenie afiniczne/Kombinacje afiniczne",
         "GAL/Przestrzenie afiniczne/Afiniczna niezależność, bazy punktowe i układy bazowe",
         "GAL/Przestrzenie afiniczne/Wymiar przecięcia przestrzeni afinicznych",
+        "GAL/Przestrzenie afiniczne/Przekształcenia afiniczne",
         "GAL/Przestrzenie afiniczne/Przestrzenie afiniczne.md"
       ],
       "sortOrder": "custom"
@@ -417,6 +433,24 @@
         "GAL/Przestrzenie afiniczne/Kombinacje afiniczne/Definicje/Kombinacja afiniczna.md",
         "GAL/Przestrzenie afiniczne/Kombinacje afiniczne/Definicje/Podzbiór zamknięty ze względu na kombinacje afiniczne..md",
         "GAL/Przestrzenie afiniczne/Kombinacje afiniczne/Definicje/Definicje.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "GAL/Przestrzenie afiniczne/Przekształcenia afiniczne": {
+      "children": [
+        "GAL/Przestrzenie afiniczne/Przekształcenia afiniczne/Przekształcenia afiniczne a macierze ich pochodnych.md",
+        "GAL/Przestrzenie afiniczne/Przekształcenia afiniczne/Izomorfizm afiniczny.md",
+        "GAL/Przestrzenie afiniczne/Przekształcenia afiniczne/Jednoznaczność przekształcenia afinicznego na bazie punktowej.md",
+        "GAL/Przestrzenie afiniczne/Przekształcenia afiniczne/Definicja przekształcenia afinicznego",
+        "GAL/Przestrzenie afiniczne/Przekształcenia afiniczne/Przekształcenia afiniczne.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "GAL/Przestrzenie afiniczne/Przekształcenia afiniczne/Definicja przekształcenia afinicznego": {
+      "children": [
+        "GAL/Przestrzenie afiniczne/Przekształcenia afiniczne/Definicja przekształcenia afinicznego/Definicja przekształcenia afinicznego.md",
+        "GAL/Przestrzenie afiniczne/Przekształcenia afiniczne/Definicja przekształcenia afinicznego/Przykłady przekształceń afinicznych.md",
+        "GAL/Przestrzenie afiniczne/Przekształcenia afiniczne/Definicja przekształcenia afinicznego/Fakt o przekształceniach afinicznych.md"
       ],
       "sortOrder": "custom"
     },
@@ -508,6 +542,7 @@
     },
     "Images": {
       "children": [
+        "Images/RegToBezkon.png",
         "Images/LematOPompowaniu.png",
         "Images/zbieznoscjednostajna.png",
         "Images/PochodnaBezCiaglosci.png",
@@ -543,8 +578,8 @@
     },
     "JAiO/Języki bezkontekstowe": {
       "children": [
-        "JAiO/Języki bezkontekstowe/Twierdzenia",
         "JAiO/Języki bezkontekstowe/Definicje",
+        "JAiO/Języki bezkontekstowe/Twierdzenia",
         "JAiO/Języki bezkontekstowe/Operacje na językach bezkontekstowych",
         "JAiO/Języki bezkontekstowe/Automaty ze stosem",
         "JAiO/Języki bezkontekstowe/Języki bezkontekstowe.md"
@@ -576,7 +611,6 @@
         "JAiO/Języki bezkontekstowe/Definicje/Gramatyki bezkontekstowe",
         "JAiO/Języki bezkontekstowe/Definicje/Drzewo parsowania.md",
         "JAiO/Języki bezkontekstowe/Definicje/Plon drzewa.md",
-        "JAiO/Języki bezkontekstowe/Definicje/Wierzchołek wewnętrzny.md",
         "JAiO/Języki bezkontekstowe/Definicje/Język bezkontekstowy (język gramatyki).md",
         "JAiO/Języki bezkontekstowe/Definicje/Nieefektywne produkcje.md",
         "JAiO/Języki bezkontekstowe/Definicje/Postać normalna Chomskyego.md",
@@ -591,35 +625,45 @@
         "JAiO/Języki bezkontekstowe/Definicje/Gramatyki bezkontekstowe/Symbol startowy.md",
         "JAiO/Języki bezkontekstowe/Definicje/Gramatyki bezkontekstowe/Zbiór produkcji.md",
         "JAiO/Języki bezkontekstowe/Definicje/Gramatyki bezkontekstowe/Zbiór nieterminali.md",
-        "JAiO/Języki bezkontekstowe/Definicje/Gramatyki bezkontekstowe/Przykłady.md",
-        "JAiO/Języki bezkontekstowe/Definicje/Gramatyki bezkontekstowe/Pasted image 20260327101814.png"
+        "JAiO/Języki bezkontekstowe/Definicje/Gramatyki bezkontekstowe/Przykłady.md"
       ],
       "sortOrder": "custom"
     },
     "JAiO/Języki bezkontekstowe/Operacje na językach bezkontekstowych": {
       "children": [
-        "JAiO/Języki bezkontekstowe/Operacje na językach bezkontekstowych/Suma, konkatenacja, gwiazdka Kleene'go, odwrócenie.md",
-        "JAiO/Języki bezkontekstowe/Operacje na językach bezkontekstowych/Podstawienia.md",
-        "JAiO/Języki bezkontekstowe/Operacje na językach bezkontekstowych/Przecięcia z językami regularnymi.md",
-        "JAiO/Języki bezkontekstowe/Operacje na językach bezkontekstowych/Przecięcie, suma.md",
+        "JAiO/Języki bezkontekstowe/Operacje na językach bezkontekstowych/Operacje nie zachowujące bezkontekstowości",
+        "JAiO/Języki bezkontekstowe/Operacje na językach bezkontekstowych/Operacje zachowujące bezkontekstowość",
+        "JAiO/Języki bezkontekstowe/Operacje na językach bezkontekstowych/Regularny jest bezkontekstowy.md",
         "JAiO/Języki bezkontekstowe/Operacje na językach bezkontekstowych/Operacje na językach bezkontekstowych.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "JAiO/Języki bezkontekstowe/Operacje na językach bezkontekstowych/Operacje nie zachowujące bezkontekstowości": {
+      "children": [
+        "JAiO/Języki bezkontekstowe/Operacje na językach bezkontekstowych/Operacje nie zachowujące bezkontekstowości/Dopełnienie.md",
+        "JAiO/Języki bezkontekstowe/Operacje na językach bezkontekstowych/Operacje nie zachowujące bezkontekstowości/Przecięcie.md",
+        "JAiO/Języki bezkontekstowe/Operacje na językach bezkontekstowych/Operacje nie zachowujące bezkontekstowości/Operacje nie zachowujące bezkontekstowości.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "JAiO/Języki bezkontekstowe/Operacje na językach bezkontekstowych/Operacje zachowujące bezkontekstowość": {
+      "children": [
+        "JAiO/Języki bezkontekstowe/Operacje na językach bezkontekstowych/Operacje zachowujące bezkontekstowość/Suma.md",
+        "JAiO/Języki bezkontekstowe/Operacje na językach bezkontekstowych/Operacje zachowujące bezkontekstowość/Konkatenacja.md",
+        "JAiO/Języki bezkontekstowe/Operacje na językach bezkontekstowych/Operacje zachowujące bezkontekstowość/Gwiazdka Kleene'go.md",
+        "JAiO/Języki bezkontekstowe/Operacje na językach bezkontekstowych/Operacje zachowujące bezkontekstowość/Odwrócenie.md",
+        "JAiO/Języki bezkontekstowe/Operacje na językach bezkontekstowych/Operacje zachowujące bezkontekstowość/Przecięcie z regularnym.md",
+        "JAiO/Języki bezkontekstowe/Operacje na językach bezkontekstowych/Operacje zachowujące bezkontekstowość/Podstawienia.md",
+        "JAiO/Języki bezkontekstowe/Operacje na językach bezkontekstowych/Operacje zachowujące bezkontekstowość/Operacje zachowujące bezkontekstowość.md"
       ],
       "sortOrder": "custom"
     },
     "JAiO/Języki bezkontekstowe/Twierdzenia": {
       "children": [
-        "JAiO/Języki bezkontekstowe/Twierdzenia/Pasted image 20260329195623.png",
         "JAiO/Języki bezkontekstowe/Twierdzenia/Lemat o gramatyce bez nieefektywnych produkcji.md",
         "JAiO/Języki bezkontekstowe/Twierdzenia/Lemat o pompowaniu",
         "JAiO/Języki bezkontekstowe/Twierdzenia/Lemat Ogdena",
-        "JAiO/Języki bezkontekstowe/Twierdzenia/Każdy język regularny jest bezkontekstowy",
         "JAiO/Języki bezkontekstowe/Twierdzenia/Twierdzenia.md"
-      ],
-      "sortOrder": "custom"
-    },
-    "JAiO/Języki bezkontekstowe/Twierdzenia/Każdy język regularny jest bezkontekstowy": {
-      "children": [
-        "JAiO/Języki bezkontekstowe/Twierdzenia/Każdy język regularny jest bezkontekstowy/Każdy język regularny jest bezkontekstowy.md"
       ],
       "sortOrder": "custom"
     },
@@ -658,6 +702,7 @@
     },
     "PO/Java OOP": {
       "children": [
+        "PO/Java OOP/Keyword \"super\".md",
         "PO/Java OOP/Getters & Setters.md",
         "PO/Java OOP/Inheritance.md",
         "PO/Java OOP/Static Members.md",

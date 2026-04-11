@@ -10,4 +10,10 @@ o następujących własnościach
 >[!hint] Obserwacja
 Lemat o pompowaniu jest szczególnym przypadkiem lematu Ogdena, który można otrzymać zaznaczając wszystkie litery rozważanego słowa
 
-[[Przykład]]
+*Dowód.* Niech $\mathcal G$ będzie gramatyką w [[Postać normalna Chomskyego|CNF]] rozpoznającą język $L$. Niech $N = 2^{N_\mathcal G + 1}$. Rozważmy słowo $w \in L$ o długości co najmniej $N$ z zaznaczonymi przynajmniej $N$ pozycjami. 
+
+Ustalmy drzewo parsowania $w$ w gramatyce $\mathcal G$, wybierzmy pewną ścieżkę w tym drzewie od korzenia do liścia wedle następującej reguły: schodzimy zawsze do takiego dziecka, które ma przynajmniej połowę zaznaczonych pozycji (liści poddrzewa swojego ojca) w swoim poddrzewie. 
+
+Na początku zaznaczonych jest co najmniej $N = 2^{|N_\mathcal G| +1}$ pozycji, więc zanim dojdziemy do liścia (za każdym razem tracąc co najwyżej połowę zaznaczonych pozycji) zobaczymy $|N_\mathcal G| + 1$ nieterminali, uzyskamy więc powtórzenie dające pompowanie.  
+
+### [[Przykład]]

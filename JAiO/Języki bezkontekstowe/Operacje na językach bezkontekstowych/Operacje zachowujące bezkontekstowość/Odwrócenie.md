@@ -1,0 +1,1 @@
+Wystarczy każdą produkcję $q \to w$ zamienić na $q\to w ^R$.

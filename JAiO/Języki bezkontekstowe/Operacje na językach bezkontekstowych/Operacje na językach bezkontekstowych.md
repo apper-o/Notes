@@ -1,7 +1,5 @@
-Operacje, dla których wynikiem są bezkontekstowe
-[[Suma, konkatenacja, gwiazdka Kleene'go, odwrócenie]]
-[[JAiO/Języki bezkontekstowe/Operacje na językach bezkontekstowych/Podstawienia|Podstawienia]]
-[[Przecięcia z językami regularnymi]]
+[[Regularny jest bezkontekstowy]]
+[[Operacje zachowujące bezkontekstowość]]
+[[Operacje nie zachowujące bezkontekstowości]]
 
-Operacje, dla których wynikiem nie są bezkontekstowe
-[[Przecięcie, suma]]
+

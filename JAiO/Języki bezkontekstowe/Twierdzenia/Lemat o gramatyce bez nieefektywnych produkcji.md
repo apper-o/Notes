@@ -13,6 +13,3 @@ $$q_0 \to q_1 \to \ldots \to q_n \to w$$
 w produkcje
 $$ q_0 \to w$$
 
-
-
-![[Pasted image 20260329195623.png|center]]

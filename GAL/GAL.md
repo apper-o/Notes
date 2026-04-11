@@ -19,3 +19,4 @@
 ---
 #### [[Przestrzenie afiniczne]]
 ---
+### [[Przekształcenia afiniczne]]

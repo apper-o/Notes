@@ -4,4 +4,4 @@
 
 [[Wzór Taylora z resztą w postaci Paeno]]
 
-#### [[Terminologia]]
+#### [[AM/Rachunek różniczkowy/Wzór Taylora/Terminologia]]

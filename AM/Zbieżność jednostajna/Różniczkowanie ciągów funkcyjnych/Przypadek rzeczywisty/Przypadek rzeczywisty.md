@@ -11,7 +11,7 @@ Wówczas
 
 ---
 
->[!info] Lemat. 
+>[!info] Lemat
 >Niech $\Delta_{n,m} = f_n - f_m : [a,b] \to \R$. Zakładamy, że są spełnione warunki twierdzenia. Wówczas dla każdej liczby $\eta > 0$ istnieje takie $n_0 \in \N$, że dla wszystkich $n,m > n_0$ i wszystkich $x,y \in [a,b]$ prawdziwa jest równość
 $$|\Delta_{n,m}(x) - \Delta_{n,m}(y)| < \eta|x-y|$$
 
