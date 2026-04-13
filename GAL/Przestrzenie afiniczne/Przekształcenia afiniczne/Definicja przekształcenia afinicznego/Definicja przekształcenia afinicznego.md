@@ -1,3 +1,4 @@
+
 >[!theorem] Definicja - twierdzenie
 Niech $H, M$ przestrzenie afiniczne. Funkcja $f:H \to M$ jest **przekształceniem afinicznym**, jeśli spełnia jeden z równoważnych warunków
 >1. dla każdych punktów $p_0, \ldots, p_k \in H$ oraz układu wag $a_0, \ldots a_k \in K$ mamy
@@ -7,8 +8,11 @@ $$f(p)=q_0 + \phi(\overrightarrow{p_0p})$$
 >
 >Przekształcenie liniowe $\phi : T(H) \to T(M)$ z warunku $(2.)$ nazywane jest **pochodną** (albo **przekształceniem wektorów swobodnych**) przekształcenia afinicznego $f$ i oznaczamy $f'$.
 
+---
+
 [[Przykłady przekształceń afinicznych]]
 
+---
 Możemy też sformułować następującą obserwację, która przyda się w dowodzie
 >[!hint] Równoważne definicje przekształcenia afinicznego
 Niech $H, M$ to przestrzenie afiniczne i niech $\phi: T(H) \to T(M)$ to przekształcenie liniowe. Dla $f : H \to M$ następujące warunki są równoważne
@@ -19,11 +23,38 @@ $$f(p) = q_0 + \phi(\overrightarrow {p_0p})$$
  $$f(p + \alpha) = f(p) + \phi (\alpha)$$
  3. dla każdych $p, p' \in H$
  >$$\phi(\overrightarrow{pp'}) = \overrightarrow{f(p)f(p')}$$
- 
+
+Intuicyjnie mamy:
+1. Przekształcenie afiniczne to w gruncie rzeczy zwykłe przekształcenie liniowe, które po prostu zostało "przesunięte" w przestrzeni i zaczepione w jakimś punkcie.
+2. Przesuwanie punktów na "wejściu" odpowiada przesuwaniu ich obrazów na "wyjściu".
+3. Transformacja $f$ zmienia położenie punktów dokładnie w taki sposób, jak przekształcenie liniowe $\phi$ dyktuje to wektorom rozpinającym te punkty.
+
+---
+
 *Dowód obserwacji.*
-
-
-
+$(1) \implies (2).$ Mamy $f(p_0) = q_0$ oraz dla każdego $p \in H$ i $\alpha \in T(H)$ mamy
+$$p+\alpha = p_0 + \overrightarrow{p_0p}+\alpha$$
+Z założenia otrzymujemy
+$$
+\begin{align*}
+f(p+\alpha) &= f(p_0+\overrightarrow{p_op}+\alpha) \\
+&= q_0 + \phi(\overrightarrow{p_0(p_0+\overrightarrow{p_0p}+\alpha)}) \\
+&= q_0+ \phi(\overrightarrow{p_0p}+ \alpha) \\
+&= q_0 + \phi(\overrightarrow{p_0p})+\phi(\alpha)  \\
+&= f(p) + \phi(\alpha)
+\end{align*}
+$$
+$(2) \implies (3).$
+Niech $p, p' \in H$ oraz $\alpha = \overrightarrow{pp'} \implies p' = \alpha + p$. Wówczas
+$$f(p') = f(p+\alpha) =  f(p) + \phi(\alpha) =f(p) + \phi(\overrightarrow{pp'})$$
+a zatem
+$$\phi(\overrightarrow{pp'}) = f(p')-f(p) = \overrightarrow{f(p')f(p)}$$
+$(3) \implies (1).$ Niech $p_0 \in H$ oraz $f(p_0) = q_0$. Wówczas dla każdego $p \in H$ mamy
+$$\phi(\overrightarrow{p_0p}) = \overrightarrow{f(p_0)f(p)} = f(p) - q_0$$
+Zatem 
+$$f(p) = q_0 + \phi(\overrightarrow{p_0p})$$
+$$\qed$$
+---
 
 *Dowód twierdzenia.* 
 $(1) \implies (2)$. Wybieramy $p_0 \in H$. Definiujemy $\phi: T(H) \to T(M)$ jako

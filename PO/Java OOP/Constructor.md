@@ -15,10 +15,7 @@ class Patient {
 ### Konstruktor `public`
 
 Najbardziej powszechny. Pozwala na tworzenie obiektów z dowolnego miejsca w projekcie.
-
-Java
-
-```
+```Java
 public class Samochod {
     public String marka;
 
@@ -31,16 +28,12 @@ public class Samochod {
 // Użycie:
 Samochod mojAuto = new Samochod("Tesla");
 ```
-
 ### 2. Konstruktor `private`
 
 Stosowany, gdy chcemy całkowicie zablokować możliwość tworzenia instancji operatorem `new` poza samą klasą.
 
 **Przykład: Singleton**
-
-Java
-
-```
+```Java
 public class Konfiguracja {
     private static Konfiguracja instance;
 
@@ -61,10 +54,7 @@ public class Konfiguracja {
 Brak modyfikatora oznacza, że tylko klasy z tego samego pakietu mogą tworzyć obiekty. Jest to przydatne w architekturze warstwowej.
 
 **Przykład: Logika wewnętrzna pakietu**
-
-Java
-
-```
+```Java
 package pl.mojaaplikacja.silnik;
 
 class WewnetrznyMechanizm {
@@ -80,10 +70,7 @@ class WewnetrznyMechanizm {
 Pozwala na tworzenie obiektów w tym samym pakiecie oraz (co ważniejsze) pozwala klasom pochodnym na wywołanie `super()`, nawet jeśli znajdują się w innym pakiecie.
 
 **Przykład: Klasa bazowa dla frameworka**
-
-Java
-
-```
+```Java
 public abstract class Uslugobiorca {
     protected String id;
 
@@ -101,15 +88,14 @@ public class KlientIndywidualny extends Uslugobiorca {
 ```
 
 ---
-
 ### Wizualizacja zakresu dostępności
 
-|**Modyfikator**|**Ta sama klasa**|**Ten sam pakiet**|**Podklasa**|**Reszta świata**|
-|---|---|---|---|---|
-|`public`|Tak|Tak|Tak|Tak|
-|`protected`|Tak|Tak|Tak|Nie|
-|`default`|Tak|Tak|Nie|Nie|
-|`private`|Tak|Nie|Nie|
+| **Modyfikator** | **Ta sama klasa** | **Ten sam pakiet** | **Podklasa** | **Reszta świata** |
+| --------------- | ----------------- | ------------------ | ------------ | ----------------- |
+| `public`        | Tak               | Tak                | Tak          | Tak               |
+| `protected`     | Tak               | Tak                | Tak          | Nie               |
+| `default`       | Tak               | Tak                | Nie          | Nie               |
+| `private`       | Tak               | Nie                | Nie          |                   |
 
 ### Constructor overloading
 Można pisać kilka konstruktorów pod warunkiem, że deklarujemy zostają inne typy zmiennych 

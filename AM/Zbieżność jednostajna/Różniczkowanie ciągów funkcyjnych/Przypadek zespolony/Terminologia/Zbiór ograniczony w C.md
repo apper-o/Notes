@@ -1,0 +1,1 @@
+Zbiór $Z \subset \C$ jest ograniczony $\iff$ zawiera się w pewnym kole.

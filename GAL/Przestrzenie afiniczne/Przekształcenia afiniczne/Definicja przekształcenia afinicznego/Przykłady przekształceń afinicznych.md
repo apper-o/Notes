@@ -1,3 +1,4 @@
+
 >[!example] Przykład 1
 Przyporządkowanie $f: \R^2 \to \R^3$ dane wzorem $f((x_1, x_2)) = (x_1+2,x_2+1,x_2)$ jest przekształceniem afinicznym. 
 >

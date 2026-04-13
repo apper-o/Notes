@@ -1,16 +1,24 @@
+
 >[!theorem] Twierdzenie
 Niech $I$ będzie dowolnym przedziałem. Każda funkcja $f: I \to \R$ ma funkcję pierwotną.
 
 *Dowód.* Najpierw przedstawimy przedział $I$ jako sumę ciągu przedziałów domkniętych, a więc
 $$I = \bigcup _{k=1}^\infty [a_k, b_k] \quad \text{ dla } a_1 \ge a_2 \ge a_3 \ge \ldots, \quad b_1 \le b_2 \le b_3 \le \ldots $$
-Bez zmniejszenie ogólności zakładamy, że $0 \in [a_k, b_k]$ dla każdego $k \in \N$ (można ewentualnie przesunąć przedział). 
+Bez zmniejszenia ogólności zakładamy, że $0 \in [a_k, b_k]$ dla każdego $k \in \N$ (można ewentualnie przesunąć przedział). 
 
 Z [[Twierdzenie Weierstrassa]] wynika, że istnieje ciąg wielomianów $P_k$ taki, że $P_k \rrarrow f$ na $[a_k, b_k]$, a zatem:
 $$\sup _{x\in [a_k, b_k]} |P_k(x) - f(x)| < \frac{1}{k} \quad \text{ dla } k =1,2, \ldots$$
 Dla każdego $k$ można skonstruować wielomian $Q_k$ taki, że $Q'_k(x) = P_k(x)$ oraz $Q_k(0) = 0$. Istotnie dla $P_k(x) = a_0 + a_1x + \ldots + a_n x^n$ podane warunki spełnia 
 $$Q_k(x) = a_0x + \frac{a_1x^2}{2} + \frac{a_2x^3}{3} + \ldots + \frac{a_nx^{n+1}}{n+1}$$
+Zauważmy, że ciąg liczbowy $(Q_n(0))$ jest zbieżny, bo składa się z samych $0$. Ciąg pochodnych wielomianów $Q_n$, a więc $P_n$ zbiega jednostajnie do $f$, a zatem spełnione są założenia [[Przypadek rzeczywisty]].
 
+Wnioskujemy, że ciąg $Q_n$ jest zbieżny jednostajnie na $[a_k, b_k]$ do $F_k:[a_k, b_k] \to \R$ takie, że $F'_k =f$ na $[a_k, b_k]$ oraz $F_k(0) = \lim_{n\to \infty}Q_n(0) = 0$.
 
+Dla każdego $m>k$ uzyskane w ten sposób funkcje $F_m, F_k$ pokrywają się na $[a_m, b_m] \cap [a_k, b_k] = [a_k, b_k]$, bo
+$$F'_m(x)-F_k'(x) = f(x)-f(x) = 0$$
+a zatem $F_m-F_k$ jest funkcją stałą oraz $F_m(0) = F_k(0) = 0$, dlatego $F_m = F_k$ na $[a_k, b_k]$. Możemy więc określić funkcję $F: P \to \R$ wzorem
+$$F(x) := F_k(x) \quad \quad \text{ dla } x\in [a_k,b_k]$$
+$$\qed$$
 
 
 

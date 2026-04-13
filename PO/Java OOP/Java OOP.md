@@ -1,9 +1,11 @@
+[[Inne przydatne informacje]]
+
 [[Package]]
+
 [[Modules]]
-#### [[Constructor]]
+### [[Constructor]]
+
 [[Methods]]
-
-
 ### [[Access modifiers]]
 ### [[Getters & Setters]]
 
@@ -12,3 +14,5 @@
 ### [[Inheritance]]
 
 ### [[Keyword "super"]]
+
+[[Upcasting & Downcasting]]

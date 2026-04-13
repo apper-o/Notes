@@ -1,0 +1,1 @@
+**Punktowa monotoniczność** oznacza, że dla każdego ustalonego $x \in A$ ciąg liczbowy $(f_n(x))$ jest monotoniczny względem $n$.

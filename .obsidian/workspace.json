@@ -4,49 +4,35 @@
     "type": "split",
     "children": [
       {
-        "id": "ccecc715c9176809",
+        "id": "2ca266ce01d92a5b",
         "type": "tabs",
         "children": [
           {
-            "id": "6b770610ddc8747b",
+            "id": "9e41d5809f3540e6",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "PO/Java OOP/Java OOP.md",
+                "file": "AM/Zbieżność jednostajna/Różniczkowanie ciągów funkcyjnych/Przypadek rzeczywisty/Przypadek rzeczywisty.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Java OOP"
+              "title": "Przypadek rzeczywisty"
             }
           },
           {
-            "id": "3536eb6db8b4a53f",
+            "id": "7cda3fe1e30d730f",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "PO/Java OOP/Java OOP.md",
+                "file": "AM/Zbieżność jednostajna/Różniczkowanie ciągów funkcyjnych/Przypadek rzeczywisty/Wniosek z twierdzenia - zastosowanie dla szeregów funkcyjnych.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Java OOP"
-            }
-          },
-          {
-            "id": "31dc50f38d7234b5",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "PO/Java OOP/Keyword \"super\".md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Keyword \"super\""
+              "title": "Wniosek z twierdzenia - zastosowanie dla szeregów funkcyjnych"
             }
           }
         ],
@@ -211,53 +197,53 @@
       "bases:Create new base": false
     }
   },
-  "active": "3536eb6db8b4a53f",
+  "active": "7cda3fe1e30d730f",
   "lastOpenFiles": [
-    "PO/Java OOP/Keyword \"super\".md",
-    "PO/Java OOP/Java OOP.md",
-    "PO/Java OOP/Access modifiers.md",
-    "PO/Java OOP/Getters & Setters.md",
-    "PO/Java OOP/Static Members.md",
-    "PO/Java OOP/Inheritance.md",
-    "JAiO/Języki bezkontekstowe/Operacje na językach bezkontekstowych/Operacje zachowujące bezkontekstowość/Operacje zachowujące bezkontekstowość.md",
-    "JAiO/JAiO.md",
-    "JAiO/Języki bezkontekstowe/Twierdzenia/Lemat o pompowaniu/Lemat o pompowaniu.md",
-    "JAiO/Języki bezkontekstowe/Operacje na językach bezkontekstowych/Operacje nie zachowujące bezkontekstowości/Dopełnienie.md",
-    "JAiO/Języki bezkontekstowe/Operacje na językach bezkontekstowych/Operacje nie zachowujące bezkontekstowości/Operacje nie zachowujące bezkontekstowości.md",
-    "JAiO/Języki bezkontekstowe/Operacje na językach bezkontekstowych/Operacje na językach bezkontekstowych.md",
-    "JAiO/Języki bezkontekstowe/Operacje na językach bezkontekstowych/Regularny jest bezkontekstowy.md",
-    "JAiO/Języki bezkontekstowe/Operacje na językach bezkontekstowych/Operacje zachowujące bezkontekstowość/Suma.md",
-    "JAiO/Języki bezkontekstowe/Operacje na językach bezkontekstowych/Operacje zachowujące bezkontekstowość/Konkatenacja.md",
-    "JAiO/Języki bezkontekstowe/Operacje na językach bezkontekstowych/Operacje zachowujące bezkontekstowość/Odwrócenie.md",
-    "JAiO/Języki bezkontekstowe/Operacje na językach bezkontekstowych/Operacje zachowujące bezkontekstowość/Przecięcie z regularnym.md",
-    "JAiO/Języki bezkontekstowe/Operacje na językach bezkontekstowych/Operacje zachowujące bezkontekstowość/Podstawienia.md",
-    "JAiO/Języki bezkontekstowe/Operacje na językach bezkontekstowych/Przecięcia z językami regularnymi.md",
-    "JAiO/Języki bezkontekstowe/Operacje na językach bezkontekstowych/Przecięcie, suma.md",
-    "JAiO/Języki bezkontekstowe/Operacje na językach bezkontekstowych/Operacje zachowujące bezkontekstowość/Gwiazdka Kleene'go.md",
-    "JAiO/Języki bezkontekstowe/Operacje na językach bezkontekstowych/Operacje nie zachowujące bezkontekstowości/Przecięcie.md",
+    "AM/Zbieżność jednostajna/Różniczkowanie ciągów funkcyjnych/Przypadek rzeczywisty/Przypadek rzeczywisty.md",
+    "kocham cię jesteś najnajnannanajanajqnajanajanaj.md",
+    "GAL/Przestrzenie afiniczne/Przekształcenia afiniczne/Przekształcenia afiniczne a macierze ich pochodnych.md",
+    "GAL/Przestrzenie afiniczne/Przekształcenia afiniczne/Klasy przekształceń afinicznych.md",
+    "Images/SymetriaAf.png",
+    "Images/RzutAfinicnzy.png",
+    "GAL/Przestrzenie afiniczne/Przekształcenia afiniczne/Izomorfizm afiniczny.md",
+    "GAL/Przestrzenie afiniczne/Przekształcenia afiniczne/Przekształcenia afiniczne.md",
+    "GAL/Przestrzenie afiniczne/Przekształcenia afiniczne/Definicja przekształcenia afinicznego/Przykłady przekształceń afinicznych.md",
+    "GAL/Przestrzenie afiniczne/Przekształcenia afiniczne/Klasy przekształceń afinicznych/Klasy przekształceń afinicznych.md",
+    "GAL/Przestrzenie afiniczne/Przekształcenia afiniczne/Klasy przekształceń afinicznych",
+    "GAL/Przestrzenie afiniczne/Przekształcenia afiniczne/Definicja przekształcenia afinicznego/Fakt o przekształceniach afinicznych.md",
+    "GAL/Przestrzenie afiniczne/Przekształcenia afiniczne/Definicja przekształcenia afinicznego/Definicja przekształcenia afinicznego.md",
+    "AM/Zbieżność jednostajna/Różniczkowanie ciągów funkcyjnych/Różniczkowanie ciągów funkcyjnych.md",
+    "AM/Zbieżność jednostajna/Twierdzenia/Twierdzenie Moore'a-Osgooda dla ciągów funkcyjnych.md",
+    "AM/Zbieżność jednostajna/Różniczkowanie ciągów funkcyjnych/Przypadek rzeczywisty/Wniosek z twierdzenia - zastosowanie dla szeregów funkcyjnych.md",
+    "AM/Zbieżność jednostajna/Twierdzenia/Drugie twierdzenie Diniego.md",
+    "AM/Zbieżność jednostajna/Twierdzenia/Pierwsze twierdzenie Diniego.md",
+    "AM/Zbieżność jednostajna/Twierdzenia/Twierdzenie Bernsteina.md",
+    "AM/Zbieżność jednostajna/Twierdzenia/Twierdzenie Weierstrassa.md",
+    "AM/Zbieżność jednostajna/Twierdzenia/Ciągłość granicy jednostajnie zbieżnego ciągu funkcyjnego.md",
+    "AM/Zbieżność jednostajna/Kryteria zbieżności jednostajnej/Kryteria zbieżności jednostajnej szeregów/Punktowa monotoniczność.md",
+    "AM/Zbieżność jednostajna/Kryteria zbieżności jednostajnej/Kryterium Weierstrassa (majoryzacyjne).md",
+    "AM/Zbieżność jednostajna/Kryteria zbieżności jednostajnej/Kryteria zbieżności jednostajnej szeregów/Jednostajne kryterium Dirichleta.md",
+    "AM/Zbieżność jednostajna/Kryteria zbieżności jednostajnej/Jednostajny warunek Cauchy'ego.md",
+    "AM/Zbieżność jednostajna/Kryteria zbieżności jednostajnej/Kryteria zbieżności jednostajnej szeregów/Jednostajne kryterium Abela.md",
+    "AM/Zbieżność jednostajna/Kryteria zbieżności jednostajnej/Kryteria zbieżności jednostajnej szeregów/Kryteria zbieżności jednostajnej szeregów.md",
+    "AM/Zbieżność jednostajna/Kryteria zbieżności jednostajnej/Kryteria zbieżności jednostajnej szeregów",
+    "AM/Zbieżność jednostajna/Kryteria zbieżności jednostajnej/Kryteria zbieżności jednostajnej.md",
+    "kocham cię..md",
+    "Images/Upcasting2.png",
+    "Images/Upcasting.png",
+    "AM/Szeregi liczbowe/Kryteria zbieżności szeregów o wyrazach rzeczywistych",
+    "AM/Szeregi liczbowe",
+    "Images/JCNierozniczkowalna.png",
+    "Images/PrzykładyNieróżcznikowalna.png",
+    "AM/Zbieżność jednostajna/Inne przykłady",
     "JAiO/Języki bezkontekstowe/Operacje na językach bezkontekstowych/Operacje nie zachowujące bezkontekstowości",
     "JAiO/Języki bezkontekstowe/Operacje na językach bezkontekstowych/Operacje zachowujące bezkontekstowość",
     "Images/RegToBezkon.png",
-    "JAiO/Języki bezkontekstowe/Języki bezkontekstowe.md",
-    "JAiO/Języki bezkontekstowe/Twierdzenia/Twierdzenia.md",
-    "JAiO/Języki bezkontekstowe/Operacje na językach bezkontekstowych/Każdy język regularny jest bezkontekstowy2/Każdy język regularny jest bezkontekstowy2.md",
-    "JAiO/Języki bezkontekstowe/Definicje/Postać normalna Chomskyego.md",
     "JAiO/Języki bezkontekstowe/Twierdzenia/Pasted image 20260329195623.png",
     "GAL/Przestrzenie afiniczne/Przekształcenia afiniczne/Definicja przekształcenia afinicznego",
     "GAL/Przestrzenie afiniczne/Przekształcenia afiniczne",
     "AM/Zbieżność jednostajna/Różniczkowanie ciągów funkcyjnych/Przypadek zespolony/Terminologia",
-    "AM/Zbieżność jednostajna/Różniczkowanie ciągów funkcyjnych/Przypadek zespolony",
-    "AM/Zbieżność jednostajna/Różniczkowanie ciągów funkcyjnych/Istnienie funkcji pierwotnej",
     "JAiO/Języki bezkontekstowe/Twierdzenia/Pasted image 20260329193733.png",
-    "JAiO/Języki bezkontekstowe/Twierdzenia/Lemat o pompowaniu/Pasted image 20260329205625.png",
-    "Images/LematOPompowaniu.png",
-    "Images/zbieznoscjednostajna.png",
-    "GAL/Przestrzenie afiniczne/Wymiar przecięcia przestrzeni afinicznych",
-    "AM/Rachunek różniczkowy/Wzór Taylora",
-    "Images/PochodnaBezCiągłości.png",
-    "Images/PochodnaBezCiaglosci.png",
-    "Images/LagrangeGeo.png",
-    "AM/Rachunek różniczkowy/Własności funkcji różniczkowalnych",
-    "Images/Pasted image 20260405185410.png"
+    "JAiO/Języki bezkontekstowe/Twierdzenia/Lemat o pompowaniu/Pasted image 20260329205625.png"
   ]
 }

@@ -2,6 +2,7 @@
   "customOrder": {
     "/": {
       "children": [
+        "kocham cię jesteś najnajnannanajanajqnajanajanaj.md",
         "Images",
         "AKSO",
         "AM",
@@ -128,6 +129,7 @@
     },
     "AM": {
       "children": [
+        "AM/Szeregi liczbowe",
         "AM/AM.md",
         "AM/Funkcja ciągła na przedziale obustronnie domkniętym.md",
         "AM/Twierdzenie Bolzano-Weierstrassa.md",
@@ -180,6 +182,23 @@
       ],
       "sortOrder": "custom"
     },
+    "AM/Szeregi liczbowe": {
+      "children": [
+        "AM/Szeregi liczbowe/Kryteria zbieżności szeregów o wyrazach rzeczywistych",
+        "AM/Szeregi liczbowe/Szeregi liczbowe.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "AM/Szeregi liczbowe/Kryteria zbieżności szeregów o wyrazach rzeczywistych": {
+      "children": [
+        "AM/Szeregi liczbowe/Kryteria zbieżności szeregów o wyrazach rzeczywistych/Kryterium Abela.md",
+        "AM/Szeregi liczbowe/Kryteria zbieżności szeregów o wyrazach rzeczywistych/Przekształcenie Abela.md",
+        "AM/Szeregi liczbowe/Kryteria zbieżności szeregów o wyrazach rzeczywistych/Uogólnione kryterium Dirichleta.md",
+        "AM/Szeregi liczbowe/Kryteria zbieżności szeregów o wyrazach rzeczywistych/Kryterium Dirichleta.md",
+        "AM/Szeregi liczbowe/Kryteria zbieżności szeregów o wyrazach rzeczywistych/Kryteria zbieżności szeregów o wyrazach rzeczywistych.md"
+      ],
+      "sortOrder": "custom"
+    },
     "AM/Zbieżność jednostajna": {
       "children": [
         "AM/Zbieżność jednostajna/Definicje i przykłady",
@@ -188,7 +207,8 @@
         "AM/Zbieżność jednostajna/Twierdzenia",
         "AM/Zbieżność jednostajna/Różniczkowanie ciągów funkcyjnych",
         "AM/Zbieżność jednostajna/Zbieżność jednostajna.md",
-        "AM/Zbieżność jednostajna/Twierdzenie Arzeli-Ascoliego"
+        "AM/Zbieżność jednostajna/Twierdzenie Arzeli-Ascoliego",
+        "AM/Zbieżność jednostajna/Inne przykłady"
       ],
       "sortOrder": "custom"
     },
@@ -200,6 +220,13 @@
         "AM/Zbieżność jednostajna/Definicje i przykłady/Zbieżność jednostajna vs punktowa.md",
         "AM/Zbieżność jednostajna/Definicje i przykłady/Przykłady.md",
         "AM/Zbieżność jednostajna/Definicje i przykłady/Zbieżność niemal jednostajna.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "AM/Zbieżność jednostajna/Inne przykłady": {
+      "children": [
+        "AM/Zbieżność jednostajna/Inne przykłady/Funkcja ciągła nieróżniczkowalna.md",
+        "AM/Zbieżność jednostajna/Inne przykłady/Inne przykłady.md"
       ],
       "sortOrder": "custom"
     },
@@ -215,17 +242,27 @@
     },
     "AM/Zbieżność jednostajna/Kryteria zbieżności jednostajnej": {
       "children": [
+        "AM/Zbieżność jednostajna/Kryteria zbieżności jednostajnej/Kryteria zbieżności jednostajnej szeregów",
         "AM/Zbieżność jednostajna/Kryteria zbieżności jednostajnej/Jednostajny warunek Cauchy'ego.md",
         "AM/Zbieżność jednostajna/Kryteria zbieżności jednostajnej/Kryterium Weierstrassa (majoryzacyjne).md",
         "AM/Zbieżność jednostajna/Kryteria zbieżności jednostajnej/Kryteria zbieżności jednostajnej.md"
       ],
       "sortOrder": "custom"
     },
+    "AM/Zbieżność jednostajna/Kryteria zbieżności jednostajnej/Kryteria zbieżności jednostajnej szeregów": {
+      "children": [
+        "AM/Zbieżność jednostajna/Kryteria zbieżności jednostajnej/Kryteria zbieżności jednostajnej szeregów/Jednostajne kryterium Abela.md",
+        "AM/Zbieżność jednostajna/Kryteria zbieżności jednostajnej/Kryteria zbieżności jednostajnej szeregów/Jednostajne kryterium Dirichleta.md",
+        "AM/Zbieżność jednostajna/Kryteria zbieżności jednostajnej/Kryteria zbieżności jednostajnej szeregów/Punktowa monotoniczność.md",
+        "AM/Zbieżność jednostajna/Kryteria zbieżności jednostajnej/Kryteria zbieżności jednostajnej szeregów/Kryteria zbieżności jednostajnej szeregów.md"
+      ],
+      "sortOrder": "custom"
+    },
     "AM/Zbieżność jednostajna/Różniczkowanie ciągów funkcyjnych": {
       "children": [
-        "AM/Zbieżność jednostajna/Różniczkowanie ciągów funkcyjnych/Przypadek zespolony",
         "AM/Zbieżność jednostajna/Różniczkowanie ciągów funkcyjnych/Istnienie funkcji pierwotnej",
         "AM/Zbieżność jednostajna/Różniczkowanie ciągów funkcyjnych/Przypadek rzeczywisty",
+        "AM/Zbieżność jednostajna/Różniczkowanie ciągów funkcyjnych/Przypadek zespolony",
         "AM/Zbieżność jednostajna/Różniczkowanie ciągów funkcyjnych/Różniczkowanie ciągów funkcyjnych.md",
         "AM/Zbieżność jednostajna/Różniczkowanie ciągów funkcyjnych/Przykłady.md"
       ],
@@ -249,6 +286,7 @@
     },
     "AM/Zbieżność jednostajna/Różniczkowanie ciągów funkcyjnych/Przypadek zespolony": {
       "children": [
+        "AM/Zbieżność jednostajna/Różniczkowanie ciągów funkcyjnych/Przypadek zespolony/Twierdzenie o wartości średniej - wariant zespolony.md",
         "AM/Zbieżność jednostajna/Różniczkowanie ciągów funkcyjnych/Przypadek zespolony/Terminologia",
         "AM/Zbieżność jednostajna/Różniczkowanie ciągów funkcyjnych/Przypadek zespolony/Przypadek zespolony.md"
       ],
@@ -256,6 +294,7 @@
     },
     "AM/Zbieżność jednostajna/Różniczkowanie ciągów funkcyjnych/Przypadek zespolony/Terminologia": {
       "children": [
+        "AM/Zbieżność jednostajna/Różniczkowanie ciągów funkcyjnych/Przypadek zespolony/Terminologia/Zbiór ograniczony w C.md",
         "AM/Zbieżność jednostajna/Różniczkowanie ciągów funkcyjnych/Przypadek zespolony/Terminologia/Terminologia.md",
         "AM/Zbieżność jednostajna/Różniczkowanie ciągów funkcyjnych/Przypadek zespolony/Terminologia/Zbiór domknięty w C.md"
       ],
@@ -263,6 +302,7 @@
     },
     "AM/Zbieżność jednostajna/Twierdzenia": {
       "children": [
+        "AM/Zbieżność jednostajna/Twierdzenia/Twierdzenie Moore'a-Osgooda dla ciągów funkcyjnych.md",
         "AM/Zbieżność jednostajna/Twierdzenia/Ciągłość granicy jednostajnie zbieżnego ciągu funkcyjnego.md",
         "AM/Zbieżność jednostajna/Twierdzenia/Twierdzenie Weierstrassa.md",
         "AM/Zbieżność jednostajna/Twierdzenia/Twierdzenie Bernsteina.md",
@@ -438,10 +478,11 @@
     },
     "GAL/Przestrzenie afiniczne/Przekształcenia afiniczne": {
       "children": [
+        "GAL/Przestrzenie afiniczne/Przekształcenia afiniczne/Klasy przekształceń afinicznych.md",
+        "GAL/Przestrzenie afiniczne/Przekształcenia afiniczne/Definicja przekształcenia afinicznego",
         "GAL/Przestrzenie afiniczne/Przekształcenia afiniczne/Przekształcenia afiniczne a macierze ich pochodnych.md",
         "GAL/Przestrzenie afiniczne/Przekształcenia afiniczne/Izomorfizm afiniczny.md",
         "GAL/Przestrzenie afiniczne/Przekształcenia afiniczne/Jednoznaczność przekształcenia afinicznego na bazie punktowej.md",
-        "GAL/Przestrzenie afiniczne/Przekształcenia afiniczne/Definicja przekształcenia afinicznego",
         "GAL/Przestrzenie afiniczne/Przekształcenia afiniczne/Przekształcenia afiniczne.md"
       ],
       "sortOrder": "custom"
@@ -542,6 +583,11 @@
     },
     "Images": {
       "children": [
+        "Images/SymetriaAf.png",
+        "Images/RzutAfinicnzy.png",
+        "Images/Upcasting2.png",
+        "Images/Upcasting.png",
+        "Images/JCNierozniczkowalna.png",
         "Images/RegToBezkon.png",
         "Images/LematOPompowaniu.png",
         "Images/zbieznoscjednostajna.png",
@@ -702,6 +748,8 @@
     },
     "PO/Java OOP": {
       "children": [
+        "PO/Java OOP/Inne przydatne informacje.md",
+        "PO/Java OOP/Upcasting & Downcasting.md",
         "PO/Java OOP/Keyword \"super\".md",
         "PO/Java OOP/Getters & Setters.md",
         "PO/Java OOP/Inheritance.md",
