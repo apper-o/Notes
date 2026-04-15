@@ -2,7 +2,6 @@
   "customOrder": {
     "/": {
       "children": [
-        "kocham cię jesteś najnajnannanajanajqnajanajanaj.md",
         "Images",
         "AKSO",
         "AM",
@@ -172,6 +171,7 @@
     },
     "AM/Rachunek różniczkowy/Wzór Taylora": {
       "children": [
+        "AM/Rachunek różniczkowy/Wzór Taylora/Wzór Maclaurina z resztą w postaci Paeno.md",
         "AM/Rachunek różniczkowy/Wzór Taylora/Definicja pochodnej wyższych rzędów.md",
         "AM/Rachunek różniczkowy/Wzór Taylora/n-ty Wielomian Taylora.md",
         "AM/Rachunek różniczkowy/Wzór Taylora/Notacja dużego \"O\".md",
