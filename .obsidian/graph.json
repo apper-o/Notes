@@ -1,6 +1,6 @@
 {
   "collapse-filter": false,
-  "search": "",
+  "search": "path:\"AM/\"  ",
   "showTags": false,
   "showAttachments": false,
   "hideUnresolved": false,
@@ -77,10 +77,10 @@
   "nodeSizeMultiplier": 1,
   "lineSizeMultiplier": 1,
   "collapse-forces": false,
-  "centerStrength": 0.382893880208333,
+  "centerStrength": 0.377522786458333,
   "repelStrength": 20,
   "linkStrength": 0.499104817708333,
   "linkDistance": 257,
-  "scale": 0.051751500153066704,
-  "close": false
+  "scale": 0.17466131301660015,
+  "close": true
 }

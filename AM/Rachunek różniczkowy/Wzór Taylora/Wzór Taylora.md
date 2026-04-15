@@ -1,7 +1,13 @@
-#### [[Definicja pochodnej wyższych rzędów]]
+#### [[AM/Rachunek różniczkowy/Wzór Taylora/Terminologia/Terminologia|Terminologia]]
 
-### [[Wzór Leibniza]]
+#### [[Wzór Leibniza]]
 
-[[Wzór Maclaurina z resztą w postaci Paeno]]
+#### [[Wzór Maclaurina z resztą w postaci Paeno]]
 
-#### [[AM/Rachunek różniczkowy/Wzór Taylora/Terminologia]]
+#### [[Wzór Taylora z resztą w postaci Paeno]]
+
+#### [[Wzór Taylora z resztą w postaci Lagrange'a]]
+
+#### [[Rozwinięcia wybranych funkcji w szeregi]]
+#### [[Warunki dostateczne istnienia ekstremów lokalnych]]
+

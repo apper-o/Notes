@@ -130,55 +130,91 @@
       "children": [
         "AM/Szeregi liczbowe",
         "AM/AM.md",
+        "AM/Rachunek różniczkowy",
+        "AM/Zbieżność jednostajna",
         "AM/Funkcja ciągła na przedziale obustronnie domkniętym.md",
         "AM/Twierdzenie Bolzano-Weierstrassa.md",
         "AM/Zbiór zwarty.md",
         "AM/Twierdzenie Weierstrassa o przyjmowaniu kresów.md",
-        "AM/Rachunek różniczkowy",
-        "AM/Zbieżność jednostajna"
+        "AM/Funkcje wypukłe"
       ],
       "sortOrder": "custom"
     },
     "AM/Rachunek różniczkowy": {
       "children": [
-        "AM/Rachunek różniczkowy/Wzór Taylora",
+        "AM/Rachunek różniczkowy/Wstępne informacje",
         "AM/Rachunek różniczkowy/Własności funkcji różniczkowalnych",
-        "AM/Rachunek różniczkowy/Lemat o przybliżeniu liniowym funkcji.md",
-        "AM/Rachunek różniczkowy/Arytmetyczne własności pochodnej.md",
-        "AM/Rachunek różniczkowy/Interpretacja geometryczna.md",
-        "AM/Rachunek różniczkowy/Różniczkowalność a ciągłość.md",
-        "AM/Rachunek różniczkowy/Różniczkowalność, iloraz różnicowy.md",
-        "AM/Rachunek różniczkowy/Definicje.md",
+        "AM/Rachunek różniczkowy/Wzór Taylora",
         "AM/Rachunek różniczkowy/Hierarchia gładkości funkcji.md",
+        "AM/Rachunek różniczkowy/Funkcje specjalna.md",
         "AM/Rachunek różniczkowy/Rachunek różniczkowy.md"
       ],
       "sortOrder": "custom"
     },
     "AM/Rachunek różniczkowy/Własności funkcji różniczkowalnych": {
       "children": [
-        "AM/Rachunek różniczkowy/Własności funkcji różniczkowalnych/Własność Darboux pochodnej.md",
-        "AM/Rachunek różniczkowy/Własności funkcji różniczkowalnych/Pochodna nie musi być ciągła.md",
-        "AM/Rachunek różniczkowy/Własności funkcji różniczkowalnych/Ograniczoność pochodnej a warunek Lipschitza.md",
-        "AM/Rachunek różniczkowy/Własności funkcji różniczkowalnych/Wniosek z tw. Lagrange'a - pochodna a monotoniczność.md",
-        "AM/Rachunek różniczkowy/Własności funkcji różniczkowalnych/Twierdzenie Lagrange'a o wartości średniej.md",
-        "AM/Rachunek różniczkowy/Własności funkcji różniczkowalnych/Twierdzenie Cauchy'ego.md",
-        "AM/Rachunek różniczkowy/Własności funkcji różniczkowalnych/Twierdzenie Rolle'a.md",
         "AM/Rachunek różniczkowy/Własności funkcji różniczkowalnych/Ekstremum lokalne.md",
         "AM/Rachunek różniczkowy/Własności funkcji różniczkowalnych/Lemat Fermata.md",
+        "AM/Rachunek różniczkowy/Własności funkcji różniczkowalnych/Twierdzenie Rolle'a.md",
+        "AM/Rachunek różniczkowy/Własności funkcji różniczkowalnych/Twierdzenie Cauchy'ego.md",
+        "AM/Rachunek różniczkowy/Własności funkcji różniczkowalnych/Twierdzenie Lagrange'a o wartości średniej.md",
+        "AM/Rachunek różniczkowy/Własności funkcji różniczkowalnych/Ograniczoność pochodnej a warunek Lipschitza.md",
+        "AM/Rachunek różniczkowy/Własności funkcji różniczkowalnych/Pochodna nie musi być ciągła.md",
+        "AM/Rachunek różniczkowy/Własności funkcji różniczkowalnych/Własność Darboux pochodnej.md",
         "AM/Rachunek różniczkowy/Własności funkcji różniczkowalnych/Własności funkcji różniczkowalnych.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "AM/Rachunek różniczkowy/Wstępne informacje": {
+      "children": [
+        "AM/Rachunek różniczkowy/Wstępne informacje/Wstępne informacje.md",
+        "AM/Rachunek różniczkowy/Wstępne informacje/Definicje.md",
+        "AM/Rachunek różniczkowy/Wstępne informacje/Różniczkowalność, iloraz różnicowy.md",
+        "AM/Rachunek różniczkowy/Wstępne informacje/Pochodne wybranych funkcji.md",
+        "AM/Rachunek różniczkowy/Wstępne informacje/Różniczkowalność a ciągłość.md",
+        "AM/Rachunek różniczkowy/Wstępne informacje/Lemat o przybliżeniu liniowym funkcji.md",
+        "AM/Rachunek różniczkowy/Wstępne informacje/Arytmetyczne własności pochodnej.md",
+        "AM/Rachunek różniczkowy/Wstępne informacje/Interpretacja geometryczna.md"
       ],
       "sortOrder": "custom"
     },
     "AM/Rachunek różniczkowy/Wzór Taylora": {
       "children": [
-        "AM/Rachunek różniczkowy/Wzór Taylora/Wzór Maclaurina z resztą w postaci Paeno.md",
-        "AM/Rachunek różniczkowy/Wzór Taylora/Definicja pochodnej wyższych rzędów.md",
-        "AM/Rachunek różniczkowy/Wzór Taylora/n-ty Wielomian Taylora.md",
-        "AM/Rachunek różniczkowy/Wzór Taylora/Notacja dużego \"O\".md",
-        "AM/Rachunek różniczkowy/Wzór Taylora/Notacja małego \"o\".md",
-        "AM/Rachunek różniczkowy/Wzór Taylora/Terminologia.md",
+        "AM/Rachunek różniczkowy/Wzór Taylora/Terminologia",
         "AM/Rachunek różniczkowy/Wzór Taylora/Wzór Leibniza.md",
-        "AM/Rachunek różniczkowy/Wzór Taylora/Wzór Taylora.md"
+        "AM/Rachunek różniczkowy/Wzór Taylora/Wzór Maclaurina z resztą w postaci Paeno.md",
+        "AM/Rachunek różniczkowy/Wzór Taylora/Wzór Taylora z resztą w postaci Paeno.md",
+        "AM/Rachunek różniczkowy/Wzór Taylora/Wzór Taylora z resztą w postaci Lagrange'a.md",
+        "AM/Rachunek różniczkowy/Wzór Taylora/Rozwinięcia wybranych funkcji w szeregi.md",
+        "AM/Rachunek różniczkowy/Wzór Taylora/Warunki dostateczne istnienia ekstremów lokalnych",
+        "AM/Rachunek różniczkowy/Wzór Taylora/Wzór Taylora.md",
+        "AM/Rachunek różniczkowy/Wzór Taylora/Warunki dostateczne wypukłości"
+      ],
+      "sortOrder": "custom"
+    },
+    "AM/Rachunek różniczkowy/Wzór Taylora/Terminologia": {
+      "children": [
+        "AM/Rachunek różniczkowy/Wzór Taylora/Terminologia/Definicja pochodnej wyższych rzędów.md",
+        "AM/Rachunek różniczkowy/Wzór Taylora/Terminologia/Notacja dużego \"O\".md",
+        "AM/Rachunek różniczkowy/Wzór Taylora/Terminologia/Notacja małego \"o\".md",
+        "AM/Rachunek różniczkowy/Wzór Taylora/Terminologia/n-ty Wielomian Taylora.md",
+        "AM/Rachunek różniczkowy/Wzór Taylora/Terminologia/Terminologia.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "AM/Rachunek różniczkowy/Wzór Taylora/Warunki dostateczne istnienia ekstremów lokalnych": {
+      "children": [
+        "AM/Rachunek różniczkowy/Wzór Taylora/Warunki dostateczne istnienia ekstremów lokalnych/Warunki dostateczne istnienia ekstremów lokalnych.md",
+        "AM/Rachunek różniczkowy/Wzór Taylora/Warunki dostateczne istnienia ekstremów lokalnych/Waruenk dostateczny na brak ekstremum.md",
+        "AM/Rachunek różniczkowy/Wzór Taylora/Warunki dostateczne istnienia ekstremów lokalnych/Warunek dostateczny na ekstremum.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "AM/Rachunek różniczkowy/Wzór Taylora/Warunki dostateczne wypukłości": {
+      "children": [
+        "AM/Rachunek różniczkowy/Wzór Taylora/Warunki dostateczne wypukłości/Warunki dostateczne wypukłości.md",
+        "AM/Rachunek różniczkowy/Wzór Taylora/Warunki dostateczne wypukłości/Monotoniczność pochodnej a wypukłość.md",
+        "AM/Rachunek różniczkowy/Wzór Taylora/Warunki dostateczne wypukłości/Punkty przegięcia.md"
       ],
       "sortOrder": "custom"
     },
@@ -583,6 +619,10 @@
     },
     "Images": {
       "children": [
+        "Images/Ekstremum.png",
+        "Images/Pasted image 20260415190044.png",
+        "Images/Pasted image 20260415112051.png",
+        "Images/Pasted image 20260415112241.png",
         "Images/SymetriaAf.png",
         "Images/RzutAfinicnzy.png",
         "Images/Upcasting2.png",
@@ -601,7 +641,10 @@
         "Images/FetchDecodeExecute.png",
         "Images/ClassModifiersSummary.png",
         "Images/ClassModifiers.png",
-        "Images/Pasted image 20260329230519.png"
+        "Images/Pasted image 20260329230519.png",
+        "Images/Wypuklosc.png",
+        "Images/Pasted image 20260415205240.png",
+        "Images/PunktPrzegiecia.png"
       ],
       "sortOrder": "custom"
     },
@@ -770,9 +813,17 @@
         "PO/Java OOP/Methods/Instance Method.md"
       ],
       "sortOrder": "custom"
+    },
+    "AM/Funkcje wypukłe": {
+      "children": [
+        "AM/Funkcje wypukłe/Funkcje wypukłe.md",
+        "AM/Funkcje wypukłe/Definicja funkcji wypukłej i wklęsłej.md",
+        "AM/Funkcje wypukłe/Interpretacja geometryczna wypukłości.md"
+      ],
+      "sortOrder": "custom"
     }
   },
   "sortOrder": "custom",
   "debugMode": false,
-  "newItemPlacement": "top"
+  "newItemPlacement": "bottom"
 }
