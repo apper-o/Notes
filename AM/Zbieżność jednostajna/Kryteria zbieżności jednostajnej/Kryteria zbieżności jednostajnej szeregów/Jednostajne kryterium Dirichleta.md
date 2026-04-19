@@ -3,7 +3,7 @@ Niech $g_n : A \to \mathbb{C}$, $f_n : A \to \mathbb{R}$. Zdefiniujmy $G_n(x) = 
 
 Załóżmy, że:
 * $|G_n(x)| \le C$ dla każdego $x \in A$ oraz $n \ge n_0$,
-* $f_n \to 0$ jednostajnie i punktowo monotonicznie.
+* $f_n \to 0$ jednostajnie i punktowo monotoniczny.
 
 Wówczas szereg $\sum f_n g_n$ jest zbieżny jednostajnie.
 

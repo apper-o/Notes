@@ -7,4 +7,4 @@ $$f(t) = g(a + t(b-a))$$ dla $t\in [0,1]$. Taka funkcja $f$ jest ciągła. Wybie
 $$Q_n(x) = P_n\left(\frac{x-a}{b-a}\right)$$
 Wtedy $Q_n$ są wielomianami oraz $Q_n \rrarrow g$ na $[a,b]$, bo $||Q_n - g||_\infty = ||P_n - f||_\infty$.
 
-**Krok 2.** W przypadku $[0, 1]$ teza wynika z [[Twierdzenie Bernsteina|twierdzenia bernstaina]].
+**Krok 2.** W przypadku $[0, 1]$ teza wynika z [[Twierdzenie Bernsteina|twierdzenia Bernstaina]].

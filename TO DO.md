@@ -1,1 +1,0 @@
-- [ ] Dowody do przykładów języków bezkontekstowych [[Języki bezkontekstowe#Przykłady]]

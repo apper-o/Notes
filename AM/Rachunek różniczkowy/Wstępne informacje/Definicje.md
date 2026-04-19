@@ -1,1 +1,0 @@
-#### [[Różniczkowalność, iloraz różnicowy]]

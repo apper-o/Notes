@@ -1,0 +1,3 @@
+Jeśli $f : [a,b] \to \R$ jest ciągła to istnieją punkty $x_s, x_i$ takie, że
+$$f(x_s) = \sup_{x\in [a,b]}f(x) \quad \quad f(x_i) = \inf_{x\in [a,b]}f(x)$$
+Niech M = sup f ∈ R. Z definicji kresu górnego wynika, że istnieje ciąg (xn) ⊂ [a, b] taki, że f(xn) → M dla n → ∞. 3 Ciąg (xn) ⊂ [a, b] jest ograniczony, więc na mocy Twierdzenia Bolzano–Weierstrassa ma podciąg (xnk )k=1,2,... zbieżny do pewnej liczby x0 ∈ [a, b]. Ciąg liczb f(xnk ), k = 1, 2, . . . , jest zbieżny, gdyż jest podciągiem ciągu zbieżnego. Zatem M = limn→∞ f(xn) = lim k→∞ f(xnk ) = f(x0); ostatnia równość zachodzi dlatego że f jest ciągła. Tak samo dowodzimy, że m = inf f jest równe f(x 0 0 ) dla pewnego x 0 0 ∈ [a, b].

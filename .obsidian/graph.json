@@ -73,14 +73,14 @@
   ],
   "collapse-display": true,
   "showArrow": false,
-  "textFadeMultiplier": 0,
-  "nodeSizeMultiplier": 1,
-  "lineSizeMultiplier": 1,
+  "textFadeMultiplier": -0.2,
+  "nodeSizeMultiplier": 0.994026692708333,
+  "lineSizeMultiplier": 1.4984619140625,
   "collapse-forces": false,
-  "centerStrength": 0.377522786458333,
+  "centerStrength": 0.0987955729166667,
   "repelStrength": 20,
-  "linkStrength": 0.499104817708333,
-  "linkDistance": 257,
-  "scale": 0.17466131301660015,
-  "close": true
+  "linkStrength": 0.500406901041667,
+  "linkDistance": 349,
+  "scale": 0.03450100010204447,
+  "close": false
 }

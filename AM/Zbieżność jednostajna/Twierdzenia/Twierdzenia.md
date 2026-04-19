@@ -3,3 +3,4 @@
 [[Twierdzenie Bernsteina]]
 [[Pierwsze twierdzenie Diniego]]
 [[Drugie twierdzenie Diniego]]
+[[Twierdzenie Moore'a-Osgooda dla ciągów funkcyjnych]]

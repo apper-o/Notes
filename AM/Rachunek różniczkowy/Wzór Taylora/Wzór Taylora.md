@@ -11,3 +11,4 @@
 #### [[Rozwinięcia wybranych funkcji w szeregi]]
 #### [[Warunki dostateczne istnienia ekstremów lokalnych]]
 
+#### [[Warunki dostateczne wypukłości]]

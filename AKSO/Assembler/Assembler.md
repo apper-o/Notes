@@ -1,9 +1,12 @@
+
 ### [[Kod maszynowy, a Assembler]]
 
-### [[Zestaw rozkazów]]
+### [[Tryby adresowania w x86]]
 
 ### [[Konwencje notacyjne]]
 
-### [[Przesyłanie danych z konwersją rozmiaru]]
+### [[Zestaw rozkazów]]
 
-### [[Rozkazy arytmetyczne]]
+
+
+

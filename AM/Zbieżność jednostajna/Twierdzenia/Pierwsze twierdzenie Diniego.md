@@ -12,7 +12,7 @@ Wówczas
 $$|f(x_m)-f_m(x_m)| = f(x_m)-f_m(x_m) \ge \eps > 0$$
 Przekształcając dostaniemy 
 $$f_m(x_m) \leq f(x_m)-\eps$$
-Skoro $K$ jest zwarty to z [[Twierdzenie Bolzano-Weierstrassa|twierdzenia Bolzano-Weierstrassa]] wnioskujemy, że istnieje podciąg zbieżny do $x\in K$. Bez straty ogólności możemy założyć $x_m \to x$. Dla dowolnego $m>k$ otrzymujemy 
+Skoro $\R$ jest zwarty to z [[Twierdzenie Bolzano-Weierstrassa|twierdzenia Bolzano-Weierstrassa]] wnioskujemy, że istnieje podciąg zbieżny do $x\in \R$. Bez straty ogólności możemy założyć $x_m \to x$. Dla dowolnego $m>k$ otrzymujemy 
 $$f_k(x_m) < f_m(x_m) \leq f(x_m)-\eps$$
 Z ciągłości funkcji
 $$f_k(x) = \Lim_{m\to\infty}f_k(x_m) < \Lim_{m\to \infty} f(x_m)-\eps = f(x)-\eps$$

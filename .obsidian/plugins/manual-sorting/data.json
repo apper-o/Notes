@@ -2,15 +2,14 @@
   "customOrder": {
     "/": {
       "children": [
-        "Images",
-        "AKSO",
         "AM",
         "GAL",
-        "JAiO",
         "PO",
+        "AKSO",
+        "JAiO",
+        "Images",
         "kocham cię..md",
-        "preamble.sty",
-        "TO DO.md"
+        "preamble.sty"
       ],
       "sortOrder": "custom"
     },
@@ -23,7 +22,9 @@
         "AKSO/Architektura von Neumanna",
         "AKSO/Słowo maszynowe, szyna danych, szyna adresowa",
         "AKSO/Podstawowe jednostki danych",
-        "AKSO/AKSO.md"
+        "AKSO/AKSO.md",
+        "AKSO/Inne",
+        "AKSO/Dzielenie przez 2.md"
       ],
       "sortOrder": "custom"
     },
@@ -56,36 +57,58 @@
     },
     "AKSO/Assembler": {
       "children": [
-        "AKSO/Assembler/Rozkazy arytmetyczne.md",
         "AKSO/Assembler/Przesyłanie danych z konwersją rozmiaru.md",
         "AKSO/Assembler/Konwencje notacyjne.md",
         "AKSO/Assembler/Kod maszynowy, a Assembler.md",
+        "AKSO/Assembler/Tryby adresowania w x86",
         "AKSO/Assembler/Zestaw rozkazów",
         "AKSO/Assembler/Assembler.md"
       ],
       "sortOrder": "custom"
     },
+    "AKSO/Assembler/Tryby adresowania w x86": {
+      "children": [
+        "AKSO/Assembler/Tryby adresowania w x86/Tryb stosowy (Stack).md",
+        "AKSO/Assembler/Tryby adresowania w x86/Względem licznika rozkazów.md",
+        "AKSO/Assembler/Tryby adresowania w x86/Tryb indeksowany (Indexed).md",
+        "AKSO/Assembler/Tryby adresowania w x86/Tryb pośredni (Indirect).md",
+        "AKSO/Assembler/Tryby adresowania w x86/Tryb rejestrowy (Register).md",
+        "AKSO/Assembler/Tryby adresowania w x86/Tryb bezpośredni (Direct).md",
+        "AKSO/Assembler/Tryby adresowania w x86/Tryb natychmiastowy (Immediate).md",
+        "AKSO/Assembler/Tryby adresowania w x86/Tryby adresowania w x86.md",
+        "AKSO/Assembler/Tryby adresowania w x86/Tryb pośredni z post lub preinkrementacją rejestrów.md"
+      ],
+      "sortOrder": "custom"
+    },
     "AKSO/Assembler/Zestaw rozkazów": {
       "children": [
-        "AKSO/Assembler/Zestaw rozkazów/Rozkaz LEA.md",
-        "AKSO/Assembler/Zestaw rozkazów/Instrukcja MOV.md",
-        "AKSO/Assembler/Zestaw rozkazów/Rozkazy przesłania.md",
-        "AKSO/Assembler/Zestaw rozkazów/Tryby adresowania w x86 (Składnia Intel - NASM)",
+        "AKSO/Assembler/Zestaw rozkazów/Rozkazy przesłania",
+        "AKSO/Assembler/Zestaw rozkazów/Rozkazy arytmetyczne",
         "AKSO/Assembler/Zestaw rozkazów/Zestaw rozkazów.md"
       ],
       "sortOrder": "custom"
     },
-    "AKSO/Assembler/Zestaw rozkazów/Tryby adresowania w x86 (Składnia Intel - NASM)": {
+    "AKSO/Assembler/Zestaw rozkazów/Rozkazy arytmetyczne": {
       "children": [
-        "AKSO/Assembler/Zestaw rozkazów/Tryby adresowania w x86 (Składnia Intel - NASM)/Tryb pośredni z postinkrementacją lub preinkrementacją rejestrów.md",
-        "AKSO/Assembler/Zestaw rozkazów/Tryby adresowania w x86 (Składnia Intel - NASM)/Tryb stosowy (Stack).md",
-        "AKSO/Assembler/Zestaw rozkazów/Tryby adresowania w x86 (Składnia Intel - NASM)/Względem licznika rozkazów.md",
-        "AKSO/Assembler/Zestaw rozkazów/Tryby adresowania w x86 (Składnia Intel - NASM)/Tryb indeksowany (Indexed).md",
-        "AKSO/Assembler/Zestaw rozkazów/Tryby adresowania w x86 (Składnia Intel - NASM)/Tryb pośredni (Indirect).md",
-        "AKSO/Assembler/Zestaw rozkazów/Tryby adresowania w x86 (Składnia Intel - NASM)/Tryb rejestrowy (Register).md",
-        "AKSO/Assembler/Zestaw rozkazów/Tryby adresowania w x86 (Składnia Intel - NASM)/Tryb bezpośredni (Direct).md",
-        "AKSO/Assembler/Zestaw rozkazów/Tryby adresowania w x86 (Składnia Intel - NASM)/Tryb natychmiastowy (Immediate).md",
-        "AKSO/Assembler/Zestaw rozkazów/Tryby adresowania w x86 (Składnia Intel - NASM)/Tryby adresowania w x86 (Składnia Intel - NASM).md"
+        "AKSO/Assembler/Zestaw rozkazów/Rozkazy arytmetyczne/Rozkazy arytmetyczne.md",
+        "AKSO/Assembler/Zestaw rozkazów/Rozkazy arytmetyczne/Dodawanie i odejmowanie.md",
+        "AKSO/Assembler/Zestaw rozkazów/Rozkazy arytmetyczne/Inkrementacja i dekrementacja.md",
+        "AKSO/Assembler/Zestaw rozkazów/Rozkazy arytmetyczne/main.c",
+        "AKSO/Assembler/Zestaw rozkazów/Rozkazy arytmetyczne/math_128.asm"
+      ],
+      "sortOrder": "custom"
+    },
+    "AKSO/Assembler/Zestaw rozkazów/Rozkazy przesłania": {
+      "children": [
+        "AKSO/Assembler/Zestaw rozkazów/Rozkazy przesłania/Rozkazy przesłania.md",
+        "AKSO/Assembler/Zestaw rozkazów/Rozkazy przesłania/Instrukcja MOV.md",
+        "AKSO/Assembler/Zestaw rozkazów/Rozkazy przesłania/Rozkaz LEA.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "AKSO/Inne": {
+      "children": [
+        "AKSO/Inne/Inne.md"
       ],
       "sortOrder": "custom"
     },
@@ -112,7 +135,7 @@
       "children": [
         "AKSO/Rejestry procesora/Architektura x86/Rejestry specjalne.md",
         "AKSO/Rejestry procesora/Architektura x86/Nowe rejestry (R8 - R15).md",
-        "AKSO/Rejestry procesora/Architektura x86/Rejestry ogólnego przeznaczenia w trybie 64-bitowym (x86-64).md",
+        "AKSO/Rejestry procesora/Architektura x86/Rejestry ogólnego przeznaczenia w trybie 64-bitowym.md",
         "AKSO/Rejestry procesora/Architektura x86/Główne cechy architektury x86.md",
         "AKSO/Rejestry procesora/Architektura x86/Architektura x86.md"
       ],
@@ -128,15 +151,79 @@
     },
     "AM": {
       "children": [
+        "AM/Ciągi",
         "AM/Szeregi liczbowe",
+        "AM/Funkcje ciągłe",
         "AM/AM.md",
         "AM/Rachunek różniczkowy",
         "AM/Zbieżność jednostajna",
-        "AM/Funkcja ciągła na przedziale obustronnie domkniętym.md",
-        "AM/Twierdzenie Bolzano-Weierstrassa.md",
-        "AM/Zbiór zwarty.md",
-        "AM/Twierdzenie Weierstrassa o przyjmowaniu kresów.md",
-        "AM/Funkcje wypukłe"
+        "AM/Szeregi potęgowe"
+      ],
+      "sortOrder": "custom"
+    },
+    "AM/Ciągi": {
+      "children": [
+        "AM/Ciągi/Ciągi.md",
+        "AM/Ciągi/Twierdzenie Bolzano-Weierstrassa.md",
+        "AM/Ciągi/Granica dolna i górna.md",
+        "AM/Ciągi/Hierarchia ciągów.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "AM/Funkcje ciągłe": {
+      "children": [
+        "AM/Funkcje ciągłe/Funkcje ciągłe.md",
+        "AM/Funkcje ciągłe/Granica funkcji",
+        "AM/Funkcje ciągłe/Funkcje wypukłe",
+        "AM/Funkcje ciągłe/Funkcje monotoniczne.md",
+        "AM/Funkcje ciągłe/Ciągłość funkcji",
+        "AM/Funkcje ciągłe/Funkcje cyklometryczne",
+        "AM/Funkcje ciągłe/Ciągłość jednostajna.md",
+        "AM/Funkcje ciągłe/Warunek Lipschitza.md",
+        "AM/Funkcje ciągłe/Zbiory zwarte.md",
+        "AM/Funkcje ciągłe/Zbiór zwarty.md",
+        "AM/Funkcje ciągłe/Funkcja ciągła na przedziale obustronnie domkniętym.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "AM/Funkcje ciągłe/Ciągłość funkcji": {
+      "children": [
+        "AM/Funkcje ciągłe/Ciągłość funkcji/Ciągłość funkcji.md",
+        "AM/Funkcje ciągłe/Ciągłość funkcji/Definicja ciągłości.md",
+        "AM/Funkcje ciągłe/Ciągłość funkcji/Działania zachowujące ciągłość.md",
+        "AM/Funkcje ciągłe/Ciągłość funkcji/Twierdzenie Weierstrassa o przyjmowaniu kresów.md",
+        "AM/Funkcje ciągłe/Ciągłość funkcji/Własność Darboux.md",
+        "AM/Funkcje ciągłe/Ciągłość funkcji/Ciągłość funkcji odwrotnej.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "AM/Funkcje ciągłe/Funkcje cyklometryczne": {
+      "children": [
+        "AM/Funkcje ciągłe/Funkcje cyklometryczne/Funkcje cyklometryczne.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "AM/Funkcje ciągłe/Funkcje wypukłe": {
+      "children": [
+        "AM/Funkcje ciągłe/Funkcje wypukłe/Definicja funkcji wypukłej i wklęsłej.md",
+        "AM/Funkcje ciągłe/Funkcje wypukłe/Funkcje wypukłe.md",
+        "AM/Funkcje ciągłe/Funkcje wypukłe/Interpretacja geometryczna wypukłości.md",
+        "AM/Funkcje ciągłe/Funkcje wypukłe/Nierówność Jensena.md",
+        "AM/Funkcje ciągłe/Funkcje wypukłe/Równoważne definicje wypukłości.md",
+        "AM/Funkcje ciągłe/Funkcje wypukłe/Wypukłość implikuje ciągłość.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "AM/Funkcje ciągłe/Granica funkcji": {
+      "children": [
+        "AM/Funkcje ciągłe/Granica funkcji/Granica funkcji.md",
+        "AM/Funkcje ciągłe/Granica funkcji/Punkt skupienia.md",
+        "AM/Funkcje ciągłe/Granica funkcji/Definicja Heinego.md",
+        "AM/Funkcje ciągłe/Granica funkcji/Arytmetyczne własności granicy funkcji.md",
+        "AM/Funkcje ciągłe/Granica funkcji/Granice jednostronne.md",
+        "AM/Funkcje ciągłe/Granica funkcji/Definicja Cauchy'ego granicy funkcji.md",
+        "AM/Funkcje ciągłe/Granica funkcji/Twierdzenie o 3 funkcjach.md",
+        "AM/Funkcje ciągłe/Granica funkcji/Warunek Cauchy'ego istnienia granicy.md"
       ],
       "sortOrder": "custom"
     },
@@ -146,8 +233,14 @@
         "AM/Rachunek różniczkowy/Własności funkcji różniczkowalnych",
         "AM/Rachunek różniczkowy/Wzór Taylora",
         "AM/Rachunek różniczkowy/Hierarchia gładkości funkcji.md",
-        "AM/Rachunek różniczkowy/Funkcje specjalna.md",
-        "AM/Rachunek różniczkowy/Rachunek różniczkowy.md"
+        "AM/Rachunek różniczkowy/Rachunek różniczkowy.md",
+        "AM/Rachunek różniczkowy/Reguła de l'Hospitala"
+      ],
+      "sortOrder": "custom"
+    },
+    "AM/Rachunek różniczkowy/Reguła de l'Hospitala": {
+      "children": [
+        "AM/Rachunek różniczkowy/Reguła de l'Hospitala/Reguła de l'Hospitala.md"
       ],
       "sortOrder": "custom"
     },
@@ -168,7 +261,6 @@
     "AM/Rachunek różniczkowy/Wstępne informacje": {
       "children": [
         "AM/Rachunek różniczkowy/Wstępne informacje/Wstępne informacje.md",
-        "AM/Rachunek różniczkowy/Wstępne informacje/Definicje.md",
         "AM/Rachunek różniczkowy/Wstępne informacje/Różniczkowalność, iloraz różnicowy.md",
         "AM/Rachunek różniczkowy/Wstępne informacje/Pochodne wybranych funkcji.md",
         "AM/Rachunek różniczkowy/Wstępne informacje/Różniczkowalność a ciągłość.md",
@@ -235,6 +327,30 @@
       ],
       "sortOrder": "custom"
     },
+    "AM/Szeregi potęgowe": {
+      "children": [
+        "AM/Szeregi potęgowe/Definicja szeregu potęgowego.md",
+        "AM/Szeregi potęgowe/Promień zbieżności",
+        "AM/Szeregi potęgowe/Szeregi potęgowe.md",
+        "AM/Szeregi potęgowe/Różniczkowalność sumy szeregu potęgowego"
+      ],
+      "sortOrder": "custom"
+    },
+    "AM/Szeregi potęgowe/Promień zbieżności": {
+      "children": [
+        "AM/Szeregi potęgowe/Promień zbieżności/Promień zbieżności.md",
+        "AM/Szeregi potęgowe/Promień zbieżności/Lemat Abla o szeregach potęgowych.md",
+        "AM/Szeregi potęgowe/Promień zbieżności/Wzór Cauchy'ego - Hadamarda.md",
+        "AM/Szeregi potęgowe/Promień zbieżności/Koło zbieżności szeregu potęgowego.md",
+        "AM/Szeregi potęgowe/Promień zbieżności/Wniosek o ciągłości szeregu potęgowego wewnątrz koła.md",
+        "AM/Szeregi potęgowe/Promień zbieżności/Przykłady szeregów i ich promieni.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "AM/Szeregi potęgowe/Różniczkowalność sumy szeregu potęgowego": {
+      "children": [],
+      "sortOrder": "custom"
+    },
     "AM/Zbieżność jednostajna": {
       "children": [
         "AM/Zbieżność jednostajna/Definicje i przykłady",
@@ -278,15 +394,16 @@
     },
     "AM/Zbieżność jednostajna/Kryteria zbieżności jednostajnej": {
       "children": [
-        "AM/Zbieżność jednostajna/Kryteria zbieżności jednostajnej/Kryteria zbieżności jednostajnej szeregów",
         "AM/Zbieżność jednostajna/Kryteria zbieżności jednostajnej/Jednostajny warunek Cauchy'ego.md",
         "AM/Zbieżność jednostajna/Kryteria zbieżności jednostajnej/Kryterium Weierstrassa (majoryzacyjne).md",
+        "AM/Zbieżność jednostajna/Kryteria zbieżności jednostajnej/Kryteria zbieżności jednostajnej szeregów",
         "AM/Zbieżność jednostajna/Kryteria zbieżności jednostajnej/Kryteria zbieżności jednostajnej.md"
       ],
       "sortOrder": "custom"
     },
     "AM/Zbieżność jednostajna/Kryteria zbieżności jednostajnej/Kryteria zbieżności jednostajnej szeregów": {
       "children": [
+        "AM/Zbieżność jednostajna/Kryteria zbieżności jednostajnej/Kryteria zbieżności jednostajnej szeregów/Warunek konieczny zbieżności jednostajnej szeregu.md",
         "AM/Zbieżność jednostajna/Kryteria zbieżności jednostajnej/Kryteria zbieżności jednostajnej szeregów/Jednostajne kryterium Abela.md",
         "AM/Zbieżność jednostajna/Kryteria zbieżności jednostajnej/Kryteria zbieżności jednostajnej szeregów/Jednostajne kryterium Dirichleta.md",
         "AM/Zbieżność jednostajna/Kryteria zbieżności jednostajnej/Kryteria zbieżności jednostajnej szeregów/Punktowa monotoniczność.md",
@@ -296,8 +413,8 @@
     },
     "AM/Zbieżność jednostajna/Różniczkowanie ciągów funkcyjnych": {
       "children": [
-        "AM/Zbieżność jednostajna/Różniczkowanie ciągów funkcyjnych/Istnienie funkcji pierwotnej",
         "AM/Zbieżność jednostajna/Różniczkowanie ciągów funkcyjnych/Przypadek rzeczywisty",
+        "AM/Zbieżność jednostajna/Różniczkowanie ciągów funkcyjnych/Istnienie funkcji pierwotnej",
         "AM/Zbieżność jednostajna/Różniczkowanie ciągów funkcyjnych/Przypadek zespolony",
         "AM/Zbieżność jednostajna/Różniczkowanie ciągów funkcyjnych/Różniczkowanie ciągów funkcyjnych.md",
         "AM/Zbieżność jednostajna/Różniczkowanie ciągów funkcyjnych/Przykłady.md"
@@ -338,12 +455,12 @@
     },
     "AM/Zbieżność jednostajna/Twierdzenia": {
       "children": [
-        "AM/Zbieżność jednostajna/Twierdzenia/Twierdzenie Moore'a-Osgooda dla ciągów funkcyjnych.md",
         "AM/Zbieżność jednostajna/Twierdzenia/Ciągłość granicy jednostajnie zbieżnego ciągu funkcyjnego.md",
         "AM/Zbieżność jednostajna/Twierdzenia/Twierdzenie Weierstrassa.md",
         "AM/Zbieżność jednostajna/Twierdzenia/Twierdzenie Bernsteina.md",
         "AM/Zbieżność jednostajna/Twierdzenia/Pierwsze twierdzenie Diniego.md",
         "AM/Zbieżność jednostajna/Twierdzenia/Drugie twierdzenie Diniego.md",
+        "AM/Zbieżność jednostajna/Twierdzenia/Twierdzenie Moore'a-Osgooda dla ciągów funkcyjnych.md",
         "AM/Zbieżność jednostajna/Twierdzenia/Twierdzenia.md"
       ],
       "sortOrder": "custom"
@@ -380,7 +497,10 @@
         "GAL/Twierdzenie Jordana, baza Jordana",
         "GAL/Twierdzenie Cayleya-Hamiltona",
         "GAL/GAL.md",
-        "GAL/Przestrzenie afiniczne"
+        "GAL/Przestrzenie afiniczne",
+        "GAL/Formy dwuliniowe, iloczyn skalarny",
+        "GAL/Prostopadłość",
+        "GAL/Rzut prostopadły i ortogonalizacja"
       ],
       "sortOrder": "custom"
     },
@@ -435,10 +555,41 @@
       ],
       "sortOrder": "custom"
     },
+    "GAL/Formy dwuliniowe, iloczyn skalarny": {
+      "children": [
+        "GAL/Formy dwuliniowe, iloczyn skalarny/Formy dwuliniowe, iloczyn skalarny.md",
+        "GAL/Formy dwuliniowe, iloczyn skalarny/Forma dwuliniowa.md",
+        "GAL/Formy dwuliniowe, iloczyn skalarny/Iloczyn skalarny.md",
+        "GAL/Formy dwuliniowe, iloczyn skalarny/Wzór na formę dwuliniową.md",
+        "GAL/Formy dwuliniowe, iloczyn skalarny/Przestrzeń euklidesowa, norma wektora.md",
+        "GAL/Formy dwuliniowe, iloczyn skalarny/Uogólnienia przykładowych nierówności.md",
+        "GAL/Formy dwuliniowe, iloczyn skalarny/Kąt między wektorami.md"
+      ],
+      "sortOrder": "custom"
+    },
     "GAL/Macierz odwrotna": {
       "children": [
         "GAL/Macierz odwrotna/Algorytm  wyznaczania macierzy odwrotnej.md",
         "GAL/Macierz odwrotna/Macierz odwrotna.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "GAL/Prostopadłość": {
+      "children": [
+        "GAL/Prostopadłość/Prostopadłość.md",
+        "GAL/Prostopadłość/Wektory prostopadłe, dopełnienie ortogonalne podzbioru",
+        "GAL/Prostopadłość/Układ prostopadły, baza ortogonalna.md",
+        "GAL/Prostopadłość/Liniowa niezależność układu prostopadłego.md",
+        "GAL/Prostopadłość/Obserwacja o wektorach z bazy i dopełnienia.md",
+        "GAL/Prostopadłość/Fakty o przestrzeniach prostopadłych.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "GAL/Prostopadłość/Wektory prostopadłe, dopełnienie ortogonalne podzbioru": {
+      "children": [
+        "GAL/Prostopadłość/Wektory prostopadłe, dopełnienie ortogonalne podzbioru/Wektory prostopadłe, dopełnienie ortogonalne podzbioru.md",
+        "GAL/Prostopadłość/Wektory prostopadłe, dopełnienie ortogonalne podzbioru/Dopełnienie ortogonalne to podprzestrzeń.md",
+        "GAL/Prostopadłość/Wektory prostopadłe, dopełnienie ortogonalne podzbioru/Wyznaczanie dopełnienia a układy równań liniowych.md"
       ],
       "sortOrder": "custom"
     },
@@ -514,8 +665,9 @@
     },
     "GAL/Przestrzenie afiniczne/Przekształcenia afiniczne": {
       "children": [
-        "GAL/Przestrzenie afiniczne/Przekształcenia afiniczne/Klasy przekształceń afinicznych.md",
         "GAL/Przestrzenie afiniczne/Przekształcenia afiniczne/Definicja przekształcenia afinicznego",
+        "GAL/Przestrzenie afiniczne/Przekształcenia afiniczne/Fakt o przekształceniach afinicznych.md",
+        "GAL/Przestrzenie afiniczne/Przekształcenia afiniczne/Klasy przekształceń afinicznych.md",
         "GAL/Przestrzenie afiniczne/Przekształcenia afiniczne/Przekształcenia afiniczne a macierze ich pochodnych.md",
         "GAL/Przestrzenie afiniczne/Przekształcenia afiniczne/Izomorfizm afiniczny.md",
         "GAL/Przestrzenie afiniczne/Przekształcenia afiniczne/Jednoznaczność przekształcenia afinicznego na bazie punktowej.md",
@@ -526,8 +678,7 @@
     "GAL/Przestrzenie afiniczne/Przekształcenia afiniczne/Definicja przekształcenia afinicznego": {
       "children": [
         "GAL/Przestrzenie afiniczne/Przekształcenia afiniczne/Definicja przekształcenia afinicznego/Definicja przekształcenia afinicznego.md",
-        "GAL/Przestrzenie afiniczne/Przekształcenia afiniczne/Definicja przekształcenia afinicznego/Przykłady przekształceń afinicznych.md",
-        "GAL/Przestrzenie afiniczne/Przekształcenia afiniczne/Definicja przekształcenia afinicznego/Fakt o przekształceniach afinicznych.md"
+        "GAL/Przestrzenie afiniczne/Przekształcenia afiniczne/Definicja przekształcenia afinicznego/Przykłady przekształceń afinicznych.md"
       ],
       "sortOrder": "custom"
     },
@@ -537,6 +688,16 @@
         "GAL/Przestrzenie afiniczne/Wymiar przecięcia przestrzeni afinicznych/Suma podprzestrzeni afinicznych.md",
         "GAL/Przestrzenie afiniczne/Wymiar przecięcia przestrzeni afinicznych/Warunek niepustości przekroju.md",
         "GAL/Przestrzenie afiniczne/Wymiar przecięcia przestrzeni afinicznych/Wymiar przecięcia przestrzeni afinicznych.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "GAL/Rzut prostopadły i ortogonalizacja": {
+      "children": [
+        "GAL/Rzut prostopadły i ortogonalizacja/Rzut prostopadły i ortogonalizacja.md",
+        "GAL/Rzut prostopadły i ortogonalizacja/Obserwacja o rozkładzie wektora.md",
+        "GAL/Rzut prostopadły i ortogonalizacja/Współrzędne wektora w bazie prostopadłej.md",
+        "GAL/Rzut prostopadły i ortogonalizacja/Rzut i symetria prostopadła.md",
+        "GAL/Rzut prostopadły i ortogonalizacja/Układ ortonormalny.md"
       ],
       "sortOrder": "custom"
     },
@@ -621,8 +782,6 @@
       "children": [
         "Images/Ekstremum.png",
         "Images/Pasted image 20260415190044.png",
-        "Images/Pasted image 20260415112051.png",
-        "Images/Pasted image 20260415112241.png",
         "Images/SymetriaAf.png",
         "Images/RzutAfinicnzy.png",
         "Images/Upcasting2.png",
@@ -644,7 +803,16 @@
         "Images/Pasted image 20260329230519.png",
         "Images/Wypuklosc.png",
         "Images/Pasted image 20260415205240.png",
-        "Images/PunktPrzegiecia.png"
+        "Images/PunktPrzegiecia.png",
+        "Images/SieczneWypuklosc.png",
+        "Images/Jednokładność.png",
+        "Images/Jednokladnosc.png",
+        "Images/main.c",
+        "Images/math_128.asm",
+        "Images/Rejestry.png",
+        "Images/Pasted image 20260419075802.png",
+        "Images/Pasted image 20260419075853.png",
+        "Images/Pasted image 20260419075925.png"
       ],
       "sortOrder": "custom"
     },
@@ -677,10 +845,14 @@
     },
     "JAiO/Języki bezkontekstowe/Automaty ze stosem": {
       "children": [
-        "JAiO/Języki bezkontekstowe/Automaty ze stosem/Gramatyki bezkontekstowa a automat ze stosem.md",
         "JAiO/Języki bezkontekstowe/Automaty ze stosem/Definicje",
+        "JAiO/Języki bezkontekstowe/Automaty ze stosem/Gramatyki bezkontekstowa a automat ze stosem.md",
         "JAiO/Języki bezkontekstowe/Automaty ze stosem/Lemat o PDA z 1 stanem.md",
-        "JAiO/Języki bezkontekstowe/Automaty ze stosem/Automaty ze stosem.md"
+        "JAiO/Języki bezkontekstowe/Automaty ze stosem/Własności deterministycznych automatów ze stosem.md",
+        "JAiO/Języki bezkontekstowe/Automaty ze stosem/Automaty ze stosem.md",
+        "JAiO/Języki bezkontekstowe/Automaty ze stosem/Zamkniętość DCFL na dopełnienia.md",
+        "JAiO/Języki bezkontekstowe/Automaty ze stosem/DCFL < CFL.md",
+        "JAiO/Języki bezkontekstowe/Automaty ze stosem/Suma i przecięcie w DCFL.md"
       ],
       "sortOrder": "custom"
     },
@@ -802,7 +974,13 @@
         "PO/Java OOP/Package.md",
         "PO/Java OOP/Modules.md",
         "PO/Java OOP/Constructor.md",
-        "PO/Java OOP/Methods"
+        "PO/Java OOP/Methods",
+        "PO/Java OOP/Klasa Object.md",
+        "PO/Java OOP/Annotatnions.md",
+        "PO/Java OOP/Method Overriding.md",
+        "PO/Java OOP/Polymorphism.md",
+        "PO/Java OOP/Interface.md",
+        "PO/Java OOP/Abstract methods.md"
       ],
       "sortOrder": "custom"
     },
@@ -811,14 +989,6 @@
         "PO/Java OOP/Methods/Methods.md",
         "PO/Java OOP/Methods/Static Method.md",
         "PO/Java OOP/Methods/Instance Method.md"
-      ],
-      "sortOrder": "custom"
-    },
-    "AM/Funkcje wypukłe": {
-      "children": [
-        "AM/Funkcje wypukłe/Funkcje wypukłe.md",
-        "AM/Funkcje wypukłe/Definicja funkcji wypukłej i wklęsłej.md",
-        "AM/Funkcje wypukłe/Interpretacja geometryczna wypukłości.md"
       ],
       "sortOrder": "custom"
     }

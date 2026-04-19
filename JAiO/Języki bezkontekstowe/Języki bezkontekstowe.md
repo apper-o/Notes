@@ -3,3 +3,5 @@
 ### [[Operacje na językach bezkontekstowych]]
 ### [[Automaty ze stosem]]
 ### [[Lemat o pompowaniu]]
+
+#### [[Własności deterministycznych automatów ze stosem]]

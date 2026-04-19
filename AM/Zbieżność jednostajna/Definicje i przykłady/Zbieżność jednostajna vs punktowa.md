@@ -1,3 +1,4 @@
+
 >[!hint] Zbieżność punktowa
 $$\forall x\in X \quad \forall \eps > 0 \quad \exists n_0 \in \N \quad \forall n > n_0 \quad |f(x) - f_n(x)| < \eps$$
 we wzorze $n_0$ jest zależne od $x$ i $\eps$.

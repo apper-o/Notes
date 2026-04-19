@@ -20,3 +20,6 @@
 #### [[Przestrzenie afiniczne]]
 ---
 ### [[Przekształcenia afiniczne]]
+
+---
+#### [[Formy dwuliniowe, iloczyn skalarny]]

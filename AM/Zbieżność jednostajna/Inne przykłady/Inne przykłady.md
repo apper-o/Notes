@@ -1,0 +1,1 @@
+[[Funkcja ciągła nieróżniczkowalna]]

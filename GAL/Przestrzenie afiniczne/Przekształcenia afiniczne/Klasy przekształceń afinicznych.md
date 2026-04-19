@@ -1,30 +1,22 @@
-
 Dla dowolnych przestrzeni afinicznych $H, M$ nad $K$ definiujemy:
 
 ### Przekształcenie stałe
-
 Jako funkcję $f:H \to M$, która dla każdego $p \in H$ dana jest wzorem:
-
 $$f(p) = q$$
-
 przy czym $f'=0$.
 
 ### Przesunięcie / Translacja
-
 Niech $\alpha \in T(H)$. Definiujemy przekształcenie afiniczne $f:H \to H$:
-
 $$f(p) = p + \alpha$$
-
 Oznaczamy $\tau_\alpha$, przy czym $(\tau_\alpha)' = \text{id}$.
 
 ### Jednokładność
-
 Dla $p_0 \in H$ i $a \in K$ definiujemy jednokładność o środku $p_0$ i skali $a$ jako przekształcenie $f: H \to H$ dane wzorem:
-
 $$f(p_0) = p_0 \quad \quad f'=a\cdot \text{id}$$
-
+Jednokładność można opisać też wzorem
+$$X' = S + k(X - S)$$
+![[Jednokladnosc.png]]
 ### Symetria / Rzut
-
 Dla $T(H) = W_1 \oplus W_2$ określamy $H_1 = p_1 + W_1$, $H_2 = p_2 + W_2$ dla $p_1, p_2 \in H$.
 
 Przekształcenie $f:H \to H$ takie, że $f'$ jest rzutem na $W_1$ wzdłuż $W_2$ oraz $f(p_1) = p_1$ nazywamy **rzutem na $H_1$ wzdłuż $H_2$**.

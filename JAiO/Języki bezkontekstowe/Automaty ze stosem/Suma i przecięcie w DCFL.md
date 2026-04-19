@@ -1,0 +1,1 @@
+Klasa DCFL nie jest zamknięta ze względu na operacje **sumy** i **przecięcia**.

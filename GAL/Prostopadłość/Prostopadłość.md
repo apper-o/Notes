@@ -1,0 +1,1 @@
+[[Wektory prostopadłe, dopełnienie ortogonalne podzbioru]]
