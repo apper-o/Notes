@@ -1,0 +1,1 @@
+ Jeśli funkcja zmieni wartość któregoś z rejestrów `rbx`, `rsp`, `rbp` i `r12` do `r15`, musi przywrócić jego wartość, jaka była przy wchodzeniu do funkcji (tuż po wykonaniu rozkazu `call`).

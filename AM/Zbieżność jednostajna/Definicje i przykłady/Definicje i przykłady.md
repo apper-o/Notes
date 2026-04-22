@@ -2,7 +2,7 @@
 ---
 #### [[AM/Zbieżność jednostajna/Definicje i przykłady/Zbieżność jednostajna|Zbieżność jednostajna]]
 ---
-#### [[Zbieżność jednostajna vs punktowa]]
+#### [[Zbieżność punktowa vs jednostajna]]
 ---
 #### [[AM/Zbieżność jednostajna/Definicje i przykłady/Przykłady|Przykłady]]
 

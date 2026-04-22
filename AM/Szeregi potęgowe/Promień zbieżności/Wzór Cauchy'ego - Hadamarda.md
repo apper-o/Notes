@@ -8,7 +8,7 @@ Liczbę $R$ nazywamy **promieniem zbieżności szeregu** $S(z)$.
 $$\sqrt[n]{|a_n|} < \frac 1{R_2}$$
 a zatem
 $$|a_nw^n| = |a_n|R_1^n < \left ( \frac{R_1}{R_2} \right )^n$$
-czyli szereg $S(w)$ jest bezwzględnie na mocy I kryterium porównawczego (jako szereg geometryczny). Z [[Lemat Abla o szeregach potęgowych]] wynika pierwsza część tezy: szereg $S(z)$ jest zbieżny bezwzględnie i jednostajnie w kole $D_u = \{z \in \C : |z| < u\}$.
+czyli szereg $S(w)$ jest bezwzględnie na mocy I kryterium porównawczego (jako szereg geometryczny). Z [[Lemat Abla o szeregach potęgowych|lematu Abla o szeregach potęgowych]] wynika pierwsza część tezy: szereg $S(z)$ jest zbieżny bezwzględnie i jednostajnie w kole $D_u = \{z \in \C : |z| < u\}$.
 
 Niech teraz $|z| > R$. Dla ustalonego $R_3$ takiego, że $R < R_3 < |z|$ z definicji górnej granicy istnieje podciąg $(a_{n_j})$ taki, że $$|a_{n_j}|^{1/n_j} \to \frac 1R > \frac 1{R_3}$$Dla dostatecznie dużych n mamy zatem
 $$|a_{n_j}z^{n_j}| > R_3^{-n_j}|z|^{n_j} > R_3^{-n_j}R_3^{n_j} = 1$$

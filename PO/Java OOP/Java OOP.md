@@ -1,30 +1,35 @@
 [[Inne przydatne informacje]]
 
-[[Package]]
-
-[[Modules]]
-### [[Constructor]]
-
-[[Methods]]
-### [[Access modifiers]]
-### [[Getters & Setters]]
-
-### [[Static Members]]
-
-### [[Inheritance]]
-
-### [[Keyword "super"]]
-
-[[Upcasting & Downcasting]]
-
-### [[Klasa Object]]
-
-### [[Annotatnions]]
-
-### [[Method Overriding]]
-
-### [[Polymorphism]]
-
-### [[Interface]]
-
-### [[Abstract methods]]
+#### [[Pakiety (Packages)]]
+---
+#### [[Moduły (Modules)]]
+---
+#### [[Konstruktory (Constructors)]]
+---
+#### [[Metody (Methods)]]
+---
+#### [[Modyfikatory Dostępu (Access modifiers)]]
+---
+#### [[Getters & Setters]]
+---
+#### [[Static]]
+---
+#### [[Dziedziczenie (Inheritance)]]
+---
+#### [[Super]]
+---
+#### [[Typy referencyjne, Upcasting i Downcasting]]
+---
+#### [[Klasa Object]]
+---
+#### [[Adnotacje (Annotatnions)]]
+---
+#### [[Przesłanianie Metod (Method Overriding)]]
+---
+#### [[Polimorfizm]]
+---
+#### [[Interface]]
+---
+#### [[Abstract methods]]
+---
+#### [[Typy wyliczeniowe - enum]]

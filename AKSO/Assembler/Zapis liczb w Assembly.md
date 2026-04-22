@@ -1,0 +1,1 @@
+W asemblerze liczby często zapisujemy w systemie szesnastkowym (hex), co oznaczamy przedrostkiem **`0x`**.

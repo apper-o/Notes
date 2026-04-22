@@ -1,0 +1,3 @@
+Wskaźnik stosu (`RSP`) musi być wielokrotnością **16 bajtów** w momencie wykonywania instrukcji `CALL`. Sama instrukcja `CALL` wrzuca na stos 8-bajtowy adres powrotu, co "psuje" wyrównanie (przesuwa stos o 8, więc nie jest już podzielny przez 16).  Przed wywołaniem kolejnej funkcji często musimy ręcznie wyrównać stos, np. poprzez `sub rsp, 8` (dodanie 8 bajtów "pustego" miejsca).
+
+W konwencji języka C to **funkcja wołająca** (caller) musi posprzątać argumenty ze stosu po powrocie z podfunkcji, używając `add rsp, <rozmiar>`.

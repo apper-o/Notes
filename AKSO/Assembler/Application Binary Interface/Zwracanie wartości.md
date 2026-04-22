@@ -1,0 +1,1 @@
+Wynik funkcji musi być umieszczany w rejestrze `RAX` lub `RDX:RAX` dla wartości 128-bitowych.

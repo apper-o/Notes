@@ -17,14 +17,13 @@
       "children": [
         "AKSO/Assembler",
         "AKSO/Arytmetyka procesora",
-        "AKSO/Rejestry procesora",
         "AKSO/Hierarchia pamięci.md",
         "AKSO/Architektura von Neumanna",
         "AKSO/Słowo maszynowe, szyna danych, szyna adresowa",
         "AKSO/Podstawowe jednostki danych",
         "AKSO/AKSO.md",
         "AKSO/Inne",
-        "AKSO/Dzielenie przez 2.md"
+        "AKSO/Łączenie plików C + Assembly.md"
       ],
       "sortOrder": "custom"
     },
@@ -57,12 +56,48 @@
     },
     "AKSO/Assembler": {
       "children": [
+        "AKSO/Assembler/Rejestry procesora",
         "AKSO/Assembler/Przesyłanie danych z konwersją rozmiaru.md",
         "AKSO/Assembler/Konwencje notacyjne.md",
         "AKSO/Assembler/Kod maszynowy, a Assembler.md",
         "AKSO/Assembler/Tryby adresowania w x86",
         "AKSO/Assembler/Zestaw rozkazów",
-        "AKSO/Assembler/Assembler.md"
+        "AKSO/Assembler/Assembler.md",
+        "AKSO/Assembler/Zapis liczb w Assembly.md",
+        "AKSO/Assembler/Application Binary Interface"
+      ],
+      "sortOrder": "custom"
+    },
+    "AKSO/Assembler/Application Binary Interface": {
+      "children": [
+        "AKSO/Assembler/Application Binary Interface/Application Binary Interface.md",
+        "AKSO/Assembler/Application Binary Interface/Przekazywanie argumentów.md",
+        "AKSO/Assembler/Application Binary Interface/Zwracanie wartości.md",
+        "AKSO/Assembler/Application Binary Interface/Zarządzanie rejestrami.md",
+        "AKSO/Assembler/Application Binary Interface/Wyrównywanie stosu.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "AKSO/Assembler/Rejestry procesora": {
+      "children": [
+        "AKSO/Assembler/Rejestry procesora/Architektura x86",
+        "AKSO/Assembler/Rejestry procesora/8080 i Z80"
+      ],
+      "sortOrder": "custom"
+    },
+    "AKSO/Assembler/Rejestry procesora/8080 i Z80": {
+      "children": [
+        "AKSO/Assembler/Rejestry procesora/8080 i Z80/8080 i Z80.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "AKSO/Assembler/Rejestry procesora/Architektura x86": {
+      "children": [
+        "AKSO/Assembler/Rejestry procesora/Architektura x86/Rejestry specjalne.md",
+        "AKSO/Assembler/Rejestry procesora/Architektura x86/Nowe rejestry (R8 - R15).md",
+        "AKSO/Assembler/Rejestry procesora/Architektura x86/Rejestry ogólnego przeznaczenia w trybie 64-bitowym.md",
+        "AKSO/Assembler/Rejestry procesora/Architektura x86/Główne cechy architektury x86.md",
+        "AKSO/Assembler/Rejestry procesora/Architektura x86/Architektura x86.md"
       ],
       "sortOrder": "custom"
     },
@@ -94,7 +129,18 @@
         "AKSO/Assembler/Zestaw rozkazów/Rozkazy arytmetyczne/Dodawanie i odejmowanie.md",
         "AKSO/Assembler/Zestaw rozkazów/Rozkazy arytmetyczne/Inkrementacja i dekrementacja.md",
         "AKSO/Assembler/Zestaw rozkazów/Rozkazy arytmetyczne/main.c",
-        "AKSO/Assembler/Zestaw rozkazów/Rozkazy arytmetyczne/math_128.asm"
+        "AKSO/Assembler/Zestaw rozkazów/Rozkazy arytmetyczne/Mnożenie",
+        "AKSO/Assembler/Zestaw rozkazów/Rozkazy arytmetyczne/math_128.asm",
+        "AKSO/Assembler/Zestaw rozkazów/Rozkazy arytmetyczne/Dzielenie.md",
+        "AKSO/Assembler/Zestaw rozkazów/Rozkazy arytmetyczne/Dzielenie przez 2.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "AKSO/Assembler/Zestaw rozkazów/Rozkazy arytmetyczne/Mnożenie": {
+      "children": [
+        "AKSO/Assembler/Zestaw rozkazów/Rozkazy arytmetyczne/Mnożenie/Mnożenie.md",
+        "AKSO/Assembler/Zestaw rozkazów/Rozkazy arytmetyczne/Mnożenie/Mnożenie bez znaku (MUL).md",
+        "AKSO/Assembler/Zestaw rozkazów/Rozkazy arytmetyczne/Mnożenie/Mnożenie ze znakiem (IMUL).md"
       ],
       "sortOrder": "custom"
     },
@@ -118,29 +164,6 @@
       ],
       "sortOrder": "custom"
     },
-    "AKSO/Rejestry procesora": {
-      "children": [
-        "AKSO/Rejestry procesora/Architektura x86",
-        "AKSO/Rejestry procesora/8080 i Z80"
-      ],
-      "sortOrder": "custom"
-    },
-    "AKSO/Rejestry procesora/8080 i Z80": {
-      "children": [
-        "AKSO/Rejestry procesora/8080 i Z80/8080 i Z80.md"
-      ],
-      "sortOrder": "custom"
-    },
-    "AKSO/Rejestry procesora/Architektura x86": {
-      "children": [
-        "AKSO/Rejestry procesora/Architektura x86/Rejestry specjalne.md",
-        "AKSO/Rejestry procesora/Architektura x86/Nowe rejestry (R8 - R15).md",
-        "AKSO/Rejestry procesora/Architektura x86/Rejestry ogólnego przeznaczenia w trybie 64-bitowym.md",
-        "AKSO/Rejestry procesora/Architektura x86/Główne cechy architektury x86.md",
-        "AKSO/Rejestry procesora/Architektura x86/Architektura x86.md"
-      ],
-      "sortOrder": "custom"
-    },
     "AKSO/Słowo maszynowe, szyna danych, szyna adresowa": {
       "children": [
         "AKSO/Słowo maszynowe, szyna danych, szyna adresowa/Szyna danych i szyna szyna adresowa.md",
@@ -157,7 +180,25 @@
         "AM/AM.md",
         "AM/Rachunek różniczkowy",
         "AM/Zbieżność jednostajna",
-        "AM/Szeregi potęgowe"
+        "AM/Szeregi potęgowe",
+        "AM/Całka"
+      ],
+      "sortOrder": "custom"
+    },
+    "AM/Całka": {
+      "children": [
+        "AM/Całka/Całka.md",
+        "AM/Całka/Definicja całki.md",
+        "AM/Całka/Własności całek oznaczonych"
+      ],
+      "sortOrder": "custom"
+    },
+    "AM/Całka/Własności całek oznaczonych": {
+      "children": [
+        "AM/Całka/Własności całek oznaczonych/Własności całek oznaczonych.md",
+        "AM/Całka/Własności całek oznaczonych/Liniowość całki.md",
+        "AM/Całka/Własności całek oznaczonych/Wzór na całkowanie przez części.md",
+        "AM/Całka/Własności całek oznaczonych/Wzór na całkowanie przez podstawienie.md"
       ],
       "sortOrder": "custom"
     },
@@ -348,7 +389,15 @@
       "sortOrder": "custom"
     },
     "AM/Szeregi potęgowe/Różniczkowalność sumy szeregu potęgowego": {
-      "children": [],
+      "children": [
+        "AM/Szeregi potęgowe/Różniczkowalność sumy szeregu potęgowego/Różniczkowalność sumy szeregu potęgowego.md",
+        "AM/Szeregi potęgowe/Różniczkowalność sumy szeregu potęgowego/Twierdzenie o różniczkowalności w każdym punkcie.md",
+        "AM/Szeregi potęgowe/Różniczkowalność sumy szeregu potęgowego/Jednoznaczność rozwinięcia w szereg potęgowy.md",
+        "AM/Szeregi potęgowe/Różniczkowalność sumy szeregu potęgowego/Funkcje analityczne.md",
+        "AM/Szeregi potęgowe/Różniczkowalność sumy szeregu potęgowego/Lemat o zamianie kolejności sumowania.md",
+        "AM/Szeregi potęgowe/Różniczkowalność sumy szeregu potęgowego/Zbieżność w środku dowolnego punktu w kole.md",
+        "AM/Szeregi potęgowe/Różniczkowalność sumy szeregu potęgowego/Przykłady szeregów.md"
+      ],
       "sortOrder": "custom"
     },
     "AM/Zbieżność jednostajna": {
@@ -367,9 +416,9 @@
     "AM/Zbieżność jednostajna/Definicje i przykłady": {
       "children": [
         "AM/Zbieżność jednostajna/Definicje i przykłady/Definicje i przykłady.md",
-        "AM/Zbieżność jednostajna/Definicje i przykłady/Zbieżność jednostajna.md",
         "AM/Zbieżność jednostajna/Definicje i przykłady/Zbieżność punktowa.md",
-        "AM/Zbieżność jednostajna/Definicje i przykłady/Zbieżność jednostajna vs punktowa.md",
+        "AM/Zbieżność jednostajna/Definicje i przykłady/Zbieżność jednostajna.md",
+        "AM/Zbieżność jednostajna/Definicje i przykłady/Zbieżność punktowa vs jednostajna.md",
         "AM/Zbieżność jednostajna/Definicje i przykłady/Przykłady.md",
         "AM/Zbieżność jednostajna/Definicje i przykłady/Zbieżność niemal jednostajna.md"
       ],
@@ -496,11 +545,13 @@
         "GAL/Diagonalizowalność",
         "GAL/Twierdzenie Jordana, baza Jordana",
         "GAL/Twierdzenie Cayleya-Hamiltona",
-        "GAL/GAL.md",
         "GAL/Przestrzenie afiniczne",
+        "GAL/Przekształcenia afiniczne",
+        "GAL/GAL.md",
         "GAL/Formy dwuliniowe, iloczyn skalarny",
         "GAL/Prostopadłość",
-        "GAL/Rzut prostopadły i ortogonalizacja"
+        "GAL/Rzut prostopadły i ortogonalizacja",
+        "GAL/Macierze form dwuliniowych. Kryterium Sylvestera"
       ],
       "sortOrder": "custom"
     },
@@ -559,8 +610,8 @@
       "children": [
         "GAL/Formy dwuliniowe, iloczyn skalarny/Formy dwuliniowe, iloczyn skalarny.md",
         "GAL/Formy dwuliniowe, iloczyn skalarny/Forma dwuliniowa.md",
-        "GAL/Formy dwuliniowe, iloczyn skalarny/Iloczyn skalarny.md",
         "GAL/Formy dwuliniowe, iloczyn skalarny/Wzór na formę dwuliniową.md",
+        "GAL/Formy dwuliniowe, iloczyn skalarny/Iloczyn skalarny.md",
         "GAL/Formy dwuliniowe, iloczyn skalarny/Przestrzeń euklidesowa, norma wektora.md",
         "GAL/Formy dwuliniowe, iloczyn skalarny/Uogólnienia przykładowych nierówności.md",
         "GAL/Formy dwuliniowe, iloczyn skalarny/Kąt między wektorami.md"
@@ -574,12 +625,19 @@
       ],
       "sortOrder": "custom"
     },
+    "GAL/Macierze form dwuliniowych. Kryterium Sylvestera": {
+      "children": [
+        "GAL/Macierze form dwuliniowych. Kryterium Sylvestera/Definicja macierzy formy.md"
+      ],
+      "sortOrder": "custom"
+    },
     "GAL/Prostopadłość": {
       "children": [
         "GAL/Prostopadłość/Prostopadłość.md",
         "GAL/Prostopadłość/Wektory prostopadłe, dopełnienie ortogonalne podzbioru",
         "GAL/Prostopadłość/Układ prostopadły, baza ortogonalna.md",
         "GAL/Prostopadłość/Liniowa niezależność układu prostopadłego.md",
+        "GAL/Prostopadłość/Istnienie bazy prostopadłej.md",
         "GAL/Prostopadłość/Obserwacja o wektorach z bazy i dopełnienia.md",
         "GAL/Prostopadłość/Fakty o przestrzeniach prostopadłych.md"
       ],
@@ -588,8 +646,26 @@
     "GAL/Prostopadłość/Wektory prostopadłe, dopełnienie ortogonalne podzbioru": {
       "children": [
         "GAL/Prostopadłość/Wektory prostopadłe, dopełnienie ortogonalne podzbioru/Wektory prostopadłe, dopełnienie ortogonalne podzbioru.md",
-        "GAL/Prostopadłość/Wektory prostopadłe, dopełnienie ortogonalne podzbioru/Dopełnienie ortogonalne to podprzestrzeń.md",
-        "GAL/Prostopadłość/Wektory prostopadłe, dopełnienie ortogonalne podzbioru/Wyznaczanie dopełnienia a układy równań liniowych.md"
+        "GAL/Prostopadłość/Wektory prostopadłe, dopełnienie ortogonalne podzbioru/Dopełnienie ortogonalne to podprzestrzeń.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "GAL/Przekształcenia afiniczne": {
+      "children": [
+        "GAL/Przekształcenia afiniczne/Definicja przekształcenia afinicznego",
+        "GAL/Przekształcenia afiniczne/Fakt o przekształceniach afinicznych.md",
+        "GAL/Przekształcenia afiniczne/Klasy przekształceń afinicznych.md",
+        "GAL/Przekształcenia afiniczne/Przekształcenia afiniczne a macierze ich pochodnych.md",
+        "GAL/Przekształcenia afiniczne/Izomorfizm afiniczny.md",
+        "GAL/Przekształcenia afiniczne/Jednoznaczność przekształcenia afinicznego na bazie punktowej.md",
+        "GAL/Przekształcenia afiniczne/Przekształcenia afiniczne.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "GAL/Przekształcenia afiniczne/Definicja przekształcenia afinicznego": {
+      "children": [
+        "GAL/Przekształcenia afiniczne/Definicja przekształcenia afinicznego/Definicja przekształcenia afinicznego.md",
+        "GAL/Przekształcenia afiniczne/Definicja przekształcenia afinicznego/Przykłady przekształceń afinicznych.md"
       ],
       "sortOrder": "custom"
     },
@@ -599,7 +675,6 @@
         "GAL/Przestrzenie afiniczne/Kombinacje afiniczne",
         "GAL/Przestrzenie afiniczne/Afiniczna niezależność, bazy punktowe i układy bazowe",
         "GAL/Przestrzenie afiniczne/Wymiar przecięcia przestrzeni afinicznych",
-        "GAL/Przestrzenie afiniczne/Przekształcenia afiniczne",
         "GAL/Przestrzenie afiniczne/Przestrzenie afiniczne.md"
       ],
       "sortOrder": "custom"
@@ -663,25 +738,6 @@
       ],
       "sortOrder": "custom"
     },
-    "GAL/Przestrzenie afiniczne/Przekształcenia afiniczne": {
-      "children": [
-        "GAL/Przestrzenie afiniczne/Przekształcenia afiniczne/Definicja przekształcenia afinicznego",
-        "GAL/Przestrzenie afiniczne/Przekształcenia afiniczne/Fakt o przekształceniach afinicznych.md",
-        "GAL/Przestrzenie afiniczne/Przekształcenia afiniczne/Klasy przekształceń afinicznych.md",
-        "GAL/Przestrzenie afiniczne/Przekształcenia afiniczne/Przekształcenia afiniczne a macierze ich pochodnych.md",
-        "GAL/Przestrzenie afiniczne/Przekształcenia afiniczne/Izomorfizm afiniczny.md",
-        "GAL/Przestrzenie afiniczne/Przekształcenia afiniczne/Jednoznaczność przekształcenia afinicznego na bazie punktowej.md",
-        "GAL/Przestrzenie afiniczne/Przekształcenia afiniczne/Przekształcenia afiniczne.md"
-      ],
-      "sortOrder": "custom"
-    },
-    "GAL/Przestrzenie afiniczne/Przekształcenia afiniczne/Definicja przekształcenia afinicznego": {
-      "children": [
-        "GAL/Przestrzenie afiniczne/Przekształcenia afiniczne/Definicja przekształcenia afinicznego/Definicja przekształcenia afinicznego.md",
-        "GAL/Przestrzenie afiniczne/Przekształcenia afiniczne/Definicja przekształcenia afinicznego/Przykłady przekształceń afinicznych.md"
-      ],
-      "sortOrder": "custom"
-    },
     "GAL/Przestrzenie afiniczne/Wymiar przecięcia przestrzeni afinicznych": {
       "children": [
         "GAL/Przestrzenie afiniczne/Wymiar przecięcia przestrzeni afinicznych/Formuła Grassmanna w przestrzeniach afinicznych.md",
@@ -697,7 +753,10 @@
         "GAL/Rzut prostopadły i ortogonalizacja/Obserwacja o rozkładzie wektora.md",
         "GAL/Rzut prostopadły i ortogonalizacja/Współrzędne wektora w bazie prostopadłej.md",
         "GAL/Rzut prostopadły i ortogonalizacja/Rzut i symetria prostopadła.md",
-        "GAL/Rzut prostopadły i ortogonalizacja/Układ ortonormalny.md"
+        "GAL/Rzut prostopadły i ortogonalizacja/Interpretacja rzutu prostopadłego.md",
+        "GAL/Rzut prostopadły i ortogonalizacja/Układ ortonormalny.md",
+        "GAL/Rzut prostopadły i ortogonalizacja/Istnienie bazy ortonormalnej.md",
+        "GAL/Rzut prostopadły i ortogonalizacja/Ortogonalizacja Grama-Schimdta.md"
       ],
       "sortOrder": "custom"
     },
@@ -812,7 +871,12 @@
         "Images/Rejestry.png",
         "Images/Pasted image 20260419075802.png",
         "Images/Pasted image 20260419075853.png",
-        "Images/Pasted image 20260419075925.png"
+        "Images/Pasted image 20260419075925.png",
+        "Images/RozkladWektora.png",
+        "Images/divSym.png",
+        "Images/Moduły.png",
+        "Images/Moduly.png",
+        "Images/Pasted image 20260422172222.png"
       ],
       "sortOrder": "custom"
     },
@@ -963,32 +1027,25 @@
     },
     "PO/Java OOP": {
       "children": [
-        "PO/Java OOP/Inne przydatne informacje.md",
-        "PO/Java OOP/Upcasting & Downcasting.md",
-        "PO/Java OOP/Keyword \"super\".md",
+        "PO/Java OOP/Pakiety (Packages).md",
+        "PO/Java OOP/Moduły (Modules).md",
+        "PO/Java OOP/Konstruktory (Constructors).md",
+        "PO/Java OOP/Metody (Methods).md",
+        "PO/Java OOP/Modyfikatory Dostępu (Access modifiers).md",
         "PO/Java OOP/Getters & Setters.md",
-        "PO/Java OOP/Inheritance.md",
-        "PO/Java OOP/Static Members.md",
-        "PO/Java OOP/Access modifiers.md",
+        "PO/Java OOP/Static.md",
+        "PO/Java OOP/Dziedziczenie (Inheritance).md",
+        "PO/Java OOP/Super.md",
+        "PO/Java OOP/Typy referencyjne, Upcasting i Downcasting.md",
         "PO/Java OOP/Java OOP.md",
-        "PO/Java OOP/Package.md",
-        "PO/Java OOP/Modules.md",
-        "PO/Java OOP/Constructor.md",
-        "PO/Java OOP/Methods",
         "PO/Java OOP/Klasa Object.md",
-        "PO/Java OOP/Annotatnions.md",
-        "PO/Java OOP/Method Overriding.md",
-        "PO/Java OOP/Polymorphism.md",
+        "PO/Java OOP/Adnotacje (Annotatnions).md",
+        "PO/Java OOP/Przesłanianie Metod (Method Overriding).md",
+        "PO/Java OOP/Polimorfizm.md",
         "PO/Java OOP/Interface.md",
-        "PO/Java OOP/Abstract methods.md"
-      ],
-      "sortOrder": "custom"
-    },
-    "PO/Java OOP/Methods": {
-      "children": [
-        "PO/Java OOP/Methods/Methods.md",
-        "PO/Java OOP/Methods/Static Method.md",
-        "PO/Java OOP/Methods/Instance Method.md"
+        "PO/Java OOP/Abstract methods.md",
+        "PO/Java OOP/Typy wyliczeniowe - enum.md",
+        "PO/Java OOP/Inne przydatne informacje.md"
       ],
       "sortOrder": "custom"
     }

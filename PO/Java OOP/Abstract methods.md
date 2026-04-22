@@ -13,7 +13,6 @@ Klasa abstrakcyjna może łączyć dwa światy:
 1. **Metody zwykłe (zaimplementowane):** Posiadają ciało. Wspólna logika, która jest dziedziczona przez wszystkie podklasy w identycznej formie.
 2. **Metody abstrakcyjne (`abstract`):** Nie posiadają ciała (tylko sygnaturę). Zmuszają one każdą pierwszą _konkretną_ (nieabstrakcyjną) podklasę do dostarczenia własnej implementacji tej metody.
 > **Ważne:** Metody statyczne (`static`) **nigdy** nie mogą być abstrakcyjne! Abstrakcja opiera się na przesłanianiu i polimorfizmie (późne wiązanie), a metody statyczne należą sztywno do klasy (wczesne wiązanie). To sprzeczność logiczna dla kompilatora.
-
 #### Przykład
 ```Java
 // BAZA: Klasa abstrakcyjna
@@ -53,8 +52,6 @@ class Dog extends Pet {
 ```
 
 Interfejs vs Klasa Abstrakcyjna
-
-Kiedy użyć czego? To fundamentalna decyzja architektoniczna.
 
 | **Cecha**          | **Interfejs (interface)**                                          | **Klasa Abstrakcyjna (abstract class)**                                 |
 | ------------------ | ------------------------------------------------------------------ | ----------------------------------------------------------------------- |

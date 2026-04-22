@@ -13,5 +13,3 @@ $$X^{\perp} = \{\alpha \in V : \alpha \perp \beta, \text{dla każdego } \beta \i
 >daje $\langle (1, 0,0), (0, 1, 0) \rangle = 2$.
 
 #### [[Dopełnienie ortogonalne to podprzestrzeń]]
-
-#### [[Wyznaczanie dopełnienia a układy równań liniowych]]

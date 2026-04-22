@@ -1,80 +1,56 @@
-W języku Java każda klasa (standardowa oraz zdefiniowana przez programistę) niejawnie dziedziczy po klasie `java.lang.Object`. Czyni to klasę `Object` korzeniem drzewa dziedziczenia w Javie.
-
-* **Pakiet:** Klasa znajduje się w pakiecie `java.lang`, który jest importowany automatycznie do każdego pliku.
-* **Brak redundancji:** Ręczne dopisywanie `extends Object` w deklaracji klasy jest zbędne. Zapis `class A {}` jest w pełni poprawny i preferowany.
-
-## 1. Globalny Upcasting
-
-Ponieważ każda klasa dziedziczy po `Object`, referencja tego typu może wskazywać na instancję dowolnego obiektu w Javie (np. `Object o = new Client();` lub `Object s = "Tekst";`). Jest to przydatne, gdy metoda musi przyjąć argument dowolnego typu.
-
-## 2. Metody klasy Object (Dostępne dla każdego obiektu)
-
-Klasa `Object` dostarcza zestaw podstawowych metod, które można podzielić na cztery kategorie:
-
-**A. Tożsamość i porównywanie:**
-- `equals(Object obj)`: Sprawdza logiczną równość obiektów. Domyślnie porównuje adresy w pamięci (jak operator `==`), dlatego zazwyczaj się ją nadpisuje, aby porównywać faktyczne atrybuty (np. czy to ten sam numer PESEL).
-- `hashCode()`: Zwraca liczbowy kod (hash) reprezentujący obiekt.
-
-Przykład
-```java
-// ----------------------- Person -----------------------
-@Override 
-public boolean equals(Object obj) {
-	if (obj instanceof Person == false) 
-		return false;
-
-	Person p = (Person) obj;
-
-	return this.name == p.name && this.yearOfBirth == p.yearOfBirth && this.address == p.address;
-}
-
-// ----------------------- main -----------------------
-Person p1 = new Person("Jan", 1990, "Warszawa");
-Person p2 = new Person("Jan", 1990, "Warszawa");
-System.out.println(p1 == p2); // Porównuje adresy w pamięci
-System.out.println(p1.equals(p2)); // Porównuje według nadpisanej metody equals (domyślnie też adresy)
-
-// ----------------------- result -----------------------
-// false
-// true
-
+W języku Java każda klasa **niejawnie dziedziczy po klasie `Object`**. 
+- **Brak redundancji:** Nie musisz pisać `class Person extends Object`. Kompilator robi to za Ciebie. Zapis `class Person {}` jest w pełni poprawny i preferowany.
+- **Pakiet:** Klasa znajduje się w pakiecie `java.lang`, który jako jedyny jest automatycznie importowany do każdego pliku w Javie (nie trzeba pisać `import java.lang.Object;`).
+#### Globalny Upcasting
+Skoro wszystko w Javie jest Object, to zmienna typu `Object` działa jak uniwersalny pojemnik. Może wskazywać na instancję absolutnie każdej klasy.
+```Java
+Object o1 = new Client();
+Object o2 = "Jakiś tekst";
+Object o3 = 100; // Integer
 ```
-
-> [!hint] Ważna zasada
-> Jeśli nadpisujesz metodę `equals()`, zawsze musisz nadpisać również `hashCode()`.
-
-**B. Reprezentacja tekstowa:**
-- `toString()`: Zwraca tekstowy opis obiektu. Jest to najczęściej nadpisywana metoda, ponieważ jej domyślna wersja zwraca mało czytelny adres w pamięci, a my chcemy widzieć konkretne dane obiektu.
-
-Przykład
-```java
-// --------------------- Person -------------------- //
-// Konstruktor
-public Person(String name, int yearOfBirth, String address) {
-	this.name = name;
-	this.yearOfBirth = yearOfBirth;
-	this.address = address;
-}
-
-public Person() {
-	this("Jan", 1990, "Starowiejska");
-}
-
+_Zastosowanie:_ Używane, gdy metoda musi przyjąć argument dowolnego typu (np. metoda `System.out.println(Object x)`).
+#### Fundamentalne Metody Klasy `Object`
+Ponieważ każdy obiekt dziedziczy po `Object`, każdy posiada poniższy zestaw podstawowych metod.
+##### Reprezentacja Tekstowa: `toString()`
+Zwraca tekstowy opis obiektu. Domyślna implementacja zwraca mało czytelny identyfikator pamięci (np. `Person@7F2A`). Dlatego **prawie zawsze ją nadpisujemy**, aby zwracała sensowne dane.
+```Java
 @Override
 public String toString() {
-	return "Person [Imię: " + name + ", Rok: " + yearOfBirth + "]";
+    // Zamiast wypisywać "Person@7F2A", wypisze czytelne dane:
+    return "Person [Imię: " + name + ", Rok: " + yearOfBirth + "]";
 }
 
-// -------------------- main --------------------- // 
-Person obj1 = new Person();
-System.out.println(obj1); // Zamiast obj1.toString() albo tworzenia metody typu obj1.wypisz()
-
+// Użycie:
+Person obj = new Person("Jan", 1990);
+System.out.println(obj); // System automatycznie wywołuje obj.toString() pod maską!
 ```
+##### Porównywanie: `equals()` oraz `hashCode()`
+Te dwie metody to absolutny fundament działania kolekcji w Javie (np. Setów i Map).
+- **`equals(Object obj)`:** Sprawdza logiczną równość obiektów. Domyślnie używa po prostu operatora `==` (porównuje adresy w pamięci). Nadpisujemy ją, aby powiedzieć Javie, kiedy dwa obiekty są z punktu widzenia biznesu "takie same" (np. mają ten sam PESEL).
+- **`hashCode()`:** Zwraca unikalny dla danych wartości liczbowy "odcisk palca" (hash).
 
-**C. Zarządzanie cyklem życia i metadanymi:**
-- `getClass()`: Zwraca obiekt typu `Class` zawierający informacje o typie w trakcie działania programu (wykorzystywane w tzw. mechanizmie Refleksji).
-- `clone()`: Tworzy i zwraca kopię obiektu.
+> [!hint] Kontrakt Equals-HashCode
+> Jeśli w jakiejkolwiek klasie nadpisujesz metodę `equals()`, **musisz obowiązkowo** nadpisać również `hashCode()`. Inaczej Twój obiekt zepsuje działanie zaawansowanych struktur danych (np. `HashMap`).
 
-**D. Synchronizacja wątków (Wielowątkowość):**
-- `wait()`, `notify()`, `notifyAll()`: Metody te służą do zarządzania dostępem do obiektów współdzielonych między różnymi wątkami w zaawansowanych aplikacjach.
+```Java
+@Override 
+public boolean equals(Object obj) {
+    // 1. Sprawdź, czy to w ogóle jest ten sam typ obiektu
+    if (!(obj instanceof Person)) {
+        return false;
+    }
 
+    // 2. Bezpieczny downcasting
+    Person p = (Person) obj;
+
+    // 3. Logika biznesowa równości
+    // UWAGA: Stringi (name, address) porównujemy przez .equals(), a typy proste (yearOfBirth) przez ==
+    return this.yearOfBirth == p.yearOfBirth 
+        && this.name.equals(p.name) 
+        && this.address.equals(p.address);
+}
+```
+### Zarządzanie i Wielowątkowość 
+- **`getClass()`:** Zwraca informacje o typie obiektu w trakcie działania programu (używane w mechanizmie zwanym Refleksją).
+- **`clone()`:** Służy do tworzenia i zwracania dokładnej kopii obiektu (choć w nowoczesnej Javie preferuje się inne wzorce projektowe, np. konstruktory kopiujące).
+- **`wait()`, `notify()`, `notifyAll()`:** Zaawansowane metody używane do synchronizacji i komunikacji pomiędzy różnymi Wątkami w aplikacjach współbieżnych.
