@@ -1,0 +1,1 @@
+Macierz $A \in M_n(K)$ jest **symetryczna** jeśli $A = A^T$. 

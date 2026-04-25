@@ -1,3 +1,4 @@
+
 Niech $L = \{a^nb^nc^n\} \subseteq \{a,b,c\}^*$. Można udowodnić, że język ten nie jest bezkontekstowy.
 
 Przypuśćmy przeciwnie, że $L$ bezkontekstowy. Wówczas $w = a^Nb^Nc^N \in L$. Oczywiście jakby $\text{left}$ zawierało więcej niż jeden rodzaj litery to $\text{left}^2 \cdot \text{infix} \cdot \text{right}^2$ nie należy do $L$.

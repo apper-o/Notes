@@ -15,7 +15,7 @@ $$\int \frac{f'(x)}{f(x)} = \log |f(x) | + C$$
 #### Interpretacja symboli dx, dy
 Jeśli $y = g(x)$ gdzie $g : I \to \R$ jest różniczkowalna na przedziale $I$, to oznaczamy
 $$dy = g'(x) \; dx$$
-Jeśli funkcja $g$ jest różnowartościowa, a jej pochodna $g'$ nie znika, to wtedy $x = g^{-1}(y)$, a zatem
+Jeśli funkcja $g$ jest różnowartościowa, a jej pochodna $g'$ nie znika, to wtedy $x = g^{-1}(y)$, a zatem stosując tą samą zasadę:
 $$dx = \left (g^{-1}(y)\right)'\; dy = \frac{1}{g'(x)}dy$$
 (ostatnia równość wynika ze wzoru na [[Arytmetyczne własności pochodnej|pochodną funkcji odwrotnej]])
 

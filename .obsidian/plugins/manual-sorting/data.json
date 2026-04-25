@@ -15,55 +15,65 @@
     },
     "AKSO": {
       "children": [
+        "AKSO/Architektura Komputerów",
         "AKSO/Assembler",
-        "AKSO/Arytmetyka procesora",
-        "AKSO/Hierarchia pamięci.md",
-        "AKSO/Architektura von Neumanna",
-        "AKSO/Słowo maszynowe, szyna danych, szyna adresowa",
-        "AKSO/Podstawowe jednostki danych",
         "AKSO/AKSO.md",
         "AKSO/Inne",
         "AKSO/Łączenie plików C + Assembly.md"
       ],
       "sortOrder": "custom"
     },
-    "AKSO/Architektura von Neumanna": {
+    "AKSO/Architektura Komputerów": {
       "children": [
-        "AKSO/Architektura von Neumanna/Definicje i opisy",
-        "AKSO/Architektura von Neumanna/Architektura von Neumanna.md"
+        "AKSO/Architektura Komputerów/Architektura Komputerów.md",
+        "AKSO/Architektura Komputerów/Arytmetyka procesora",
+        "AKSO/Architektura Komputerów/Architektura von Neumanna",
+        "AKSO/Architektura Komputerów/CISC vs RISC.md",
+        "AKSO/Architektura Komputerów/Podstawowe jednostki danych",
+        "AKSO/Architektura Komputerów/Słowo maszynowe, szyna danych, szyna adresowa",
+        "AKSO/Architektura Komputerów/Hierarchia pamięci.md"
       ],
       "sortOrder": "custom"
     },
-    "AKSO/Architektura von Neumanna/Definicje i opisy": {
+    "AKSO/Architektura Komputerów/Architektura von Neumanna": {
       "children": [
-        "AKSO/Architektura von Neumanna/Definicje i opisy/Cykl rozkazowy (FDE - Fetch, Decode, Execute).md",
-        "AKSO/Architektura von Neumanna/Definicje i opisy/Zegar (Clock) i taktowanie.md",
-        "AKSO/Architektura von Neumanna/Definicje i opisy/Wąskie gardło von Neumanna (Von Neumann bottleneck).md",
-        "AKSO/Architektura von Neumanna/Definicje i opisy/Urządzenia Wejścia-Wyjścia (I-O).md",
-        "AKSO/Architektura von Neumanna/Definicje i opisy/CPU - z czego składa się procesor.md",
-        "AKSO/Architektura von Neumanna/Definicje i opisy/Definicje i opisy.md"
+        "AKSO/Architektura Komputerów/Architektura von Neumanna/CPU - z czego składa się procesor.md",
+        "AKSO/Architektura Komputerów/Architektura von Neumanna/Cykl rozkazowy (FDE - Fetch, Decode, Execute).md",
+        "AKSO/Architektura Komputerów/Architektura von Neumanna/Urządzenia Wejścia-Wyjścia (I-O).md",
+        "AKSO/Architektura Komputerów/Architektura von Neumanna/Wąskie gardło von Neumanna (Von Neumann bottleneck).md",
+        "AKSO/Architektura Komputerów/Architektura von Neumanna/Zegar (Clock) i taktowanie.md",
+        "AKSO/Architektura Komputerów/Architektura von Neumanna/Architektura von Neumanna.md"
       ],
       "sortOrder": "custom"
     },
-    "AKSO/Arytmetyka procesora": {
+    "AKSO/Architektura Komputerów/Arytmetyka procesora": {
       "children": [
-        "AKSO/Arytmetyka procesora/Organizacja bajtów w pamięci (Endianness).md",
-        "AKSO/Arytmetyka procesora/Rejestry stanu w architekturze x86.md",
-        "AKSO/Arytmetyka procesora/Dlaczego powszechnie używamy kodu U2?.md",
-        "AKSO/Arytmetyka procesora/Arytmetyka procesora.md"
+        "AKSO/Architektura Komputerów/Arytmetyka procesora/Organizacja bajtów w pamięci (Endianness).md",
+        "AKSO/Architektura Komputerów/Arytmetyka procesora/Rejestry stanu w architekturze x86.md",
+        "AKSO/Architektura Komputerów/Arytmetyka procesora/Dlaczego powszechnie używamy kodu U2?.md",
+        "AKSO/Architektura Komputerów/Arytmetyka procesora/Arytmetyka procesora.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "AKSO/Architektura Komputerów/Podstawowe jednostki danych": {
+      "children": [
+        "AKSO/Architektura Komputerów/Podstawowe jednostki danych/Podstawowe jednostki danych.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "AKSO/Architektura Komputerów/Słowo maszynowe, szyna danych, szyna adresowa": {
+      "children": [
+        "AKSO/Architektura Komputerów/Słowo maszynowe, szyna danych, szyna adresowa/Szyna danych i szyna adresowa.md",
+        "AKSO/Architektura Komputerów/Słowo maszynowe, szyna danych, szyna adresowa/Słowo maszynowe, szyna danych, szyna adresowa.md",
+        "AKSO/Architektura Komputerów/Słowo maszynowe, szyna danych, szyna adresowa/Słowo maszynowe.md"
       ],
       "sortOrder": "custom"
     },
     "AKSO/Assembler": {
       "children": [
-        "AKSO/Assembler/Rejestry procesora",
-        "AKSO/Assembler/Przesyłanie danych z konwersją rozmiaru.md",
-        "AKSO/Assembler/Konwencje notacyjne.md",
-        "AKSO/Assembler/Kod maszynowy, a Assembler.md",
-        "AKSO/Assembler/Tryby adresowania w x86",
+        "AKSO/Assembler/Wstęp",
         "AKSO/Assembler/Zestaw rozkazów",
         "AKSO/Assembler/Assembler.md",
-        "AKSO/Assembler/Zapis liczb w Assembly.md",
         "AKSO/Assembler/Application Binary Interface"
       ],
       "sortOrder": "custom"
@@ -78,97 +88,105 @@
       ],
       "sortOrder": "custom"
     },
-    "AKSO/Assembler/Rejestry procesora": {
+    "AKSO/Assembler/Wstęp": {
       "children": [
-        "AKSO/Assembler/Rejestry procesora/Architektura x86",
-        "AKSO/Assembler/Rejestry procesora/8080 i Z80"
+        "AKSO/Assembler/Wstęp/Wstęp.md",
+        "AKSO/Assembler/Wstęp/Kod maszynowy, a Assembler.md",
+        "AKSO/Assembler/Wstęp/Konwencje notacyjne.md",
+        "AKSO/Assembler/Wstęp/Rejestry procesora",
+        "AKSO/Assembler/Wstęp/Tryby adresowania w x86"
       ],
       "sortOrder": "custom"
     },
-    "AKSO/Assembler/Rejestry procesora/8080 i Z80": {
+    "AKSO/Assembler/Wstęp/Rejestry procesora": {
       "children": [
-        "AKSO/Assembler/Rejestry procesora/8080 i Z80/8080 i Z80.md"
+        "AKSO/Assembler/Wstęp/Rejestry procesora/Rejestry procesora.md",
+        "AKSO/Assembler/Wstęp/Rejestry procesora/Procesory 8080 i Z80",
+        "AKSO/Assembler/Wstęp/Rejestry procesora/Architektura x86"
       ],
       "sortOrder": "custom"
     },
-    "AKSO/Assembler/Rejestry procesora/Architektura x86": {
+    "AKSO/Assembler/Wstęp/Rejestry procesora/Architektura x86": {
       "children": [
-        "AKSO/Assembler/Rejestry procesora/Architektura x86/Rejestry specjalne.md",
-        "AKSO/Assembler/Rejestry procesora/Architektura x86/Nowe rejestry (R8 - R15).md",
-        "AKSO/Assembler/Rejestry procesora/Architektura x86/Rejestry ogólnego przeznaczenia w trybie 64-bitowym.md",
-        "AKSO/Assembler/Rejestry procesora/Architektura x86/Główne cechy architektury x86.md",
-        "AKSO/Assembler/Rejestry procesora/Architektura x86/Architektura x86.md"
+        "AKSO/Assembler/Wstęp/Rejestry procesora/Architektura x86/Główne cechy architektury x86.md",
+        "AKSO/Assembler/Wstęp/Rejestry procesora/Architektura x86/Rejestry ogólnego przeznaczenia w trybie 64-bitowym.md",
+        "AKSO/Assembler/Wstęp/Rejestry procesora/Architektura x86/Nowe rejestry (R8 - R15).md",
+        "AKSO/Assembler/Wstęp/Rejestry procesora/Architektura x86/Rejestry specjalne.md",
+        "AKSO/Assembler/Wstęp/Rejestry procesora/Architektura x86/Architektura x86.md"
       ],
       "sortOrder": "custom"
     },
-    "AKSO/Assembler/Tryby adresowania w x86": {
+    "AKSO/Assembler/Wstęp/Rejestry procesora/Procesory 8080 i Z80": {
       "children": [
-        "AKSO/Assembler/Tryby adresowania w x86/Tryb stosowy (Stack).md",
-        "AKSO/Assembler/Tryby adresowania w x86/Względem licznika rozkazów.md",
-        "AKSO/Assembler/Tryby adresowania w x86/Tryb indeksowany (Indexed).md",
-        "AKSO/Assembler/Tryby adresowania w x86/Tryb pośredni (Indirect).md",
-        "AKSO/Assembler/Tryby adresowania w x86/Tryb rejestrowy (Register).md",
-        "AKSO/Assembler/Tryby adresowania w x86/Tryb bezpośredni (Direct).md",
-        "AKSO/Assembler/Tryby adresowania w x86/Tryb natychmiastowy (Immediate).md",
-        "AKSO/Assembler/Tryby adresowania w x86/Tryby adresowania w x86.md",
-        "AKSO/Assembler/Tryby adresowania w x86/Tryb pośredni z post lub preinkrementacją rejestrów.md"
+        "AKSO/Assembler/Wstęp/Rejestry procesora/Procesory 8080 i Z80/Procesory 8080 i Z80.md",
+        "AKSO/Assembler/Wstęp/Rejestry procesora/Procesory 8080 i Z80/Untitled.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "AKSO/Assembler/Wstęp/Tryby adresowania w x86": {
+      "children": [
+        "AKSO/Assembler/Wstęp/Tryby adresowania w x86/Tryb stosowy (Stack).md",
+        "AKSO/Assembler/Wstęp/Tryby adresowania w x86/Względem licznika rozkazów.md",
+        "AKSO/Assembler/Wstęp/Tryby adresowania w x86/Tryb indeksowany (Indexed).md",
+        "AKSO/Assembler/Wstęp/Tryby adresowania w x86/Tryb pośredni (Indirect).md",
+        "AKSO/Assembler/Wstęp/Tryby adresowania w x86/Tryb rejestrowy (Register).md",
+        "AKSO/Assembler/Wstęp/Tryby adresowania w x86/Tryb bezpośredni (Direct).md",
+        "AKSO/Assembler/Wstęp/Tryby adresowania w x86/Tryb natychmiastowy (Immediate).md",
+        "AKSO/Assembler/Wstęp/Tryby adresowania w x86/Tryby adresowania w x86.md",
+        "AKSO/Assembler/Wstęp/Tryby adresowania w x86/Tryb pośredni z post lub preinkrementacją rejestrów.md"
       ],
       "sortOrder": "custom"
     },
     "AKSO/Assembler/Zestaw rozkazów": {
       "children": [
-        "AKSO/Assembler/Zestaw rozkazów/Rozkazy przesłania",
-        "AKSO/Assembler/Zestaw rozkazów/Rozkazy arytmetyczne",
-        "AKSO/Assembler/Zestaw rozkazów/Zestaw rozkazów.md"
+        "AKSO/Assembler/Zestaw rozkazów/Przesyłanie danych i stos",
+        "AKSO/Assembler/Zestaw rozkazów/Arytmetyka i operacje na bitach",
+        "AKSO/Assembler/Zestaw rozkazów/Zestaw rozkazów.md",
+        "AKSO/Assembler/Zestaw rozkazów/Operacje logiczne (AND, OR, XOR, NOT).md",
+        "AKSO/Assembler/Zestaw rozkazów/Przesunięcia bitowe (SHL, SHR, SAR).md",
+        "AKSO/Assembler/Zestaw rozkazów/Rotacje bitowe (ROL, ROR, RCL, RCR).md",
+        "AKSO/Assembler/Zestaw rozkazów/Skok bezwarunkowy JMP.md",
+        "AKSO/Assembler/Zestaw rozkazów/Skoki warunkowe.md",
+        "AKSO/Assembler/Zestaw rozkazów/Modyfikacja flag.md",
+        "AKSO/Assembler/Zestaw rozkazów/Instrukcje warunkowe.md",
+        "AKSO/Assembler/Zestaw rozkazów/Operacje łańcuchowe.md"
       ],
       "sortOrder": "custom"
     },
-    "AKSO/Assembler/Zestaw rozkazów/Rozkazy arytmetyczne": {
+    "AKSO/Assembler/Zestaw rozkazów/Arytmetyka i operacje na bitach": {
       "children": [
-        "AKSO/Assembler/Zestaw rozkazów/Rozkazy arytmetyczne/Rozkazy arytmetyczne.md",
-        "AKSO/Assembler/Zestaw rozkazów/Rozkazy arytmetyczne/Dodawanie i odejmowanie.md",
-        "AKSO/Assembler/Zestaw rozkazów/Rozkazy arytmetyczne/Inkrementacja i dekrementacja.md",
-        "AKSO/Assembler/Zestaw rozkazów/Rozkazy arytmetyczne/main.c",
-        "AKSO/Assembler/Zestaw rozkazów/Rozkazy arytmetyczne/Mnożenie",
-        "AKSO/Assembler/Zestaw rozkazów/Rozkazy arytmetyczne/math_128.asm",
-        "AKSO/Assembler/Zestaw rozkazów/Rozkazy arytmetyczne/Dzielenie.md",
-        "AKSO/Assembler/Zestaw rozkazów/Rozkazy arytmetyczne/Dzielenie przez 2.md"
+        "AKSO/Assembler/Zestaw rozkazów/Arytmetyka i operacje na bitach/Arytmetyka i operacje na bitach.md",
+        "AKSO/Assembler/Zestaw rozkazów/Arytmetyka i operacje na bitach/Dodawanie i odejmowanie.md",
+        "AKSO/Assembler/Zestaw rozkazów/Arytmetyka i operacje na bitach/Inkrementacja i dekrementacja.md",
+        "AKSO/Assembler/Zestaw rozkazów/Arytmetyka i operacje na bitach/main.c",
+        "AKSO/Assembler/Zestaw rozkazów/Arytmetyka i operacje na bitach/Mnożenie",
+        "AKSO/Assembler/Zestaw rozkazów/Arytmetyka i operacje na bitach/math_128.asm",
+        "AKSO/Assembler/Zestaw rozkazów/Arytmetyka i operacje na bitach/Dzielenie.md",
+        "AKSO/Assembler/Zestaw rozkazów/Arytmetyka i operacje na bitach/Dzielenie przez 2.md"
       ],
       "sortOrder": "custom"
     },
-    "AKSO/Assembler/Zestaw rozkazów/Rozkazy arytmetyczne/Mnożenie": {
+    "AKSO/Assembler/Zestaw rozkazów/Arytmetyka i operacje na bitach/Mnożenie": {
       "children": [
-        "AKSO/Assembler/Zestaw rozkazów/Rozkazy arytmetyczne/Mnożenie/Mnożenie.md",
-        "AKSO/Assembler/Zestaw rozkazów/Rozkazy arytmetyczne/Mnożenie/Mnożenie bez znaku (MUL).md",
-        "AKSO/Assembler/Zestaw rozkazów/Rozkazy arytmetyczne/Mnożenie/Mnożenie ze znakiem (IMUL).md"
+        "AKSO/Assembler/Zestaw rozkazów/Arytmetyka i operacje na bitach/Mnożenie/Mnożenie.md",
+        "AKSO/Assembler/Zestaw rozkazów/Arytmetyka i operacje na bitach/Mnożenie/Mnożenie bez znaku (MUL).md",
+        "AKSO/Assembler/Zestaw rozkazów/Arytmetyka i operacje na bitach/Mnożenie/Mnożenie ze znakiem (IMUL).md"
       ],
       "sortOrder": "custom"
     },
-    "AKSO/Assembler/Zestaw rozkazów/Rozkazy przesłania": {
+    "AKSO/Assembler/Zestaw rozkazów/Przesyłanie danych i stos": {
       "children": [
-        "AKSO/Assembler/Zestaw rozkazów/Rozkazy przesłania/Rozkazy przesłania.md",
-        "AKSO/Assembler/Zestaw rozkazów/Rozkazy przesłania/Instrukcja MOV.md",
-        "AKSO/Assembler/Zestaw rozkazów/Rozkazy przesłania/Rozkaz LEA.md"
+        "AKSO/Assembler/Zestaw rozkazów/Przesyłanie danych i stos/Przesyłanie danych i stos.md",
+        "AKSO/Assembler/Zestaw rozkazów/Przesyłanie danych i stos/MOV.md",
+        "AKSO/Assembler/Zestaw rozkazów/Przesyłanie danych i stos/LEA.md",
+        "AKSO/Assembler/Zestaw rozkazów/Przesyłanie danych i stos/Przesyłanie danych z konwersją rozmiaru.md",
+        "AKSO/Assembler/Zestaw rozkazów/Przesyłanie danych i stos/Stos.md"
       ],
       "sortOrder": "custom"
     },
     "AKSO/Inne": {
       "children": [
         "AKSO/Inne/Inne.md"
-      ],
-      "sortOrder": "custom"
-    },
-    "AKSO/Podstawowe jednostki danych": {
-      "children": [
-        "AKSO/Podstawowe jednostki danych/Podstawowe jednostki danych.md"
-      ],
-      "sortOrder": "custom"
-    },
-    "AKSO/Słowo maszynowe, szyna danych, szyna adresowa": {
-      "children": [
-        "AKSO/Słowo maszynowe, szyna danych, szyna adresowa/Szyna danych i szyna szyna adresowa.md",
-        "AKSO/Słowo maszynowe, szyna danych, szyna adresowa/Słowo maszynowe, szyna danych, szyna adresowa.md",
-        "AKSO/Słowo maszynowe, szyna danych, szyna adresowa/Słowo maszynowe.md"
       ],
       "sortOrder": "custom"
     },
@@ -189,7 +207,27 @@
       "children": [
         "AM/Całka/Całka.md",
         "AM/Całka/Definicja całki.md",
-        "AM/Całka/Własności całek oznaczonych"
+        "AM/Całka/Własności całek oznaczonych",
+        "AM/Całka/Całkowanie funkcji wymiernych",
+        "AM/Całka/Podstawienia Eulera, podstawienia trygonometryczne"
+      ],
+      "sortOrder": "custom"
+    },
+    "AM/Całka/Całkowanie funkcji wymiernych": {
+      "children": [
+        "AM/Całka/Całkowanie funkcji wymiernych/Całkowanie funkcji wymiernych.md",
+        "AM/Całka/Całkowanie funkcji wymiernych/Ułamki proste pierwszego rodzaju.md",
+        "AM/Całka/Całkowanie funkcji wymiernych/Ułamki proste drugiego rodzaju.md",
+        "AM/Całka/Całkowanie funkcji wymiernych/Twierdzenie o rozkładzie funkcji wymiernej na ułamki proste.md",
+        "AM/Całka/Całkowanie funkcji wymiernych/Algorytm obliczania całki wymiernej.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "AM/Całka/Podstawienia Eulera, podstawienia trygonometryczne": {
+      "children": [
+        "AM/Całka/Podstawienia Eulera, podstawienia trygonometryczne/Podstawienia Eulera, podstawienia trygonometryczne.md",
+        "AM/Całka/Podstawienia Eulera, podstawienia trygonometryczne/Wielomian dwóch zmiennych.md",
+        "AM/Całka/Podstawienia Eulera, podstawienia trygonometryczne/Obliczanie niektórych całek dwóch zmiennych.md"
       ],
       "sortOrder": "custom"
     },
@@ -536,6 +574,7 @@
     },
     "GAL": {
       "children": [
+        "GAL/Algorytm Euklidesa dla wielomianów.md",
         "GAL/Macierz odwrotna",
         "GAL/Wyznacznik",
         "GAL/Macierz odwrotna algorytm.md",
@@ -627,7 +666,13 @@
     },
     "GAL/Macierze form dwuliniowych. Kryterium Sylvestera": {
       "children": [
-        "GAL/Macierze form dwuliniowych. Kryterium Sylvestera/Definicja macierzy formy.md"
+        "GAL/Macierze form dwuliniowych. Kryterium Sylvestera/Definicja macierzy formy.md",
+        "GAL/Macierze form dwuliniowych. Kryterium Sylvestera/Iloczyn skalarny a macierz formy.md",
+        "GAL/Macierze form dwuliniowych. Kryterium Sylvestera/Macierze kongruentne.md",
+        "GAL/Macierze form dwuliniowych. Kryterium Sylvestera/Fakty o macierzach kongruentnych.md",
+        "GAL/Macierze form dwuliniowych. Kryterium Sylvestera/Macierz symetryczna.md",
+        "GAL/Macierze form dwuliniowych. Kryterium Sylvestera/Główne minory wiodące macierzy kwadratowej.md",
+        "GAL/Macierze form dwuliniowych. Kryterium Sylvestera/Kryterium Sylvestera.md"
       ],
       "sortOrder": "custom"
     },
@@ -876,7 +921,13 @@
         "Images/divSym.png",
         "Images/Moduły.png",
         "Images/Moduly.png",
-        "Images/Pasted image 20260422172222.png"
+        "Images/Pasted image 20260422172222.png",
+        "Images/Pasted image 20260422211217.png",
+        "Images/Pasted image 20260424195850.png",
+        "Images/Pasted image 20260424195855.png",
+        "Images/Pasted image 20260424195858.png",
+        "Images/Pasted image 20260424222005.png",
+        "Images/Pasted image 20260424223250.png"
       ],
       "sortOrder": "custom"
     },
@@ -1027,25 +1078,67 @@
     },
     "PO/Java OOP": {
       "children": [
-        "PO/Java OOP/Pakiety (Packages).md",
-        "PO/Java OOP/Moduły (Modules).md",
-        "PO/Java OOP/Konstruktory (Constructors).md",
-        "PO/Java OOP/Metody (Methods).md",
-        "PO/Java OOP/Modyfikatory Dostępu (Access modifiers).md",
-        "PO/Java OOP/Getters & Setters.md",
-        "PO/Java OOP/Static.md",
-        "PO/Java OOP/Dziedziczenie (Inheritance).md",
-        "PO/Java OOP/Super.md",
-        "PO/Java OOP/Typy referencyjne, Upcasting i Downcasting.md",
+        "PO/Java OOP/Organizacja i struktura kodu",
+        "PO/Java OOP/Klasy i obiekty",
+        "PO/Java OOP/Hermetyzacja",
+        "PO/Java OOP/Dziedziczenie",
         "PO/Java OOP/Java OOP.md",
-        "PO/Java OOP/Klasa Object.md",
-        "PO/Java OOP/Adnotacje (Annotatnions).md",
-        "PO/Java OOP/Przesłanianie Metod (Method Overriding).md",
-        "PO/Java OOP/Polimorfizm.md",
-        "PO/Java OOP/Interface.md",
-        "PO/Java OOP/Abstract methods.md",
-        "PO/Java OOP/Typy wyliczeniowe - enum.md",
-        "PO/Java OOP/Inne przydatne informacje.md"
+        "PO/Java OOP/Abstract i Interface",
+        "PO/Java OOP/Inne"
+      ],
+      "sortOrder": "custom"
+    },
+    "PO/Java OOP/Abstract i Interface": {
+      "children": [
+        "PO/Java OOP/Abstract i Interface/Abstract i Interface.md",
+        "PO/Java OOP/Abstract i Interface/Interface.md",
+        "PO/Java OOP/Abstract i Interface/Abstract methods.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "PO/Java OOP/Dziedziczenie": {
+      "children": [
+        "PO/Java OOP/Dziedziczenie/Dziedziczenie.md",
+        "PO/Java OOP/Dziedziczenie/Dziedziczenie (Inheritance).md",
+        "PO/Java OOP/Dziedziczenie/Super.md",
+        "PO/Java OOP/Dziedziczenie/Typy referencyjne, Upcasting i Downcasting.md",
+        "PO/Java OOP/Dziedziczenie/Klasa Object.md",
+        "PO/Java OOP/Dziedziczenie/Polimorfizm.md",
+        "PO/Java OOP/Dziedziczenie/Przesłanianie Metod (Method Overriding).md"
+      ],
+      "sortOrder": "custom"
+    },
+    "PO/Java OOP/Hermetyzacja": {
+      "children": [
+        "PO/Java OOP/Hermetyzacja/Modyfikatory Dostępu (Access modifiers).md",
+        "PO/Java OOP/Hermetyzacja/Getters & Setters.md",
+        "PO/Java OOP/Hermetyzacja/Static.md",
+        "PO/Java OOP/Hermetyzacja/Hermetyzacja.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "PO/Java OOP/Inne": {
+      "children": [
+        "PO/Java OOP/Inne/Inne.md",
+        "PO/Java OOP/Inne/Adnotacje (Annotatnions).md",
+        "PO/Java OOP/Inne/Inne przydatne informacje.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "PO/Java OOP/Klasy i obiekty": {
+      "children": [
+        "PO/Java OOP/Klasy i obiekty/Klasy i obiekty.md",
+        "PO/Java OOP/Klasy i obiekty/Konstruktory (Constructors).md",
+        "PO/Java OOP/Klasy i obiekty/Metody (Methods).md",
+        "PO/Java OOP/Klasy i obiekty/Typy wyliczeniowe - enum.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "PO/Java OOP/Organizacja i struktura kodu": {
+      "children": [
+        "PO/Java OOP/Organizacja i struktura kodu/Organizacja i struktura kodu.md",
+        "PO/Java OOP/Organizacja i struktura kodu/Pakiety (Packages).md",
+        "PO/Java OOP/Organizacja i struktura kodu/Moduły (Modules).md"
       ],
       "sortOrder": "custom"
     }

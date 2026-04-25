@@ -1,3 +1,3 @@
 #### [[Rozkazy przesłania]]
 
-#### [[Rozkazy arytmetyczne]]
+#### [[Arytmetyka i operacje na bitach]]

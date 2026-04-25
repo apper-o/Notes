@@ -11,7 +11,6 @@ Funkcję wywołujemy za pomocą instrukcji `call`, podając jej symboliczną naz
 
 ### Przykład w kodzie (NASM)
 Wyobraźmy sobie, że język C wywołuje naszą funkcję `bar`, a nasza funkcja `bar` chce wywołać funkcję `foo`, która znajduje się w jeszcze innym pliku:
-
 ```nasm
 global bar       ; Udostępniamy 'bar' dla języka C
 extern foo       ; Pobieramy 'foo' z innego pliku (C lub ASM)
@@ -26,3 +25,4 @@ bar:
   ; Wynik funkcji foo będzie w RAX
   ret            ; Powrót do języka C
 ```
+

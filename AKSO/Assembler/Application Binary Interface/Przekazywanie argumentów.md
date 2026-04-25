@@ -6,9 +6,9 @@ Pierwsze 6 argumentów całkowitoliczbowych trafia kolejno do rejestrów:
 5. `R8`
 6. `R9`
 
-Reszta argumentów odkładana jest na stos od prawej do lewej.
+Reszta argumentów odkładana jest na stos. Argumenty na stos odkłada się w **kolejności odwrotnej** (od ostatniego do siódmego).
 
-Przykład
+#### Przykład
 ```C
 void foo1(long , int, short, signed char, unsigned char, unsigned short, unsigned int, unsigned long);
 
