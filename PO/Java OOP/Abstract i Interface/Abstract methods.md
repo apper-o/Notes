@@ -51,7 +51,7 @@ class Dog extends Pet {
 }
 ```
 
-Interfejs vs Klasa Abstrakcyjna
+#### Interfejs vs Klasa Abstrakcyjna
 
 | **Cecha**          | **Interfejs (interface)**                                          | **Klasa Abstrakcyjna (abstract class)**                                 |
 | ------------------ | ------------------------------------------------------------------ | ----------------------------------------------------------------------- |

@@ -1084,7 +1084,8 @@
         "PO/Java OOP/Dziedziczenie",
         "PO/Java OOP/Java OOP.md",
         "PO/Java OOP/Abstract i Interface",
-        "PO/Java OOP/Inne"
+        "PO/Java OOP/Inne",
+        "PO/Java OOP/Wyjątki (Exceptions)"
       ],
       "sortOrder": "custom"
     },
@@ -1139,6 +1140,16 @@
         "PO/Java OOP/Organizacja i struktura kodu/Organizacja i struktura kodu.md",
         "PO/Java OOP/Organizacja i struktura kodu/Pakiety (Packages).md",
         "PO/Java OOP/Organizacja i struktura kodu/Moduły (Modules).md"
+      ],
+      "sortOrder": "custom"
+    },
+    "PO/Java OOP/Wyjątki (Exceptions)": {
+      "children": [
+        "PO/Java OOP/Wyjątki (Exceptions)/Wyjątki (Exceptions).md",
+        "PO/Java OOP/Wyjątki (Exceptions)/Hierarchia wyjątków.md",
+        "PO/Java OOP/Wyjątki (Exceptions)/Obsługa Wyjątków.md",
+        "PO/Java OOP/Wyjątki (Exceptions)/Rzucanie wyjątków.md",
+        "PO/Java OOP/Wyjątki (Exceptions)/NullPointerException.md"
       ],
       "sortOrder": "custom"
     }

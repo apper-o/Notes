@@ -4,53 +4,24 @@
     "type": "split",
     "children": [
       {
-        "id": "8521eff7d681ee7b",
+        "id": "c769b8641bd4b2dc",
         "type": "tabs",
         "children": [
           {
-            "id": "c3bbc70b703f4028",
+            "id": "e09ba1d90adf8719",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "AKSO/Assembler/Application Binary Interface/Application Binary Interface.md",
+                "file": "AKSO/Assembler/Zestaw rozkazów/Przesyłanie danych i stos/Przesyłanie danych z konwersją rozmiaru.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Application Binary Interface"
-            }
-          },
-          {
-            "id": "38671cc17bbc5641",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "AKSO/Assembler/Wstęp/Wstęp.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Wstęp"
-            }
-          },
-          {
-            "id": "f7704f0861770b1a",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "AKSO/Assembler/Zestaw rozkazów/Arytmetyka i operacje na bitach/Arytmetyka i operacje na bitach.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Arytmetyka i operacje na bitach"
+              "title": "Przesyłanie danych z konwersją rozmiaru"
             }
           }
-        ],
-        "currentTab": 2
+        ]
       }
     ],
     "direction": "vertical"
@@ -211,37 +182,38 @@
       "bases:Create new base": false
     }
   },
-  "active": "f7704f0861770b1a",
+  "active": "e09ba1d90adf8719",
   "lastOpenFiles": [
-    "AKSO/Assembler/Zestaw rozkazów/Rozkazy przesłania/Rozkazy przesłania.md",
+    "AKSO/Assembler/Zestaw rozkazów/Przesyłanie danych i stos/Stos.md",
+    "AKSO/Assembler/Zestaw rozkazów/Przesyłanie danych i stos/Przesyłanie danych z konwersją rozmiaru.md",
+    "AKSO/Assembler/Zestaw rozkazów/Przesyłanie danych i stos/LEA.md",
+    "AKSO/Assembler/Zestaw rozkazów/Przesyłanie danych i stos/MOV.md",
+    "AKSO/AKSO.md",
+    "PO/Java OOP/Abstract i Interface/Abstract methods.md",
+    "PO/Java OOP/Abstract i Interface/Interface.md",
+    "PO/Java OOP/Wyjątki (Exceptions)/NullPointerException.md",
+    "AKSO/Assembler/Application Binary Interface/Application Binary Interface.md",
+    "AKSO/Assembler/Wstęp/Wstęp.md",
+    "PO/Java OOP/Wyjątki (Exceptions)/Wyjątki (Exceptions).md",
+    "PO/Java OOP/Wyjątki (Exceptions)/Rzucanie wyjątków.md",
+    "PO/Java OOP/Wyjątki (Exceptions)/Obsługa Wyjątków.md",
+    "PO/Java OOP/Wyjątki (Exceptions)/Hierarchia wyjątków.md",
+    "PO/Java OOP/Wyjątki (Exceptions)/Rodzaje błędów.md",
+    "PO/Java OOP/Java OOP.md",
+    "PO/Java OOP/Wyjątki (Exceptions)",
+    "PO/Java OOP/Klasy i obiekty/Typy wyliczeniowe - enum.md",
+    "PO/Java OOP/Klasy i obiekty/Klasy i obiekty.md",
+    "JAiO/JAiO.md",
+    "kocham cię..md",
     "AKSO/Assembler/Zestaw rozkazów/Arytmetyka i operacje na bitach/Arytmetyka i operacje na bitach.md",
+    "AKSO/Assembler/Zestaw rozkazów/Rozkazy przesłania/Rozkazy przesłania.md",
     "AKSO/Assembler/Zestaw rozkazów/Przesyłanie danych i stos/Przesyłanie danych i stos.md",
     "AKSO/Assembler/Zestaw rozkazów/Zestaw rozkazów.md",
-    "AKSO/Assembler/Zestaw rozkazów/Przesyłanie danych i stos/MOV.md",
-    "AKSO/Assembler/Zestaw rozkazów/Przesyłanie danych i stos/LEA.md",
     "AKSO/Assembler/Wstęp/Tryby adresowania w x86/Tryby adresowania w x86.md",
     "AKSO/Assembler/Zestaw rozkazów/Przesyłanie danych i stos",
-    "AKSO/Assembler/Wstęp/Wstęp.md",
     "AKSO/Assembler/Wstęp/Rejestry procesora/Architektura x86/Architektura x86.md",
-    "AKSO/Assembler/Application Binary Interface/Przekazywanie argumentów.md",
-    "AKSO/Assembler/Wstęp/Rejestry procesora/Architektura x86/Nowe rejestry (R8 - R15).md",
-    "AKSO/Assembler/Wstęp/Rejestry procesora/Architektura x86/Rejestry specjalne.md",
-    "AKSO/Assembler/Wstęp/Rejestry procesora/Architektura x86/Rejestry ogólnego przeznaczenia w trybie 64-bitowym.md",
-    "AKSO/Assembler/Wstęp/Rejestry procesora/Architektura x86/Główne cechy architektury x86.md",
-    "AKSO/Assembler/Wstęp/Rejestry procesora/Procesory 8080 i Z80/Procesory 8080 i Z80.md",
-    "AKSO/Assembler/Zestaw rozkazów/Przesyłanie danych i stos/Przesyłanie danych z konwersją rozmiaru.md",
     "Images/Pasted image 20260424223250.png",
-    "AKSO/Assembler/Wstęp/Rejestry procesora/Rejestry procesora.md",
-    "AKSO/Assembler/Wstęp/Rejestry procesora/Procesory 8080 i Z80/Untitled.md",
-    "AKSO/Assembler/Wstęp/Konwencje notacyjne.md",
-    "AKSO/Assembler/Wstęp/Zapis liczb w Assembly.md",
-    "AKSO/Assembler/Wstęp/Kod maszynowy, a Assembler.md",
-    "AKSO/Assembler/Application Binary Interface/Zwracanie wartości.md",
-    "AKSO/Architektura Komputerów/Arytmetyka procesora/Arytmetyka procesora.md",
     "AKSO/Assembler/Wstęp",
-    "AKSO/Architektura Komputerów/Słowo maszynowe, szyna danych, szyna adresowa/Słowo maszynowe, szyna danych, szyna adresowa.md",
-    "AKSO/Architektura Komputerów/Arytmetyka procesora/Organizacja bajtów w pamięci (Endianness).md",
-    "AKSO/Architektura Komputerów/Arytmetyka procesora/Dlaczego powszechnie używamy kodu U2?.md",
     "AKSO/Architektura Komputerów",
     "Images/Pasted image 20260424222005.png",
     "Images/Pasted image 20260424195858.png",
@@ -254,7 +226,6 @@
     "PO/Java OOP/Inne",
     "PO/Java OOP/Abstract i Interface",
     "PO/Java OOP/Dziedziczenie",
-    "PO/Java OOP/Hermetyzacja",
     "Images/Pasted image 20260422172222.png",
     "Images/Moduly.png",
     "Images/Moduły.png",

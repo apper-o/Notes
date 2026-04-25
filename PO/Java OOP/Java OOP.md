@@ -9,3 +9,5 @@
 #### [[Abstract i Interface]]
 ---
 #### [[PO/Java OOP/Inne/Inne|Inne]]
+---
+#### [[Wyjątki (Exceptions)]]
