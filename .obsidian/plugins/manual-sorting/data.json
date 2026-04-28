@@ -207,9 +207,20 @@
       "children": [
         "AM/Całka/Całka.md",
         "AM/Całka/Definicja całki.md",
-        "AM/Całka/Własności całek oznaczonych",
+        "AM/Całka/Własności całek nieoznaczonych",
         "AM/Całka/Całkowanie funkcji wymiernych",
-        "AM/Całka/Podstawienia Eulera, podstawienia trygonometryczne"
+        "AM/Całka/Podstawienia Eulera, podstawienia trygonometryczne",
+        "AM/Całka/Całka Newtona"
+      ],
+      "sortOrder": "custom"
+    },
+    "AM/Całka/Całka Newtona": {
+      "children": [
+        "AM/Całka/Całka Newtona/Całka Newtona.md",
+        "AM/Całka/Całka Newtona/Całka oznaczona.md",
+        "AM/Całka/Całka Newtona/Własności całki oznaczonej.md",
+        "AM/Całka/Całka Newtona/Wnioski z własności całki oznaczonej.md",
+        "AM/Całka/Całka Newtona/Twierdzenie o przybliżaniu całki sumami całkowymi.md"
       ],
       "sortOrder": "custom"
     },
@@ -231,12 +242,12 @@
       ],
       "sortOrder": "custom"
     },
-    "AM/Całka/Własności całek oznaczonych": {
+    "AM/Całka/Własności całek nieoznaczonych": {
       "children": [
-        "AM/Całka/Własności całek oznaczonych/Własności całek oznaczonych.md",
-        "AM/Całka/Własności całek oznaczonych/Liniowość całki.md",
-        "AM/Całka/Własności całek oznaczonych/Wzór na całkowanie przez części.md",
-        "AM/Całka/Własności całek oznaczonych/Wzór na całkowanie przez podstawienie.md"
+        "AM/Całka/Własności całek nieoznaczonych/Własności całek nieoznaczonych.md",
+        "AM/Całka/Własności całek nieoznaczonych/Liniowość całki.md",
+        "AM/Całka/Własności całek nieoznaczonych/Wzór na całkowanie przez części.md",
+        "AM/Całka/Własności całek nieoznaczonych/Wzór na całkowanie przez podstawienie.md"
       ],
       "sortOrder": "custom"
     },
@@ -590,7 +601,8 @@
         "GAL/Formy dwuliniowe, iloczyn skalarny",
         "GAL/Prostopadłość",
         "GAL/Rzut prostopadły i ortogonalizacja",
-        "GAL/Macierze form dwuliniowych. Kryterium Sylvestera"
+        "GAL/Macierze form dwuliniowych. Kryterium Sylvestera",
+        "GAL/Przestrzenie euklidesowe afiniczne"
       ],
       "sortOrder": "custom"
     },
@@ -789,6 +801,19 @@
         "GAL/Przestrzenie afiniczne/Wymiar przecięcia przestrzeni afinicznych/Suma podprzestrzeni afinicznych.md",
         "GAL/Przestrzenie afiniczne/Wymiar przecięcia przestrzeni afinicznych/Warunek niepustości przekroju.md",
         "GAL/Przestrzenie afiniczne/Wymiar przecięcia przestrzeni afinicznych/Wymiar przecięcia przestrzeni afinicznych.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "GAL/Przestrzenie euklidesowe afiniczne": {
+      "children": [
+        "GAL/Przestrzenie euklidesowe afiniczne/Przestrzenie euklideoswe afiniczne.md",
+        "GAL/Przestrzenie euklidesowe afiniczne/Przestrzeń euklidesowa afiniczna.md",
+        "GAL/Przestrzenie euklidesowe afiniczne/Prostopadły układ bazowy.md",
+        "GAL/Przestrzenie euklidesowe afiniczne/Rzut i symetria prostopadła.md",
+        "GAL/Przestrzenie euklidesowe afiniczne/Odległość punktu od przestrzeni afinicznej.md",
+        "GAL/Przestrzenie euklidesowe afiniczne/Odległość punktu od prostej.md",
+        "GAL/Przestrzenie euklidesowe afiniczne/Odległość podzbiorów przestrzeni afinicznej.md",
+        "GAL/Przestrzenie euklidesowe afiniczne/Obserwacja o wspólnej prostopadłej.md"
       ],
       "sortOrder": "custom"
     },

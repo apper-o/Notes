@@ -1,3 +1,9 @@
 #### [[Definicja całki]]
 ---
-#### [[Własności całek oznaczonych]]
+#### [[Własności całek nieoznaczonych]]
+---
+#### [[Całkowanie funkcji wymiernych]]
+---
+#### [[Podstawienia Eulera, podstawienia trygonometryczne]]
+---
+#### [[Całka Newtona]]

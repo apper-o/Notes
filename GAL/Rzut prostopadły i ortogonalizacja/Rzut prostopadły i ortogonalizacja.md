@@ -2,6 +2,6 @@
 
 [[Współrzędne wektora w bazie prostopadłej]]
 
-[[Rzut i symetria prostopadła]]
+[[GAL/Rzut prostopadły i ortogonalizacja/Rzut i symetria prostopadła]]
 
 [[Układ ortonormalny]]
