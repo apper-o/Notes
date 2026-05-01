@@ -1,3 +1,4 @@
+
 >[!example] Przykład 1
 Szereg
 $$\exp(z) = \sum_{n=0}^\infty \frac{z^n}{n!}$$

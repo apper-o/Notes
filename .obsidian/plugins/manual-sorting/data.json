@@ -18,8 +18,7 @@
         "AKSO/Architektura Komputerów",
         "AKSO/Assembler",
         "AKSO/AKSO.md",
-        "AKSO/Inne",
-        "AKSO/Łączenie plików C + Assembly.md"
+        "AKSO/Zadanie 2.md"
       ],
       "sortOrder": "custom"
     },
@@ -84,7 +83,8 @@
         "AKSO/Assembler/Application Binary Interface/Przekazywanie argumentów.md",
         "AKSO/Assembler/Application Binary Interface/Zwracanie wartości.md",
         "AKSO/Assembler/Application Binary Interface/Zarządzanie rejestrami.md",
-        "AKSO/Assembler/Application Binary Interface/Wyrównywanie stosu.md"
+        "AKSO/Assembler/Application Binary Interface/Wyrównywanie stosu.md",
+        "AKSO/Assembler/Application Binary Interface/Łączenie plików C + Assembly.md"
       ],
       "sortOrder": "custom"
     },
@@ -142,35 +142,31 @@
         "AKSO/Assembler/Zestaw rozkazów/Przesyłanie danych i stos",
         "AKSO/Assembler/Zestaw rozkazów/Arytmetyka i operacje na bitach",
         "AKSO/Assembler/Zestaw rozkazów/Zestaw rozkazów.md",
-        "AKSO/Assembler/Zestaw rozkazów/Operacje logiczne (AND, OR, XOR, NOT).md",
-        "AKSO/Assembler/Zestaw rozkazów/Przesunięcia bitowe (SHL, SHR, SAR).md",
-        "AKSO/Assembler/Zestaw rozkazów/Rotacje bitowe (ROL, ROR, RCL, RCR).md",
-        "AKSO/Assembler/Zestaw rozkazów/Skok bezwarunkowy JMP.md",
-        "AKSO/Assembler/Zestaw rozkazów/Skoki warunkowe.md",
-        "AKSO/Assembler/Zestaw rozkazów/Modyfikacja flag.md",
-        "AKSO/Assembler/Zestaw rozkazów/Instrukcje warunkowe.md",
-        "AKSO/Assembler/Zestaw rozkazów/Operacje łańcuchowe.md"
+        "AKSO/Assembler/Zestaw rozkazów/Sterowanie przepływem",
+        "AKSO/Assembler/Zestaw rozkazów/Operacje na blokach pamięci"
       ],
       "sortOrder": "custom"
     },
     "AKSO/Assembler/Zestaw rozkazów/Arytmetyka i operacje na bitach": {
       "children": [
         "AKSO/Assembler/Zestaw rozkazów/Arytmetyka i operacje na bitach/Arytmetyka i operacje na bitach.md",
-        "AKSO/Assembler/Zestaw rozkazów/Arytmetyka i operacje na bitach/Dodawanie i odejmowanie.md",
-        "AKSO/Assembler/Zestaw rozkazów/Arytmetyka i operacje na bitach/Inkrementacja i dekrementacja.md",
+        "AKSO/Assembler/Zestaw rozkazów/Arytmetyka i operacje na bitach/Dodawanie i odejmowanie (ADD, SUB).md",
+        "AKSO/Assembler/Zestaw rozkazów/Arytmetyka i operacje na bitach/Dodawanie i odejmowanie z przeniesieniem (ADC, SBB).md",
+        "AKSO/Assembler/Zestaw rozkazów/Arytmetyka i operacje na bitach/Inkrementacja i dekrementacja (INC, DEC).md",
+        "AKSO/Assembler/Zestaw rozkazów/Arytmetyka i operacje na bitach/Mnożenie bez znaku (MUL).md",
+        "AKSO/Assembler/Zestaw rozkazów/Arytmetyka i operacje na bitach/Mnożenie ze znakiem (IMUL).md",
+        "AKSO/Assembler/Zestaw rozkazów/Arytmetyka i operacje na bitach/Dzielenie (DIV, IDIV).md",
+        "AKSO/Assembler/Zestaw rozkazów/Arytmetyka i operacje na bitach/Operacje logiczne (AND, OR, XOR, NOT).md",
+        "AKSO/Assembler/Zestaw rozkazów/Arytmetyka i operacje na bitach/Przesunięcia bitowe (SHL, SHR, SAR).md",
         "AKSO/Assembler/Zestaw rozkazów/Arytmetyka i operacje na bitach/main.c",
-        "AKSO/Assembler/Zestaw rozkazów/Arytmetyka i operacje na bitach/Mnożenie",
-        "AKSO/Assembler/Zestaw rozkazów/Arytmetyka i operacje na bitach/math_128.asm",
-        "AKSO/Assembler/Zestaw rozkazów/Arytmetyka i operacje na bitach/Dzielenie.md",
-        "AKSO/Assembler/Zestaw rozkazów/Arytmetyka i operacje na bitach/Dzielenie przez 2.md"
+        "AKSO/Assembler/Zestaw rozkazów/Arytmetyka i operacje na bitach/math_128.asm"
       ],
       "sortOrder": "custom"
     },
-    "AKSO/Assembler/Zestaw rozkazów/Arytmetyka i operacje na bitach/Mnożenie": {
+    "AKSO/Assembler/Zestaw rozkazów/Operacje na blokach pamięci": {
       "children": [
-        "AKSO/Assembler/Zestaw rozkazów/Arytmetyka i operacje na bitach/Mnożenie/Mnożenie.md",
-        "AKSO/Assembler/Zestaw rozkazów/Arytmetyka i operacje na bitach/Mnożenie/Mnożenie bez znaku (MUL).md",
-        "AKSO/Assembler/Zestaw rozkazów/Arytmetyka i operacje na bitach/Mnożenie/Mnożenie ze znakiem (IMUL).md"
+        "AKSO/Assembler/Zestaw rozkazów/Operacje na blokach pamięci/Operacje na blokach pamięci.md",
+        "AKSO/Assembler/Zestaw rozkazów/Operacje na blokach pamięci/Operacje łańcuchowe.md"
       ],
       "sortOrder": "custom"
     },
@@ -184,9 +180,14 @@
       ],
       "sortOrder": "custom"
     },
-    "AKSO/Inne": {
+    "AKSO/Assembler/Zestaw rozkazów/Sterowanie przepływem": {
       "children": [
-        "AKSO/Inne/Inne.md"
+        "AKSO/Assembler/Zestaw rozkazów/Sterowanie przepływem/Sterowanie przepływem.md",
+        "AKSO/Assembler/Zestaw rozkazów/Sterowanie przepływem/Skok bezwarunkowy JMP.md",
+        "AKSO/Assembler/Zestaw rozkazów/Sterowanie przepływem/Skoki warunkowe.md",
+        "AKSO/Assembler/Zestaw rozkazów/Sterowanie przepływem/Modyfikacja flag.md",
+        "AKSO/Assembler/Zestaw rozkazów/Sterowanie przepływem/Instrukcje warunkowe.md",
+        "AKSO/Assembler/Zestaw rozkazów/Sterowanie przepływem/Rotacje bitowe (ROL, ROR, RCL, RCR).md"
       ],
       "sortOrder": "custom"
     },
@@ -210,7 +211,9 @@
         "AM/Całka/Własności całek nieoznaczonych",
         "AM/Całka/Całkowanie funkcji wymiernych",
         "AM/Całka/Podstawienia Eulera, podstawienia trygonometryczne",
-        "AM/Całka/Całka Newtona"
+        "AM/Całka/Całka Newtona",
+        "AM/Całka/28.04.md",
+        "AM/Całka/Przybliżanie całki sumami częściowymi.md"
       ],
       "sortOrder": "custom"
     },
@@ -422,7 +425,8 @@
         "AM/Szeregi potęgowe/Definicja szeregu potęgowego.md",
         "AM/Szeregi potęgowe/Promień zbieżności",
         "AM/Szeregi potęgowe/Szeregi potęgowe.md",
-        "AM/Szeregi potęgowe/Różniczkowalność sumy szeregu potęgowego"
+        "AM/Szeregi potęgowe/Różniczkowalność sumy szeregu potęgowego",
+        "AM/Szeregi potęgowe/Twierdzenie Abela o granicach kątowych"
       ],
       "sortOrder": "custom"
     },
@@ -431,8 +435,7 @@
         "AM/Szeregi potęgowe/Promień zbieżności/Promień zbieżności.md",
         "AM/Szeregi potęgowe/Promień zbieżności/Lemat Abla o szeregach potęgowych.md",
         "AM/Szeregi potęgowe/Promień zbieżności/Wzór Cauchy'ego - Hadamarda.md",
-        "AM/Szeregi potęgowe/Promień zbieżności/Koło zbieżności szeregu potęgowego.md",
-        "AM/Szeregi potęgowe/Promień zbieżności/Wniosek o ciągłości szeregu potęgowego wewnątrz koła.md",
+        "AM/Szeregi potęgowe/Promień zbieżności/Koło zbieżności szeregu potęgowego, ciągłość sumy wewnątrz koła.md",
         "AM/Szeregi potęgowe/Promień zbieżności/Przykłady szeregów i ich promieni.md"
       ],
       "sortOrder": "custom"
@@ -446,6 +449,15 @@
         "AM/Szeregi potęgowe/Różniczkowalność sumy szeregu potęgowego/Lemat o zamianie kolejności sumowania.md",
         "AM/Szeregi potęgowe/Różniczkowalność sumy szeregu potęgowego/Zbieżność w środku dowolnego punktu w kole.md",
         "AM/Szeregi potęgowe/Różniczkowalność sumy szeregu potęgowego/Przykłady szeregów.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "AM/Szeregi potęgowe/Twierdzenie Abela o granicach kątowych": {
+      "children": [
+        "AM/Szeregi potęgowe/Twierdzenie Abela o granicach kątowych/Twierdzenie Abela o granicach kątowych.md",
+        "AM/Szeregi potęgowe/Twierdzenie Abela o granicach kątowych/Definicja granicy kątowej.md",
+        "AM/Szeregi potęgowe/Twierdzenie Abela o granicach kątowych/Oznaczenia.md",
+        "AM/Szeregi potęgowe/Twierdzenie Abela o granicach kątowych/Tw. Abela o granicy kątowej.md"
       ],
       "sortOrder": "custom"
     },
@@ -602,7 +614,8 @@
         "GAL/Prostopadłość",
         "GAL/Rzut prostopadły i ortogonalizacja",
         "GAL/Macierze form dwuliniowych. Kryterium Sylvestera",
-        "GAL/Przestrzenie euklidesowe afiniczne"
+        "GAL/Przestrzenie euklidesowe afiniczne",
+        "GAL/Macierz Grama. Miara k-wymiarowa"
       ],
       "sortOrder": "custom"
     },
@@ -669,6 +682,15 @@
       ],
       "sortOrder": "custom"
     },
+    "GAL/Macierz Grama. Miara k-wymiarowa": {
+      "children": [
+        "GAL/Macierz Grama. Miara k-wymiarowa/Macierz Grama. Miara k-wymiarowa.md",
+        "GAL/Macierz Grama. Miara k-wymiarowa/Definicja macierzy Grama.md",
+        "GAL/Macierz Grama. Miara k-wymiarowa/Wyliczanie wartości iloczynu skalarnego za pomocą macierzy Grama.md",
+        "GAL/Macierz Grama. Miara k-wymiarowa/Wyznacznik macierzy Grama a liniowa niezależność.md"
+      ],
+      "sortOrder": "custom"
+    },
     "GAL/Macierz odwrotna": {
       "children": [
         "GAL/Macierz odwrotna/Algorytm  wyznaczania macierzy odwrotnej.md",
@@ -682,28 +704,28 @@
         "GAL/Macierze form dwuliniowych. Kryterium Sylvestera/Iloczyn skalarny a macierz formy.md",
         "GAL/Macierze form dwuliniowych. Kryterium Sylvestera/Macierze kongruentne.md",
         "GAL/Macierze form dwuliniowych. Kryterium Sylvestera/Fakty o macierzach kongruentnych.md",
-        "GAL/Macierze form dwuliniowych. Kryterium Sylvestera/Macierz symetryczna.md",
-        "GAL/Macierze form dwuliniowych. Kryterium Sylvestera/Główne minory wiodące macierzy kwadratowej.md",
-        "GAL/Macierze form dwuliniowych. Kryterium Sylvestera/Kryterium Sylvestera.md"
+        "GAL/Macierze form dwuliniowych. Kryterium Sylvestera/Kryterium Sylvestera",
+        "GAL/Macierze form dwuliniowych. Kryterium Sylvestera/Macierze form dwuliniowych. Kryterium Sylvestera.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "GAL/Macierze form dwuliniowych. Kryterium Sylvestera/Kryterium Sylvestera": {
+      "children": [
+        "GAL/Macierze form dwuliniowych. Kryterium Sylvestera/Kryterium Sylvestera/Kryterium Sylvestera.md",
+        "GAL/Macierze form dwuliniowych. Kryterium Sylvestera/Kryterium Sylvestera/Macierz symetryczna.md",
+        "GAL/Macierze form dwuliniowych. Kryterium Sylvestera/Kryterium Sylvestera/Główne minory wiodące macierzy kwadratowej.md"
       ],
       "sortOrder": "custom"
     },
     "GAL/Prostopadłość": {
       "children": [
         "GAL/Prostopadłość/Prostopadłość.md",
-        "GAL/Prostopadłość/Wektory prostopadłe, dopełnienie ortogonalne podzbioru",
+        "GAL/Prostopadłość/Wektory prostopadłe, dopełnienie ortogonalne podzbioru.md",
         "GAL/Prostopadłość/Układ prostopadły, baza ortogonalna.md",
-        "GAL/Prostopadłość/Liniowa niezależność układu prostopadłego.md",
         "GAL/Prostopadłość/Istnienie bazy prostopadłej.md",
-        "GAL/Prostopadłość/Obserwacja o wektorach z bazy i dopełnienia.md",
+        "GAL/Prostopadłość/Liniowa niezależność układu prostopadłego.md",
+        "GAL/Prostopadłość/Wektor prostopadły do bazy należy do dopełnienia przestrzeni.md",
         "GAL/Prostopadłość/Fakty o przestrzeniach prostopadłych.md"
-      ],
-      "sortOrder": "custom"
-    },
-    "GAL/Prostopadłość/Wektory prostopadłe, dopełnienie ortogonalne podzbioru": {
-      "children": [
-        "GAL/Prostopadłość/Wektory prostopadłe, dopełnienie ortogonalne podzbioru/Wektory prostopadłe, dopełnienie ortogonalne podzbioru.md",
-        "GAL/Prostopadłość/Wektory prostopadłe, dopełnienie ortogonalne podzbioru/Dopełnienie ortogonalne to podprzestrzeń.md"
       ],
       "sortOrder": "custom"
     },
@@ -806,10 +828,10 @@
     },
     "GAL/Przestrzenie euklidesowe afiniczne": {
       "children": [
-        "GAL/Przestrzenie euklidesowe afiniczne/Przestrzenie euklideoswe afiniczne.md",
-        "GAL/Przestrzenie euklidesowe afiniczne/Przestrzeń euklidesowa afiniczna.md",
+        "GAL/Przestrzenie euklidesowe afiniczne/Przestrzenie euklidesowe afiniczne.md",
+        "GAL/Przestrzenie euklidesowe afiniczne/Definicja przestrzeni euklidesowej afinicznej.md",
         "GAL/Przestrzenie euklidesowe afiniczne/Prostopadły układ bazowy.md",
-        "GAL/Przestrzenie euklidesowe afiniczne/Rzut i symetria prostopadła.md",
+        "GAL/Przestrzenie euklidesowe afiniczne/Rzut i symetria prostopadła (afiniczna).md",
         "GAL/Przestrzenie euklidesowe afiniczne/Odległość punktu od przestrzeni afinicznej.md",
         "GAL/Przestrzenie euklidesowe afiniczne/Odległość punktu od prostej.md",
         "GAL/Przestrzenie euklidesowe afiniczne/Odległość podzbiorów przestrzeni afinicznej.md",
@@ -826,7 +848,7 @@
         "GAL/Rzut prostopadły i ortogonalizacja/Interpretacja rzutu prostopadłego.md",
         "GAL/Rzut prostopadły i ortogonalizacja/Układ ortonormalny.md",
         "GAL/Rzut prostopadły i ortogonalizacja/Istnienie bazy ortonormalnej.md",
-        "GAL/Rzut prostopadły i ortogonalizacja/Ortogonalizacja Grama-Schimdta.md"
+        "GAL/Rzut prostopadły i ortogonalizacja/Ortogonalizacja Grama-Schmidta.md"
       ],
       "sortOrder": "custom"
     },
@@ -952,7 +974,9 @@
         "Images/Pasted image 20260424195855.png",
         "Images/Pasted image 20260424195858.png",
         "Images/Pasted image 20260424222005.png",
-        "Images/Pasted image 20260424223250.png"
+        "Images/Pasted image 20260424223250.png",
+        "Images/MaszynaTuringa1.png",
+        "Images/Pasted image 20260501111635.png"
       ],
       "sortOrder": "custom"
     },
@@ -979,7 +1003,8 @@
         "JAiO/Języki bezkontekstowe/Twierdzenia",
         "JAiO/Języki bezkontekstowe/Operacje na językach bezkontekstowych",
         "JAiO/Języki bezkontekstowe/Automaty ze stosem",
-        "JAiO/Języki bezkontekstowe/Języki bezkontekstowe.md"
+        "JAiO/Języki bezkontekstowe/Języki bezkontekstowe.md",
+        "JAiO/Języki bezkontekstowe/Maszyna Turinga"
       ],
       "sortOrder": "custom"
     },
@@ -1027,6 +1052,23 @@
         "JAiO/Języki bezkontekstowe/Definicje/Gramatyki bezkontekstowe/Zbiór produkcji.md",
         "JAiO/Języki bezkontekstowe/Definicje/Gramatyki bezkontekstowe/Zbiór nieterminali.md",
         "JAiO/Języki bezkontekstowe/Definicje/Gramatyki bezkontekstowe/Przykłady.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "JAiO/Języki bezkontekstowe/Maszyna Turinga": {
+      "children": [
+        "JAiO/Języki bezkontekstowe/Maszyna Turinga/Maszyna Turinga.md",
+        "JAiO/Języki bezkontekstowe/Maszyna Turinga/Wariant deterministyczny jednotaśmowy.md",
+        "JAiO/Języki bezkontekstowe/Maszyna Turinga/Definicja wariantu deterministycznego jednotaśmowego.md",
+        "JAiO/Języki bezkontekstowe/Maszyna Turinga/Konfiguracja maszyny.md",
+        "JAiO/Języki bezkontekstowe/Maszyna Turinga/Bieg, wynik, terminowanie.md",
+        "JAiO/Języki bezkontekstowe/Maszyna Turinga/Języki częściowo obliczalne.md",
+        "JAiO/Języki bezkontekstowe/Maszyna Turinga/Uniwersalna Maszyna Turinga.md",
+        "JAiO/Języki bezkontekstowe/Maszyna Turinga/Wielotaśmowa maszyna Turinga.md",
+        "JAiO/Języki bezkontekstowe/Maszyna Turinga/Równoważność MT jednotaśmowych i wielotaśmowych.md",
+        "JAiO/Języki bezkontekstowe/Maszyna Turinga/Niedeterministyczna maszyna Turinga.md",
+        "JAiO/Języki bezkontekstowe/Maszyna Turinga/Równoważność deterministycznych i niedeterministycznych MT.md",
+        "JAiO/Języki bezkontekstowe/Maszyna Turinga/Enumeratory.md"
       ],
       "sortOrder": "custom"
     },

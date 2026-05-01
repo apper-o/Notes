@@ -1,3 +1,4 @@
-#### [[Rozkazy przesłania]]
-
+#### [[Przesyłanie danych i stos]]
+---
 #### [[Arytmetyka i operacje na bitach]]
+---

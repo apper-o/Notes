@@ -2,3 +2,5 @@
 ### [[Języki regularne]]
 ### [[Automaty]]
 ### [[Języki bezkontekstowe]]
+
+### [[Maszyna Turinga]]

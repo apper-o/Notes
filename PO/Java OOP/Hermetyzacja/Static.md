@@ -8,7 +8,7 @@ Zmienna `static` jest **współdzielona** przez wszystkie obiekty danej klasy. J
 Najczęstsze wykorzystanie pól statycznych to tworzenie globalnych stałych. Słowo `final` blokuje możliwość zmiany wartości, a `static` sprawia, że stała nie zajmuje pamięci w każdym nowym obiekcie.
 **Konwencja:** Zawsze `UPPER_SNAKE_CASE`. Zazwyczaj są `public`.
 ```Java
-    public static final int MAX_AGE = 100;
+public static final int MAX_AGE = 100;
 ```
 
 #### Metody Statyczne (Class Methods)

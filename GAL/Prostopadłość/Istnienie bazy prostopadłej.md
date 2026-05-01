@@ -8,7 +8,7 @@ Najpierw udowodnimy rozkład
 $$V = \lin (\alpha) \oplus \lin (\alpha)^\perp$$
 W tym celu uzasadnimy $\lin(\alpha) \cap \lin(\alpha)^\perp = \{0\}$ oraz $\lin(\alpha) +\lin(\alpha)^\perp = V$.
 
-Niech $v \in lin(\alpha) \cap \lin(\alpha)^\perp$. Wówczas $v = a\alpha$ dla $a \in \R$. Skoro $a\alpha \in \lin(\alpha)^\perp$ ot 
+Niech $v \in \lin(\alpha) \cap \lin(\alpha)^\perp$. Wówczas $v = a\alpha$ dla $a \in \R$. Skoro $a\alpha \in \lin(\alpha)^\perp$ to
 $$\langle a\alpha, \alpha \rangle = 0$$
 a przecież $\langle a\alpha, \alpha \rangle = a \langle \alpha, \alpha \rangle$, a skoro z definicji iloczynu skalarnego $\langle \alpha, \alpha \rangle> 0$ dla $\alpha \ne 0$ to $\alpha = 0$.
 

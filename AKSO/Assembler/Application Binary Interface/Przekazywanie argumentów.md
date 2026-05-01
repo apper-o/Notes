@@ -5,9 +5,7 @@ Pierwsze 6 argumentów całkowitoliczbowych trafia kolejno do rejestrów:
 4. `RCX`
 5. `R8`
 6. `R9`
-
 Reszta argumentów odkładana jest na stos. Argumenty na stos odkłada się w **kolejności odwrotnej** (od ostatniego do siódmego).
-
 #### Przykład
 ```C
 void foo1(long , int, short, signed char, unsigned char, unsigned short, unsigned int, unsigned long);
@@ -34,5 +32,5 @@ bar1:
 ```
 Zauważmy, że dla oszczędności pamięci programu kompilator wygenerował operacje na ich 32-bitowych młodszych połówkach. Kolejne argumenty przekazywane są przez stos – odkładane są na stosie od prawej do lewej, a stos czyści funkcja wołająca (`foo1`).
 
-Wskaźnik został przesunięty o 24 bajty, 
+Wskaźnik został przesunięty o 24 bajty.
 

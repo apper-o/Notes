@@ -10,7 +10,7 @@ To standardowe metody, które definiują zachowanie **konkretnego obiektu**.
 To metody, które należą do **samej klasy**, a nie do jej poszczególnych obiektów (instancji).
 - **Deklaracja:** Tworzone przez dodanie słowa `static` w sygnaturze.
 - **Sposób wywołania:** Nie wymagają tworzenia obiektu. Wywołuje się je bezpośrednio poprzez nazwę klasy (np. `Human.printStatic()`).
-- **Dostęp do danych (Żelazna reguła):** Metody statyczne **NIE MAJĄ dostępu** do zmiennych instancyjnych (takich jak `name` czy `age`). Ponieważ do wywołania metody statycznej nie jest potrzebny obiekt, kompilator nie wie, czyje imię czy wiek miałby zmodyfikować. Służą one głównie jako globalne narzędzia (tzw. metody pomocnicze/utility).
+- **Dostęp do danych:** Metody statyczne **NIE MAJĄ dostępu** do zmiennych instancyjnych (takich jak `name` czy `age`). Ponieważ do wywołania metody statycznej nie jest potrzebny obiekt, kompilator nie wie, czyje imię czy wiek miałby zmodyfikować. Służą one głównie jako globalne narzędzia (tzw. metody pomocnicze/utility).
 
 ### Przykład w kodzie
 ```Java

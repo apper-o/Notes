@@ -4,3 +4,4 @@ ABI (Application Binary Interface) to zbiór ścisłych konwencji architektonicz
 [[Zwracanie wartości]]
 [[Zarządzanie rejestrami]]
 [[Wyrównywanie stosu]]
+[[Łączenie plików C + Assembly]]

@@ -8,3 +8,4 @@ a_n = \frac{\langle \alpha, \alpha_n\rangle}{\langle \alpha_n, \alpha_n \rangle}
 $$\langle \alpha, \alpha_i\rangle = \langle a_1\alpha_1 + a_2 \alpha_2 + \ldots + a_n\alpha_n, \alpha_i \rangle = a_1\langle \alpha_1, \alpha_i\rangle +\ldots + a_n\langle\alpha_n, \alpha_i\rangle = a_i\langle \alpha_i, \alpha_i\rangle$$
 przekształcając otrzymujemy
 $$a_i = \frac{\langle \alpha, \alpha_i \rangle}{\langle \alpha_i, \alpha_i \rangle}$$
+przy czym $\langle \alpha_i, \alpha_i \rangle > 0$ z definicji iloczynu skalarnego.

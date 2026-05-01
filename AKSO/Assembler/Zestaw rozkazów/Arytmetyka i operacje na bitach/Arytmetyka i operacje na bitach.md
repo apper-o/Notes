@@ -1,3 +1,3 @@
-[[Dodawanie i odejmowanie]]
+[[Dodawanie i odejmowanie (ADD, SUB)]]
 
-[[Inkrementacja i dekrementacja]]
+[[Inkrementacja i dekrementacja (INC, DEC)]]

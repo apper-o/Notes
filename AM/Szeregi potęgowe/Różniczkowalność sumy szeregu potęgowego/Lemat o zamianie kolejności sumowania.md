@@ -1,7 +1,9 @@
-Niech $a_{ij} \in \C$. Załóżmy, że
+>[!lemma] 
+>Niech $a_{ij} \in \C$. Załóżmy, że
 $$\sum_{j=1}^\infty|a_{ij}| = b_i \quad \text{dla } i=1,2,\ldots \quad \quad \sum_{i=1}^\infty b_i < +\infty $$
 Wówczas 
 $$\sum_{i=1}^\infty \sum_{j=1}^\infty a_{ij} = \sum_{j=1}^\infty \sum_{i=1}^\infty a_{ij}$$
+
 *Dowód.* Niech $E = \{x_0, x_1, x_2, \ldots\} \subset \R$. Załóżmy, że 
 1. $x_i$ parami różne
 2. $\lim_{n\to\infty} x_n = x_0$ 

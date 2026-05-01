@@ -19,7 +19,6 @@
 ---
 #### [[Przestrzenie afiniczne]]
 ---
-### [[Przekształcenia afiniczne]]
-
+#### [[Przekształcenia afiniczne]]
 ---
 #### [[Formy dwuliniowe, iloczyn skalarny]]

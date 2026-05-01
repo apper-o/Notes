@@ -1,0 +1,5 @@
+[[Definicja wariantu deterministycznego jednotaśmowego]]
+[[Konfiguracja maszyny]]
+[[Bieg, wynik, terminowanie]]
+[[Języki częściowo obliczalne]]
+[[Uniwersalna Maszyna Turinga]]
