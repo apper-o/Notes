@@ -159,7 +159,9 @@
         "AKSO/Assembler/Zestaw rozkazów/Arytmetyka i operacje na bitach/Operacje logiczne (AND, OR, XOR, NOT).md",
         "AKSO/Assembler/Zestaw rozkazów/Arytmetyka i operacje na bitach/Przesunięcia bitowe (SHL, SHR, SAR).md",
         "AKSO/Assembler/Zestaw rozkazów/Arytmetyka i operacje na bitach/main.c",
-        "AKSO/Assembler/Zestaw rozkazów/Arytmetyka i operacje na bitach/math_128.asm"
+        "AKSO/Assembler/Zestaw rozkazów/Arytmetyka i operacje na bitach/math_128.asm",
+        "AKSO/Assembler/Zestaw rozkazów/Arytmetyka i operacje na bitach/Negowanie (NEG).md",
+        "AKSO/Assembler/Zestaw rozkazów/Arytmetyka i operacje na bitach/NOT.md"
       ],
       "sortOrder": "custom"
     },
@@ -687,7 +689,12 @@
         "GAL/Macierz Grama. Miara k-wymiarowa/Macierz Grama. Miara k-wymiarowa.md",
         "GAL/Macierz Grama. Miara k-wymiarowa/Definicja macierzy Grama.md",
         "GAL/Macierz Grama. Miara k-wymiarowa/Wyliczanie wartości iloczynu skalarnego za pomocą macierzy Grama.md",
-        "GAL/Macierz Grama. Miara k-wymiarowa/Wyznacznik macierzy Grama a liniowa niezależność.md"
+        "GAL/Macierz Grama. Miara k-wymiarowa/Wyznacznik macierzy Grama a liniowa niezależność.md",
+        "GAL/Macierz Grama. Miara k-wymiarowa/Operacje elementarne a wyznacznik Grama.md",
+        "GAL/Macierz Grama. Miara k-wymiarowa/Równoległościan w przestrzeni afinicznej.md",
+        "GAL/Macierz Grama. Miara k-wymiarowa/Miara n-wymiarowa.md",
+        "GAL/Macierz Grama. Miara k-wymiarowa/Iloczyn pola podstawy i wysokości.md",
+        "GAL/Macierz Grama. Miara k-wymiarowa/Objętość równoległościanu przy endomorfizmie liniowym.md"
       ],
       "sortOrder": "custom"
     },
@@ -976,7 +983,8 @@
         "Images/Pasted image 20260424222005.png",
         "Images/Pasted image 20260424223250.png",
         "Images/MaszynaTuringa1.png",
-        "Images/Pasted image 20260501111635.png"
+        "Images/Pasted image 20260501111635.png",
+        "Images/Pasted image 20260502162229.png"
       ],
       "sortOrder": "custom"
     },
