@@ -9,10 +9,36 @@ $$B = C^TAC$$
 >[!hint] Fakt 2
 Macierze $A, B \in M_n(K)$ są kongruentne $\iff$ są  macierzami tej samej formy dwuliniowej (w pewnych bazach).
 >
-*Dowód.* $(\Leftarrow)$ Jesli istnieje forma dwuliniowa $h : V \times V \to K$ na $n$ wymiarowej przestrzeni liniowej $V$ oraz bazy $\mathcal A, \mathcal B$ takie, że $A = G(h, \mathcal A), B = G(h, \mathcal B)$ to $A, B$ są kongruentne na mocy Faktu 1.
-$(\Rightarrow)$ Niech $B = C^TAC$ dla $C \in M_n(K)$ odwracalnej. Definiujemy formę dwuliniową $h : K^n \times K^n \to K$ warunkiem $G(h, st) = A$, czyli
-$$h((x_1, \ldots, x_n), (y_1, \ldots, y_n))= \sum_{1 \le i, j \le n} a_{ij}x_iy_j$$
-Definiujemy $\mathcal B$ jako bazę przestrzeni $K^n$ zadaną przez $M(id)_\mathcal B^{st}= C$. Wówczas $G(h, \mathcal B) = C^TAC$.
+*Dowód.*
+$(\Leftarrow)$ Macierze $A$ i $B$ są macierzami tej samej formy dwuliniowej $h$ w przestrzeni $V$, ale w dwóch różnych bazach, powiedzmy odpowiednio $\mathcal{A}$ i $\mathcal{B}$.
+_Teza:_ Macierze $A$ i $B$ są kongruentne.
+Niech $C$ będzie macierzą przejścia z bazy $\mathcal{B}$ do bazy $\mathcal{A}$. Macierz przejścia między bazami jest zawsze macierzą odwracalną. Zależność między współrzędnymi wektora $x$ w obu bazach opisuje równanie:
+$$[x]_{\mathcal{A}} = C [x]_{\mathcal{B}}$$
+Obliczmy wartość formy $h(x, y)$ korzystając z reprezentacji w bazie $\mathcal{A}$:
+$$h(x, y) = [x]_{\mathcal{A}}^T A [y]_{\mathcal{A}}$$
+Podstawiamy do tego wzoru wyrażenie na zmianę bazy ($[x]_{\mathcal{A}} = C [x]_{\mathcal{B}}$ i analogicznie dla $y$):
+$$h(x, y) = (C [x]_{\mathcal{B}})^T A (C [y]_{\mathcal{B}})$$
+Z własności transpozycji macierzy wiemy, że $(XY)^T = Y^T X^T$, zatem:
+$$h(x, y) = [x]_{\mathcal{B}}^T P^T A P [y]_{\mathcal{B}}$$
+Z drugiej strony, ponieważ $B$ jest macierzą tej samej formy w bazie $\mathcal{B}$, musi zachodzić:
+$$h(x, y) = [x]_{\mathcal{B}}^T B [y]_{\mathcal{B}}$$
+Ponieważ równość $[x]_{\mathcal{B}}^T (C^T A C) [y]_{\mathcal{B}} = [x]_{\mathcal{B}}^T B [y]_{\mathcal{B}}$ zachodzi dla wszystkich wektorów $x, y \in V$, to odpowiednie macierze muszą być równe:
+$$B = C^T A C$$
+Skoro istnieje odwracalna macierz $P$ spełniająca ten warunek, to z definicji macierze $A$ i $B$ są kongruentne.
+ ($\Rightarrow$) _Założenie:_ Macierze $A$ i $B$ są kongruentne, co oznacza, że istnieje odwracalna macierz $P$ taka, że $B = P^T A P$.
+_Teza:_ Macierze te reprezentują tę samą formę dwuliniową w pewnych dwóch bazach.
+Rozważmy przestrzeń $V = \mathbb{K}^n$ z bazą standardową, którą oznaczymy jako $\mathcal{E} = (e_1, e_2, \dots, e_n)$.
+Zdefiniujmy formę dwuliniową $h: \mathbb{K}^n \times \mathbb{K}^n \to \mathbb{K}$ za pomocą macierzy $A$ w bazie standardowej $\mathcal{E}$. Jej wzór dla dowolnych wektorów $x, y$ to:
+$$h(x, y) = x^T A y$$
+Z definicji, macierzą tej formy w bazie $\mathcal{E}$ jest macierz $A$. Teraz wykorzystajmy macierz $C$. Ponieważ $C$ jest z założenia macierzą odwracalną, to jej kolumny są liniowo niezależne i stanowią nową bazę przestrzeni $\mathbb{K}^n$. Oznaczmy tę nową bazę jako $\mathcal{B} = (p_1, p_2, \dots, p_n)$, gdzie wektor $p_i$ to $i$-ta kolumna macierzy $C$.
+Z definicji, macierz $P$ jest dokładnie macierzą przejścia z nowej bazy $\mathcal{B}$ do bazy standardowej $\mathcal{E}$.
+Znajdźmy macierz naszej formy $h$ w nowej bazie $\mathcal{B}$. Element w $i$-tym wierszu i $j$-tej kolumnie tej nowej macierzy to wartość formy na wektorach bazowych: $h(p_i, p_j)$.
+Zgodnie z naszym wzorem na formę $h$:
+$$h(p_i, p_j) = p_i^T A p_j$$
+Zauważmy, że wektor $p_i$ to $i$-ta kolumna $P$, więc wektor transponowany $p_i^T$ to $i$-ty wiersz macierzy $P^T$.
+Zatem wyrażenie $p_i^T A p_j$ odpowiada dokładnie procesowi mnożenia $i$-tego wiersza macierzy $P^T$, przez macierz $A$, a następnie przez $j$-tą kolumnę macierzy $P$. Wynikiem tej operacji jest wyraz leżący w $i$-tym wierszu i $j$-tej kolumnie macierzy $P^T A P$.
+Wykazaliśmy, że macierzą formy $h$ w bazie $\mathcal{B}$ jest macierz $P^T A P$. Z założenia o kongruencji wiemy, że $B = P^T A P$.
+Wobec tego macierz $B$ jest macierzą tej samej formy dwuliniowej $h$, ale w bazie $\mathcal{B}$.
 
 ---
 

@@ -4,137 +4,38 @@
     "type": "split",
     "children": [
       {
-        "id": "cf9ce873e8e61106",
+        "id": "32ff11da3764626a",
         "type": "tabs",
         "children": [
           {
-            "id": "9e02c484fdb84e87",
+            "id": "2b12ef7553880ca1",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "AKSO/Assembler/Zestaw rozkazów/Arytmetyka i operacje na bitach/Mnożenie ze znakiem (IMUL).md",
+                "file": "GAL/Prostopadłość/Fakty o przestrzeniach prostopadłych.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Mnożenie ze znakiem (IMUL)"
+              "title": "Fakty o przestrzeniach prostopadłych"
             }
           },
           {
-            "id": "bed0e42d33824ca7",
+            "id": "f1716ec568680f63",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "AKSO/Assembler/Application Binary Interface/Application Binary Interface.md",
+                "file": "GAL/Przestrzenie euklidesowe afiniczne/Obserwacja o wspólnej prostopadłej.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Application Binary Interface"
-            }
-          },
-          {
-            "id": "8ad38c1bd3f70020",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "AKSO/Assembler/Application Binary Interface/Przekazywanie argumentów.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Przekazywanie argumentów"
-            }
-          },
-          {
-            "id": "f603b028af75c75c",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "GAL/Przestrzenie euklidesowe afiniczne/Odległość punktu od przestrzeni afinicznej.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Odległość punktu od przestrzeni afinicznej"
-            }
-          },
-          {
-            "id": "05179ed02b658fea",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "AKSO/Assembler/Zestaw rozkazów/Arytmetyka i operacje na bitach/Mnożenie bez znaku (MUL).md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Mnożenie bez znaku (MUL)"
-            }
-          },
-          {
-            "id": "af7b1a674993fe7d",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "AKSO/Assembler/Wstęp/Rejestry procesora/Architektura x86/Nowe rejestry (R8 - R15).md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Nowe rejestry (R8 - R15)"
-            }
-          },
-          {
-            "id": "37bb9875590c5739",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "AKSO/Assembler/Wstęp/Rejestry procesora/Architektura x86/Rejestry ogólnego przeznaczenia w trybie 64-bitowym.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Rejestry ogólnego przeznaczenia w trybie 64-bitowym"
-            }
-          },
-          {
-            "id": "1fceb27d6d7a511d",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "AKSO/Assembler/Application Binary Interface/Przekazywanie argumentów.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Przekazywanie argumentów"
-            }
-          },
-          {
-            "id": "4cebbd6ad773b132",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "AKSO/Assembler/Application Binary Interface/Zwracanie wartości.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Zwracanie wartości"
+              "title": "Obserwacja o wspólnej prostopadłej"
             }
           }
-        ],
-        "currentTab": 2
+        ]
       }
     ],
     "direction": "vertical"
@@ -166,7 +67,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "rejestr",
+                "query": "",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -187,8 +88,7 @@
               "title": "Bookmarks"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -296,34 +196,35 @@
       "bases:Create new base": false
     }
   },
-  "active": "8ad38c1bd3f70020",
+  "active": "2b12ef7553880ca1",
   "lastOpenFiles": [
-    "AKSO/Assembler/Application Binary Interface/Application Binary Interface.md",
-    "AKSO/Assembler/Zestaw rozkazów/Arytmetyka i operacje na bitach/Mnożenie ze znakiem (IMUL).md",
-    "AKSO/AKSO.md",
-    "GAL/Prostopadłość/Fakty o przestrzeniach prostopadłych.md",
     "GAL/Prostopadłość/Wektor prostopadły do bazy należy do dopełnienia przestrzeni.md",
     "GAL/Prostopadłość/Liniowa niezależność układu prostopadłego.md",
     "GAL/Prostopadłość/Istnienie bazy prostopadłej.md",
     "GAL/Prostopadłość/Układ prostopadły, baza ortogonalna.md",
     "GAL/Prostopadłość/Wektory prostopadłe, dopełnienie ortogonalne podzbioru.md",
+    "GAL/Prostopadłość/Fakty o przestrzeniach prostopadłych.md",
+    "GAL/Rzut prostopadły i ortogonalizacja/Ortogonalizacja Grama-Schmidta.md",
+    "GAL/Rzut prostopadły i ortogonalizacja/Istnienie bazy ortonormalnej.md",
+    "GAL/Rzut prostopadły i ortogonalizacja/Układ ortonormalny.md",
+    "GAL/Rzut prostopadły i ortogonalizacja/Interpretacja rzutu prostopadłego.md",
+    "GAL/Rzut prostopadły i ortogonalizacja/Rzut i symetria prostopadła.md",
+    "GAL/Rzut prostopadły i ortogonalizacja/Współrzędne wektora w bazie prostopadłej.md",
     "GAL/Rzut prostopadły i ortogonalizacja/Obserwacja o rozkładzie wektora.md",
     "GAL/Macierze form dwuliniowych. Kryterium Sylvestera/Fakty o macierzach kongruentnych.md",
+    "GAL/Przestrzenie euklidesowe afiniczne/Przestrzenie euklidesowe afiniczne.md",
+    "GAL/Przestrzenie euklidesowe afiniczne/Obserwacja o wspólnej prostopadłej.md",
+    "Images/Pasted image 20260505093607.png",
     "GAL/Macierze form dwuliniowych. Kryterium Sylvestera/Macierze kongruentne.md",
     "GAL/Macierze form dwuliniowych. Kryterium Sylvestera/Iloczyn skalarny a macierz formy.md",
     "GAL/Macierze form dwuliniowych. Kryterium Sylvestera/Definicja macierzy formy.md",
-    "GAL/Rzut prostopadły i ortogonalizacja/Rzut i symetria prostopadła.md",
-    "GAL/Przestrzenie euklidesowe afiniczne/Odległość punktu od przestrzeni afinicznej.md",
-    "GAL/Macierze form dwuliniowych. Kryterium Sylvestera/Kryterium Sylvestera/Kryterium Sylvestera.md",
-    "GAL/Przestrzenie euklidesowe afiniczne/Przestrzenie euklidesowe afiniczne.md",
-    "GAL/Formy dwuliniowe, iloczyn skalarny/Forma dwuliniowa.md",
-    "GAL/Przestrzenie euklidesowe afiniczne/Odległość punktu od prostej.md",
+    "GAL/Formy dwuliniowe, iloczyn skalarny/Uogólnienia przykładowych nierówności.md",
+    "GAL/Formy dwuliniowe, iloczyn skalarny/Formy dwuliniowe, iloczyn skalarny.md",
+    "GAL/Prostopadłość/Prostopadłość.md",
+    "GAL/Rzut prostopadły i ortogonalizacja/Rzut prostopadły i ortogonalizacja.md",
+    "GAL/Macierze form dwuliniowych. Kryterium Sylvestera/Macierze form dwuliniowych. Kryterium Sylvestera.md",
+    "GAL/Macierz Grama. Miara k-wymiarowa/Macierz Grama. Miara k-wymiarowa.md",
     "GAL/GAL.md",
-    "AKSO/Assembler/Zestaw rozkazów/Arytmetyka i operacje na bitach/Przesunięcia bitowe (SHL, SHR, SAR).md",
-    "AKSO/Assembler/Application Binary Interface/Zarządzanie rejestrami.md",
-    "AKSO/Assembler/Zestaw rozkazów/Arytmetyka i operacje na bitach/Mnożenie bez znaku (MUL).md",
-    "AKSO/Assembler/Application Binary Interface/Zwracanie wartości.md",
-    "AKSO/Assembler/Application Binary Interface/Przekazywanie argumentów.md",
     "Images/Pasted image 20260502162229.png",
     "Images/Pasted image 20260501111635.png",
     "AKSO/Assembler/Zestaw rozkazów/Operacje na blokach pamięci",
@@ -342,7 +243,6 @@
     "Images/Pasted image 20260424195858.png",
     "Images/Pasted image 20260424195855.png",
     "Images/Pasted image 20260424195850.png",
-    "Images/Pasted image 20260422211217.png",
-    "Images/Pasted image 20260422172222.png"
+    "Images/Pasted image 20260422211217.png"
   ]
 }
