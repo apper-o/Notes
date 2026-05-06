@@ -1,2 +1,3 @@
-[[Wielomian dwóch zmiennych]]
-[[Obliczanie niektórych całek dwóch zmiennych]]
+#### [[Wielomian dwóch zmiennych]]
+---
+#### [[Obliczanie niektórych całek dwóch zmiennych]]

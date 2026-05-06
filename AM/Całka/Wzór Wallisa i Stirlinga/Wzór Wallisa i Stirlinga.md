@@ -1,0 +1,3 @@
+#### [[Wzór Wallisa]]
+#### [Wzór Stirlinga]
+

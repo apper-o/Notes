@@ -22,3 +22,16 @@
 #### [[Przekształcenia afiniczne]]
 ---
 #### [[Formy dwuliniowe, iloczyn skalarny]]
+---
+#### [[Prostopadłość]]
+---
+#### [Rzut prostopadły i ortogonalizacja]]
+---
+#### [[Macierze form dwuliniowych. Kryterium Sylvestera]]
+---
+#### [[Przestrzenie euklidesowe afiniczne]]
+---
+#### [[Macierz Grama. Miara k-wymiarowa]]
+
+---
+#### [[Orientacja i iloczyn wektorowy]]

@@ -214,8 +214,10 @@
         "AM/Całka/Całkowanie funkcji wymiernych",
         "AM/Całka/Podstawienia Eulera, podstawienia trygonometryczne",
         "AM/Całka/Całka Newtona",
-        "AM/Całka/28.04.md",
-        "AM/Całka/Przybliżanie całki sumami częściowymi.md"
+        "AM/Całka/Twierdzenie o przybliżaniu całki sumami całkowymi.md",
+        "AM/Całka/Interpretacja geometryczna całki.md",
+        "AM/Całka/Całka Riemanna.md",
+        "AM/Całka/Wzór Wallisa i Stirlinga"
       ],
       "sortOrder": "custom"
     },
@@ -225,7 +227,8 @@
         "AM/Całka/Całka Newtona/Całka oznaczona.md",
         "AM/Całka/Całka Newtona/Własności całki oznaczonej.md",
         "AM/Całka/Całka Newtona/Wnioski z własności całki oznaczonej.md",
-        "AM/Całka/Całka Newtona/Twierdzenie o przybliżaniu całki sumami całkowymi.md"
+        "AM/Całka/Całka Newtona/Całka Newtona a zbieżność jednostajna.md",
+        "AM/Całka/Całka Newtona/Funkcja kawałkami liniowa.md"
       ],
       "sortOrder": "custom"
     },
@@ -253,6 +256,16 @@
         "AM/Całka/Własności całek nieoznaczonych/Liniowość całki.md",
         "AM/Całka/Własności całek nieoznaczonych/Wzór na całkowanie przez części.md",
         "AM/Całka/Własności całek nieoznaczonych/Wzór na całkowanie przez podstawienie.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "AM/Całka/Wzór Wallisa i Stirlinga": {
+      "children": [
+        "AM/Całka/Wzór Wallisa i Stirlinga/Wzór Wallisa i Stirlinga.md",
+        "AM/Całka/Wzór Wallisa i Stirlinga/Wzór Wallisa.md",
+        "AM/Całka/Wzór Wallisa i Stirlinga/Wzór Stirlinga.md",
+        "AM/Całka/Wzór Wallisa i Stirlinga/Wzór na wielokrotne całkowanie przez części.md",
+        "AM/Całka/Wzór Wallisa i Stirlinga/Wzór Taylora z resztą w postaci całkowej.md"
       ],
       "sortOrder": "custom"
     },
@@ -617,7 +630,9 @@
         "GAL/Rzut prostopadły i ortogonalizacja",
         "GAL/Macierze form dwuliniowych. Kryterium Sylvestera",
         "GAL/Przestrzenie euklidesowe afiniczne",
-        "GAL/Macierz Grama. Miara k-wymiarowa"
+        "GAL/Macierz Grama. Miara k-wymiarowa",
+        "GAL/Orientacja i iloczyn wektorowy",
+        "GAL/Izometrie liniowe i afiniczne"
       ],
       "sortOrder": "custom"
     },
@@ -684,6 +699,10 @@
       ],
       "sortOrder": "custom"
     },
+    "GAL/Izometrie liniowe i afiniczne": {
+      "children": [],
+      "sortOrder": "custom"
+    },
     "GAL/Macierz Grama. Miara k-wymiarowa": {
       "children": [
         "GAL/Macierz Grama. Miara k-wymiarowa/Macierz Grama. Miara k-wymiarowa.md",
@@ -721,6 +740,16 @@
         "GAL/Macierze form dwuliniowych. Kryterium Sylvestera/Kryterium Sylvestera/Kryterium Sylvestera.md",
         "GAL/Macierze form dwuliniowych. Kryterium Sylvestera/Kryterium Sylvestera/Macierz symetryczna.md",
         "GAL/Macierze form dwuliniowych. Kryterium Sylvestera/Kryterium Sylvestera/Główne minory wiodące macierzy kwadratowej.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "GAL/Orientacja i iloczyn wektorowy": {
+      "children": [
+        "GAL/Orientacja i iloczyn wektorowy/Orientacja i iloczyn wektorowy.md",
+        "GAL/Orientacja i iloczyn wektorowy/Bazy zgodnie i przeciwnie zorientowane.md",
+        "GAL/Orientacja i iloczyn wektorowy/Orientacja.md",
+        "GAL/Orientacja i iloczyn wektorowy/Automorfizmy zachowujące orientację.md",
+        "GAL/Orientacja i iloczyn wektorowy/Iloczyn wektorowy.md"
       ],
       "sortOrder": "custom"
     },
@@ -984,7 +1013,10 @@
         "Images/Pasted image 20260424223250.png",
         "Images/MaszynaTuringa1.png",
         "Images/Pasted image 20260501111635.png",
-        "Images/Pasted image 20260502162229.png"
+        "Images/Pasted image 20260502162229.png",
+        "Images/Pasted image 20260505093607.png",
+        "Images/Calkageo.png",
+        "Images/Pasted image 20260506194652.png"
       ],
       "sortOrder": "custom"
     },

@@ -28,4 +28,3 @@ $$
 $$
 $S_N$ są sumami częściowymi szeregu zbieżnego. Z warunku Cauchy'ego wynika że istnieje takie $p_o$, że dla wszystkich $k, l \ge p_0$ zachodzi nierówność $|S_k - S_l| \le \eta$. Z nierówności trójkąta otrzymujemy zatem dla $p \ge p_0$ i dowolnego $q \in \N$
 $$|\psi_{p,q}(z)| \le |z-1|\cdot \eta \cdot \sum_{j=0}^{p+q-1} |z|^j \le |z-1|\cdot \eta \cdot \sum_{j=0}^\infty |z|^j = \eta \cdot \frac {|1-z|}{1-|z|}$$
-???

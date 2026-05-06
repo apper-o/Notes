@@ -4,4 +4,6 @@
 ---
 #### [[Wnioski z własności całki oznaczonej]]
 ---
-#### [[Twierdzenie o przybliżaniu całki sumami całkowymi]]
+#### [[Całka Newtona a zbieżność jednostajna]]
+---
+#### [[Funkcja kawałkami liniowa]]
