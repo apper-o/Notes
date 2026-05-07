@@ -57,11 +57,11 @@ $$\qed$$
 ---
 
 *Dowód twierdzenia.* 
-$(1) \implies (2)$. Wybieramy $p_0 \in H$. Definiujemy $\phi: T(H) \to T(M)$ jako
+$(1) \implies (2)$. Załóżmy, że $f$ zachowuje kombinacje afiniczne. Wybieramy $p_0 \in H$. Definiujemy $\phi: T(H) \to T(M)$ jako
 $$\phi(\alpha) = \overrightarrow{f(p_0)f(p_0+\alpha)}$$
-Należy wykazać, że $\phi$ jest liniowe.
+dla $\alpha = p - p_0$ dla dowolnego punktu $p \in H$. Należy wykazać, że $\phi$ jest liniowe.
 
-Niech $\alpha, \beta \in T(H)$. Wówczas $p_0, \alpha, \beta$ jest kombinacją afiniczną punktów $p_0, p_0 + \alpha, p_0 + \beta$ z wagami $-1, 1,1$. Z założenia (1) dostajemy
+Niech $\alpha, \beta \in T(H)$. Wówczas $p_0 + \alpha + \beta$ jest kombinacją afiniczną punktów $p_0, p_0 + \alpha, p_0 + \beta$ z wagami $-1, 1,1$. Z założenia (1) dostajemy
 $$f(p_0+\alpha+\beta) = -f(p_0)+f(p_0 + \alpha) + f(p_0 + \beta)$$
 Z definicji $\phi$ mamy
 $$
@@ -91,19 +91,20 @@ $$
 Zatem $\phi$ jest przekształceniem liniowym. Możemy też wykazać, że przyjmując $q_0 = f(p_0)$ mamy 
 $$f(p) = f(p_0 + \overrightarrow{p_0p}) -f(p_0) + f(p_0) = q_0 + \phi(\overrightarrow{p_0p})$$
 
-$(2) \implies (1)$. Zakładamy, że istnieje przekształcenie liniowe $\phi : T(H) \to T(M)$ oraz $s_0 \in H, t_0 \in M$ takie, że dla $p \in H$ mamy 
-$$f(p) = t_0 + \phi(\overrightarrow {s_0p}) \quad \quad \text{ oraz } \quad \quad f(s_0)= t_0$$
-Dla każdych punktów $p_0, \ldots, p_k \in H$ oraz wag $a_0, \ldots, a_k \in K$ mamy
-$$\sum a_i p_i = s_0 - \sum a_is_0 + \sum a_ip_i = s_0 + a_0 \overrightarrow{s_0p_0} + \ldots + a_k\overrightarrow{s_0p_k}$$
-Zatem
+$(2) \implies (1)$. Załóżmy, że $f$ jest przekształceniem afinicznym. Wówczas istnieje przekształcenie liniowe $\phi : T(H) \to T(M)$ oraz punkty $h_0 \in H, m_0 \in M$ takie, że dla każdego punktu $p \in H$ mamy:
+$$f(p) = m_0 + \phi(\overrightarrow {h_0p}) \quad \quad \text{ oraz } \quad \quad f(h_0)= m_0$$
+Rozpatrzmy dowolną kombinację liniową. Dla punktów $p_0, \ldots, p_k \in H$ oraz wag $a_0, \ldots, a_k \in K$ mamy:
+$$\sum a_i p_i = h_0 - \sum a_ih_0 + \sum a_ip_i = h_0 + a_0 \overrightarrow{h_0p_0} + \ldots + a_k\overrightarrow{h_0p_k}$$
+Zatem nakładając przekształcenie afiniczne na dowolną kombinację afiniczną otrzymujemy:
 $$
 \begin{align*}
-f(a_0p_0 + \ldots + a_kp_k) &= f(s_0 + a_0\overrightarrow{s_0p_0} + \ldots + a_k\overrightarrow{s_0p_k}) \\
-&\overset{\text{Obs. 2}}{=} t_0 + \phi(a_0\overrightarrow{s_0p_0} + \ldots + \phi(a_k\overrightarrow{s_0p_k}) \\
-&\overset{\text{Obs. 3}}{=} t_0 + a_0\overrightarrow{f(s_0)f(p_0)} + \ldots + a_k\overrightarrow{f(s_0)f(p_k)} \\ 
-&= t_0 + a_0\overrightarrow{t_0f(p_0)} + \ldots + a_k\overrightarrow{t_0f(p_k)} \\ 
-&= a_0(t_0 + \overrightarrow{t_0f(p_0)}) + \ldots + a_k(t_0+\overrightarrow{t_0f(p_k)}) \\
+f(a_0p_0 + \ldots + a_kp_k) &= f(h_0 + a_0\overrightarrow{h_0p_0} + \ldots + a_k\overrightarrow{h_0p_k}) \\
+&\overset{\text{Obs. 2}}{=} m_0 + \phi(a_0\overrightarrow{h_0p_0} + \ldots + \phi(a_k\overrightarrow{h_0p_k}) \\
+&\overset{\text{Obs. 3}}{=} m_0 + a_0\overrightarrow{f(h_0)f(p_0)} + \ldots + a_k\overrightarrow{f(h_0)f(p_k)} \\ 
+&= (\sum_{i=0}^k a_i)m_0 + a_0\overrightarrow{m_0f(p_0)} + \ldots + a_k\overrightarrow{m_0f(p_k)} \\ 
+&= a_0(m_0 + \overrightarrow{m_0f(p_0)}) + \ldots + a_k(m_0+\overrightarrow{m_0f(p_k)}) \\
 &= a_0f(p_0)+\ldots + a_kf(p_k)
 \end{align*}
 $$
+czyli $f$ zachowuje kombinacje afiniczne.
 $$\qed$$

@@ -4,53 +4,24 @@
     "type": "split",
     "children": [
       {
-        "id": "442c299187482244",
+        "id": "669d18d422de3542",
         "type": "tabs",
         "children": [
           {
-            "id": "6fc77eaaad21b2ee",
+            "id": "cc8e94af3628973b",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "GAL/GAL.md",
+                "file": "GAL/Przestrzenie euklidesowe afiniczne/Rzut i symetria prostopadła (afiniczna).md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "GAL"
-            }
-          },
-          {
-            "id": "bf33be3e15f8561d",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "GAL/Orientacja i iloczyn wektorowy/Orientacja i iloczyn wektorowy.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Orientacja i iloczyn wektorowy"
-            }
-          },
-          {
-            "id": "b85130ae94859a4b",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "GAL/Orientacja i iloczyn wektorowy/Orientacja i iloczyn wektorowy.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Orientacja i iloczyn wektorowy"
+              "title": "Rzut i symetria prostopadła (afiniczna)"
             }
           }
-        ],
-        "currentTab": 2
+        ]
       }
     ],
     "direction": "vertical"
@@ -211,8 +182,29 @@
       "bases:Create new base": false
     }
   },
-  "active": "b85130ae94859a4b",
+  "active": "cc8e94af3628973b",
   "lastOpenFiles": [
+    "GAL/Przestrzenie euklidesowe afiniczne/Odległość punktu od przestrzeni afinicznej.md",
+    "GAL/Przestrzenie euklidesowe afiniczne/Odległość punktu od prostej.md",
+    "GAL/Przestrzenie euklidesowe afiniczne/Obserwacja o wspólnej prostopadłej.md",
+    "GAL/Przestrzenie euklidesowe afiniczne/Odległość podzbiorów przestrzeni afinicznej.md",
+    "GAL/Przestrzenie euklidesowe afiniczne/Rzut i symetria prostopadła (afiniczna).md",
+    "GAL/Przestrzenie euklidesowe afiniczne/Prostopadły układ bazowy.md",
+    "GAL/Przestrzenie euklidesowe afiniczne/Definicja przestrzeni euklidesowej afinicznej.md",
+    "GAL/Macierze form dwuliniowych. Kryterium Sylvestera/Fakty o macierzach kongruentnych.md",
+    "GAL/Macierze form dwuliniowych. Kryterium Sylvestera/Iloczyn skalarny a macierz formy.md",
+    "GAL/Formy dwuliniowe, iloczyn skalarny/Uogólnienia przykładowych nierówności.md",
+    "GAL/Prostopadłość/Liniowa niezależność układu prostopadłego.md",
+    "GAL/Macierze form dwuliniowych. Kryterium Sylvestera/Definicja macierzy formy.md",
+    "GAL/Macierze form dwuliniowych. Kryterium Sylvestera/Macierze form dwuliniowych. Kryterium Sylvestera.md",
+    "GAL/Prostopadłość/Fakty o przestrzeniach prostopadłych.md",
+    "GAL/Prostopadłość/Wektor prostopadły do bazy należy do dopełnienia przestrzeni.md",
+    "GAL/Prostopadłość/Wektory prostopadłe, dopełnienie ortogonalne podzbioru.md",
+    "GAL/Prostopadłość/Prostopadłość.md",
+    "GAL/Przekształcenia afiniczne/Izomorfizm afiniczny.md",
+    "GAL/Przekształcenia afiniczne/Jednoznaczność przekształcenia afinicznego na bazie punktowej.md",
+    "GAL/Przekształcenia afiniczne/Definicja przekształcenia afinicznego/Definicja przekształcenia afinicznego.md",
+    "GAL/Przekształcenia afiniczne/Przekształcenia afiniczne.md",
     "GAL/Orientacja i iloczyn wektorowy/Automorfizmy zachowujące orientację.md",
     "GAL/GAL.md",
     "GAL/Orientacja i iloczyn wektorowy",
@@ -221,28 +213,8 @@
     "Images/Pasted image 20260506194652.png",
     "GAL/Orientacja i iloczyn wektorowy/Orientacja i iloczyn wektorowy.md",
     "GAL/Orientacja i iloczyn wektorowy/Orientacja.md",
-    "GAL/Orientacja i iloczyn wektorowy/Bazy zgodnie i przeciwnie zorientowane.md",
-    "AM/Całka/Całka Newtona/Całka Newtona a zbieżność jednostajna.md",
-    "AM/Całka/Wzór Wallisa i Stirlinga/Wzór Wallisa.md",
-    "AM/Całka/Wzór Wallisa i Stirlinga/Wzór Taylora z resztą w postaci całkowej.md",
-    "AM/Całka/Wzór Wallisa i Stirlinga/Wzór na wielokrotne całkowanie przez części.md",
-    "AM/Całka/Wzór Wallisa i Stirlinga/Wzór Stirlinga.md",
-    "AM/Całka/Wzór Wallisa i Stirlinga/Wzór Wallisa i Stirlinga.md",
-    "AM/Całka/Całka Riemanna.md",
-    "AM/Całka/Całka Newtona/Funkcja kawałkami liniowa.md",
     "AM/Całka/Wzór Wallisa i Stirlinga",
-    "AM/Całka/Całka Newtona/Całka Newtona.md",
-    "AM/Całka/Interpretacja geometryczna całki.md",
     "Images/Calkageo.png",
-    "AM/Całka/Twierdzenie o przybliżaniu całki sumami całkowymi.md",
-    "AM/Całka/Całka Newtona/Wnioski z własności całki oznaczonej.md",
-    "AM/Całka/Całka Newtona/Własności całki oznaczonej.md",
-    "AM/Całka/Całka Newtona/Całka oznaczona.md",
-    "AM/Całka/Podstawienia Eulera, podstawienia trygonometryczne/Podstawienia Eulera, podstawienia trygonometryczne.md",
-    "AM/Całka/Podstawienia Eulera, podstawienia trygonometryczne/Obliczanie niektórych całek dwóch zmiennych.md",
-    "AM/Całka/Podstawienia Eulera, podstawienia trygonometryczne/Wielomian dwóch zmiennych.md",
-    "AM/Całka/Całkowanie funkcji wymiernych/Całkowanie funkcji wymiernych.md",
-    "AM/Całka/Całkowanie funkcji wymiernych/Twierdzenie o rozkładzie funkcji wymiernej na ułamki proste.md",
     "Images/Pasted image 20260505093607.png",
     "Images/Pasted image 20260502162229.png",
     "Images/Pasted image 20260501111635.png",

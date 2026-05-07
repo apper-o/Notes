@@ -4,7 +4,6 @@ Jeżeli $A \cap B = \emptyset$ to istnieje prosta $L \subseteq X$ prostopadła z
 $$L \cap A \ne \emptyset \quad \quad \quad L\cap B \ne \emptyset$$
 Dla dowolnych punktów $p \in L \cap A$ oraz $q \in L \cap B$ mamy 
 $$\rho(A, B) = ||\overrightarrow{pq}||$$
-
 *Dowód.* Skoro $A \cap B = \emptyset$ to $T(A) + T(B) \ne T(X)$, bo w przeciwnym wypadku biorąc dowolne punktu $a \in A$ oraz $b \in B$ dostalibyśmy $$\overrightarrow {ab} \in T(A) + T(B)$$czyli $\overrightarrow{ab} = v_a+v_b$ dla $v_a \in T(A), v_b \in T(B).$ Wówczas $a+v_a = b-v_b$ jednak lewa strona należy do $A,$ a prawa do $B$ co jest niemożliwe skoro $A \cap B = \emptyset$.
 
 Niech $a \in A, b \in B$ oraz zrzutujmy $\vec {ab}$ na $(T(A) +T(B))^\perp$. Rzut ten nie zależy od wyboru $a, b$. Weźmy bowiem $c \in A, d \in B$ i również zrzutujmy $\vec{cd}$ na $(T(A) + T(B))^\perp$. Dokładniej niech $b -a = v_1 + v_2$ oraz $d - c = u_1 + u_2$ dla $v_1, u_1 \in T(A) + T(B)$ oraz $v_2, u_2 \in (T(A) + T(B))^\perp$. Wówczas:
