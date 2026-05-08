@@ -627,8 +627,7 @@
         "GAL/Macierze form dwuliniowych. Kryterium Sylvestera",
         "GAL/Przestrzenie euklidesowe afiniczne",
         "GAL/Macierz Grama. Miara k-wymiarowa",
-        "GAL/Orientacja i iloczyn wektorowy",
-        "GAL/Izometrie liniowe i afiniczne"
+        "GAL/Orientacja i iloczyn wektorowy"
       ],
       "sortOrder": "custom"
     },
@@ -693,10 +692,6 @@
         "GAL/Formy dwuliniowe, iloczyn skalarny/Uogólnienia przykładowych nierówności.md",
         "GAL/Formy dwuliniowe, iloczyn skalarny/Kąt między wektorami.md"
       ],
-      "sortOrder": "custom"
-    },
-    "GAL/Izometrie liniowe i afiniczne": {
-      "children": [],
       "sortOrder": "custom"
     },
     "GAL/Macierz Grama. Miara k-wymiarowa": {
@@ -1021,7 +1016,7 @@
     },
     "JAiO": {
       "children": [
-        "JAiO/Słowa i języki",
+        "JAiO/Podstawowe pojęcia",
         "JAiO/Automaty",
         "JAiO/Języki regularne",
         "JAiO/Podstawienia.md",
@@ -1170,9 +1165,9 @@
       ],
       "sortOrder": "custom"
     },
-    "JAiO/Słowa i języki": {
+    "JAiO/Podstawowe pojęcia": {
       "children": [
-        "JAiO/Słowa i języki/Słowa i języki.md"
+        "JAiO/Podstawowe pojęcia/Podstawowe pojęcia.md"
       ],
       "sortOrder": "custom"
     },
