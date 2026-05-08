@@ -25,46 +25,41 @@
     "AKSO/Architektura Komputerów": {
       "children": [
         "AKSO/Architektura Komputerów/Architektura Komputerów.md",
-        "AKSO/Architektura Komputerów/Arytmetyka procesora",
+        "AKSO/Architektura Komputerów/Pojęcia wstępne",
         "AKSO/Architektura Komputerów/Architektura von Neumanna",
-        "AKSO/Architektura Komputerów/CISC vs RISC.md",
-        "AKSO/Architektura Komputerów/Podstawowe jednostki danych",
-        "AKSO/Architektura Komputerów/Słowo maszynowe, szyna danych, szyna adresowa",
-        "AKSO/Architektura Komputerów/Hierarchia pamięci.md"
+        "AKSO/Architektura Komputerów/Architektura Harwardzka.md",
+        "AKSO/Architektura Komputerów/CISC vs RISC.md"
       ],
       "sortOrder": "custom"
     },
     "AKSO/Architektura Komputerów/Architektura von Neumanna": {
       "children": [
+        "AKSO/Architektura Komputerów/Architektura von Neumanna/Arytmetyka procesora",
         "AKSO/Architektura Komputerów/Architektura von Neumanna/CPU - z czego składa się procesor.md",
-        "AKSO/Architektura Komputerów/Architektura von Neumanna/Cykl rozkazowy (FDE - Fetch, Decode, Execute).md",
         "AKSO/Architektura Komputerów/Architektura von Neumanna/Urządzenia Wejścia-Wyjścia (I-O).md",
         "AKSO/Architektura Komputerów/Architektura von Neumanna/Wąskie gardło von Neumanna (Von Neumann bottleneck).md",
         "AKSO/Architektura Komputerów/Architektura von Neumanna/Zegar (Clock) i taktowanie.md",
+        "AKSO/Architektura Komputerów/Architektura von Neumanna/Cykl rozkazowy (FDE - Fetch, Decode, Execute).md",
         "AKSO/Architektura Komputerów/Architektura von Neumanna/Architektura von Neumanna.md"
       ],
       "sortOrder": "custom"
     },
-    "AKSO/Architektura Komputerów/Arytmetyka procesora": {
+    "AKSO/Architektura Komputerów/Architektura von Neumanna/Arytmetyka procesora": {
       "children": [
-        "AKSO/Architektura Komputerów/Arytmetyka procesora/Organizacja bajtów w pamięci (Endianness).md",
-        "AKSO/Architektura Komputerów/Arytmetyka procesora/Rejestry stanu w architekturze x86.md",
-        "AKSO/Architektura Komputerów/Arytmetyka procesora/Dlaczego powszechnie używamy kodu U2?.md",
-        "AKSO/Architektura Komputerów/Arytmetyka procesora/Arytmetyka procesora.md"
+        "AKSO/Architektura Komputerów/Architektura von Neumanna/Arytmetyka procesora/Dlaczego powszechnie używamy kodu U2?.md",
+        "AKSO/Architektura Komputerów/Architektura von Neumanna/Arytmetyka procesora/Organizacja bajtów w pamięci (Endianness).md",
+        "AKSO/Architektura Komputerów/Architektura von Neumanna/Arytmetyka procesora/Arytmetyka procesora.md"
       ],
       "sortOrder": "custom"
     },
-    "AKSO/Architektura Komputerów/Podstawowe jednostki danych": {
+    "AKSO/Architektura Komputerów/Pojęcia wstępne": {
       "children": [
-        "AKSO/Architektura Komputerów/Podstawowe jednostki danych/Podstawowe jednostki danych.md"
-      ],
-      "sortOrder": "custom"
-    },
-    "AKSO/Architektura Komputerów/Słowo maszynowe, szyna danych, szyna adresowa": {
-      "children": [
-        "AKSO/Architektura Komputerów/Słowo maszynowe, szyna danych, szyna adresowa/Szyna danych i szyna adresowa.md",
-        "AKSO/Architektura Komputerów/Słowo maszynowe, szyna danych, szyna adresowa/Słowo maszynowe, szyna danych, szyna adresowa.md",
-        "AKSO/Architektura Komputerów/Słowo maszynowe, szyna danych, szyna adresowa/Słowo maszynowe.md"
+        "AKSO/Architektura Komputerów/Pojęcia wstępne/Pojęcia wstępne.md",
+        "AKSO/Architektura Komputerów/Pojęcia wstępne/Podstawowe jednostki danych.md",
+        "AKSO/Architektura Komputerów/Pojęcia wstępne/Słowo maszynowe.md",
+        "AKSO/Architektura Komputerów/Pojęcia wstępne/Szyna danych i szyna adresowa.md",
+        "AKSO/Architektura Komputerów/Pojęcia wstępne/Hierarchia pamięci.md",
+        "AKSO/Architektura Komputerów/Pojęcia wstępne/Architektura a organizacja komputera.md"
       ],
       "sortOrder": "custom"
     },
@@ -112,6 +107,7 @@
         "AKSO/Assembler/Wstęp/Rejestry procesora/Architektura x86/Rejestry ogólnego przeznaczenia w trybie 64-bitowym.md",
         "AKSO/Assembler/Wstęp/Rejestry procesora/Architektura x86/Nowe rejestry (R8 - R15).md",
         "AKSO/Assembler/Wstęp/Rejestry procesora/Architektura x86/Rejestry specjalne.md",
+        "AKSO/Assembler/Wstęp/Rejestry procesora/Architektura x86/Rejestry stanu.md",
         "AKSO/Assembler/Wstęp/Rejestry procesora/Architektura x86/Architektura x86.md"
       ],
       "sortOrder": "custom"
@@ -631,7 +627,8 @@
         "GAL/Macierze form dwuliniowych. Kryterium Sylvestera",
         "GAL/Przestrzenie euklidesowe afiniczne",
         "GAL/Macierz Grama. Miara k-wymiarowa",
-        "GAL/Orientacja i iloczyn wektorowy"
+        "GAL/Orientacja i iloczyn wektorowy",
+        "GAL/Izometrie liniowe i afiniczne"
       ],
       "sortOrder": "custom"
     },
@@ -696,6 +693,10 @@
         "GAL/Formy dwuliniowe, iloczyn skalarny/Uogólnienia przykładowych nierówności.md",
         "GAL/Formy dwuliniowe, iloczyn skalarny/Kąt między wektorami.md"
       ],
+      "sortOrder": "custom"
+    },
+    "GAL/Izometrie liniowe i afiniczne": {
+      "children": [],
       "sortOrder": "custom"
     },
     "GAL/Macierz Grama. Miara k-wymiarowa": {
@@ -1011,7 +1012,10 @@
         "Images/Pasted image 20260502162229.png",
         "Images/Pasted image 20260505093607.png",
         "Images/Calkageo.png",
-        "Images/Pasted image 20260506194652.png"
+        "Images/Pasted image 20260506194652.png",
+        "Images/Screencast from 2026-05-08 14-00-25.webm",
+        "Images/Screencast from 2026-05-08 14-00-25 1.webm",
+        "Images/Screencast from 2026-05-08 14-25-21.webm"
       ],
       "sortOrder": "custom"
     },
