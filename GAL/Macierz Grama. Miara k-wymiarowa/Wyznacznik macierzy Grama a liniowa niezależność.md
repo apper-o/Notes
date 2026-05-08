@@ -23,4 +23,4 @@ $$\begin{bmatrix}
 \end{bmatrix}$$
 zatem wykonując ciąg operacji polegających na odejmowaniu od $i$-tej kolumny $j$-tej przemnożonej przez $a_j$ uzyskujemy wyzerowanie $i$-tej kolumny. Otrzymujemy w ten sposób $\dim A < k$. Mamy
 $$\r(XY) \le \min\{r(x), r(Y)\}$$
-a zatem $\r(G(\alpha_1, \ldots, \alpha_k)) = \r(A^TA) \le \min\{r(A^T), r(A)\} = r(A) < k$. Ostatecznie $W(\alpha_1,\ldots,\alpha_k) > 0$.
+a zatem $\r(G(\alpha_1, \ldots, \alpha_k)) = \r(A^TA) \le \min\{r(A^T), r(A)\} = r(A) < k$. Ostatecznie $W(\alpha_1,\ldots,\alpha_k) = 0$.

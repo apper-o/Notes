@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "GAL/Przestrzenie euklidesowe afiniczne/Rzut i symetria prostopadła (afiniczna).md",
+                "file": "GAL/Rzut prostopadły i ortogonalizacja/Interpretacja rzutu prostopadłego.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Rzut i symetria prostopadła (afiniczna)"
+              "title": "Interpretacja rzutu prostopadłego"
             }
           }
         ]
@@ -184,11 +184,20 @@
   },
   "active": "cc8e94af3628973b",
   "lastOpenFiles": [
+    "GAL/Macierz Grama. Miara k-wymiarowa/Operacje elementarne a wyznacznik Grama.md",
+    "GAL/Macierz Grama. Miara k-wymiarowa/Wyznacznik macierzy Grama a liniowa niezależność.md",
+    "GAL/Macierz Grama. Miara k-wymiarowa/Wyliczanie wartości iloczynu skalarnego za pomocą macierzy Grama.md",
+    "GAL/Macierz Grama. Miara k-wymiarowa/Definicja macierzy Grama.md",
+    "GAL/Macierz Grama. Miara k-wymiarowa/Objętość równoległościanu przy endomorfizmie liniowym.md",
+    "GAL/Macierz Grama. Miara k-wymiarowa/Równoległościan w przestrzeni afinicznej.md",
+    "GAL/Macierz Grama. Miara k-wymiarowa/Miara n-wymiarowa.md",
+    "GAL/Macierz Grama. Miara k-wymiarowa/Iloczyn pola podstawy i wysokości.md",
+    "GAL/Przestrzenie euklidesowe afiniczne/Obserwacja o wspólnej prostopadłej.md",
+    "GAL/Przestrzenie euklidesowe afiniczne/Przestrzenie euklidesowe afiniczne.md",
+    "GAL/Przestrzenie euklidesowe afiniczne/Rzut i symetria prostopadła (afiniczna).md",
     "GAL/Przestrzenie euklidesowe afiniczne/Odległość punktu od przestrzeni afinicznej.md",
     "GAL/Przestrzenie euklidesowe afiniczne/Odległość punktu od prostej.md",
-    "GAL/Przestrzenie euklidesowe afiniczne/Obserwacja o wspólnej prostopadłej.md",
     "GAL/Przestrzenie euklidesowe afiniczne/Odległość podzbiorów przestrzeni afinicznej.md",
-    "GAL/Przestrzenie euklidesowe afiniczne/Rzut i symetria prostopadła (afiniczna).md",
     "GAL/Przestrzenie euklidesowe afiniczne/Prostopadły układ bazowy.md",
     "GAL/Przestrzenie euklidesowe afiniczne/Definicja przestrzeni euklidesowej afinicznej.md",
     "GAL/Macierze form dwuliniowych. Kryterium Sylvestera/Fakty o macierzach kongruentnych.md",
@@ -201,18 +210,9 @@
     "GAL/Prostopadłość/Wektor prostopadły do bazy należy do dopełnienia przestrzeni.md",
     "GAL/Prostopadłość/Wektory prostopadłe, dopełnienie ortogonalne podzbioru.md",
     "GAL/Prostopadłość/Prostopadłość.md",
-    "GAL/Przekształcenia afiniczne/Izomorfizm afiniczny.md",
-    "GAL/Przekształcenia afiniczne/Jednoznaczność przekształcenia afinicznego na bazie punktowej.md",
-    "GAL/Przekształcenia afiniczne/Definicja przekształcenia afinicznego/Definicja przekształcenia afinicznego.md",
-    "GAL/Przekształcenia afiniczne/Przekształcenia afiniczne.md",
-    "GAL/Orientacja i iloczyn wektorowy/Automorfizmy zachowujące orientację.md",
-    "GAL/GAL.md",
     "GAL/Orientacja i iloczyn wektorowy",
-    "GAL/Orientacja i iloczyn wektorowy/Iloczyn wektorowy.md",
     "GAL/Izometrie liniowe i afiniczne",
     "Images/Pasted image 20260506194652.png",
-    "GAL/Orientacja i iloczyn wektorowy/Orientacja i iloczyn wektorowy.md",
-    "GAL/Orientacja i iloczyn wektorowy/Orientacja.md",
     "AM/Całka/Wzór Wallisa i Stirlinga",
     "Images/Calkageo.png",
     "Images/Pasted image 20260505093607.png",

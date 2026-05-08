@@ -1,3 +1,4 @@
+
 >[!definition]
 >Niech $\alpha_1, \ldots, \alpha_k$ będzie układem wektorów przestrzeni euklidesowej $(V, \langle, \rangle)$. 
 >
