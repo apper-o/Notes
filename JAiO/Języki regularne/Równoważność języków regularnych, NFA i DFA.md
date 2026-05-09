@@ -41,4 +41,16 @@ $(3) \implies (1)$. W tym przypadku również stosujemy indukcję - tym razem po
 ![[Pasted image 20260509192433.png]]
 co stanowi bazę indukcyjną. Pozostaje udowodnić, że dla ustalonych wyrażeń regularnych $\mathcal {E, F}$ oraz automatów $\mathcal {A_E, A_F}$ spełniających $L(\mathcal E) = L(\mathcal{A_E})$, $L(\mathcal F) = L(\mathcal{A_F})$ istnieje konstrukcja automatów rozpoznających języki wyrażeń: $\mathcal E^*, \mathcal{EF}, \mathcal {E}+\mathcal{F}$.
 
-$
+**Wyrażenie** $\mathcal E + \mathcal F$: należy rozważyć automat składający się z 2 automatów:
+$$\mathcal{A_E} = \langle Q_\mathcal E, \Sigma, I_\mathcal E, F_\mathcal E, \delta_\mathcal E \rangle, \quad \quad \mathcal A_{\mathcal F} = \langle Q_{\mathcal F}, \Sigma, I_{\mathcal F}, F_{\mathcal F}, \delta_{\mathcal F} \rangle$$
+Definiujemy sumę rozłączną automatów $\mathcal {A_E}, \mathcal {A_F}$ jako $$\langle Q_\mathcal E \times \{0\} \cup Q_\mathcal F \times \{1\}, \Sigma, I_\mathcal E \times \{0\} \cup I_\mathcal F \times \{1\}, F_\mathcal E \times \{0\} \cup F_\mathcal F \times \{1\}, \delta \rangle$$gdzie $\delta = \{ ((q, x), a, (p, x)) \mid (q, a, p) \in \delta_{\mathcal{E}} \wedge x = 0 \vee (q, a, p) \in \delta_{\mathcal{F}} \wedge x = 1 \}$. 
+![[Pasted image 20260509204601.png]]
+
+**Wyrażenie $\mathcal{EF}$:** Rysujemy automaty $\mathcal {A_E}$ oraz $\mathcal {A_F}$ obok siebie, a następnie: 
+1. dodajemy tranzycje $(f, \eps, i)$ dla wszystkich $f \in F_\mathcal E$ i $i \in I_\mathcal F$
+2. usuwamy ze zbioru stanów końcowych wszystkie stany $F_\mathcal E$ 
+3. usuwamy ze zbioru stanów początkowych wszystkie stany $I_\mathcal F$.
+![[Pasted image 20260509205149.png]]
+
+**Wyrażenie $\mathcal E^*$:** dodajemy do $\mathcal E$ tranzycje po $\eps$ ze stanów akceptujących do początkowych. Należy również zadbać o akceptację słowa $\eps$ dodając nowy stan początkowy będący jednocześnie stanem akceptującym.
+![[Pasted image 20260509205411.png]]
