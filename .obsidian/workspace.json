@@ -4,21 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "669d18d422de3542",
+        "id": "11ef7c0016dbc609",
         "type": "tabs",
         "children": [
           {
-            "id": "cc8e94af3628973b",
+            "id": "7ff14791d3dafb85",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "AM/Rachunek różniczkowy/Wstępne informacje/Wstępne informacje.md",
+                "file": "JAiO/Języki regularne/Równoważność języków regularnych, NFA i DFA.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Wstępne informacje"
+              "title": "Równoważność języków regularnych, NFA i DFA"
             }
           }
         ]
@@ -182,8 +182,14 @@
       "bases:Create new base": false
     }
   },
-  "active": "cc8e94af3628973b",
+  "active": "7ff14791d3dafb85",
   "lastOpenFiles": [
+    "Images/Pasted image 20260509192433.png",
+    "Images/Pasted image 20260509192024.png",
+    "Images/Pasted image 20260509190127.png",
+    "JAiO/Podstawowe pojęcia/Podstawowe pojęcia.md",
+    "JAiO/Języki bezkontekstowe/Języki bezkontekstowe.md",
+    "AM/Rachunek różniczkowy/Wstępne informacje/Wstępne informacje.md",
     "AM/Rachunek różniczkowy/Wzór Taylora/Wzór Taylora.md",
     "AM/Rachunek różniczkowy/Wzór Taylora/Terminologia/Terminologia.md",
     "AM/Całka/Całka Riemanna/Zbiór miary zero (Lebesgue'a).md",
@@ -208,10 +214,6 @@
     "GAL/Macierz Grama. Miara k-wymiarowa/Sympleks.md",
     "GAL/Macierz Grama. Miara k-wymiarowa/Objętość równoległościanu przy endomorfizmie liniowym.md",
     "GAL/Macierz Grama. Miara k-wymiarowa/Równoległościan w przestrzeni afinicznej.md",
-    "GAL/Macierz Grama. Miara k-wymiarowa/Operacje elementarne a wyznacznik Grama.md",
-    "GAL/Macierz Grama. Miara k-wymiarowa/Wyznacznik macierzy Grama a liniowa niezależność.md",
-    "GAL/Macierz Grama. Miara k-wymiarowa/Wyliczanie wartości iloczynu skalarnego za pomocą macierzy Grama.md",
-    "GAL/Macierz Grama. Miara k-wymiarowa/Definicja macierzy Grama.md",
     "Images/Pasted image 20260508204419.png",
     "Images/Pasted image 20260508203341.png",
     "JAiO/Podstawowe pojęcia",
@@ -227,8 +229,6 @@
     "Images/Calkageo.png",
     "Images/Pasted image 20260505093607.png",
     "Images/Pasted image 20260502162229.png",
-    "Images/Pasted image 20260501111635.png",
-    "Images/MaszynaTuringa1.png",
-    "Images/Pasted image 20260424223250.png"
+    "Images/Pasted image 20260501111635.png"
   ]
 }
