@@ -1,3 +1,6 @@
+
+
+
 Całka Riemanna
 Niech $f: [a,b] \to \R$ będzie funkcją ciągłą. Wówczas
 $$\lim_{n\to \infty} \frac{b-a}{n} \sum_{k=1}^n f\left(a+ k\frac{b-a}{n}\right) = \int _a ^b f(x) dx$$

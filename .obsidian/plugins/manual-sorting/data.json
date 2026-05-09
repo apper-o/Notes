@@ -212,8 +212,9 @@
         "AM/Całka/Całka Newtona",
         "AM/Całka/Twierdzenie o przybliżaniu całki sumami całkowymi.md",
         "AM/Całka/Interpretacja geometryczna całki.md",
-        "AM/Całka/Całka Riemanna.md",
-        "AM/Całka/Wzór Wallisa i Stirlinga"
+        "AM/Całka/Wzór Wallisa i Stirlinga",
+        "AM/Całka/Całka Riemanna",
+        "AM/Całka/Całka Riemanna.md"
       ],
       "sortOrder": "custom"
     },
@@ -225,6 +226,18 @@
         "AM/Całka/Całka Newtona/Wnioski z własności całki oznaczonej.md",
         "AM/Całka/Całka Newtona/Całka Newtona a zbieżność jednostajna.md",
         "AM/Całka/Całka Newtona/Funkcja kawałkami liniowa.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "AM/Całka/Całka Riemanna": {
+      "children": [
+        "AM/Całka/Całka Riemanna/Podział przedziału.md",
+        "AM/Całka/Całka Riemanna/Sumy całkowe Riemanna.md",
+        "AM/Całka/Całka Riemanna/Górna i dolna całka Riemanna.md",
+        "AM/Całka/Całka Riemanna/Funkcje całkowalne w sensie Riemanna.md",
+        "AM/Całka/Całka Riemanna/Twierdzenie o funkcji całkowalnej w sensie Riemanna.md",
+        "AM/Całka/Całka Riemanna/Funkcja monotoniczna i jej całkowalność.md",
+        "AM/Całka/Całka Riemanna/Zbiór miary zero (Lebesgue'a).md"
       ],
       "sortOrder": "custom"
     },
@@ -261,7 +274,8 @@
         "AM/Całka/Wzór Wallisa i Stirlinga/Wzór Wallisa.md",
         "AM/Całka/Wzór Wallisa i Stirlinga/Wzór Stirlinga.md",
         "AM/Całka/Wzór Wallisa i Stirlinga/Wzór na wielokrotne całkowanie przez części.md",
-        "AM/Całka/Wzór Wallisa i Stirlinga/Wzór Taylora z resztą w postaci całkowej.md"
+        "AM/Całka/Wzór Wallisa i Stirlinga/Wzór Taylora z resztą w postaci całkowej.md",
+        "AM/Całka/Wzór Wallisa i Stirlinga/Równość całki Riemanna i Newtona dla funkcji ciągłych.md"
       ],
       "sortOrder": "custom"
     },
@@ -627,8 +641,7 @@
         "GAL/Macierze form dwuliniowych. Kryterium Sylvestera",
         "GAL/Przestrzenie euklidesowe afiniczne",
         "GAL/Macierz Grama. Miara k-wymiarowa",
-        "GAL/Orientacja i iloczyn wektorowy",
-        "GAL/Izometrie liniowe i afiniczne"
+        "GAL/Orientacja i iloczyn wektorowy"
       ],
       "sortOrder": "custom"
     },
@@ -693,10 +706,6 @@
         "GAL/Formy dwuliniowe, iloczyn skalarny/Uogólnienia przykładowych nierówności.md",
         "GAL/Formy dwuliniowe, iloczyn skalarny/Kąt między wektorami.md"
       ],
-      "sortOrder": "custom"
-    },
-    "GAL/Izometrie liniowe i afiniczne": {
-      "children": [],
       "sortOrder": "custom"
     },
     "GAL/Macierz Grama. Miara k-wymiarowa": {
