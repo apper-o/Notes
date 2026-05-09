@@ -1,4 +1,4 @@
-Niech $\alpha_1, \ldots ,\alpha_k$ będzie układem wektorów w przestrzeni euklidesowej $(V, \langle , \rangle)$. Wówczas jeśli układ $\beta_1, \ldots, \beta_k$ powstaje z $\alpha_1, \ldots \alpha_k$ za pomocą dowolnej z trzech poniższych operacj:
+Niech $\alpha_1, \ldots ,\alpha_k$ będzie układem wektorów w przestrzeni euklidesowej $(V, \langle , \rangle)$. Wówczas jeśli układ $\beta_1, \ldots, \beta_k$ powstaje z $\alpha_1, \ldots \alpha_k$ za pomocą dowolnej z trzech poniższych operacji:
 1. przez dodanie do pewnego $\alpha_i$ kombinacji liniowej pozostałych wektorów układu $\alpha_1, \ldots, \alpha_k$
 2. przez zmianę wektora z układu $\alpha_1, \ldots, \alpha_k$ na wektor przeciwny
 3. przez zamianę kolejności wektorów z układu $\alpha_1, \ldots, \alpha_k$ 
