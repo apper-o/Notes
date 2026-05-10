@@ -4,24 +4,39 @@
     "type": "split",
     "children": [
       {
-        "id": "d8fed6935a84e461",
+        "id": "1e78de6a308c5ce3",
         "type": "tabs",
         "children": [
           {
-            "id": "e176ff2fbf6c6543",
+            "id": "3aac73be19b55227",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "JAiO/Języki regularne/Podstawowe własności języków regularnych.md",
+                "file": "AKSO/Architektura Komputerów/Architektura von Neumanna/Architektura von Neumanna.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Podstawowe własności języków regularnych"
+              "title": "Architektura von Neumanna"
+            }
+          },
+          {
+            "id": "136dd39fa4d12958",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "AKSO/Architektura Komputerów/Przetwarzanie wielopotokowe.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Przetwarzanie wielopotokowe"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -182,18 +197,35 @@
       "bases:Create new base": false
     }
   },
-  "active": "e176ff2fbf6c6543",
+  "active": "136dd39fa4d12958",
   "lastOpenFiles": [
-    "JAiO/Języki regularne/Równoważność języków regularnych, NFA i DFA.md",
+    "Images/Pasted image 20260510205949.png",
+    "AKSO/Architektura Komputerów/Przykładowe architektury równoległe i metody zrównoleglania.md",
+    "AKSO/Architektura Komputerów/Przetwarzanie wielopotokowe.md",
+    "AKSO/Architektura Komputerów/Architektura Komputerów.md",
+    "AKSO/AKSO.md",
+    "AKSO/Architektura Komputerów/Zależności sterowania.md",
+    "Images/Pasted image 20260510203827.png",
+    "Images/Pasted image 20260510203826.png",
+    "AKSO/Zależności danych typu load-use.md",
+    "Images/Pasted image 20260510202033.png",
+    "Images/Pasted image 20260510202007.png",
+    "AKSO/Architektura Komputerów/Zależności danych typu define-use.md",
+    "AKSO/Architektura Komputerów/Architektura von Neumanna/Architektura von Neumanna.md",
+    "Images/Pasted image 20260510200843.png",
+    "AKSO/Architektura Komputerów/Zależności strukturalne zasobów.md",
+    "Images/Pasted image 20260510200638.png",
+    "AKSO/Architektura Komputerów/Przetwarzanie potokowe (Pipelining).md",
+    "AKSO/Architektura Komputerów/CISC vs RISC.md",
+    "Images/Pasted image 20260510184247.png",
+    "Images/Pasted image 20260510184231.png",
+    "AKSO/Architektura Komputerów/Architektura von Neumanna/Cykl rozkazowy (FDE - Fetch, Decode, Execute).md",
+    "AKSO/Assembler/Zestaw rozkazów/RET.md",
     "JAiO/Języki regularne/Podstawowe własności języków regularnych.md",
+    "JAiO/Języki regularne/Równoważność języków regularnych, NFA i DFA.md",
     "Images/Pasted image 20260509205411.png",
     "Images/Pasted image 20260509205149.png",
-    "Images/Pasted image 20260509204601.png",
     "AKSO/Assembler/Zestaw rozkazów/Sterowanie przepływem/Sterowanie przepływem.md",
-    "Images/Pasted image 20260509192433.png",
-    "Images/Pasted image 20260509192024.png",
-    "Images/Pasted image 20260509190127.png",
-    "Images/Pasted image 20260509182557.png",
     "AM/Całka/Wzór Wallisa i Stirlinga/Równość całki Riemanna i Newtona dla funkcji ciągłych.md",
     "AM/Całka/Całka Riemanna/Zbiór miary zero (Lebesgue'a).md",
     "AM/Całka/Całka Riemanna/Twierdzenie o funkcji całkowalnej w sensie Riemanna.md",
@@ -204,23 +236,6 @@
     "AM/Całka/Całka Riemanna/Funkcja monotoniczna i jej całkowalność.md",
     "AM/Całka/Całka Riemanna",
     "AKSO/Assembler/Zestaw rozkazów/Sterowanie przepływem/Intrukcje TEST i CMP.md",
-    "AKSO/Assembler/Wstęp/Rejestry procesora/Architektura x86/Rejestry stanu.md",
-    "AKSO/Assembler/Wstęp/Rejestry procesora/Architektura x86/Rejestry specjalne.md",
-    "Images/Pasted image 20260509112748.png",
-    "AKSO/Assembler/Zestaw rozkazów/Sterowanie przepływem/Instrukcje warunkowe.md",
-    "AKSO/Assembler/Zestaw rozkazów/Arytmetyka i operacje na bitach/Arytmetyka i operacje na bitach.md",
-    "AKSO/Assembler/Wstęp/Rejestry procesora/Architektura x86/Rejestry specjalne (RIP, RFLAGS).md",
-    "Images/Pasted image 20260509112457.png",
-    "Images/Pasted image 20260509112448.png",
-    "AKSO/Assembler/Wstęp/Rejestry procesora/Architektura x86/Nowe rejestry (R8 - R15).md",
-    "AKSO/Assembler/Wstęp/Wstęp.md",
-    "GAL/Macierz Grama. Miara k-wymiarowa/Sympleks.md",
-    "JAiO/Języki regularne/Automaty z epsilon-przejściami.md",
-    "JAiO/Języki regularne/Języki regularne.md",
-    "JAiO/Języki regularne/Automat deterministyczny.md",
-    "JAiO/Języki regularne/Automat niedeterministyczny.md",
-    "JAiO/Podstawowe pojęcia/Podstawowe pojęcia.md",
-    "AKSO/Architektura Komputerów/Architektura Komputerów.md",
     "JAiO/Podstawowe pojęcia",
     "Images/Screencast from 2026-05-08 14-25-21.webm",
     "Images/Screencast from 2026-05-08 14-00-25 1.webm",

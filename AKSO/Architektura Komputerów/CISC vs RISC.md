@@ -1,26 +1,25 @@
+Główna różnica sprowadza się do podziału odpowiedzialności za optymalizację procesu wykonywania programów:
+- **CISC (Complex Instruction Set Computer):** Ciężar po stronie **sprzętu**. Procesor posiada skomplikowane instrukcje wspierające języki wysokiego poziomu (np. x86, x64).
+- **RISC (Reduced Instruction Set Computer):** Ciężar po stronie **kompilatora**. Sprzęt wykonuje wyłącznie najprostsze operacje, z których kompilator składa bardziej złożone działania (np. ARM, Apple Silicon).
+### Zestawienie cech sprzętowych
 
-# CISC vs RISC (Architektury procesorów)
-W świecie projektowania procesorów (i ich asemblerów) ścierają się dwie fundamentalne filozofie: **CISC** (np. rodzina x86/x64 od Intela i AMD) oraz **RISC** (np. ARM używany w smartfonach i procesorach Apple Silicon).
+| **Cecha**               | **CISC**                                                                                  | **RISC**                                                                                   |
+| ----------------------- | ----------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------ |
+| **Zbiór rozkazów**      | Bogaty. Sprzętowe wsparcie skomplikowanych operacji (np. pętle, łańcuchy znaków).         | Ograniczony. Proste instrukcje wykonujące jedną rzecz naraz.                               |
+| **Rejestry**            | Niewiele, często wyspecjalizowanych (np. oddzielnie licznik, oddzielnie wskaźnik źródła). | Dużo, uniwersalnych rejestrów ogólnego przeznaczenia (GPR).                                |
+| **Operacje na pamięci** | ALU może bezpośrednio modyfikować zawartość pamięci RAM.                                  | ALU działa wyłącznie na rejestrach. Wymaga to osobnych instrukcji odczytu i zapisu do RAM. |
+| **Tryby adresowania**   | Dużo skomplikowanych trybów wyliczania adresów w locie.                                   | Niewiele prostych trybów adresowania.                                                      |
+| **Wyrównanie pamięci**  | Toleruje adresowanie niewyrównane (Unaligned Memory Access).                              | Rygorystycznie wymaga wyrównanego adresowania (Aligned).                                   |
+###  Dekodowanie i kod maszynowy
+Sposób, w jaki dekoder procesora czyta binarne instrukcje.
 
-Różnią się one podejściem do tego, jak skomplikowane powinny być pojedyncze rozkazy sprzętowe i na kim spoczywa ciężar optymalizacji (na sprzęcie czy na kompilatorze).
+**Podejście CISC (Złożone dekodowanie):**
+- **Zmienna długość kodu:** Instrukcja może zajmować od 1 do kilkunastu bajtów.
+- **Prefiksy:** Zastosowanie dodatkowych bajtów przed rozkazem modyfikujących jego docelowe zachowanie.
+- **Skutki:** Wymaga bardzo skomplikowanego i energochłonnego dekodera. Procesor musi przeczytać całą instrukcję, by ustalić, gdzie się ona kończy i gdzie zaczyna następna.
+- Listę rozkazów należy przeprojektować tak, aby wszystkie rozkazy miały kod tego samego rozmiaru, wykonywały podobną liczbę operacji, potrzebowały co najwyżej jednego dodatkowego dostępu do pamięci (oprócz wczytania kodu rozkazu)
 
-#### Zestawienie cech
-
-|**Cecha**|**CISC (Complex Instruction Set Computer)**|**RISC (Reduced Instruction Set Computer)**|
-|---|---|---|
-|**Zbiór rozkazów**|Bogaty. Zawiera skomplikowane rozkazy, które sprzętowo wspierają operacje z języków wysokiego poziomu (np. pętle `loop`, operacje łańcuchowe `rep movsb`).|Ograniczony. Skupia się na prostych, podstawowych instrukcjach wykonujących jedną rzecz naraz.|
-|**Rejestry**|Mała liczba, często silnie specjalizowanych rejestrów (np. w x86 `RCX` jako licznik, `RSI` jako źródło).|Duża liczba uniwersalnych rejestrów ogólnego przeznaczenia (GPR).|
-|**ALU a Pamięć RAM**|Instrukcje arytmetyczne mogą bezpośrednio modyfikować pamięć (np. `add [rax], 5`).|**Architektura Load/Store:** ALU działa _tylko_ na rejestrach. Aby zmodyfikować pamięć, trzeba użyć osobnych rozkazów pobrania (`Load`) i zapisu (`Store`).|
-|**Tryby adresowania**|Bardzo duża liczba skomplikowanych trybów wyliczania adresu w locie.|Niewielka liczba prostych trybów adresowania.|
-|**Wyrównanie pamięci**|Procesor radzi sobie z adresowaniem niewyrównanym (Unaligned Memory Access).|Procesor rygorystycznie wymaga wyrównanego adresowania (Aligned).|
-
-#### Dekodowanie i Kod Maszynowy
-Największa różnica dla twórców sprzętu leży w tym, jak procesor "czyta" zera i jedynki, aby zrozumieć, co ma zrobić.
-##### Podejście CISC (Złożone dekodowanie)
-- **Zmienna długość kodu:** Rozkazy mogą zajmować od 1 bajta (np. `ret` = `0xC3`) do kilkunastu bajtów.
-- **Prefiksy:** Przed rozkazem można doczepić specjalne bajty zmieniające jego zachowanie (np. `REP`, zmiany rozmiaru operandu).
-- **Skutek:** Dekoder w procesorze x86 jest niezwykle skomplikowanym i energochłonnym układem logicznym. Nie wie, gdzie kończy się jedna instrukcja a zaczyna następna, dopóki jej w pełni nie odczyta.
-##### Podejście RISC (Proste dekodowanie)
-- **Stała długość kodu:** Każdy rozkaz zajmuje dokładnie tyle samo miejsca (typowo równe 4 bajty / 32 bity).
-- **Sztywne ramki:** Pola w kodzie maszynowym (np. numery rejestrów) znajdują się zawsze w tych samych miejscach (na tych samych bitach).
-- **Skutek:** Procesor natychmiast "widzi" cały rozkaz. Dekodowanie jest trywialne, bardzo szybkie i sprzyja wysokiej wydajności energetycznej (dlatego RISC króluje w rozwiązaniach mobilnych).
+**Podejście RISC (Proste dekodowanie):**
+- **Stała długość kodu:** Każda instrukcja ma dokładnie taki sam rozmiar (typowo 4 bajty).
+- **Sztywne ramki bitowe:** Poszczególne pola w kodzie (np. oznaczające numery rejestrów) znajdują się zawsze na tych samych pozycjach.
+- **Skutki:** Dekodowanie jest trywialne, szybkie i wysoce energooszczędne, co tłumaczy dominację tej architektury w urządzeniach mobilnych.

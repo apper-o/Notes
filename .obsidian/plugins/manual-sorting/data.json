@@ -18,7 +18,8 @@
         "AKSO/Architektura Komputerów",
         "AKSO/Assembler",
         "AKSO/AKSO.md",
-        "AKSO/Zadanie 2.md"
+        "AKSO/Zadanie 2.md",
+        "AKSO/Zależności danych typu load-use.md"
       ],
       "sortOrder": "custom"
     },
@@ -28,7 +29,13 @@
         "AKSO/Architektura Komputerów/Pojęcia wstępne",
         "AKSO/Architektura Komputerów/Architektura von Neumanna",
         "AKSO/Architektura Komputerów/Architektura Harwardzka.md",
-        "AKSO/Architektura Komputerów/CISC vs RISC.md"
+        "AKSO/Architektura Komputerów/CISC vs RISC.md",
+        "AKSO/Architektura Komputerów/Przetwarzanie potokowe (Pipelining).md",
+        "AKSO/Architektura Komputerów/Zależności strukturalne zasobów.md",
+        "AKSO/Architektura Komputerów/Zależności danych typu define-use.md",
+        "AKSO/Architektura Komputerów/Zależności sterowania.md",
+        "AKSO/Architektura Komputerów/Przykładowe architektury równoległe i metody zrównoleglania.md",
+        "AKSO/Architektura Komputerów/Przetwarzanie wielopotokowe.md"
       ],
       "sortOrder": "custom"
     },
@@ -139,7 +146,8 @@
         "AKSO/Assembler/Zestaw rozkazów/Arytmetyka i operacje na bitach",
         "AKSO/Assembler/Zestaw rozkazów/Zestaw rozkazów.md",
         "AKSO/Assembler/Zestaw rozkazów/Sterowanie przepływem",
-        "AKSO/Assembler/Zestaw rozkazów/Operacje na blokach pamięci"
+        "AKSO/Assembler/Zestaw rozkazów/Operacje na blokach pamięci",
+        "AKSO/Assembler/Zestaw rozkazów/RET.md"
       ],
       "sortOrder": "custom"
     },
@@ -1028,7 +1036,21 @@
         "Images/Screencast from 2026-05-08 14-25-21.webm",
         "Images/Pasted image 20260508203341.png",
         "Images/Pasted image 20260508204419.png",
-        "Images/Pasted image 20260509182557.png"
+        "Images/Pasted image 20260509182557.png",
+        "Images/Pasted image 20260509190127.png",
+        "Images/Pasted image 20260509192024.png",
+        "Images/Pasted image 20260509192433.png",
+        "Images/Pasted image 20260509204601.png",
+        "Images/Pasted image 20260509205149.png",
+        "Images/Pasted image 20260509205411.png",
+        "Images/Pasted image 20260510184231.png",
+        "Images/Pasted image 20260510184247.png",
+        "Images/Pasted image 20260510200638.png",
+        "Images/Pasted image 20260510200843.png",
+        "Images/Pasted image 20260510202007.png",
+        "Images/Pasted image 20260510202033.png",
+        "Images/Pasted image 20260510203826.png",
+        "Images/Pasted image 20260510203827.png"
       ],
       "sortOrder": "custom"
     },
@@ -1183,7 +1205,8 @@
         "JAiO/Języki regularne/Automat niedeterministyczny.md",
         "JAiO/Języki regularne/Automat deterministyczny.md",
         "JAiO/Języki regularne/Automaty z epsilon-przejściami.md",
-        "JAiO/Języki regularne/Równoważność języków regularnych, NFA i DFA.md"
+        "JAiO/Języki regularne/Równoważność języków regularnych, NFA i DFA.md",
+        "JAiO/Języki regularne/Podstawowe własności języków regularnych.md"
       ],
       "sortOrder": "custom"
     },
