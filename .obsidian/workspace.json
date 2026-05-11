@@ -13,44 +13,15 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "GAL/GAL.md",
+                "file": "AM/Kolokwium ustne.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "GAL"
-            }
-          },
-          {
-            "id": "61d4f844b94e457e",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "GAL/Izometrie liniowe i afiniczne. Macierze ortogonalne/Izometrie liniowe i afiniczne. Macierze ortogonalne..md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Izometrie liniowe i afiniczne. Macierze ortogonalne."
-            }
-          },
-          {
-            "id": "218ab382e58e95df",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "GAL/Izometrie liniowe i afiniczne. Macierze ortogonalne/Macierz ortogonalna.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Macierz ortogonalna"
+              "title": "Kolokwium ustne"
             }
           }
-        ],
-        "currentTab": 2
+        ]
       }
     ],
     "direction": "vertical"
@@ -211,14 +182,29 @@
       "bases:Create new base": false
     }
   },
-  "active": "218ab382e58e95df",
+  "active": "136dd39fa4d12958",
   "lastOpenFiles": [
-    "GAL/Izometrie liniowe i afiniczne. Macierze ortogonalne/Izometria a bazy ortonormalne.md",
+    "AM/Całka/Całka Newtona/Całka oznaczona.md",
+    "AM/Całka/Całka Newtona/Własności całki oznaczonej.md",
+    "AM/Kolokwium ustne.md",
+    "AM/Całka/Całka Riemanna/Funkcje całkowalne w sensie Riemanna.md",
+    "AM/Całka/Całka Riemanna/Górna i dolna całka Riemanna.md",
+    "AM/Całka/Całka Riemanna/Sumy całkowe Riemanna.md",
+    "AM/Całka/Całka Riemanna/Podział przedziału.md",
+    "AM/Całka/Całka Riemanna/Całka Riemanna.md",
+    "GAL/Izometrie liniowe i afiniczne. Macierze ortogonalne/Izometrie liniowe i afiniczne. Macierze ortogonalne..md",
+    "AM/Całka/Interpretacja geometryczna całki.md",
+    "AM/Całka/Całka.md",
+    "AM/Całka/Całka Riemanna.md",
+    "AM/Całka/Całka Newtona/Całka Newtona.md",
+    "AM/Całka/Całka Riemanna/Zbiór miary zero (Lebesgue'a).md",
+    "AM/Całka/Całka Riemanna/Funkcja monotoniczna i jej całkowalność.md",
+    "AM/Całka/Całka Riemanna/Twierdzenie o funkcji całkowalnej w sensie Riemanna.md",
     "GAL/Izometrie liniowe i afiniczne. Macierze ortogonalne/Macierz ortogonalna.md",
+    "GAL/Izometrie liniowe i afiniczne. Macierze ortogonalne/Izometria a bazy ortonormalne.md",
     "GAL/Izometrie liniowe i afiniczne. Macierze ortogonalne/Obrót wokół podprzestrzeni prostopadłej.md",
     "GAL/Izometrie liniowe i afiniczne. Macierze ortogonalne/Izometria przestrzeni euklidesowej.md",
     "GAL/Izometrie liniowe i afiniczne. Macierze ortogonalne/Zachowanie iloczynu i długości wektorów.md",
-    "GAL/Izometrie liniowe i afiniczne. Macierze ortogonalne/Izometrie liniowe i afiniczne. Macierze ortogonalne..md",
     "GAL/GAL.md",
     "GAL/Izometrie liniowe i afiniczne. Macierze ortogonalne",
     "AKSO/Architektura Komputerów/Przetwarzanie wielopotokowe.md",
@@ -226,30 +212,15 @@
     "AKSO/Architektura Komputerów/Przykładowe architektury równoległe i metody zrównoleglania.md",
     "AKSO/Architektura Komputerów/Architektura Komputerów.md",
     "AKSO/AKSO.md",
-    "AKSO/Architektura Komputerów/Zależności sterowania.md",
     "Images/Pasted image 20260510203827.png",
     "Images/Pasted image 20260510203826.png",
-    "AKSO/Zależności danych typu load-use.md",
     "Images/Pasted image 20260510202033.png",
     "Images/Pasted image 20260510202007.png",
-    "AKSO/Architektura Komputerów/Zależności danych typu define-use.md",
-    "AKSO/Architektura Komputerów/Architektura von Neumanna/Architektura von Neumanna.md",
     "Images/Pasted image 20260510200843.png",
-    "AKSO/Architektura Komputerów/Zależności strukturalne zasobów.md",
     "Images/Pasted image 20260510200638.png",
-    "AKSO/Architektura Komputerów/Przetwarzanie potokowe (Pipelining).md",
-    "AKSO/Architektura Komputerów/CISC vs RISC.md",
     "Images/Pasted image 20260510184247.png",
     "Images/Pasted image 20260510184231.png",
-    "AKSO/Architektura Komputerów/Architektura von Neumanna/Cykl rozkazowy (FDE - Fetch, Decode, Execute).md",
-    "AKSO/Assembler/Zestaw rozkazów/RET.md",
-    "JAiO/Języki regularne/Podstawowe własności języków regularnych.md",
-    "JAiO/Języki regularne/Równoważność języków regularnych, NFA i DFA.md",
     "Images/Pasted image 20260509205411.png",
-    "AKSO/Assembler/Zestaw rozkazów/Sterowanie przepływem/Sterowanie przepływem.md",
-    "AM/Całka/Wzór Wallisa i Stirlinga/Równość całki Riemanna i Newtona dla funkcji ciągłych.md",
-    "AM/Całka/Całka Riemanna/Zbiór miary zero (Lebesgue'a).md",
-    "AM/Całka/Całka Riemanna/Twierdzenie o funkcji całkowalnej w sensie Riemanna.md",
     "AM/Całka/Całka Riemanna",
     "JAiO/Podstawowe pojęcia",
     "Images/Screencast from 2026-05-08 14-25-21.webm",

@@ -206,7 +206,8 @@
         "AM/Rachunek różniczkowy",
         "AM/Zbieżność jednostajna",
         "AM/Szeregi potęgowe",
-        "AM/Całka"
+        "AM/Całka",
+        "AM/Kolokwium ustne.md"
       ],
       "sortOrder": "custom"
     },
@@ -221,8 +222,7 @@
         "AM/Całka/Twierdzenie o przybliżaniu całki sumami całkowymi.md",
         "AM/Całka/Interpretacja geometryczna całki.md",
         "AM/Całka/Wzór Wallisa i Stirlinga",
-        "AM/Całka/Całka Riemanna",
-        "AM/Całka/Całka Riemanna.md"
+        "AM/Całka/Całka Riemanna"
       ],
       "sortOrder": "custom"
     },
@@ -239,6 +239,7 @@
     },
     "AM/Całka/Całka Riemanna": {
       "children": [
+        "AM/Całka/Całka Riemanna/Całka Riemanna.md",
         "AM/Całka/Całka Riemanna/Podział przedziału.md",
         "AM/Całka/Całka Riemanna/Sumy całkowe Riemanna.md",
         "AM/Całka/Całka Riemanna/Górna i dolna całka Riemanna.md",
@@ -649,7 +650,8 @@
         "GAL/Macierze form dwuliniowych. Kryterium Sylvestera",
         "GAL/Przestrzenie euklidesowe afiniczne",
         "GAL/Macierz Grama. Miara k-wymiarowa",
-        "GAL/Orientacja i iloczyn wektorowy"
+        "GAL/Orientacja i iloczyn wektorowy",
+        "GAL/Izometrie liniowe i afiniczne. Macierze ortogonalne"
       ],
       "sortOrder": "custom"
     },
@@ -713,6 +715,17 @@
         "GAL/Formy dwuliniowe, iloczyn skalarny/Przestrzeń euklidesowa, norma wektora.md",
         "GAL/Formy dwuliniowe, iloczyn skalarny/Uogólnienia przykładowych nierówności.md",
         "GAL/Formy dwuliniowe, iloczyn skalarny/Kąt między wektorami.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "GAL/Izometrie liniowe i afiniczne. Macierze ortogonalne": {
+      "children": [
+        "GAL/Izometrie liniowe i afiniczne. Macierze ortogonalne/Izometria a bazy ortonormalne.md",
+        "GAL/Izometrie liniowe i afiniczne. Macierze ortogonalne/Izometria przestrzeni euklidesowej.md",
+        "GAL/Izometrie liniowe i afiniczne. Macierze ortogonalne/Izometrie liniowe i afiniczne. Macierze ortogonalne..md",
+        "GAL/Izometrie liniowe i afiniczne. Macierze ortogonalne/Macierz ortogonalna.md",
+        "GAL/Izometrie liniowe i afiniczne. Macierze ortogonalne/Obrót wokół podprzestrzeni prostopadłej.md",
+        "GAL/Izometrie liniowe i afiniczne. Macierze ortogonalne/Zachowanie iloczynu i długości wektorów.md"
       ],
       "sortOrder": "custom"
     },
