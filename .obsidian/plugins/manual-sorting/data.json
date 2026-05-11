@@ -9,7 +9,8 @@
         "JAiO",
         "Images",
         "kocham cię..md",
-        "preamble.sty"
+        "preamble.sty",
+        "Daily notes"
       ],
       "sortOrder": "custom"
     },
@@ -896,7 +897,7 @@
         "GAL/Przestrzenie euklidesowe afiniczne/Prostopadły układ bazowy.md",
         "GAL/Przestrzenie euklidesowe afiniczne/Rzut i symetria prostopadła (afiniczna).md",
         "GAL/Przestrzenie euklidesowe afiniczne/Odległość punktu od przestrzeni afinicznej.md",
-        "GAL/Przestrzenie euklidesowe afiniczne/Odległość punktu od prostej.md",
+        "GAL/Przestrzenie euklidesowe afiniczne/Odległość punktu od podprzestrzeni.md",
         "GAL/Przestrzenie euklidesowe afiniczne/Odległość podzbiorów przestrzeni afinicznej.md",
         "GAL/Przestrzenie euklidesowe afiniczne/Obserwacja o wspólnej prostopadłej.md"
       ],
@@ -1311,6 +1312,10 @@
         "PO/Java OOP/Wyjątki (Exceptions)/Rzucanie wyjątków.md",
         "PO/Java OOP/Wyjątki (Exceptions)/NullPointerException.md"
       ],
+      "sortOrder": "custom"
+    },
+    "Daily notes": {
+      "children": [],
       "sortOrder": "custom"
     }
   },

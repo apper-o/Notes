@@ -6,7 +6,7 @@
 ---
 #### [[Odległość punktu od przestrzeni afinicznej]]
 ---
-#### [[Odległość punktu od prostej]]
+#### [[Odległość punktu od podprzestrzeni]]
 ---
 #### [[Odległość podzbiorów przestrzeni afinicznej]]
 ---
