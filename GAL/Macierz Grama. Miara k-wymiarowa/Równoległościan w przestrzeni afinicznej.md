@@ -1,4 +1,4 @@
-Niech $H$ będzie przestrzenią euklidesową afiniczną. Podzbiór $R(p_0 ; \alpha_1, \ldots, \alpha-k) \subset H$ postaci
+Niech $H$ będzie przestrzenią euklidesową afiniczną. Podzbiór $R(p_0 ; \alpha_1, \ldots, \alpha_k) \subset H$ postaci
 $$\{p_0 + a_1\alpha_1 + \ldots + a_k\alpha_k : a_1, \ldots, a_k \in [0,1]\}$$
 gdzie $p_0 \in H$ oraz $\alpha_1, \ldots, \alpha_k$ są liniowo niezależne w $T(H)$ to $k$-wymiarowy równoległościan w $H$ rozpięty na wektorach $\alpha_1, \ldots, \alpha_k$ zaczepionych w punkcie $p_0$.
 

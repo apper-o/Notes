@@ -812,20 +812,14 @@
     },
     "GAL/Przekształcenia afiniczne": {
       "children": [
-        "GAL/Przekształcenia afiniczne/Definicja przekształcenia afinicznego",
+        "GAL/Przekształcenia afiniczne/Definicja przekształcenia afinicznego'.md",
+        "GAL/Przekształcenia afiniczne/Przykłady przekształceń afinicznych.md",
         "GAL/Przekształcenia afiniczne/Fakt o przekształceniach afinicznych.md",
         "GAL/Przekształcenia afiniczne/Klasy przekształceń afinicznych.md",
-        "GAL/Przekształcenia afiniczne/Przekształcenia afiniczne a macierze ich pochodnych.md",
-        "GAL/Przekształcenia afiniczne/Izomorfizm afiniczny.md",
         "GAL/Przekształcenia afiniczne/Jednoznaczność przekształcenia afinicznego na bazie punktowej.md",
+        "GAL/Przekształcenia afiniczne/Izomorfizm afiniczny.md",
+        "GAL/Przekształcenia afiniczne/Wzór na przekształcenie afiniczne.md",
         "GAL/Przekształcenia afiniczne/Przekształcenia afiniczne.md"
-      ],
-      "sortOrder": "custom"
-    },
-    "GAL/Przekształcenia afiniczne/Definicja przekształcenia afinicznego": {
-      "children": [
-        "GAL/Przekształcenia afiniczne/Definicja przekształcenia afinicznego/Definicja przekształcenia afinicznego.md",
-        "GAL/Przekształcenia afiniczne/Definicja przekształcenia afinicznego/Przykłady przekształceń afinicznych.md"
       ],
       "sortOrder": "custom"
     },

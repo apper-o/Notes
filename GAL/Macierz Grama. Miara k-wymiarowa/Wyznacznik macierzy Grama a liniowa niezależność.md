@@ -6,7 +6,6 @@ co więcej następujące warunki są równoważne
 
 *Dowód.* Niech $\mathcal B  = \{\beta_1, \ldots, \beta_n\}$ będzie bazą ortonormalną  przestrzeni euklidesowej $W = \lin(\alpha_1, \ldots, \alpha_k)$ z pewnym iloczynem skalarnym. Niech $A$ będzie macierzą rozmiaru $n \times k$ mającą w $j$-tej kolumnie współrzędne wektora $\alpha_j$ w bazie $\beta_1, \ldots, \beta_n$. Zauważmy, że jeśli układ $\mathcal A = \{\alpha_1, \ldots, \alpha_k\}$ jest liniowo niezależny, to jest on bazą $W$, czyli $k=n$ i macierz $A$ jest odwracalną macierzą kwadratową postaci $M(\id)_\mathcal A^\mathcal B$. Skoro $G(\alpha_1,\ldots,\alpha_k) = A^TA$ to w tym przypadku 
 $$W(\alpha_1,\ldots,\alpha_k) = \det(A)^2 > 0$$
-
 Jeśli $\alpha_1, \ldots, \alpha_k$ jest układem liniowo zależnym, to macierz $A$ ma rząd mniejszy, niż $k$. Niech 
 $$\alpha_i = \sum_{j\ne i} a_j \alpha_j $$
 Wówczas $i$-ta kolumna macierzy $A$ zawierająca współrzędne $\alpha_i$ w bazie ortonormalnej $\mathcal B$ ma postać
