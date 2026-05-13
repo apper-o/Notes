@@ -24,20 +24,9 @@ Skoro $(v_1 - u_1) \in T(A) + T(B)$, to aby cała suma należała do tej przestr
 $$v_2 - u_2 = 0 \implies v_2 = u_2$$
 Zatem rzut jest zawsze tym samym, stałym wektorem $v_0$. Co więcej, $v_0 \neq 0$, bo gdyby $v_0 = 0$, to $\vec{ab} = v_1 \in T(A) + T(B)$, co (jak wykazaliśmy w Kroku 1) oznaczałoby przecinanie się przestrzeni.
 
-**Krok 3: Skonstruowanie prostej $L$ i punktów $p, q$**
-Wiemy już, że dla dowolnych $a \in A, b \in B$ wektor łączący te punkty możemy zapisać jako:
-$$\vec{ab} = v_1 + v_0$$
-gdzie $v_0 \in (T(A) + T(B))^\perp$ to nasz stały, niezerowy rzut, a $v_1 \in T(A) + T(B)$. Skoro $v_1 \in T(A) + T(B)$, to możemy go rozłożyć na sumę $v_1 = t_A + t_B$, gdzie $t_A \in T(A)$ oraz $t_B \in T(B)$. Podstawiając to do równania $\vec{ab} = b - a$:
-$$b - a = t_A + t_B + v_0$$
-Przegrupujmy to równanie tak, aby po lewej stronie znalazły się elementy związane z $B$, a po prawej z $A$:
-$$b - t_B = a + t_A + v_0$$
-Zdefiniujmy nowe punkty:
-- $q = b - t_B$. Skoro $b \in B$ oraz $-t_B \in T(B)$, to punkt **$q \in B$**.
-- $p = a + t_A$. Skoro $a \in A$ oraz $t_A \in T(A)$, to punkt **$p \in A$**.
-Podstawiając te punkty do naszego równania, otrzymujemy:
-$$q = p + v_0 \implies \vec{pq} = v_0$$
-Niech $L$ będzie prostą przechodzącą przez punkty $p$ i $q$. Jej wektorem kierunkowym jest $\vec{pq} = v_0$.
-Ponieważ $v_0 \in (T(A) + T(B))^\perp$, to wektor ten jest prostopadły do każdego wektora z $T(A)$ i do każdego wektora z $T(B)$. Zatem prosta $L$ jest prostopadła do obu przestrzeni $A$ i $B$. Prosta ta spełnia warunki $L \cap A = \{p\} \neq \emptyset$ oraz $L \cap B = \{q\} \neq \emptyset$.
+**Krok 3: Skonstruowanie prostej $L$**
+Wśród wszystkich możliwych wektorów łączących $\overrightarrow{ab}$ dla $a \in A, b \in B$, któryś jest w $(T(A) + T(B))^\perp$. Punkty, które łączy rozpinają szukaną prostą. Ich odległość to odległość $A$ od $B$.
+$$\qed$$
 
 
 

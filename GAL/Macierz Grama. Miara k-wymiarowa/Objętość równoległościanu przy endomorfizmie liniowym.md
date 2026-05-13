@@ -4,7 +4,7 @@ $$\sqrt{W(\phi(\alpha_1),\phi(\alpha_2), \ldots, \phi(\alpha_n))}  = |\det(\phi)
 *Dowód.* Niech $\dim V = n$ oraz $\mathcal B$ będzie bazą ortonormalną przestrzeni $(V, \langle, \rangle)$. Wiemy, że
 $$G(\alpha_1, \ldots, \alpha_n) = (M(\id)_\mathcal A^\mathcal B)^T \cdot M(\id)_\mathcal A^\mathcal B$$
 a zatem
-$$G(\phi(\alpha_1),\ldots, \phi(\alpha_n)) = M(\phi)_\mathcal A^\mathcal B \cdot M(\phi)_\mathcal A^\mathcal B$$
+$$G(\phi(\alpha_1),\ldots, \phi(\alpha_n)) = (M(\phi)_\mathcal A^\mathcal B)^T \cdot M(\phi)_\mathcal A^\mathcal B$$
 Mamy też $M(\phi)_\mathcal A^\mathcal B = M(\phi)_\mathcal B^\mathcal B \cdot M(\id)_\mathcal A^\mathcal B$, czyli $\det(M(\phi)_\mathcal A^\mathcal B = \det(\phi)\cdot \det(M(\id)_\mathcal A^\mathcal B))$. Zatem
 $$W(\phi(\alpha_1),\ldots,\phi(\alpha_n)) = (\det(\phi) \cdot \det(M(\id)_\mathcal A^\mathcal B)^2$$
 

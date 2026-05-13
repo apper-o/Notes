@@ -3,5 +3,5 @@ Niech $p_0, \ldots, p_n$ będzie afinicznie niezleżnym układem punktów. Zbió
 * Sympleks $2$-wymiarowy nazywamy trójkątem 
 * Sympleks $3$-wymiarowy nazywamy czworościanem
 
-Przez $k$-wymiarową miarę sympleksu $S = S(p_0, \ldots, p_k)$ nazywamy liczbę:
+Przez $k$-wymiarową miarę sympleksu $S = S(p_0, \ldots, p_k)$ ($k$-wymiarowego) nazywamy liczbę:
 $$\mu_k(S) = \frac 1{k!} \sqrt{W(\overrightarrow{p_0p_1}, \ldots, \overrightarrow{p_0p_k})}$$
