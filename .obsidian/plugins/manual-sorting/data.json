@@ -17,10 +17,10 @@
     "AKSO": {
       "children": [
         "AKSO/Architektura Komputerów",
+        "AKSO/Systemy Operacyjne",
         "AKSO/Assembler",
         "AKSO/AKSO.md",
-        "AKSO/Zadanie 2.md",
-        "AKSO/Zależności danych typu load-use.md"
+        "AKSO/Zadanie 2.md"
       ],
       "sortOrder": "custom"
     },
@@ -35,6 +35,7 @@
         "AKSO/Architektura Komputerów/Zależności strukturalne zasobów.md",
         "AKSO/Architektura Komputerów/Zależności danych typu define-use.md",
         "AKSO/Architektura Komputerów/Zależności sterowania.md",
+        "AKSO/Architektura Komputerów/Zależności danych typu load-use.md",
         "AKSO/Architektura Komputerów/Przykładowe architektury równoległe i metody zrównoleglania.md",
         "AKSO/Architektura Komputerów/Przetwarzanie wielopotokowe.md"
       ],
@@ -195,6 +196,15 @@
         "AKSO/Assembler/Zestaw rozkazów/Sterowanie przepływem/Modyfikacja flag.md",
         "AKSO/Assembler/Zestaw rozkazów/Sterowanie przepływem/Instrukcje warunkowe.md",
         "AKSO/Assembler/Zestaw rozkazów/Sterowanie przepływem/Rotacje bitowe (ROL, ROR, RCL, RCR).md"
+      ],
+      "sortOrder": "custom"
+    },
+    "AKSO/Systemy Operacyjne": {
+      "children": [
+        "AKSO/Systemy Operacyjne/Systemy Operacyjne.md",
+        "AKSO/Systemy Operacyjne/Spooling w systemach operacyjnych.md",
+        "AKSO/Systemy Operacyjne/Wieloprogramowość (Multiprogramming).md",
+        "AKSO/Systemy Operacyjne/Wielozadaniowość (Time-Sharing).md"
       ],
       "sortOrder": "custom"
     },
@@ -627,6 +637,13 @@
         "AM/Zbieżność jednostajna/Twierdzenie Arzeli-Ascoliego/Wstępne definicje/Zbiór całkowicie ograniczony.md",
         "AM/Zbieżność jednostajna/Twierdzenie Arzeli-Ascoliego/Wstępne definicje/Wstępne definicje.md",
         "AM/Zbieżność jednostajna/Twierdzenie Arzeli-Ascoliego/Wstępne definicje/Delta sieć.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "Daily notes": {
+      "children": [
+        "Daily notes/11.05.2026.md",
+        "Daily notes/Daily Notes.md"
       ],
       "sortOrder": "custom"
     },
@@ -1312,10 +1329,6 @@
         "PO/Java OOP/Wyjątki (Exceptions)/Rzucanie wyjątków.md",
         "PO/Java OOP/Wyjątki (Exceptions)/NullPointerException.md"
       ],
-      "sortOrder": "custom"
-    },
-    "Daily notes": {
-      "children": [],
       "sortOrder": "custom"
     }
   },
