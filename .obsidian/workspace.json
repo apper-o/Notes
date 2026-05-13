@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "d16d7b2c0ac3acb3",
+        "id": "4d94a81fe0c6e9d3",
         "type": "tabs",
         "children": [
           {
-            "id": "4f1b3bd35d451788",
+            "id": "f0eca70e7c05ee9f",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -53,7 +53,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "izometr",
+                "query": "cmp",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -78,7 +78,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 298.5
+    "width": 221.5
   },
   "right": {
     "id": "e45e60192af622fe",
@@ -182,35 +182,40 @@
       "bases:Create new base": false
     }
   },
-  "active": "4f1b3bd35d451788",
+  "active": "f0eca70e7c05ee9f",
   "lastOpenFiles": [
     "GAL/Macierz Grama. Miara k-wymiarowa/Iloczyn pola podstawy i wysokości.md",
-    "GAL/Macierz Grama. Miara k-wymiarowa/Objętość równoległościanu przy endomorfizmie liniowym.md",
-    "GAL/Macierz Grama. Miara k-wymiarowa/Sympleks.md",
-    "GAL/Macierz Grama. Miara k-wymiarowa/Definicja macierzy Grama.md",
-    "GAL/Macierz Grama. Miara k-wymiarowa/Wyliczanie wartości iloczynu skalarnego za pomocą macierzy Grama.md",
-    "GAL/Macierz Grama. Miara k-wymiarowa/Wyznacznik macierzy Grama a liniowa niezależność.md",
-    "GAL/Macierz Grama. Miara k-wymiarowa/Operacje elementarne a wyznacznik Grama.md",
-    "GAL/Macierz Grama. Miara k-wymiarowa/Równoległościan w przestrzeni afinicznej.md",
-    "GAL/Przestrzenie euklidesowe afiniczne/Obserwacja o wspólnej prostopadłej.md",
-    "GAL/Przestrzenie euklidesowe afiniczne/Definicja przestrzeni euklidesowej afinicznej.md",
-    "GAL/Macierze form dwuliniowych. Kryterium Sylvestera/Fakty o macierzach kongruentnych.md",
-    "GAL/Formy dwuliniowe, iloczyn skalarny/Uogólnienia przykładowych nierówności.md",
-    "GAL/Macierze form dwuliniowych. Kryterium Sylvestera/Definicja macierzy formy.md",
-    "GAL/Macierze form dwuliniowych. Kryterium Sylvestera/Iloczyn skalarny a macierz formy.md",
-    "GAL/Macierze form dwuliniowych. Kryterium Sylvestera/Macierze kongruentne.md",
-    "GAL/Formy dwuliniowe, iloczyn skalarny/Wzór na formę dwuliniową.md",
-    "GAL/Przekształcenia afiniczne/Izomorfizm afiniczny.md",
-    "GAL/Przekształcenia afiniczne/Jednoznaczność przekształcenia afinicznego na bazie punktowej.md",
-    "GAL/Przekształcenia afiniczne/Wzór na przekształcenie afiniczne.md",
-    "GAL/Przekształcenia afiniczne/Fakt o przekształceniach afinicznych.md",
-    "GAL/Przekształcenia afiniczne/Klasy przekształceń afinicznych.md",
-    "GAL/Przekształcenia afiniczne/Definicja przekształcenia afinicznego'.md",
-    "AM/Całka/Definicja całki.md",
-    "GAL/Przekształcenia afiniczne/Przykłady przekształceń afinicznych.md",
-    "GAL/Przekształcenia afiniczne/Definicja przekształcenia afinicznego/Definicja przekształcenia afinicznego.md",
     "GAL/Macierz Grama. Miara k-wymiarowa/Miara n-wymiarowa.md",
+    "GAL/Macierz Grama. Miara k-wymiarowa/Równoległościan w przestrzeni afinicznej.md",
+    "GAL/Macierz Grama. Miara k-wymiarowa/Operacje elementarne a wyznacznik Grama.md",
+    "GAL/Macierz Grama. Miara k-wymiarowa/Wyznacznik macierzy Grama a liniowa niezależność.md",
+    "GAL/Macierz Grama. Miara k-wymiarowa/Wyliczanie iloczynu skalarnego za pomocą macierzy Grama, W jest kwadratem.md",
+    "GAL/Macierz Grama. Miara k-wymiarowa/Definicja macierzy Grama.md",
+    "GAL/Macierz Grama. Miara k-wymiarowa/Macierz Grama. Miara k-wymiarowa.md",
+    "AKSO/Systemy Operacyjne/Systemy rozproszone, wbudowane, czasu rzeczywistego.md",
+    "AKSO/Systemy Operacyjne/Wielozadaniowość (Time-Sharing).md",
+    "Images/Screencast from 2026-05-13 20-11-39.webm",
+    "AKSO/Systemy Operacyjne/Wieloprogramowość (Multiprogramming).md",
+    "AKSO/Systemy Operacyjne/Spooling w systemach operacyjnych.md",
+    "AKSO/Systemy Operacyjne/Ewolucja systemów operacyjnych - od bezpośredniego dostępu do przetwarzania wsadowego.md",
+    "AKSO/Systemy Operacyjne/Systemy Operacyjne.md",
+    "GAL/Przestrzenie euklidesowe afiniczne/Obserwacja o wspólnej prostopadłej.md",
+    "GAL/Przekształcenia afiniczne/Wzór na przekształcenie afiniczne.md",
+    "GAL/Przekształcenia afiniczne/Przykłady przekształceń afinicznych.md",
+    "GAL/Przekształcenia afiniczne/Definicja przekształcenia afinicznego'.md",
+    "GAL/Przekształcenia afiniczne/Przekształcenia afiniczne a macierze ich pochodnych.md",
+    "GAL/Przekształcenia afiniczne/Fakt o przekształceniach afinicznych.md",
+    "GAL/Przekształcenia afiniczne/Definicja przekształcenia afinicznego/Przykłady przekształceń afinicznych.md",
+    "GAL/Przekształcenia afiniczne/Definicja przekształcenia afinicznego/Definicja przekształcenia afinicznego.md",
+    "GAL/Przekształcenia afiniczne/Definicja przekształcenia afinicznego",
+    "AKSO/Architektura Komputerów/CISC vs RISC.md",
+    "AKSO/Systemy Operacyjne",
+    "Akso",
+    "AKSO/Architektura Komputerów/Zależności danych typu load-use.md",
+    "AM/Kolokwium ustne.md",
+    "AKSO/2.md",
     "Daily notes",
+    "GAL/Izometrie liniowe i afiniczne. Macierze ortogonalne",
     "Images/Pasted image 20260510205949.png",
     "Images/Pasted image 20260510203827.png",
     "Images/Pasted image 20260510203826.png",
@@ -220,15 +225,10 @@
     "Images/Pasted image 20260510200638.png",
     "Images/Pasted image 20260510184247.png",
     "Images/Pasted image 20260510184231.png",
-    "GAL/Izometrie liniowe i afiniczne. Macierze ortogonalne",
     "Images/Pasted image 20260509205411.png",
     "AM/Całka/Całka Riemanna",
     "JAiO/Podstawowe pojęcia",
     "Images/Screencast from 2026-05-08 14-25-21.webm",
-    "Images/Screencast from 2026-05-08 14-00-25.webm",
-    "Images/Screencast from 2026-05-08 14-00-25 1.webm",
-    "AKSO/Architektura Komputerów/Pojęcia wstępne",
-    "AKSO/Architektura Komputerów/Architektura von Neumanna/Arytmetyka procesora",
-    "GAL/Orientacja i iloczyn wektorowy"
+    "Images/Screencast from 2026-05-08 14-00-25 1.webm"
   ]
 }

@@ -7,3 +7,9 @@ Miary mają swoje nazwy w zależności od wymiarów:
 * miara jednowymiarowa = długość
 * miara dwuwymiarowa = pole
 * miara trójwymiarowa = objętość
+
+
+Zauważmy, że dla dowolnych wektorów α1 , . . . , αn przestrzeni liniowej Rn ze standardowym iloczynem
+skalarnym zachodzi W (α1 , . . . , αn ) = (det A)2 , bo możemy traktować macierz A jako macierz M (id)st
+A.
+Stąd | det A| jest n-wymiarową objętością równoległościanu rozpiętego przez rozważany układ wektorów.

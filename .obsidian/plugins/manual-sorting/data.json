@@ -19,8 +19,7 @@
         "AKSO/Architektura Komputerów",
         "AKSO/Systemy Operacyjne",
         "AKSO/Assembler",
-        "AKSO/AKSO.md",
-        "AKSO/Zadanie 2.md"
+        "AKSO/AKSO.md"
       ],
       "sortOrder": "custom"
     },
@@ -202,9 +201,11 @@
     "AKSO/Systemy Operacyjne": {
       "children": [
         "AKSO/Systemy Operacyjne/Systemy Operacyjne.md",
+        "AKSO/Systemy Operacyjne/Ewolucja systemów operacyjnych - od bezpośredniego dostępu do przetwarzania wsadowego.md",
         "AKSO/Systemy Operacyjne/Spooling w systemach operacyjnych.md",
         "AKSO/Systemy Operacyjne/Wieloprogramowość (Multiprogramming).md",
-        "AKSO/Systemy Operacyjne/Wielozadaniowość (Time-Sharing).md"
+        "AKSO/Systemy Operacyjne/Wielozadaniowość (Time-Sharing).md",
+        "AKSO/Systemy Operacyjne/Systemy rozproszone, wbudowane, czasu rzeczywistego.md"
       ],
       "sortOrder": "custom"
     },
@@ -751,7 +752,7 @@
       "children": [
         "GAL/Macierz Grama. Miara k-wymiarowa/Macierz Grama. Miara k-wymiarowa.md",
         "GAL/Macierz Grama. Miara k-wymiarowa/Definicja macierzy Grama.md",
-        "GAL/Macierz Grama. Miara k-wymiarowa/Wyliczanie wartości iloczynu skalarnego za pomocą macierzy Grama.md",
+        "GAL/Macierz Grama. Miara k-wymiarowa/Wyliczanie iloczynu skalarnego za pomocą macierzy Grama, W jest kwadratem.md",
         "GAL/Macierz Grama. Miara k-wymiarowa/Wyznacznik macierzy Grama a liniowa niezależność.md",
         "GAL/Macierz Grama. Miara k-wymiarowa/Operacje elementarne a wyznacznik Grama.md",
         "GAL/Macierz Grama. Miara k-wymiarowa/Równoległościan w przestrzeni afinicznej.md",
@@ -814,7 +815,6 @@
       "children": [
         "GAL/Przekształcenia afiniczne/Definicja przekształcenia afinicznego'.md",
         "GAL/Przekształcenia afiniczne/Przykłady przekształceń afinicznych.md",
-        "GAL/Przekształcenia afiniczne/Fakt o przekształceniach afinicznych.md",
         "GAL/Przekształcenia afiniczne/Klasy przekształceń afinicznych.md",
         "GAL/Przekształcenia afiniczne/Jednoznaczność przekształcenia afinicznego na bazie punktowej.md",
         "GAL/Przekształcenia afiniczne/Izomorfizm afiniczny.md",
@@ -1076,7 +1076,8 @@
         "Images/Pasted image 20260510202033.png",
         "Images/Pasted image 20260510203826.png",
         "Images/Pasted image 20260510203827.png",
-        "Images/Pasted image 20260510205949.png"
+        "Images/Pasted image 20260510205949.png",
+        "Images/Screencast from 2026-05-13 20-11-39.webm"
       ],
       "sortOrder": "custom"
     },
