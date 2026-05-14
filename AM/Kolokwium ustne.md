@@ -50,6 +50,60 @@ $$f(x) = 10|\sin \pi x|$$
     **Warunek Lipschitza.** nie wprost. Załóżmy, że istnieje stała $L > 0$ taka, że dla wszystkich $x, y \in \mathbb{R}$ zachodzi:$$|f(x) - f(y)| \le L|x - y|$$Dla $y = 0$, otrzymujemy $|f(x) - f(0)| \le L|x|$. Ponieważ $f(0) = 0$, nierówność przyjmuje postać:$$|f(x)| \le L|x|$$Dla każdego $x \in (0, 1]$ musi zachodzić:$$\sqrt{x} \le Lx$$Dzieląc obustronnie przez $\sqrt{x}$ ($x > 0$), i przekształcając otrzymujemy: 
     $$x \ge \frac{1}{L^2}$$
 10. Podać przykład funkcji różniczkowalnej $f\colon \R\to \R$, której pochodna nie jest ciągła w zerze. 
+$$f(x) = \begin{cases} x^2 (2 + \sin \frac 1x) \text{ dla } x=0 \\ 
+0 \text{ dla } x = 0 \end{cases}$$
+	Obliczamy pochodną $f'(x) = 2x(2+\sin \frac 1x) - \cos \frac 1x$, a zatem pochodna istnieje i jest funkcją ciągłą na $\R \setminus \{0\}$. 
+	Skoro sinus przyjmuje wartości z przedziału $[-1, 1]$ to $|f(x)| \le 3x^2$. 
+	Mamy 
+	$$0 \le |\frac{f(h) - f(0)}{h}| = |\frac{f(h)}{h}| \le 3 |h| \to 0$$
+	Zatem z tw. o 3 funkcjach $f'(0) =0$. Jednak funkcja nie jest ciągła w $0$ bo $\cos 1/x$ zmienia znak nieskończenie wiele razy dla $x\to 0$.
+11. Podać przykład funkcji ciągłej na $[0,1]$, różniczkowalnej w $(0,1)$ i mającej nieograniczoną pochodną.
+	$$f(x) = \sqrt{x}$$
+	**1. Ciągłość na $[0, 1]$**
+
+	Funkcja $f(x) = \sqrt{x}$ jest elementarną funkcją algebraiczną, odwrotną do funkcji potęgowej $g(x) = x^2$ obciętej do przedziału $[0, \infty)$. Z twierdzenia o ciągłości funkcji odwrotnej wiemy, że $f$ jest funkcją ciągłą na całej swojej naturalnej dziedzinie $[0, \infty)$. Zatem jej obcięcie do przedziału $[0, 1]$ również jest funkcją ciągłą.
+	
+	**2. Różniczkowalność na $(0, 1)$**
+	$$f'(x) = \left(x^{\frac{1}{2}}\right)' = \frac{1}{2}x^{-\frac{1}{2}} = \frac{1}{2\sqrt{x}}$$
+	Wobec tego funkcja $f$ jest różniczkowalna w każdym punkcie przedziału otwartego $(0, 1)$.
+	
+	**3. Nieograniczoność pochodnej**
+	$$\lim_{x \to 0^+} f'(x) = \lim_{x \to 0^+} \frac{1}{2\sqrt{x}} = \infty$$
+	Fakt, że granica prawostronna w zerze wynosi nieskończoność, oznacza rygorystycznie, że dla każdej, dowolnie dużej liczby rzeczywistej $M > 0$, istnieje takie otoczenie prawostronne zera $(0, \delta)$, w którym zachodzi $f'(x) > M$. Zatem wewnątrz przedziału $(0, 1)$ pochodna przyjmuje dowolnie duże wartości, co dowodzi, że funkcja pochodna $f'$ jest nieograniczona z góry. $\blacksquare$
+
+12. Podać przykład funkcji ciągłej $f\colon \R\to \R$ i takiej, że granica ilorazów różnicowych $(f(h)-f(0))/h$ dla $h\to 0$ istnieje i jest nieskończona.
+$$f(x) = \sqrt[3]{x}$$
+	**1. Ciągłość funkcji**
+	**2. Przekształcenie ilorazu różnicowego**
+	Zapiszmy iloraz różnicowy funkcji $f$ w punkcie $x_0 = 0$ dla przyrostu $h \neq 0$:
+	$$ \frac{f(0+h) - f(0)}{h} = \frac{\sqrt[3]{h} - \sqrt[3]{0}}{h} = \frac{\sqrt[3]{h}}{h} $$
+	$$ \frac{\sqrt[3]{h}}{h} = \frac{h^{1/3}}{h^1} = h^{\frac{1}{3} - 1} = h^{-\frac{2}{3}} = \frac{1}{h^{2/3}} = \frac{1}{\sqrt[3]{h^2}} $$
+	**3. Obliczenie granicy**
+	Badamy granicę uproszczonego ilorazu różnicowego przy $h \to 0$:
+
+$$ \lim_{h \to 0} \frac{f(h) - f(0)}{h} = \lim_{h \to 0} \frac{1}{\sqrt[3]{h^2}} $$
+
+Zauważmy, że dla każdego $h \neq 0$ kwadrat argumentu $h^2$ jest liczbą ściśle dodatnią. Wobec tego pierwiastek sześcienny $\sqrt[3]{h^2}$ jest również ściśle dodatni i dąży do zera po wartościach dodatnich, gdy $h \to 0$.
+$$ \lim_{h \to 0} \frac{1}{\sqrt[3]{h^2}} = \left[ \frac{1}{0^+} \right] = +\infty $$
+Granica ilorazu różnicowego istnieje i jest nieskończona (ściśle dodatnia z obu stron), co rygorystycznie dowodzi tezy. $\blacksquare$
+
+13. Podać przykład funkcji różniczkowalnej ściśle rosnącej, której pochodna zeruje się w pewnych punktach.
+$$f(x) = x - \sin(x)$$
+**1. Różniczkowalność funkcji**
+$$f'(x) = 1 - \cos(x)$$
+**2. Miejsca zerowe pochodnej**
+Badamy, w jakich punktach pochodna funkcji $f$ przyjmuje wartość zero:
+$$f'(x) = 0 \iff 1 - \cos(x) = 0 \iff \cos(x) = 1$$
+Z własności funkcji cosinus wiemy, że równanie to jest spełnione dla argumentów będących całkowitymi wielokrotnościami $2\pi$:
+$$x_k = 2k\pi, \quad k \in \mathbb{Z}$$
+Zatem pochodna zeruje się w nieskończenie wielu punktach. W tych punktach styczna do wykresu funkcji jest idealnie pozioma.
+**3. Dowód ścisłej monotoniczności**
+Z własności funkcji cosinus zachodzi nierówność $-1 \le \cos(x) \le 1$. Wobec tego dla każdego $x \in \mathbb{R}$ mamy:
+$$f'(x) = 1 - \cos(x) \ge 0$$
+Funkcja, której pochodna jest nieujemna, jest na pewno funkcją niemalejącą.
+Aby dowieść, że jest **ściśle** rosnąca, musimy upewnić się, że nie posiada żadnego przedziału, na którym byłaby stała. Z twierdzenia Lagrange'a wiemy, że funkcja różniczkowalna jest stała na przedziale wtedy i tylko wtedy, gdy jej pochodna jest tożsamościowo równa zero na całym tym przedziale.
+W naszym przypadku pochodna $f'(x) = 0$ wyłącznie w izolowanych punktach $x_k = 2k\pi$. Nie istnieje żaden przedział otwarty $(a, b)$, w którym zachodziłoby $\cos(x) = 1$ dla wszystkich punktów tego przedziału.
+Skoro $f'(x) \ge 0$ na $\mathbb{R}$ oraz zbiór miejsc zerowych pochodnej nie zawiera żadnego przedziału, to na mocy twierdzenia z analizy matematycznej funkcja $f(x)$ jest **ściśle rosnąca** na $\mathbb{R}$. $\blacksquare$
 
 
 
@@ -62,17 +116,28 @@ $$f(x) = 10|\sin \pi x|$$
 
 
 
-11. Podać definicję funkcji pierwotnej i całki nieoznaczonej.
+
+
+
+
+
+
+
+
+
+
+
+14. Podać definicję funkcji pierwotnej i całki nieoznaczonej.
 	Funkcja pierwotna funkcji $f$ to funkcja $F$ taka, że $F' = f$. Całka nieoznaczona funkcji $f$ to rodzina jej funkcji pierwotnych. Oznaczamy $\int f(x) dx = F + C$.
 
 
 
-12.  Podać przykład funkcji $f : R \backslash Z → R$, gdzie Z jest skończony lub przeliczalny, takiej, że f ma funkcję pierwotną, ale nie jest prawdą, że dla każdych jej dwóch funkcji pierwotnych $F1, F2$ zachodzi warunek: $F1 − F2$ jest funkcją stałą na $R \backslash Z$.
+15.  Podać przykład funkcji $f : R \backslash Z → R$, gdzie Z jest skończony lub przeliczalny, takiej, że f ma funkcję pierwotną, ale nie jest prawdą, że dla każdych jej dwóch funkcji pierwotnych $F1, F2$ zachodzi warunek: $F1 − F2$ jest funkcją stałą na $R \backslash Z$.
 	Wybieramy $Z = \{0\}$ oraz $f(x) = 2x$. Definiujemy $F_1(x) = x^2 + C_1$ oraz $F_2(x) = \begin{cases} x^2 + C_2 \text{ dla } x<0 \\ x^2 + C_3 \text{ dla } x>0 \end{cases}$ gdzie $C_2 \ne C_3$. Wówczas $F_1 - F_2 = C_1 - C_2$ dla liczb ujemnych oraz $F_1 - F_2 = C_1 - C_3$ dla dodatnich. 
 
 
 
-13. Podać definicję całki oznaczonej Newtona i uzasadnić jej poprawność.
+16. Podać definicję całki oznaczonej Newtona i uzasadnić jej poprawność.
 	Niech $f: [a,b] \to \R$ będzie funkcją ciągłą.
 	
 	Całka oznaczona funkcji $f$ na przedziale $[a,b]$ to liczba
@@ -82,7 +147,7 @@ $$f(x) = 10|\sin \pi x|$$
 	Poprawność definicji
 	Definicja nie zależy od wyboru funkcji $F$ pierwotnej dla $f$: jeśli $F_1$ jest inną funkcją pierwotną $f$, to $F_1 = F + \text{const}$ i dlatego $F_1(b) - F_1(a) = F(b)-F(a)$.
 
-14. Podać przykład ciągu funkcji ciągłych $f_n\colon [0,1]\to [0,\infty)$, $f_n(0)=f_n(1)=0$ dla wszystkich $n\in \N$, $f_n(x)\to 0$ dla $n\to\infty$ punktowo na $[0,1]$, ale $\int_0^1 f_n(x)\, dx\to 2026$ dla $n\to \infty$.
+17. Podać przykład ciągu funkcji ciągłych $f_n\colon [0,1]\to [0,\infty)$, $f_n(0)=f_n(1)=0$ dla wszystkich $n\in \N$, $f_n(x)\to 0$ dla $n\to\infty$ punktowo na $[0,1]$, ale $\int_0^1 f_n(x)\, dx\to 2026$ dla $n\to \infty$.
 	$$f_n(x) = \begin{cases}
 	
 	2026 n^2 x & \text{dla } x \in \left[0, \frac{1}{n}\right] \\
