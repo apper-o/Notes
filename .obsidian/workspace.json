@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "GAL/Macierz Grama. Miara k-wymiarowa/Objętość równoległościanu przy endomorfizmie liniowym.md",
+                "file": "GAL/Przekształcenia afiniczne/Jednoznaczność przekształcenia afinicznego na bazie punktowej.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Objętość równoległościanu przy endomorfizmie liniowym"
+              "title": "Jednoznaczność przekształcenia afinicznego na bazie punktowej"
             }
           }
         ]
@@ -184,8 +184,11 @@
   },
   "active": "4f1b3bd35d451788",
   "lastOpenFiles": [
-    "GAL/Macierz Grama. Miara k-wymiarowa/Iloczyn pola podstawy i wysokości.md",
+    "GAL/Przestrzenie afiniczne/Afiniczna niezależność, bazy punktowe i układy bazowe/Afiniczna niezależność, bazy punktowe i układy bazowe.md",
+    "GAL/Przestrzenie afiniczne/Afiniczna niezależność, bazy punktowe i układy bazowe/Definicje/Układ bazowy.md",
+    "GAL/Przestrzenie afiniczne/Wymiar przecięcia przestrzeni afinicznych/Wymiar przecięcia przestrzeni afinicznych.md",
     "GAL/Macierz Grama. Miara k-wymiarowa/Objętość równoległościanu przy endomorfizmie liniowym.md",
+    "GAL/Macierz Grama. Miara k-wymiarowa/Iloczyn pola podstawy i wysokości.md",
     "GAL/Macierz Grama. Miara k-wymiarowa/Sympleks.md",
     "GAL/Macierz Grama. Miara k-wymiarowa/Definicja macierzy Grama.md",
     "GAL/Macierz Grama. Miara k-wymiarowa/Wyliczanie wartości iloczynu skalarnego za pomocą macierzy Grama.md",
@@ -207,9 +210,6 @@
     "GAL/Przekształcenia afiniczne/Klasy przekształceń afinicznych.md",
     "GAL/Przekształcenia afiniczne/Definicja przekształcenia afinicznego'.md",
     "AM/Całka/Definicja całki.md",
-    "GAL/Przekształcenia afiniczne/Przykłady przekształceń afinicznych.md",
-    "GAL/Przekształcenia afiniczne/Definicja przekształcenia afinicznego/Definicja przekształcenia afinicznego.md",
-    "GAL/Macierz Grama. Miara k-wymiarowa/Miara n-wymiarowa.md",
     "Daily notes",
     "Images/Pasted image 20260510205949.png",
     "Images/Pasted image 20260510203827.png",
