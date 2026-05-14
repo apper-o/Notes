@@ -17,10 +17,9 @@
     "AKSO": {
       "children": [
         "AKSO/Architektura Komputerów",
+        "AKSO/Systemy Operacyjne",
         "AKSO/Assembler",
-        "AKSO/AKSO.md",
-        "AKSO/Zadanie 2.md",
-        "AKSO/Zależności danych typu load-use.md"
+        "AKSO/AKSO.md"
       ],
       "sortOrder": "custom"
     },
@@ -35,6 +34,7 @@
         "AKSO/Architektura Komputerów/Zależności strukturalne zasobów.md",
         "AKSO/Architektura Komputerów/Zależności danych typu define-use.md",
         "AKSO/Architektura Komputerów/Zależności sterowania.md",
+        "AKSO/Architektura Komputerów/Zależności danych typu load-use.md",
         "AKSO/Architektura Komputerów/Przykładowe architektury równoległe i metody zrównoleglania.md",
         "AKSO/Architektura Komputerów/Przetwarzanie wielopotokowe.md"
       ],
@@ -195,6 +195,17 @@
         "AKSO/Assembler/Zestaw rozkazów/Sterowanie przepływem/Modyfikacja flag.md",
         "AKSO/Assembler/Zestaw rozkazów/Sterowanie przepływem/Instrukcje warunkowe.md",
         "AKSO/Assembler/Zestaw rozkazów/Sterowanie przepływem/Rotacje bitowe (ROL, ROR, RCL, RCR).md"
+      ],
+      "sortOrder": "custom"
+    },
+    "AKSO/Systemy Operacyjne": {
+      "children": [
+        "AKSO/Systemy Operacyjne/Systemy Operacyjne.md",
+        "AKSO/Systemy Operacyjne/Ewolucja systemów operacyjnych - od bezpośredniego dostępu do przetwarzania wsadowego.md",
+        "AKSO/Systemy Operacyjne/Spooling w systemach operacyjnych.md",
+        "AKSO/Systemy Operacyjne/Wieloprogramowość (Multiprogramming).md",
+        "AKSO/Systemy Operacyjne/Wielozadaniowość (Time-Sharing).md",
+        "AKSO/Systemy Operacyjne/Systemy rozproszone, wbudowane, czasu rzeczywistego.md"
       ],
       "sortOrder": "custom"
     },
@@ -741,7 +752,7 @@
       "children": [
         "GAL/Macierz Grama. Miara k-wymiarowa/Macierz Grama. Miara k-wymiarowa.md",
         "GAL/Macierz Grama. Miara k-wymiarowa/Definicja macierzy Grama.md",
-        "GAL/Macierz Grama. Miara k-wymiarowa/Wyliczanie wartości iloczynu skalarnego za pomocą macierzy Grama.md",
+        "GAL/Macierz Grama. Miara k-wymiarowa/Wyliczanie iloczynu skalarnego za pomocą macierzy Grama, W jest kwadratem.md",
         "GAL/Macierz Grama. Miara k-wymiarowa/Wyznacznik macierzy Grama a liniowa niezależność.md",
         "GAL/Macierz Grama. Miara k-wymiarowa/Operacje elementarne a wyznacznik Grama.md",
         "GAL/Macierz Grama. Miara k-wymiarowa/Równoległościan w przestrzeni afinicznej.md",
@@ -1065,7 +1076,8 @@
         "Images/Pasted image 20260510202033.png",
         "Images/Pasted image 20260510203826.png",
         "Images/Pasted image 20260510203827.png",
-        "Images/Pasted image 20260510205949.png"
+        "Images/Pasted image 20260510205949.png",
+        "Images/Screencast from 2026-05-13 20-11-39.webm"
       ],
       "sortOrder": "custom"
     },
