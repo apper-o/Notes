@@ -1,0 +1,1 @@
+Język $L$ jest **językiem regularnym**, jeśli jest on generowany przez pewne wyrażenie regularne, to znaczy, że istnieje takie wyrażenie regularne $\mathcal E$, że $L = L(\mathcal E)$.
