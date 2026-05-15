@@ -1,3 +1,3 @@
 [[Lemat o gramatyce bez nieefektywnych produkcji]]
-[[Lemat o pompowaniu]]
+[[JAiO/Języki bezkontekstowe/Twierdzenia/Lemat o pompowaniu/Lemat o pompowaniu]]
 [[Lemat Ogdena]]

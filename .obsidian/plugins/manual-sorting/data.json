@@ -230,8 +230,7 @@
         "AM/Zbieżność jednostajna",
         "AM/Całka",
         "AM/AM.md",
-        "AM/Kolokwium ustne.md",
-        "AM/Kolokwium ustne"
+        "AM/Kolokwium ustne.md"
       ],
       "sortOrder": "custom"
     },
@@ -375,12 +374,6 @@
         "AM/Funkcje ciągłe/Granica funkcji/Punkt skupienia.md",
         "AM/Funkcje ciągłe/Granica funkcji/Twierdzenie o 3 funkcjach.md",
         "AM/Funkcje ciągłe/Granica funkcji/Warunek Cauchy'ego istnienia granicy.md"
-      ],
-      "sortOrder": "custom"
-    },
-    "AM/Kolokwium ustne": {
-      "children": [
-        "AM/Kolokwium ustne/z3.md"
       ],
       "sortOrder": "custom"
     },
@@ -1098,24 +1091,20 @@
         "Images/Upcasting2.png",
         "Images/Wypuklosc.png",
         "Images/zbieznoscjednostajna.png",
-        "Images/Pasted image 20260514125008.png"
+        "Images/Pasted image 20260514125008.png",
+        "Images/Pasted image 20260515124042.png",
+        "Images/Pasted image 20260515124804.png",
+        "Images/Pasted image 20260515125346.png"
       ],
       "sortOrder": "custom"
     },
     "JAiO": {
       "children": [
-        "JAiO/Automaty",
-        "JAiO/Języki bezkontekstowe",
-        "JAiO/Języki regularne",
         "JAiO/Podstawowe pojęcia",
+        "JAiO/Języki regularne",
+        "JAiO/Języki bezkontekstowe",
         "JAiO/JAiO.md",
         "JAiO/Podstawienia.md"
-      ],
-      "sortOrder": "custom"
-    },
-    "JAiO/Automaty": {
-      "children": [
-        "JAiO/Automaty/Automaty.md"
       ],
       "sortOrder": "custom"
     },
@@ -1249,12 +1238,15 @@
     },
     "JAiO/Języki regularne": {
       "children": [
-        "JAiO/Języki regularne/Automat deterministyczny.md",
+        "JAiO/Języki regularne/Definicja.md",
         "JAiO/Języki regularne/Automat niedeterministyczny.md",
+        "JAiO/Języki regularne/Automat deterministyczny.md",
         "JAiO/Języki regularne/Automaty z epsilon-przejściami.md",
         "JAiO/Języki regularne/Języki regularne.md",
+        "JAiO/Języki regularne/Równoważność języków regularnych, NFA i DFA.md",
         "JAiO/Języki regularne/Podstawowe własności języków regularnych.md",
-        "JAiO/Języki regularne/Równoważność języków regularnych, NFA i DFA.md"
+        "JAiO/Języki regularne/Nietrywialne własności języków regularnych.md",
+        "JAiO/Języki regularne/Lemat o pompowaniu.md"
       ],
       "sortOrder": "custom"
     },
