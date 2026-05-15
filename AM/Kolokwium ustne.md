@@ -89,31 +89,30 @@ Zatem z twierdzenia o 3 funkcjach wnioskujemy, że $f'(0) = 0$. Z drugiej strony
 $$\lim_{x\to 0} f'(x) = \lim_{x\to 0} 2x(2+\sin \frac 1x) - \cos \frac 1x$$
 W tej granicy pierwszy składnik dąży do $0$, natomiast $\cos \frac 1x$ nie ma granicy w $x \to 0$. Oznacza to, że funkcja pochodna nie jest ciągła w $0$.
 
+---
+##### 11. Podać przykład funkcji ciągłej na $[0,1]$, różniczkowalnej w $(0,1)$ i mającej nieograniczoną pochodną.
+$$f(x) = \sqrt{x}$$
+**1. Ciągłość na $[0, 1]$**
+Funkcja $f(x) = \sqrt{x}$ jest elementarną funkcją algebraiczną, odwrotną do funkcji potęgowej $g(x) = x^2$ obciętej do przedziału $[0, \infty)$. Z twierdzenia o ciągłości funkcji odwrotnej wiemy, że $f$ jest funkcją ciągłą na całej swojej naturalnej dziedzinie $[0, \infty)$. Zatem jej obcięcie do przedziału $[0, 1]$ również jest funkcją ciągłą.
 
+**2. Różniczkowalność na $(0, 1)$**
+$$f'(x) = \left(x^{\frac{1}{2}}\right)' = \frac{1}{2}x^{-\frac{1}{2}} = \frac{1}{2\sqrt{x}}$$
+Wobec tego funkcja $f$ jest różniczkowalna w każdym punkcie przedziału otwartego $(0, 1)$.
 
-11. Podać przykład funkcji ciągłej na $[0,1]$, różniczkowalnej w $(0,1)$ i mającej nieograniczoną pochodną.
-	$$f(x) = \sqrt{x}$$
-	**1. Ciągłość na $[0, 1]$**
+**3. Nieograniczoność pochodnej**
+$$\lim_{x \to 0^+} f'(x) = \lim_{x \to 0^+} \frac{1}{2\sqrt{x}} = \infty$$
+Fakt, że granica prawostronna w zerze wynosi nieskończoność, oznacza rygorystycznie, że dla każdej, dowolnie dużej liczby rzeczywistej $M > 0$, istnieje takie otoczenie prawostronne zera $(0, \delta)$, w którym zachodzi $f'(x) > M$. Zatem wewnątrz przedziału $(0, 1)$ pochodna przyjmuje dowolnie duże wartości, co dowodzi, że funkcja pochodna $f'$ jest nieograniczona z góry. $\blacksquare$
 
-	Funkcja $f(x) = \sqrt{x}$ jest elementarną funkcją algebraiczną, odwrotną do funkcji potęgowej $g(x) = x^2$ obciętej do przedziału $[0, \infty)$. Z twierdzenia o ciągłości funkcji odwrotnej wiemy, że $f$ jest funkcją ciągłą na całej swojej naturalnej dziedzinie $[0, \infty)$. Zatem jej obcięcie do przedziału $[0, 1]$ również jest funkcją ciągłą.
-	
-	**2. Różniczkowalność na $(0, 1)$**
-	$$f'(x) = \left(x^{\frac{1}{2}}\right)' = \frac{1}{2}x^{-\frac{1}{2}} = \frac{1}{2\sqrt{x}}$$
-	Wobec tego funkcja $f$ jest różniczkowalna w każdym punkcie przedziału otwartego $(0, 1)$.
-	
-	**3. Nieograniczoność pochodnej**
-	$$\lim_{x \to 0^+} f'(x) = \lim_{x \to 0^+} \frac{1}{2\sqrt{x}} = \infty$$
-	Fakt, że granica prawostronna w zerze wynosi nieskończoność, oznacza rygorystycznie, że dla każdej, dowolnie dużej liczby rzeczywistej $M > 0$, istnieje takie otoczenie prawostronne zera $(0, \delta)$, w którym zachodzi $f'(x) > M$. Zatem wewnątrz przedziału $(0, 1)$ pochodna przyjmuje dowolnie duże wartości, co dowodzi, że funkcja pochodna $f'$ jest nieograniczona z góry. $\blacksquare$
-
-12. Podać przykład funkcji ciągłej $f\colon \R\to \R$ i takiej, że granica ilorazów różnicowych $(f(h)-f(0))/h$ dla $h\to 0$ istnieje i jest nieskończona.
+--- 
+##### 12. Podać przykład funkcji ciągłej $f\colon \R\to \R$ i takiej, że granica ilorazów różnicowych $(f(h)-f(0))/h$ dla $h\to 0$ istnieje i jest nieskończona.
 $$f(x) = \sqrt[3]{x}$$
-	**1. Ciągłość funkcji**
-	**2. Przekształcenie ilorazu różnicowego**
-	Zapiszmy iloraz różnicowy funkcji $f$ w punkcie $x_0 = 0$ dla przyrostu $h \neq 0$:
-	$$ \frac{f(0+h) - f(0)}{h} = \frac{\sqrt[3]{h} - \sqrt[3]{0}}{h} = \frac{\sqrt[3]{h}}{h} $$
-	$$ \frac{\sqrt[3]{h}}{h} = \frac{h^{1/3}}{h^1} = h^{\frac{1}{3} - 1} = h^{-\frac{2}{3}} = \frac{1}{h^{2/3}} = \frac{1}{\sqrt[3]{h^2}} $$
-	**3. Obliczenie granicy**
-	Badamy granicę uproszczonego ilorazu różnicowego przy $h \to 0$:
+**1. Ciągłość funkcji**
+**2. Przekształcenie ilorazu różnicowego**
+Zapiszmy iloraz różnicowy funkcji $f$ w punkcie $x_0 = 0$ dla przyrostu $h \neq 0$:
+$$ \frac{f(0+h) - f(0)}{h} = \frac{\sqrt[3]{h} - \sqrt[3]{0}}{h} = \frac{\sqrt[3]{h}}{h} $$
+$$ \frac{\sqrt[3]{h}}{h} = \frac{h^{1/3}}{h^1} = h^{\frac{1}{3} - 1} = h^{-\frac{2}{3}} = \frac{1}{h^{2/3}} = \frac{1}{\sqrt[3]{h^2}} $$
+**3. Obliczenie granicy**
+Badamy granicę uproszczonego ilorazu różnicowego przy $h \to 0$:
 
 $$ \lim_{h \to 0} \frac{f(h) - f(0)}{h} = \lim_{h \to 0} \frac{1}{\sqrt[3]{h^2}} $$
 
@@ -121,7 +120,9 @@ Zauważmy, że dla każdego $h \neq 0$ kwadrat argumentu $h^2$ jest liczbą ści
 $$ \lim_{h \to 0} \frac{1}{\sqrt[3]{h^2}} = \left[ \frac{1}{0^+} \right] = +\infty $$
 Granica ilorazu różnicowego istnieje i jest nieskończona (ściśle dodatnia z obu stron), co rygorystycznie dowodzi tezy. $\blacksquare$
 
-13. Podać przykład funkcji różniczkowalnej ściśle rosnącej, której pochodna zeruje się w pewnych punktach.
+---
+##### 13. Podać przykład funkcji różniczkowalnej ściśle rosnącej, której pochodna zeruje się w pewnych punktach.
+
 $$f(x) = x - \sin(x)$$
 **1. Różniczkowalność funkcji**
 $$f'(x) = 1 - \cos(x)$$
@@ -131,72 +132,79 @@ $$f'(x) = 0 \iff 1 - \cos(x) = 0 \iff \cos(x) = 1$$
 Z własności funkcji cosinus wiemy, że równanie to jest spełnione dla argumentów będących całkowitymi wielokrotnościami $2\pi$:
 $$x_k = 2k\pi, \quad k \in \mathbb{Z}$$
 Zatem pochodna zeruje się w nieskończenie wielu punktach. W tych punktach styczna do wykresu funkcji jest idealnie pozioma.
+
 **3. Dowód ścisłej monotoniczności**
-Z własności funkcji cosinus zachodzi nierówność $-1 \le \cos(x) \le 1$. Wobec tego dla każdego $x \in \mathbb{R}$ mamy:
-$$f'(x) = 1 - \cos(x) \ge 0$$
-Funkcja, której pochodna jest nieujemna, jest na pewno funkcją niemalejącą.
-Aby dowieść, że jest **ściśle** rosnąca, musimy upewnić się, że nie posiada żadnego przedziału, na którym byłaby stała. Z twierdzenia Lagrange'a wiemy, że funkcja różniczkowalna jest stała na przedziale wtedy i tylko wtedy, gdy jej pochodna jest tożsamościowo równa zero na całym tym przedziale.
-W naszym przypadku pochodna $f'(x) = 0$ wyłącznie w izolowanych punktach $x_k = 2k\pi$. Nie istnieje żaden przedział otwarty $(a, b)$, w którym zachodziłoby $\cos(x) = 1$ dla wszystkich punktów tego przedziału.
-Skoro $f'(x) \ge 0$ na $\mathbb{R}$ oraz zbiór miejsc zerowych pochodnej nie zawiera żadnego przedziału, to na mocy twierdzenia z analizy matematycznej funkcja $f(x)$ jest **ściśle rosnąca** na $\mathbb{R}$. $\blacksquare$
+Mamy $f'(x) = 1 - \cos(x) \ge 0$ dla każdego $x \in \mathbb{R}$, zatem $f$ jest funkcją niemalejącą.
+Gdyby funkcja $f$ nie była ściśle rosnąca, to jako funkcja niemalejąca musiałaby być stała na pewnym przedziale otwartym $(a, b)$. To jednak pociągałoby za sobą warunek $f'(x) = 0$ dla wszystkich $x \in (a, b)$.
+Zauważmy, że równanie $f'(x) = 0 \iff \cos(x) = 1$ zachodzi wyłącznie w punktach postaci $x = 2k\pi$ dla $k \in \mathbb{Z}$. Zbiór ten składa się wyłącznie z punktów izolowanych i nie zawiera żadnego przedziału otwartego.
+Otrzymana sprzeczność dowodzi, że $f$ jest ściśle rosnąca na $\mathbb{R}$. $\blacksquare$
 
+---
+##### 14.  Podać przykład funkcji ściśle wypukłej $f\colon (-1,1)\to \R$,  która ma ciągłą pierwszą pochodną, ale nie wszędzie ma drugą pochodną. 
 
-
-14.  Podać przykład funkcji ściśle wypukłej $f\colon (-1,1)\to \R$,  która ma ciągłą pierwszą pochodną, ale nie wszędzie ma drugą pochodną. 
-
-$$f(x) = x \sqrt[3]{x}$$
-**Uzasadnienie:**
+$$f(x) = x^\frac 43$$
 **Ciągłość pierwszej pochodnej:**
 Obliczamy pierwszą pochodną:
-$$f'(x) = \left(x^{\frac{4}{3}}\right)' = \frac{4}{3}x^{\frac{1}{3}} = \frac{4}{3}\sqrt[3]{x}$$
-Funkcja $f'(x)$ jest pierwiastkiem stopnia nieparzystego, co oznacza, że jest dobrze określona i ciągła na całej dziedzinie $(-1, 1)$.
+$$f'(x) = \left(x^{\frac{4}{3}}\right)' = \frac{4}{3}x^{\frac{1}{3}}$$
 **Brak drugiej pochodnej w $x=0$:**
 Obliczamy granicę ilorazu różnicowego dla pierwszej pochodnej w punkcie zero:
 $$f''(0) = \lim_{h \to 0} \frac{f'(h) - f'(0)}{h} = \lim_{h \to 0} \frac{\frac{4}{3}\sqrt[3]{h} - 0}{h} = \lim_{h \to 0} \frac{4}{3\sqrt[3]{h^2}} = +\infty$$
 Ponieważ granica jest niewłaściwa, druga pochodna $f''(0)$ nie istnieje.
 **Ścisła wypukłość:**
 Funkcja pochodna $f'(x) = \frac{4}{3}\sqrt[3]{x}$ jest funkcją ściśle rosnącą na przedziale $(-1, 1)$. Ścisła monotoniczność pierwszej pochodnej jest warunkiem równoważnym ścisłej wypukłości funkcji $f$ na tym przedziale. $\blacksquare$
- 15. Podać przykład funkcji ściśle wypukłej $f\colon (-1,1)\to \R$, która nie ma w pewnych punktach pierwszej pochodnej.
+
+>[!error] Uwaga!
+>Sprawdzić dlaczego monotoniczność pierwszej pochodnej jest warunkiem równoważnym ścisłej wypukłości funkcji $f$.
+
+---
+##### 15. Podać przykład funkcji ściśle wypukłej $f\colon (-1,1)\to \R$, która nie ma w pewnych punktach pierwszej pochodnej.
+
 $$f(x) = x^2 + \left|x - \frac{1}{2}\right| + \left|x + \frac{1}{2}\right|$$
-	**Brak pierwszej pochodnej w wybranych punktach:**
-	Miejsca podejrzane o brak różniczkowalności to punkty zerowania się wyrażeń pod modułami: $x_1 = -\frac{1}{2}$ oraz $x_2 = \frac{1}{2}$. Obliczamy pochodne jednostronne w punkcie $x_2 = \frac{1}{2}$:
-	Dla $x \in \left(0, \frac{1}{2}\right)$ funkcja przyjmuje postać $f(x) = x^2 + 1$, zatem $f'_-(1/2) = 1$.
-	Dla $x \in \left(\frac{1}{2}, 1\right)$ funkcja przyjmuje postać $f(x) = x^2 + 2x$, zatem $f'_+(1/2) = 3$.
-	Ponieważ pochodne jednostronne są różne ($1 \neq 3$), pochodna w punkcie $x_2 = \frac{1}{2}$ nie istnieje. Z uwagi na symetrię (funkcja jest parzysta), analogiczny brak pochodnej występuje w punkcie $x_1 = -\frac{1}{2}$.
-	**Ścisła wypukłość:**
-	Funkcja $g(x) = x^2$ jest ściśle wypukła na przedziale $(-1, 1)$, co wynika wprost z dodatniości jej drugiej pochodnej ($g''(x) = 2 > 0$).
-	Wykażemy wypukłość funkcji składnikowych postaci $h(x) = |x - c|$, gdzie $c \in \mathbb{R}$. Niech $x, y \in (-1, 1)$ oraz niech $t \in [0, 1]$. Korzystając z nierówności trójkąta dla wartości bezwzględnej oraz faktu, że $t \ge 0$ i $(1-t) \ge 0$, otrzymujemy:
-	$$h(tx + (1-t)y) = |tx + (1-t)y - c| = |t(x - c) + (1-t)(y - c)| \le$$
-	$$\le |t(x - c)| + |(1-t)(y - c)| = t|x - c| + (1-t)|y - c| = th(x) + (1-t)h(y)$$
-	Powyższy łańcuch nierówności dowodzi, że funkcje $h_1(x) = \left|x - \frac{1}{2}\right|$ oraz $h_2(x) = \left|x + \frac{1}{2}\right|$ spełniają analityczną definicję funkcji wypukłej.
-	Suma funkcji ściśle wypukłej $g(x)$ oraz funkcji wypukłych $h_1(x)$ i $h_2(x)$ jest funkcją ściśle wypukłą na całej dziedzinie $(-1, 1)$. $\blacksquare$
-	
-16. Podać przykład świadczący, że zerowanie się pierwszej pochodnej nie jest warunkiem dostatecznym istnienia ekstremum lokalnego.
+**Brak pierwszej pochodnej w wybranych punktach:**
+Miejsca podejrzane o brak różniczkowalności to punkty zerowania się wyrażeń pod modułami: $x_1 = -\frac{1}{2}$ oraz $x_2 = \frac{1}{2}$. Obliczamy pochodne jednostronne w punkcie $x_2 = \frac{1}{2}$:
+Dla $x \in \left(0, \frac{1}{2}\right)$ funkcja przyjmuje postać $f(x) = x^2 + 1$, zatem $f'_-(1/2) = 1$.
+Dla $x \in \left(\frac{1}{2}, 1\right)$ funkcja przyjmuje postać $f(x) = x^2 + 2x$, zatem $f'_+(1/2) = 3$.
+Ponieważ pochodne jednostronne są różne ($1 \neq 3$), pochodna w punkcie $x_2 = \frac{1}{2}$ nie istnieje. Z uwagi na symetrię (funkcja jest parzysta), analogiczny brak pochodnej występuje w punkcie $x_1 = -\frac{1}{2}$.
+**Ścisła wypukłość:**
+Funkcja $g(x) = x^2$ jest ściśle wypukła na przedziale $(-1, 1)$, co wynika wprost z dodatniości jej drugiej pochodnej ($g''(x) = 2 > 0$).
+Wykażemy wypukłość funkcji składnikowych postaci $h(x) = |x - c|$, gdzie $c \in \mathbb{R}$. Niech $x, y \in (-1, 1)$ oraz niech $t \in [0, 1]$. Korzystając z nierówności trójkąta dla wartości bezwzględnej oraz faktu, że $t \ge 0$ i $(1-t) \ge 0$, otrzymujemy:
+$$h(tx + (1-t)y) = |tx + (1-t)y - c| = |t(x - c) + (1-t)(y - c)| \le$$
+$$\le |t(x - c)| + |(1-t)(y - c)| = t|x - c| + (1-t)|y - c| = th(x) + (1-t)h(y)$$
+Powyższy łańcuch nierówności dowodzi, że funkcje $h_1(x) = \left|x - \frac{1}{2}\right|$ oraz $h_2(x) = \left|x + \frac{1}{2}\right|$ spełniają analityczną definicję funkcji wypukłej.
+Suma funkcji ściśle wypukłej $g(x)$ oraz funkcji wypukłych $h_1(x)$ i $h_2(x)$ jest funkcją ściśle wypukłą na całej dziedzinie $(-1, 1)$. $\blacksquare$
+
+---
+##### 16. Podać przykład świadczący, że zerowanie się pierwszej pochodnej nie jest warunkiem dostatecznym istnienia ekstremum lokalnego.
 $$f(x) = x^3$$
-	**Zerowanie się pierwszej pochodnej:**
-	Obliczamy pierwszą pochodną i jej wartość w punkcie $x=0$:
-	$$f'(x) = 3x^2 \implies f'(0) = 0$$
-	**Brak ekstremum:**
-	Badamy znak pochodnej w sąsiedztwie punktu $x=0$:
-	Dla $x < 0$ zachodzi $f'(x) = 3x^2 > 0$
-	Dla $x > 0$ zachodzi $f'(x) = 3x^2 > 0$
-	Ponieważ pierwsza pochodna nie zmienia znaku przy przejściu przez punkt $x=0$ (jest dodatnia po obu stronach), funkcja nie posiada w tym punkcie ekstremum lokalnego. Funkcja pozostaje ściśle rosnąca na całej dziedzinie, a punkt $x=0$ jest jedynie punktem przegięcia (styczna pozioma przecina wykres). $\blacksquare$
+**Zerowanie się pierwszej pochodnej:**
+Obliczamy pierwszą pochodną i jej wartość w punkcie $x=0$:
+$$f'(x) = 3x^2 \implies f'(0) = 0$$
+**Brak ekstremum:**
+Badamy znak pochodnej w sąsiedztwie punktu $x=0$:
+Dla $x < 0$ zachodzi $f'(x) = 3x^2 > 0$
+Dla $x > 0$ zachodzi $f'(x) = 3x^2 > 0$
+Ponieważ pierwsza pochodna nie zmienia znaku przy przejściu przez punkt $x=0$ (jest dodatnia po obu stronach), funkcja nie posiada w tym punkcie ekstremum lokalnego. Funkcja pozostaje ściśle rosnąca na całej dziedzinie, a punkt $x=0$ jest jedynie punktem przegięcia (styczna pozioma przecina wykres). $\blacksquare$
 
-17. Podać przykład świadczący o istotności założenia o istnieniu granicy ilorazu pochodnych w regulede l’Hospitala.
-	Niech $f(x) = x + \sin(x)$ oraz $g(x) = x$. Badamy granicę dla $x \to \infty$.
-	**Istnienie granicy ilorazu funkcji:**
-	Obliczamy granicę wyjściowego ilorazu wprost, bez użycia reguły de l'Hospitala:
-	$$\lim_{x \to \infty} \frac{f(x)}{g(x)} = \lim_{x \to \infty} \frac{x + \sin(x)}{x} = \lim_{x \to \infty} \left( 1 + \frac{\sin(x)}{x} \right) = 1$$
-	Z twierdzenia o trzech funkcjach granica wyrażenia $\frac{\sin(x)}{x}$ dla $x \to \infty$ wynosi $0$. Zatem granica ilorazu funkcji istnieje i jest równa $1$. Mamy do czynienia z symbolem nieoznaczonym $\left[\frac{\infty}{\infty}\right]$.
-	**Brak granicy ilorazu pochodnych:**
-	Obliczamy pierwsze pochodne: $f'(x) = 1 + \cos(x)$ oraz $g'(x) = 1$. Tworzymy granicę ilorazu pochodnych:
-	$$\lim_{x \to \infty} \frac{f'(x)}{g'(x)} = \lim_{x \to \infty} \frac{1 + \cos(x)}{1} = \lim_{x \to \infty} (1 + \cos(x))$$
-	Powyższa granica nie istnieje, ponieważ funkcja cosinus oscyluje okresowo, przyjmując w nieskończoność wszystkie wartości z przedziału $[-1, 1]$. Zatem wartości ilorazu pochodnych oscylują w przedziale $[0, 2]$.
-	**Konkluzja:**
-	Granica $\lim_{x \to \infty} \frac{f(x)}{g(x)}$ istnieje, lecz granica $\lim_{x \to \infty} \frac{f'(x)}{g'(x)}$ nie istnieje. Dowodzi to, że istnienie granicy ilorazu pochodnych jest warunkiem dostatecznym, ale nie koniecznym istnienia granicy ilorazu funkcji. Brak spełnienia tego założenia uniemożliwia wyciągnięcie jakichkolwiek wniosków na mocy reguły de l'Hospitala. $\blacksquare$
+---
+##### 17. Podać przykład świadczący o istotności założenia o istnieniu granicy ilorazu pochodnych w regulede l’Hospitala.
+Niech $f(x) = x + \sin(x)$ oraz $g(x) = x$. Badamy granicę dla $x \to \infty$.
+**Istnienie granicy ilorazu funkcji:**
+Obliczamy granicę wyjściowego ilorazu wprost, bez użycia reguły de l'Hospitala:
+$$\lim_{x \to \infty} \frac{f(x)}{g(x)} = \lim_{x \to \infty} \frac{x + \sin(x)}{x} = \lim_{x \to \infty} \left( 1 + \frac{\sin(x)}{x} \right) = 1$$
+Z twierdzenia o trzech funkcjach granica wyrażenia $\frac{\sin(x)}{x}$ dla $x \to \infty$ wynosi $0$. Zatem granica ilorazu funkcji istnieje i jest równa $1$. Mamy do czynienia z symbolem nieoznaczonym $\left[\frac{\infty}{\infty}\right]$.
+**Brak granicy ilorazu pochodnych:**
+Obliczamy pierwsze pochodne: $f'(x) = 1 + \cos(x)$ oraz $g'(x) = 1$. Tworzymy granicę ilorazu pochodnych:
+$$\lim_{x \to \infty} \frac{f'(x)}{g'(x)} = \lim_{x \to \infty} \frac{1 + \cos(x)}{1} = \lim_{x \to \infty} (1 + \cos(x))$$
+Powyższa granica nie istnieje, ponieważ funkcja cosinus oscyluje okresowo, przyjmując w nieskończoność wszystkie wartości z przedziału $[-1, 1]$. Zatem wartości ilorazu pochodnych oscylują w przedziale $[0, 2]$.
+**Konkluzja:**
+Granica $\lim_{x \to \infty} \frac{f(x)}{g(x)}$ istnieje, lecz granica $\lim_{x \to \infty} \frac{f'(x)}{g'(x)}$ nie istnieje. Dowodzi to, że istnienie granicy ilorazu pochodnych jest warunkiem dostatecznym, ale nie koniecznym istnienia granicy ilorazu funkcji. Brak spełnienia tego założenia uniemożliwia wyciągnięcie jakichkolwiek wniosków na mocy reguły de l'Hospitala. $\blacksquare$
 
-18. Podać przykład funkcji $f\colon (0,\infty)\to \R$ takiej, że $f(t)\to +\infty$ dla $t+\infty$ i jednocześnie
-	 $\displaystyle \lim_{t\to +\infty} t^{-a} f(t)=0$ dla wszystkich $a>0$;
-	 $\displaystyle \lim_{t\to +\infty} (\log t)^{-a} f(t)=0$ dla wszystkich $a>0$.
+---
+##### 18. Podać przykład funkcji $f\colon (0,\infty)\to \R$ takiej, że $f(t)\to +\infty$ dla $t+\infty$ i jednocześnie
+ * $\displaystyle \lim_{t\to +\infty} t^{-a} f(t)=0$ dla wszystkich $a>0$;
+ * $\displaystyle \lim_{t\to +\infty} (\log t)^{-a} f(t)=0$ dla wszystkich $a>0$.
+
+##### Odpowiedź
 $$f(t) = \ln(\ln(t+e))$$
 **Rozbieżność w nieskończoności:**
 $$\lim_{t \to +\infty} \ln(\ln(t+e)) = +\infty$$
@@ -211,37 +219,40 @@ Stosując podstawienie $u = \ln t$ (gdzie $u \to +\infty$ gdy $t \to +\infty$), 
 $$\lim_{u \to +\infty} \frac{\ln(2u)}{u^a} = 0$$
 Z twierdzenia o trzech funkcjach badana granica wynosi $0$. $\blacksquare$
 
-19. Podać przykład świadczący, że w tezie twierdzenia Rolle'a punkt, w którym  pochodna znika, nie musi być wyznaczony jednoznacznie. 
+---
+##### 19. Podać przykład świadczący, że w tezie twierdzenia Rolle'a punkt, w którym  pochodna znika, nie musi być wyznaczony jednoznacznie. 
 $$f(x) = \sin(x) \quad \text{dla } x \in [0, 2\pi]$$
-	Funkcja $f$ jest ciągła na przedziale domkniętym $[0, 2\pi]$ oraz różniczkowalna na przedziale otwartym $(0, 2\pi)$.
-	Wartości na końcach przedziału są równe: $f(0) = 0$ oraz $f(2\pi) = 0$. Założenia twierdzenia Rolle'a są spełnione.
-	Pochodna funkcji wyraża się wzorem $f'(x) = \cos(x)$. Przyrównując pochodną do zera wewnątrz przedziału $(0, 2\pi)$, otrzymujemy:
-	$$\cos(x) = 0 \implies x \in \left\{ \frac{\pi}{2}, \frac{3\pi}{2} \right\}$$
-	Wewnątrz przedziału istnieją dokładnie dwa różne punkty ($c_1 = \frac{\pi}{2}$ oraz $c_2 = \frac{3\pi}{2}$), w których pierwsza pochodna się zeruje. Dowodzi to, że punkt z tezy twierdzenia nie musi być wyznaczony jednoznacznie. $\blacksquare$
+Funkcja $f$ jest ciągła na przedziale domkniętym $[0, 2\pi]$ oraz różniczkowalna na przedziale otwartym $(0, 2\pi)$.
+Wartości na końcach przedziału są równe: $f(0) = 0$ oraz $f(2\pi) = 0$. Założenia twierdzenia Rolle'a są spełnione.
+Pochodna funkcji wyraża się wzorem $f'(x) = \cos(x)$. Przyrównując pochodną do zera wewnątrz przedziału $(0, 2\pi)$, otrzymujemy:
+$$\cos(x) = 0 \implies x \in \left\{ \frac{\pi}{2}, \frac{3\pi}{2} \right\}$$
+Wewnątrz przedziału istnieją dokładnie dwa różne punkty ($c_1 = \frac{\pi}{2}$ oraz $c_2 = \frac{3\pi}{2}$), w których pierwsza pochodna się zeruje. Dowodzi to, że punkt z tezy twierdzenia nie musi być wyznaczony jednoznacznie. $\blacksquare$
 
-20. Podać przykład świadczący, że w tezie twierdzenia Lagrange'a o wartości średniej punkt, w którym  pochodna jest równa średniemu przyrostowi funkcji, nie musi być wyznaczony jednoznacznie. 
+---
+##### 20. Podać przykład świadczący, że w tezie twierdzenia Lagrange'a o wartości średniej punkt, w którym pochodna jest równa średniemu przyrostowi funkcji, nie musi być wyznaczony jednoznacznie. 
 $$f(x) = \sin(x) \quad \text{dla } x \in \left[0, \frac{5\pi}{2}\right]$$
-	Funkcja $f$ jest ciągła na przedziale domkniętym i różniczkowalna na przedziale otwartym, co spełnia założenia twierdzenia Lagrange'a.
-	
-	Obliczamy średni przyrost funkcji na zadanym przedziale:
-	$$\frac{f\left(\frac{5\pi}{2}\right) - f(0)}{\frac{5\pi}{2} - 0} = \frac{1 - 0}{\frac{5\pi}{2}} = \frac{2}{5\pi}$$
-	Pochodna funkcji to $f'(x) = \cos(x)$. Zgodnie z tezą przyrównujemy pochodną do średniego przyrostu:
-	$$\cos(x) = \frac{2}{5\pi}$$
-	Ponieważ zachodzi nierówność $0 < \frac{2}{5\pi} < 1$, funkcja okresowa $\cos(x)$ przyjmuje tę wartość wielokrotnie. W zadanym przedziale otwartym $\left(0, \frac{5\pi}{2}\right)$ równanie to posiada dokładnie trzy różne rozwiązania (punkty przecięcia z prostą $y = \frac{2}{5\pi}$). Dowodzi to, że punkt, w którym pochodna przyjmuje wartość średniego przyrostu, nie jest wyznaczony jednoznacznie. $\blacksquare$
+Funkcja $f$ jest ciągła na przedziale domkniętym i różniczkowalna na przedziale otwartym, co spełnia założenia twierdzenia Lagrange'a.
 
-21. Podać przykład świadczący, że twierdzenie Lagrange'a o wartości średniej nie zachodzi dla funkcji różniczkowalnych $f\colon [0,2\pi]\to \R^2$.
+Obliczamy średni przyrost funkcji na zadanym przedziale:
+$$\frac{f\left(\frac{5\pi}{2}\right) - f(0)}{\frac{5\pi}{2} - 0} = \frac{1 - 0}{\frac{5\pi}{2}} = \frac{2}{5\pi}$$
+Pochodna funkcji to $f'(x) = \cos(x)$. Zgodnie z tezą przyrównujemy pochodną do średniego przyrostu:
+$$\cos(x) = \frac{2}{5\pi}$$
+Ponieważ zachodzi nierówność $0 < \frac{2}{5\pi} < 1$, funkcja okresowa $\cos(x)$ przyjmuje tę wartość wielokrotnie. W zadanym przedziale otwartym $\left(0, \frac{5\pi}{2}\right)$ równanie to posiada dokładnie trzy różne rozwiązania (punkty przecięcia z prostą $y = \frac{2}{5\pi}$). Dowodzi to, że punkt, w którym pochodna przyjmuje wartość średniego przyrostu, nie jest wyznaczony jednoznacznie. $\blacksquare$
+
+---
+##### 21. Podać przykład świadczący, że twierdzenie Lagrange'a o wartości średniej nie zachodzi dla funkcji różniczkowalnych $f\colon [0,2\pi]\to \R^2$.
 $$f(t) = (\cos t, \sin t) \quad \text{dla } t \in [0, 2\pi]$$
-	Funkcja wektorowa $f$ jest ciągła na przedziale domkniętym $[0, 2\pi]$ i różniczkowalna na przedziale otwartym $(0, 2\pi)$.
-	Wartości funkcji na końcach przedziału są równe:
-	$$f(0) = (\cos 0, \sin 0) = (1, 0)$$
-	$$f(2\pi) = (\cos 2\pi, \sin 2\pi) = (1, 0)$$
-	Wektor średniego przyrostu funkcji na zadanym przedziale wynosi:
-	$$\frac{f(2\pi) - f(0)}{2\pi - 0} = \frac{(1, 0) - (1, 0)}{2\pi} = (0, 0)$$
-	Pochodna funkcji (wektor prędkości) wyraża się wzorem:
-	$$f'(t) = (-\sin t, \cos t)$$
-	Zgodnie z tezą twierdzenia Lagrange'a powinien istnieć punkt $c \in (0, 2\pi)$, dla którego wektor pochodnej jest równy wektorowi średniego przyrostu:
-	$$f'(c) = (0, 0) \implies (-\sin c, \cos c) = (0, 0)$$
-	Równość wektorów wymaga jednoczesnego spełnienia obu równań składowych: $\sin c = 0$ oraz $\cos c = 0$. Układ ten jest sprzeczny z podstawową tożsamością trygonometryczną $\sin^2 c + \cos^2 c = 1$. Zatem poszukiwany punkt $c$ nie istnieje, co dowodzi, że twierdzenie Lagrange'a nie uogólnia się na funkcje o wartościach w przestrzeniach wielowymiarowych. $\blacksquare$
+Funkcja wektorowa $f$ jest ciągła na przedziale domkniętym $[0, 2\pi]$ i różniczkowalna na przedziale otwartym $(0, 2\pi)$.
+Wartości funkcji na końcach przedziału są równe:
+$$f(0) = (\cos 0, \sin 0) = (1, 0)$$
+$$f(2\pi) = (\cos 2\pi, \sin 2\pi) = (1, 0)$$
+Wektor średniego przyrostu funkcji na zadanym przedziale wynosi:
+$$\frac{f(2\pi) - f(0)}{2\pi - 0} = \frac{(1, 0) - (1, 0)}{2\pi} = (0, 0)$$
+Pochodna funkcji (wektor prędkości) wyraża się wzorem:
+$$f'(t) = (-\sin t, \cos t)$$
+Zgodnie z tezą twierdzenia Lagrange'a powinien istnieć punkt $c \in (0, 2\pi)$, dla którego wektor pochodnej jest równy wektorowi średniego przyrostu:
+$$f'(c) = (0, 0) \implies (-\sin c, \cos c) = (0, 0)$$
+Równość wektorów wymaga jednoczesnego spełnienia obu równań składowych: $\sin c = 0$ oraz $\cos c = 0$. Układ ten jest sprzeczny z podstawową tożsamością trygonometryczną $\sin^2 c + \cos^2 c = 1$. Zatem poszukiwany punkt $c$ nie istnieje, co dowodzi, że twierdzenie Lagrange'a nie uogólnia się na funkcje o wartościach w przestrzeniach wielowymiarowych. $\blacksquare$
 
 22. Podać przykład funkcji różniczkowalnej $f\colon \R\to\R$, która ma nieskończenie wiele maksimów lokalnych właściwych w przedziale $(0,1)$.
 $$f(x) = 
