@@ -230,6 +230,7 @@
         "AM/Zbieżność jednostajna",
         "AM/Całka",
         "AM/AM.md",
+        "AM/Kolokwium ustne.md",
         "AM/Kolokwium ustne"
       ],
       "sortOrder": "custom"
@@ -379,9 +380,7 @@
     },
     "AM/Kolokwium ustne": {
       "children": [
-        "AM/Kolokwium ustne/Kolokwium ustne.md",
-        "AM/Kolokwium ustne/z1.md",
-        "AM/Kolokwium ustne/z2.md"
+        "AM/Kolokwium ustne/z3.md"
       ],
       "sortOrder": "custom"
     },

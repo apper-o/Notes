@@ -1,10 +1,21 @@
-[[z1]]
-[[z2]]
-[[z3]]
-[[z4]]
-[[z5]]
+1. Podać definicję funkcji wypukłej.
+Niech $I$ będzie zbiorem wypukłym (zbiór, w którym każdy odcinek łączący dwa dowolne punkty tego zbioru leży w całości w jego wnętrzu). 
+Funkcja $f : I \to \R$ jest wypukła $\iff$ dla wszystkich $x, y\in I$ oraz dowolnej liczby $\lambda \in (0, 1)$ spełniona jest nierówność    
+$$f(\lambda x + (1-\lambda)y) \le \lambda f(x) + (1-\lambda)f(y) $$
 
+---
+2. Podać przykład funkcji wypukłej $f\colon [0,1]\to \R$, która nie jest ciągła w końcach przedziału $[0,1]$.
+$$f(x) = \begin{cases} 1 & \text{dla } x = 0 \\ 0 & \text{dla } x \in (0, 1) \\ 1 & \text{dla } x = 1 \end{cases}$$
+Można łatwo udowodnić wypukłość rozpatrując przypadki dla $x,y$ w równaniu $f(\lambda x + (1-\lambda)y) \le \lambda f(x) + (1-\lambda) f(y)$
 
+---
+3. Podać definicję pierwszej pochodnej.
+
+Niech $A \subset \R$ i $a \in A$ będzie punktem skupienia zbioru $A$.
+Funkcja $f$ jest różniczkowalna w punkcie $a$ $\iff$ istnieje skończona granica
+$$\lim_{h\to 0} \frac{f(x+h) - f(x)}{h} = \lim_{x\to a} \frac{f(x)-f(a)}{x-a} = f'(a)$$
+Liczba $f'(a)$ to **pochodna** funkcji $f$ w punkcie $a$. 
+Stosunek $\frac{f(x)-f(a)}{x-a}$ nazywany jest **ilorazem różnicowym**.
 
 ---
 4. Podać przykład funkcji ciągłej $f\colon \R\to \R$, która nie ma pochodnej w punktach $0,\pm 1, \pm 2, \ldots$
