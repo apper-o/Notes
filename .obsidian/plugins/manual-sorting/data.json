@@ -222,15 +222,15 @@
     },
     "AM": {
       "children": [
-        "AM/Całka",
         "AM/Ciągi",
+        "AM/Szeregi liczbowe",
         "AM/Funkcje ciągłe",
         "AM/Rachunek różniczkowy",
-        "AM/Szeregi liczbowe",
         "AM/Szeregi potęgowe",
         "AM/Zbieżność jednostajna",
+        "AM/Całka",
         "AM/AM.md",
-        "AM/Kolokwium ustne.md"
+        "AM/Kolokwium ustne"
       ],
       "sortOrder": "custom"
     },
@@ -374,6 +374,14 @@
         "AM/Funkcje ciągłe/Granica funkcji/Punkt skupienia.md",
         "AM/Funkcje ciągłe/Granica funkcji/Twierdzenie o 3 funkcjach.md",
         "AM/Funkcje ciągłe/Granica funkcji/Warunek Cauchy'ego istnienia granicy.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "AM/Kolokwium ustne": {
+      "children": [
+        "AM/Kolokwium ustne/Kolokwium ustne.md",
+        "AM/Kolokwium ustne/z1.md",
+        "AM/Kolokwium ustne/z2.md"
       ],
       "sortOrder": "custom"
     },

@@ -1,62 +1,85 @@
+[[z1]]
+[[z2]]
+[[z3]]
+[[z4]]
+[[z5]]
 
-1. Podać definicję funkcji wypukłej.
-	Niech $I$ będzie zbiorem wypukłym (zbiór, w którym każdy odcinek łączący dwa dowolne punkty tego zbioru leży w całości w jego wnętrzu). 
-		
-    Funkcja $f : I \to \R$ jest wypukła $\iff$ dla wszystkich $x, y\in I$ oraz dowolnej liczby $\lambda \in (0, 1)$ spełniona jest nierówność
-    $$f(\lambda x + (1-\lambda)y) \le \lambda f(x) + (1-\lambda)f(y) $$
-2. Podać przykład funkcji wypukłej $f\colon [0,1]\to \R$, która nie jest ciągła w końcach przedziału $[0,1]$.
-    $$f(x) = \begin{cases} 1 & \text{dla } x = 0 \\ 0 & \text{dla } x \in (0, 1) \\ 1 & \text{dla } x = 1 \end{cases}$$
-	Można łatwo udowodnić wypukłość rozpatrując przypadki dla $x,y$ w równaniu $f(\lambda x + (1-\lambda)y) \le \lambda f(x) + (1-\lambda) f(y)$
-3. Podać definicję pierwszej pochodnej.
-    Niech $A \subset \R$ i $a \in A$ będzie punktem skupienia zbioru $A$.
-    Funkcja $f$ jest różniczkowalna w punkcie $a$ $\iff$ istnieje skończona granica
-    $$\lim_{h\to 0} \frac{f(x+h) - f(x)}{h} = \lim_{x\to a} \frac{f(x)-f(a)}{x-a} = f'(a)$$
-    Liczba $f'(a)$ to **pochodna** funkcji $f$ w punkcie $a$. 
-    Stosunek $\frac{f(x)-f(a)}{x-a}$ nazywany jest **ilorazem różnicowym**.
 
+
+---
 4. Podać przykład funkcji ciągłej $f\colon \R\to \R$, która nie ma pochodnej w punktach $0,\pm 1, \pm 2, \ldots$
-    $$f(x) = |\sin(\pi x)|$$
-	Pokazujemy, że $\lim_{x\to 0^+} \frac{f(x+k) - f(k)}{x} = \lim_{x\to 0^+} \frac{|sin((x+k)\pi)}{x} = \lim_{x\to 0^+} \frac{sin(x\pi)}{x} 1 \ne -1 = \lim_{x\to 0 ^-} \frac{f(x+k)-f(k)}{x}$ dla $k \in \Z$.
+$$f(x) = |\sin(\pi x)|$$
+Pokazujemy, że $\lim_{x\to 0^+} \frac{f(x+k) - f(k)}{x} = \lim_{x\to 0^+} \frac{|sin((x+k)\pi)}{x} = \lim_{x\to 0^+} \frac{sin(x\pi)}{x} 1 \ne -1 = \lim_{x\to 0 ^-} \frac{f(x+k)-f(k)}{x}$ dla $k \in \Z$.
 
+---
 5. Podać definicję pochodnych wyższych rzędów.
-    Jeśli funkcja $f : I \to \R$ ma w każdym punkcie przedziału pochodną do rzędu $(n-1)$ włącznie, to $f$ ma $n$-tą pochodną w $a$ (pochodną rzędu $n$ w $a$) $\iff$ $f^{(n-1)}$ jest różniczkowalna w $a$. 
-    Przyjmujemy
-    $$f^{(n)}(a) =\lim_{x\to a} \frac{f^{(n-1)}(x) - f^{(n-1)}(a)}{x-a}$$
 
-6. Podać definicję funkcji spełniającej na zbiorze $A\subset \R$ warunek Lipschitza ze stałą $L$.
-    Funkcja $f: A \to \mathbb{R}$ spełnia na $A$ **warunek Lipschitza ze stałą $L \ge 0$**, jeśli dla każdych dwóch punktów $x, y \in A$ zachodzi nierówność:
-    $$|f(x) - f(y)| \le L \cdot |x - y|$$
-7. Podać przykład funkcji ciągłej $f\colon \R\to \R$, która nie ma pochodnej w punktach $0,\pm 1, \pm 2, \ldots$, ale spełnia na $\R$ warunek Lipschitza ze stałą 1.
-	$$f(x) = \min_{k\in \Z} |x-2k| $$
-	a zatem funkcja $f$ zwraca odległość do najbliższej liczby parzystej od $x$.
-	**Lipschitzowskość:** Niech $f(x) = |x - 2m|$. Wiemy, że $f(y) \le |y-2m|$. Zatem
-	$$f(x) - f(y) \le |x-2m| - |y-2m| \le |x-y|$$
-	Analogicznie możemy wykazać, że $f(y) - f(x) \le |y-x|$, a zatem $|f(x) - f(y)| \le |x-y|$.
-	**Brak pochodnej w $k \in \Z$:** Niech $k$ będzie ustalonym punktem.
-	$$\lim_{x\to 0} \frac{f(2k+x)-f(2k)}{x} = \lim_{x\to 0} \frac{|x|}{x} = \pm 1$$
-	$$\lim_{x\to 0^+} \frac{f(2k+1+x )-f(2k+1)}{x} = \lim_{x\to 0^=} \frac{1-x-1}{x} =\frac {-x}x$$
-	$$\lim_{x\to 0^-} \frac{f(2k+1+x )-f(2k+1)}{x} = \lim_{x\to 0^-} \frac{|2k+1+x-2k|-1}{x} = \lim_{x\to 0^-} \frac{x}{x} = 1$$ 
-8.     Podać przykład funkcji ciągłej $f\colon \R\to \R$, która nie ma pochodnej w punktach $0,\pm 1, \pm 2, \ldots$ i nie spełnia na $\R$ warunku Lipschitza ze stałą 10.
+Jeśli funkcja $f : I \to \R$ ma w każdym punkcie przedziału pochodną do rzędu $(n-1)$ włącznie, to $f$ ma $n$-tą pochodną w $a$ (pochodną rzędu $n$ w $a$) $\iff$ $f^{(n-1)}$ jest różniczkowalna w $a$. 
+Przyjmujemy
+$$f^{(n)}(a) =\lim_{x\to a} \frac{f^{(n-1)}(x) - f^{(n-1)}(a)}{x-a}$$
+
+---
+##### 6. Podać definicję funkcji spełniającej na zbiorze $A\subset \R$ warunek Lipschitza ze stałą $L$.
+
+##### Odpowiedź
+Funkcja $f: A \to \mathbb{R}$ spełnia na $A$ **warunek Lipschitza ze stałą $L \ge 0$**, jeśli dla każdych dwóch punktów $x, y \in A$ zachodzi nierówność:
+$$|f(x) - f(y)| \le L \cdot |x - y|$$
+
+---
+##### 7. Podać przykład funkcji ciągłej $f\colon \R\to \R$, która nie ma pochodnej w punktach $0,\pm 1, \pm 2, \ldots$, ale spełnia na $\R$ warunek Lipschitza ze stałą 1.
+
+##### Odpowiedź
+$$f(x) = \min_{k\in \Z} |x-2k| $$
+a zatem funkcja $f$ zwraca odległość do najbliższej liczby parzystej od $x$.
+**Lipschitzowskość:** Niech $f(x) = |x - 2m|$. Wiemy, że $f(y) \le |y-2m|$. Zatem
+$$f(x) - f(y) \le |x-2m| - |y-2m| \le |x-y|$$
+Analogicznie możemy wykazać, że $f(y) - f(x) \le |y-x|$, a zatem $|f(x) - f(y)| \le |x-y|$.
+
+**Brak pochodnej w $k \in \Z$:** Niech $k$ będzie ustalonym punktem.
+Dla parzystej liczby:
+$$\lim_{x\to 0} \frac{f(2k+x)-f(2k)}{x} = \lim_{x\to 0} \frac{|x|}{x} = \pm 1$$
+granica lewostronna jest różna od prawostronnej
+Dla nieparzysttej liczby:
+$$\lim_{x\to 0^+} \frac{f(2k+1+x )-f(2k+1)}{x} = \lim_{x\to 0^=} \frac{1-x-1}{x} =\frac {-x}x$$
+$$\lim_{x\to 0^-} \frac{f(2k+1+x )-f(2k+1)}{x} = \lim_{x\to 0^-} \frac{|2k+1+x-2k|-1}{x} = \lim_{x\to 0^-} \frac{x}{x} = 1$$ 
+---
+##### 8. Podać przykład funkcji ciągłej $f\colon \R\to \R$, która nie ma pochodnej w punktach $0,\pm 1, \pm 2, \ldots$ i nie spełnia na $\R$ warunku Lipschitza ze stałą 10. 
+
+##### Odpowiedź:
 $$f(x) = 10|\sin \pi x|$$
-	$|f(\frac 12 ) - f(0) | = 10|1 - 0| = 10 > 10|\frac 12 - 0| = 5$
-9. Podać przykład funkcji ciągłej $f\colon \R\to \R$, która jest ograniczona i nie spełnia na $\R$ warunku Lipschitza z żadną stałą $L>0$.
-    $$f(x) = \min \left (1, \sqrt{|x|} \right )$$
-    **Ciągłość.**
-    
-    Z własności funkcji minimum dla dowolnych $a, b \in \mathbb{R}$ zachodzi $\min(a, b) = \frac{a + b - |a - b|}{2}$.Zatem dla każdego $x \in \mathbb{R}$ funkcję $f$ możemy zapisać w postaci:$$f(x) = \frac{1 + \sqrt{|x|} - |1 - \sqrt{|x|}|}{2}$$Funkcja ta jest ciągła na $\mathbb{R}$ jako złożenie funkcji ciągłych: stałej, wartości bezwzględnej oraz pierwiastka arytmetycznego.
-    
-    **Ograniczoność.** Dla każdego $x \in \mathbb{R}$ zachodzi $\sqrt{|x|} \ge 0$, stąd z definicji funkcji minimum $f(x) \ge \min(1, 0) = 0$. Z drugiej strony, wprost z definicji funkcji minimum wynika, że dla każdego $x \in \mathbb{R}$ zachodzi $f(x) \le 1$.Wobec tego $0 \le f(x) \le 1$, zatem funkcja jest ograniczona. 
-    
-    **Warunek Lipschitza.** nie wprost. Załóżmy, że istnieje stała $L > 0$ taka, że dla wszystkich $x, y \in \mathbb{R}$ zachodzi:$$|f(x) - f(y)| \le L|x - y|$$Dla $y = 0$, otrzymujemy $|f(x) - f(0)| \le L|x|$. Ponieważ $f(0) = 0$, nierówność przyjmuje postać:$$|f(x)| \le L|x|$$Dla każdego $x \in (0, 1]$ musi zachodzić:$$\sqrt{x} \le Lx$$Dzieląc obustronnie przez $\sqrt{x}$ ($x > 0$), i przekształcając otrzymujemy: 
-    $$x \ge \frac{1}{L^2}$$
-10. Podać przykład funkcji różniczkowalnej $f\colon \R\to \R$, której pochodna nie jest ciągła w zerze. 
-$$f(x) = \begin{cases} x^2 (2 + \sin \frac 1x) \text{ dla } x=0 \\ 
-0 \text{ dla } x = 0 \end{cases}$$
-	Obliczamy pochodną $f'(x) = 2x(2+\sin \frac 1x) - \cos \frac 1x$, a zatem pochodna istnieje i jest funkcją ciągłą na $\R \setminus \{0\}$. 
-	Skoro sinus przyjmuje wartości z przedziału $[-1, 1]$ to $|f(x)| \le 3x^2$. 
-	Mamy 
-	$$0 \le |\frac{f(h) - f(0)}{h}| = |\frac{f(h)}{h}| \le 3 |h| \to 0$$
-	Zatem z tw. o 3 funkcjach $f'(0) =0$. Jednak funkcja nie jest ciągła w $0$ bo $\cos 1/x$ zmienia znak nieskończenie wiele razy dla $x\to 0$.
+Dla argumentów $x = \frac 12$ oraz $y = 0$ nie jest spełniony warunek Lipschitza:
+$$|f(\frac 12 ) - f(0) | = 10|1 - 0| = 10 > 10|\frac 12 - 0| = 5$$
+
+---
+##### 9. Podać przykład funkcji ciągłej $f\colon \R\to \R$, która jest ograniczona i nie spełnia na $\R$ warunku Lipschitza z żadną stałą $L>0$.
+
+##### Odpowiedź:
+$$f(x) = \min \left (1, \sqrt{|x|} \right )$$
+**Ciągłość.**
+Z własności funkcji minimum dla dowolnych $a, b \in \mathbb{R}$ zachodzi $\min(a, b) = \frac{a + b - |a - b|}{2}$.Zatem dla każdego $x \in \mathbb{R}$ funkcję $f$ możemy zapisać w postaci:$$f(x) = \frac{1 + \sqrt{|x|} - |1 - \sqrt{|x|}|}{2}$$Funkcja ta jest ciągła na $\mathbb{R}$ jako złożenie funkcji ciągłych: stałej, wartości bezwzględnej oraz pierwiastka arytmetycznego.
+
+**Ograniczoność.** Dla każdego $x \in \mathbb{R}$ zachodzi $\sqrt{|x|} \ge 0$, stąd z definicji funkcji minimum $f(x) \ge \min(1, 0) = 0$. Z drugiej strony, wprost z definicji funkcji minimum wynika, że dla każdego $x \in \mathbb{R}$ zachodzi $f(x) \le 1$.Wobec tego $0 \le f(x) \le 1$, zatem funkcja jest ograniczona. 
+
+**Warunek Lipschitza.** Nie wprost. Załóżmy, że istnieje stała $L > 0$ taka, że dla wszystkich $x, y \in \mathbb{R}$ zachodzi:$$|f(x) - f(y)| \le L|x - y|$$Dla $y = 0$, otrzymujemy $|f(x) - f(0)| \le L|x|$. Ponieważ $f(0) = 0$, nierówność przyjmuje postać:$$|f(x)| \le L|x|$$Dla każdego $x \in (0, 1]$ musi zachodzić:$$\sqrt{x} \le Lx$$Dzieląc obustronnie przez $\sqrt{x}$ ($x > 0$), i przekształcając otrzymujemy: 
+$$x \ge \frac{1}{L^2}$$
+Zatem wystarczy wziąć $x < \frac 1{L^2}$ i wówczas warunek nie jest spełniony.
+
+---
+##### 10. Podać przykład funkcji różniczkowalnej $f\colon \R\to \R$, której pochodna nie jest ciągła w zerze.
+
+**Odpowiedź:** Definiujemy 
+$$f(x) = \begin{cases} x^2(2+\sin \frac 1x) &\text{ dla } x\ne 0 \\ 0 &\text{ dla } x=0\end{cases}$$
+Dla $x\ne 0$ otrzymujemy
+$$f'(x) = 2x(2+\sin (1/x))  + x^2 \cos \frac1x  \frac {-1}{x^2} = 2x(2+\sin \frac 1x) - \cos \frac 1x$$
+Zatem pochodna istnieje dla $\R \setminus \{0\}$ i jest tam funkcją ciągła.
+Obliczając pochodną w $x=0$ mamy 
+$$0 \le \left | \frac{f(h)-f(0)}{h} \right | = \left|\frac{f(h)}{h}\right| \le 3|h| \to 0 \quad \quad \text{dla } h\to 0$$
+Zatem z twierdzenia o 3 funkcjach wnioskujemy, że $f'(0) = 0$. Z drugiej strony
+$$\lim_{x\to 0} f'(x) = \lim_{x\to 0} 2x(2+\sin \frac 1x) - \cos \frac 1x$$
+W tej granicy pierwszy składnik dąży do $0$, natomiast $\cos \frac 1x$ nie ma granicy w $x \to 0$. Oznacza to, że funkcja pochodna nie jest ciągła w $0$.
+
+
+
 11. Podać przykład funkcji ciągłej na $[0,1]$, różniczkowalnej w $(0,1)$ i mającej nieograniczoną pochodną.
 	$$f(x) = \sqrt{x}$$
 	**1. Ciągłość na $[0, 1]$**
@@ -227,9 +250,77 @@ Z twierdzenia Weierstrassa funkcja ciągła $f$ osiąga na przedziale domknięty
 Z uwagi na fakt, że dla $x>0$ funkcja jest złożeniem funkcji analitycznych i nie jest lokalnie stała, punkt $c_k$ stanowi ścisłe (właściwe) maksimum lokalne. Każdy z nieskończenie wielu przedziałów $I_k$ zawiera takie maksimum, co kończy dowód. $\blacksquare$
 
 ### Zbieżność punktowa
-22.  Podać definicję zbieżności punktowej ciągu funkcyjnego.
+23.  Podać definicję zbieżności punktowej ciągu funkcyjnego.
+	Ciąg funkcji $(f_n)$ jest zbieżny punktowo do $f$ na zbiorze $X$ $\iff$ dla każdego $x \in X$ prawdziwa jest równość $f(x) = \lim\limits_{n\to\infty}f_n(x))$.
+$$\forall x\in X \quad \forall \eps > 0 \quad \exists n_0 \in \N \quad \forall n > n_0 \quad |f(x) - f_n(x)| < \eps$$
 
 
+24. Podać przykład ciągu funkcji ciągłych, który jest zbieżny punktowo do funkcji nieciągłej.
+$$f_n(x) = x^n \quad \text{dla } x \in [0, 1], \quad n \in \mathbb{N}_+$$
+	**Ciągłość wyrazów ciągu:**
+	Każda funkcja $f_n(x) = x^n$ jako wielomian jest funkcją ciągłą na zadanym przedziale domkniętym $[0, 1]$.
+	
+	**Zbieżność punktowa i postać funkcji granicznej:**
+	Dla dowolnego ustalonego $x \in [0, 1)$ zachodzi $\lim_{n \to \infty} x^n = 0$.
+	Dla $x = 1$ zachodzi $\lim_{n \to \infty} 1^n = 1$.
+	Zatem ciąg $(f_n)$ jest zbieżny punktowo do funkcji granicznej $f$:
+	$$f(x) = \begin{cases} 0 & \text{dla } x \in [0, 1) \\ 1 & \text{dla } x = 1 \end{cases}$$
+	**Nieciągłość funkcji granicznej:**
+	Funkcja graniczna $f(x)$ jest nieciągła (lewostronnie) w punkcie $x=1$. Wynika to wprost z faktu, że granica lewostronna $\lim_{x \to 1^-} f(x) = 0$ jest różna od wartości funkcji w tym punkcie $f(1) = 1$. $\blacksquare$
+25. Podać przykład ciągu funkcji nieciągłych, który jest zbieżny punktowo do funkcji ciągłej.
+$$f_n(x) = \frac{1}{n} \operatorname{sgn}(x) \quad \text{dla } x \in \mathbb{R}, \quad n \in \mathbb{N}_+$$
+	**Nieciągłość wyrazów ciągu:**
+	Dla każdego ustalonego $n \in \mathbb{N}_+$ funkcja $f_n(x)$ jest nieciągła w punkcie $x=0$. Wynika to z faktu, że granice jednostronne w tym punkcie są różne:
+	$$\lim_{x \to 0^+} f_n(x) = \frac{1}{n}, \quad \lim_{x \to 0^-} f_n(x) = -\frac{1}{n}$$
+	
+	**Zbieżność punktowa i ciągłość funkcji granicznej:**
+	Dla dowolnego ustalonego $x \in \mathbb{R}$ obliczamy granicę przy $n \to \infty$:
+	$$\lim_{n \to \infty} f_n(x) = \lim_{n \to \infty} \frac{\operatorname{sgn}(x)}{n} = 0$$
+	Ciąg $(f_n)$ jest zbieżny punktowo na całej prostej $\mathbb{R}$ do funkcji granicznej $f(x) = 0$. Funkcja stała $f(x) = 0$ jest funkcją ciągłą w każdym punkcie swojej dziedziny. $\blacksquare$
+
+26. Podać definicję zbieżności jednostajnej ciągu funkcyjnego.
+	Ciąg funkcji $(f_n)$ jest zbieżny jednostajnie do $f$ na zbiorze $X$ $\iff$ dla każdego $\varepsilon > 0$ istnieje $n_0(\varepsilon) \in \N$ takie, że dla $x\in X$ oraz $n > n_0$ mamy 
+$$ |f(x)-f_n(x)| < \varepsilon$$
+	Inaczej
+$$\forall \eps >0  \quad \exists n_0\in \N \quad \forall x \in X \quad \forall n > n_0 \quad |f(x)-f_n(x)| < \eps$$
+
+27. Wyjaśnić różnicę między definicją zbieżności punktowej i definicją zbieżności jednostajnej.
+>[!hint] Zbieżność punktowa
+$$\forall x\in X \quad \forall \eps > 0 \quad \exists n_0 \in \N \quad \forall n > n_0 \quad |f(x) - f_n(x)| < \eps$$
+we wzorze $n_0$ jest zależne od $x$ i $\eps$.
+
+>[!hint] Zbieżność jednostajna
+$$\forall \eps >0  \quad \exists n_0\in \N \quad \forall x \in X \quad \forall n > n_0 \quad |f(x)-f_n(x)| < \eps$$
+tutaj $n_0$ zależne jest tylko od $\eps$.
+
+28. Sformułować jednostajny warunek Cauchy'ego (warunek dla ciągu funkcyjnego, równoważny jego zbieżności jednostajnej).
+	Funkcja spełnia jednostajny warunek Cauchy'ego, jeśli 
+	$$\forall \eps \quad \exists n_0 \quad \forall n, m > n_0 \quad \forall x \in X \quad  |f_n(x) - f_m(x) | < \eps$$
+	Ciąg $(f_n)$ jest zbieżny jednostajnie na $X$ do $f:X\to \R$ $\iff$ Ciąg $(f_n)$ spełnia jednostajny warunek Cauchy'ego.
+	
+	*Dowód.*
+	$(\Rightarrow)$ Zakładamy, że $(f_n)$ jednostajnie zbieżny, a więc istnieje $\delta>0$, że dla każdego $\eps > 0$ i każdego $x\in X$ prawdziwa jest nierówność $|f(x)-f_n(x) | < \eps$. Z nierówności trójkąta
+	$$|f_n(x)-f_m(x)| < |f_n(x)-f(x)| + |f(x)-f_m(x)| < \frac \eps 2 + \frac \eps 2 = \eps $$
+	$(\Leftarrow)$ Zakładamy, że $|f_n(x) - f_m(x)| < \frac \eps 2$. Dla dowolnego $x\in X$ ciąg $(f_n(x))$ spełnia warunek Cauchy'ego dla ciągów, a więc $f_n(x) \to f(x)$. Biorąc $m \to \infty$ otrzymujemy
+	$$|f_n(x)-f(x)| \leq \frac \eps 2 <\eps $$
+	$$\qed$$
+28. Podać przykład ciągu funkcji ciągłych, który jest zbieżny punktowo (ale nie jednostajnie) do funkcji ciągłej.
+$$f_n(x) = x^n - x^{2n} \quad \text{dla } x \in [0, 1], \quad n \in \mathbb{N}_+$$
+**Ciągłość wyrazów ciągu:**
+Każda funkcja $f_n(x)$ jako wielomian jest oczywiście funkcją ciągłą na przedziale $[0, 1]$.
+
+**Zbieżność punktowa i ciągłość funkcji granicznej:**
+Dla każdego ustalonego argumentu $x \in [0, 1)$ mamy $\lim_{n \to \infty} x^n = 0$ oraz $\lim_{n \to \infty} x^{2n} = 0$, z czego wynika, że $\lim_{n \to \infty} f_n(x) = 0$.
+Dla $x = 1$ wszystkie wyrazy ciągu są zerami: $f_n(1) = 1^n - 1^{2n} = 0$, co w granicy również daje $0$.
+Otrzymujemy zbieżność punktową do funkcji stałej $f(x) = 0$, która jest funkcją ciągłą.
+
+**Brak zbieżności jednostajnej:**
+W celu znalezienia największego odchylenia $f_n(x)$ od zera, badamy ekstrema tej funkcji.
+Stosując proste podstawienie $u = x^n$, gdzie dla $x \in [0,1]$ zmienna $u$ również przebiega przedział $[0,1]$, otrzymujemy do zmaksymalizowania funkcję kwadratową:
+$$g(u) = u - u^2$$
+Funkcja ta jest parabolą z ramionami skierowanymi w dół i osiąga maksimum w wierzchołku $u = \frac{1}{2}$. Wartość w tym maksimum wynosi $g\left(\frac{1}{2}\right) = \frac{1}{4}$.
+Wracając do zmiennej $x$, widzimy, że dla każdego $n$ funkcja $f_n$ ma maksimum równe dokładnie $\frac{1}{4}$ (przyjmowane w punkcie $x_n = \frac{1}{\sqrt[n]{2}}$).
+Ponieważ maksymalna odległość od funkcji granicznej $\sup_{x \in [0,1]} |f_n(x) - 0| = \frac{1}{4}$ nie dąży do zera (jest stała dla każdego $n$), zbieżność jednostajna nie zachodzi. $\blacksquare$
 
 
 ### Całki
