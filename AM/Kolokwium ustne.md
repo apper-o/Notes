@@ -95,6 +95,7 @@ W tej granicy pierwszy składnik dąży do $0$, natomiast $\cos \frac 1x$ nie ma
 
 ---
 ##### 11. Podać przykład funkcji ciągłej na $[0,1]$, różniczkowalnej w $(0,1)$ i mającej nieograniczoną pochodną.
+##### Odpowiedź
 $$f(x) = \sqrt{x}$$
 **1. Ciągłość na $[0, 1]$**
 Funkcja $f(x) = \sqrt{x}$ jest elementarną funkcją algebraiczną, odwrotną do funkcji potęgowej $g(x) = x^2$ obciętej do przedziału $[0, \infty)$. Z twierdzenia o ciągłości funkcji odwrotnej wiemy, że $f$ jest funkcją ciągłą na całej swojej naturalnej dziedzinie $[0, \infty)$. Zatem jej obcięcie do przedziału $[0, 1]$ również jest funkcją ciągłą.
@@ -109,6 +110,7 @@ Fakt, że granica prawostronna w zerze wynosi nieskończoność, oznacza rygorys
 
 --- 
 ##### 12. Podać przykład funkcji ciągłej $f\colon \R\to \R$ i takiej, że granica ilorazów różnicowych $(f(h)-f(0))/h$ dla $h\to 0$ istnieje i jest nieskończona.
+##### Odpowiedź
 $$f(x) = \sqrt[3]{x}$$
 **1. Ciągłość funkcji**
 **2. Przekształcenie ilorazu różnicowego**
@@ -126,6 +128,7 @@ Granica ilorazu różnicowego istnieje i jest nieskończona (ściśle dodatnia z
 
 ---
 ##### 13. Podać przykład funkcji różniczkowalnej ściśle rosnącej, której pochodna zeruje się w pewnych punktach.
+##### Odpowiedź
 
 $$f(x) = x - \sin(x)$$
 **1. Różniczkowalność funkcji**
@@ -145,7 +148,7 @@ Otrzymana sprzeczność dowodzi, że $f$ jest ściśle rosnąca na $\mathbb{R}$.
 
 ---
 ##### 14.  Podać przykład funkcji ściśle wypukłej $f\colon (-1,1)\to \R$,  która ma ciągłą pierwszą pochodną, ale nie wszędzie ma drugą pochodną. 
-
+##### Odpowiedź
 $$f(x) = x^\frac 43$$
 **Ciągłość pierwszej pochodnej:**
 Obliczamy pierwszą pochodną:
@@ -162,23 +165,21 @@ Funkcja pochodna $f'(x) = \frac{4}{3}\sqrt[3]{x}$ jest funkcją ściśle rosnąc
 
 ---
 ##### 15. Podać przykład funkcji ściśle wypukłej $f\colon (-1,1)\to \R$, która nie ma w pewnych punktach pierwszej pochodnej.
-
+##### Odpowiedź
 $$f(x) = x^2 + \left|x - \frac{1}{2}\right| + \left|x + \frac{1}{2}\right|$$
 **Brak pierwszej pochodnej w wybranych punktach:**
 Miejsca podejrzane o brak różniczkowalności to punkty zerowania się wyrażeń pod modułami: $x_1 = -\frac{1}{2}$ oraz $x_2 = \frac{1}{2}$. Obliczamy pochodne jednostronne w punkcie $x_2 = \frac{1}{2}$:
-Dla $x \in \left(0, \frac{1}{2}\right)$ funkcja przyjmuje postać $f(x) = x^2 + 1$, zatem $f'_-(1/2) = 1$.
-Dla $x \in \left(\frac{1}{2}, 1\right)$ funkcja przyjmuje postać $f(x) = x^2 + 2x$, zatem $f'_+(1/2) = 3$.
+
+Obliczamy pochodną prawostronną i lewostronną dla $x_2 = \frac 12$.
+
 Ponieważ pochodne jednostronne są różne ($1 \neq 3$), pochodna w punkcie $x_2 = \frac{1}{2}$ nie istnieje. Z uwagi na symetrię (funkcja jest parzysta), analogiczny brak pochodnej występuje w punkcie $x_1 = -\frac{1}{2}$.
+
 **Ścisła wypukłość:**
 Funkcja $g(x) = x^2$ jest ściśle wypukła na przedziale $(-1, 1)$, co wynika wprost z dodatniości jej drugiej pochodnej ($g''(x) = 2 > 0$).
-Wykażemy wypukłość funkcji składnikowych postaci $h(x) = |x - c|$, gdzie $c \in \mathbb{R}$. Niech $x, y \in (-1, 1)$ oraz niech $t \in [0, 1]$. Korzystając z nierówności trójkąta dla wartości bezwzględnej oraz faktu, że $t \ge 0$ i $(1-t) \ge 0$, otrzymujemy:
-$$h(tx + (1-t)y) = |tx + (1-t)y - c| = |t(x - c) + (1-t)(y - c)| \le$$
-$$\le |t(x - c)| + |(1-t)(y - c)| = t|x - c| + (1-t)|y - c| = th(x) + (1-t)h(y)$$
-Powyższy łańcuch nierówności dowodzi, że funkcje $h_1(x) = \left|x - \frac{1}{2}\right|$ oraz $h_2(x) = \left|x + \frac{1}{2}\right|$ spełniają analityczną definicję funkcji wypukłej.
-Suma funkcji ściśle wypukłej $g(x)$ oraz funkcji wypukłych $h_1(x)$ i $h_2(x)$ jest funkcją ściśle wypukłą na całej dziedzinie $(-1, 1)$. $\blacksquare$
 
 ---
 ##### 16. Podać przykład świadczący, że zerowanie się pierwszej pochodnej nie jest warunkiem dostatecznym istnienia ekstremum lokalnego.
+##### Odpowiedź
 $$f(x) = x^3$$
 **Zerowanie się pierwszej pochodnej:**
 Obliczamy pierwszą pochodną i jej wartość w punkcie $x=0$:
@@ -191,6 +192,7 @@ Ponieważ pierwsza pochodna nie zmienia znaku przy przejściu przez punkt $x=0$ 
 
 ---
 ##### 17. Podać przykład świadczący o istotności założenia o istnieniu granicy ilorazu pochodnych w regulede l’Hospitala.
+##### Odpowiedź
 Niech $f(x) = x + \sin(x)$ oraz $g(x) = x$. Badamy granicę dla $x \to \infty$.
 **Istnienie granicy ilorazu funkcji:**
 Obliczamy granicę wyjściowego ilorazu wprost, bez użycia reguły de l'Hospitala:
@@ -207,7 +209,6 @@ Granica $\lim_{x \to \infty} \frac{f(x)}{g(x)}$ istnieje, lecz granica $\lim_{x 
 ##### 18. Podać przykład funkcji $f\colon (0,\infty)\to \R$ takiej, że $f(t)\to +\infty$ dla $t+\infty$ i jednocześnie
  * $\displaystyle \lim_{t\to +\infty} t^{-a} f(t)=0$ dla wszystkich $a>0$;
  * $\displaystyle \lim_{t\to +\infty} (\log t)^{-a} f(t)=0$ dla wszystkich $a>0$.
-
 ##### Odpowiedź
 $$f(t) = \ln(\ln(t+e))$$
 **Rozbieżność w nieskończoności:**
@@ -225,6 +226,7 @@ Z twierdzenia o trzech funkcjach badana granica wynosi $0$. $\blacksquare$
 
 ---
 ##### 19. Podać przykład świadczący, że w tezie twierdzenia Rolle'a punkt, w którym  pochodna znika, nie musi być wyznaczony jednoznacznie. 
+##### Odpowiedź
 $$f(x) = \sin(x) \quad \text{dla } x \in [0, 2\pi]$$
 Funkcja $f$ jest ciągła na przedziale domkniętym $[0, 2\pi]$ oraz różniczkowalna na przedziale otwartym $(0, 2\pi)$.
 Wartości na końcach przedziału są równe: $f(0) = 0$ oraz $f(2\pi) = 0$. Założenia twierdzenia Rolle'a są spełnione.
@@ -234,6 +236,7 @@ Wewnątrz przedziału istnieją dokładnie dwa różne punkty ($c_1 = \frac{\pi}
 
 ---
 ##### 20. Podać przykład świadczący, że w tezie twierdzenia Lagrange'a o wartości średniej punkt, w którym pochodna jest równa średniemu przyrostowi funkcji, nie musi być wyznaczony jednoznacznie. 
+##### Odpowiedź
 $$f(x) = \sin(x) \quad \text{dla } x \in \left[0, \frac{5\pi}{2}\right]$$
 Funkcja $f$ jest ciągła na przedziale domkniętym i różniczkowalna na przedziale otwartym, co spełnia założenia twierdzenia Lagrange'a.
 
@@ -245,6 +248,7 @@ Ponieważ zachodzi nierówność $0 < \frac{2}{5\pi} < 1$, funkcja okresowa $\co
 
 ---
 ##### 21. Podać przykład świadczący, że twierdzenie Lagrange'a o wartości średniej nie zachodzi dla funkcji różniczkowalnych $f\colon [0,2\pi]\to \R^2$.
+##### Odpowiedź
 $$f(t) = (\cos t, \sin t) \quad \text{dla } t \in [0, 2\pi]$$
 Funkcja wektorowa $f$ jest ciągła na przedziale domkniętym $[0, 2\pi]$ i różniczkowalna na przedziale otwartym $(0, 2\pi)$.
 Wartości funkcji na końcach przedziału są równe:
@@ -258,7 +262,8 @@ Zgodnie z tezą twierdzenia Lagrange'a powinien istnieć punkt $c \in (0, 2\pi)$
 $$f'(c) = (0, 0) \implies (-\sin c, \cos c) = (0, 0)$$
 Równość wektorów wymaga jednoczesnego spełnienia obu równań składowych: $\sin c = 0$ oraz $\cos c = 0$. Układ ten jest sprzeczny z podstawową tożsamością trygonometryczną $\sin^2 c + \cos^2 c = 1$. Zatem poszukiwany punkt $c$ nie istnieje, co dowodzi, że twierdzenie Lagrange'a nie uogólnia się na funkcje o wartościach w przestrzeniach wielowymiarowych. $\blacksquare$
 
-22. Podać przykład funkcji różniczkowalnej $f\colon \R\to\R$, która ma nieskończenie wiele maksimów lokalnych właściwych w przedziale $(0,1)$.
+##### 22. Podać przykład funkcji różniczkowalnej $f\colon \R\to\R$, która ma nieskończenie wiele maksimów lokalnych właściwych w przedziale $(0,1)$.
+##### Odpowiedź
 $$f(x) = 
 \begin{cases} 
 x^2\sin \frac 1x &\text { dla } x\ne 0 \\ 
@@ -431,6 +436,7 @@ $$\sup_{x \in \mathbb{R}} f_n'(x) = n \cdot 1 = n$$
 Warunek $\sup_{\mathbb{R}} f_n' \ge n$ jest precyzyjnie spełniony. $\blacksquare$
 
 ##### 33. Podać przykład ciągu funkcji różniczkowalnych $f_n\colon\R\to \R$ takich, że $\sup_{\R} |f_n'|\le 1/n$ i jednocześnie $\sup_{\R} f_n\ge n$ dla każdego $n\in \N$.
+##### Odpowiedź
 $$f_n(x) = n \sin\left(\frac{x}{n^2}\right) \quad \text{dla } x \in \mathbb{R}, \quad n \in \mathbb{N}_+$$
 **1. Różniczkowalność:**
 Dla każdego $n \in \mathbb{N}_+$ funkcja $f_n(x)$ jest nieskończenie wiele razy różniczkowalna na całej prostej $\mathbb{R}$ jako złożenie funkcji trygonometrycznej z wielomianem.
@@ -447,11 +453,9 @@ Podobnie, korzystając z własności funkcji sinus ($\sup_{\mathbb{R}} \sin(t) =
 $$\sup_{x \in \mathbb{R}} f_n(x) = \sup_{x \in \mathbb{R}} \left( n \sin\left(\frac{x}{n^2}\right) \right) = n \cdot 1 = n$$
 Warunek $\sup_{\mathbb{R}} f_n \ge n$ jest ściśle spełniony. $\blacksquare$
 
-##### 34. Podać przykład szeregu funkcyjnego $f(x) = \sum_{n=0}^\infty f_n(x)$, który jest
-zbieżny punktowo na $\mathbb{R}$, wszystkie $f_n$ są ciągłe, ale mimo to $f$ nie jest funkcją ciągłą.
+##### 34. Podać przykład szeregu funkcyjnego $f(x) = \sum_{n=0}^\infty f_n(x)$, który jest zbieżny punktowo na $\mathbb{R}$, wszystkie $f_n$ są ciągłe, ale mimo to $f$ nie jest funkcją ciągłą.
 ##### Odpowiedź
 Rozważmy szereg funkcyjny, którego wyrazami są:
-
 $$f_n(x) = \frac{x^2}{(1+x^2)^n} \quad \text{dla } x \in \mathbb{R}, \quad n \in \mathbb{N}$$
 Czyli badamy funkcję:
 $$f(x) = \sum_{n=0}^\infty \frac{x^2}{(1+x^2)^n}$$
@@ -461,12 +465,12 @@ Dla każdego ustalonego $n \in \mathbb{N}$, funkcja $f_n(x)$ jest funkcją wymie
 **2. Zbieżność punktowa i postać funkcji granicznej:**
 Aby zbadać zbieżność, sumujemy ten szereg oddzielnie dla $x=0$ oraz dla $x \neq 0$.
 - **Dla $x = 0$:**
-    Każdy wyraz szeregu zeruje się, ponieważ w liczniku mamy $0^2 = 0$.
-    $$f(0) = \sum_{n=0}^\infty 0 = 0$$
+Każdy wyraz szeregu zeruje się, ponieważ w liczniku mamy $0^2 = 0$.
+$$f(0) = \sum_{n=0}^\infty 0 = 0$$
 - **Dla $x \neq 0$:**
-    Wyrażenie pod sumą tworzy nieskończony szereg geometryczny. Pierwszy wyraz (dla $n=0$) to $a_0 = x^2$, a iloraz szeregu wynosi $q = \frac{1}{1+x^2}$.
-    Ponieważ $x \neq 0$, zachodzi $1+x^2 > 1$, a co za tym idzie $0 < q < 1$. Szereg jest zatem zbieżny. Obliczamy jego sumę ze wzoru $S = \frac{a_0}{1-q}$:
-    $$f(x) = \frac{x^2}{1 - \frac{1}{1+x^2}} = \frac{x^2}{\frac{1+x^2-1}{1+x^2}} = \frac{x^2}{\frac{x^2}{1+x^2}} = x^2 \cdot \frac{1+x^2}{x^2} = 1 + x^2$$
+Wyrażenie pod sumą tworzy nieskończony szereg geometryczny. Pierwszy wyraz (dla $n=0$) to $a_0 = x^2$, a iloraz szeregu wynosi $q = \frac{1}{1+x^2}$.
+Ponieważ $x \neq 0$, zachodzi $1+x^2 > 1$, a co za tym idzie $0 < q < 1$. Szereg jest zatem zbieżny. Obliczamy jego sumę ze wzoru $S = \frac{a_0}{1-q}$:
+$$f(x) = \frac{x^2}{1 - \frac{1}{1+x^2}} = \frac{x^2}{\frac{1+x^2-1}{1+x^2}} = \frac{x^2}{\frac{x^2}{1+x^2}} = x^2 \cdot \frac{1+x^2}{x^2} = 1 + x^2$$
 Otrzymujemy więc zbieżność punktową na całej prostej do funkcji:
 $$f(x) = \begin{cases} 0 & \text{dla } x = 0 \\ 1+x^2 & \text{dla } x \neq 0 \end{cases}$$
 
@@ -477,11 +481,9 @@ Ponieważ granica ta nie jest równa wartości funkcji w tym punkcie ($1 \neq 0$
 ##### 35. Podać przykład funkcji nieciągłej $f\colon \R\to \R$, która ma funkcję pierwotną. 
 ##### Odpowiedź
 $$f(x) = \begin{cases} 4x + 2x \sin\left(\frac{1}{x}\right) - \cos\left(\frac{1}{x}\right) & \text{dla } x \neq 0 \\ 0 & \text{dla } x = 0 \end{cases}$$
-
 **2. Funkcja pierwotna $F(x)$:**
 Funkcją pierwotną (czyli taką, że $F'(x) = f(x)$ dla każdego $x \in \mathbb{R}$) jest:
 $$F(x) = \begin{cases} 2x^2 + x^2 \sin\left(\frac{1}{x}\right) & \text{dla } x \neq 0 \\ 0 & \text{dla } x = 0 \end{cases}$$
-
 **A. Dlaczego $f(x)$ jest nieciągła w zerze?**
 Badamy granicę funkcji przy $x \to 0$:
 

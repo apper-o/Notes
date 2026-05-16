@@ -6,4 +6,4 @@
 
 #### [[Równoważne definicje wypukłości]]
 
-[[Wypukłość implikuje ciągłość]]
+#### [[Wypukłość implikuje ciągłość]]

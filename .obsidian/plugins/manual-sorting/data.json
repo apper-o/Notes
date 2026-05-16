@@ -802,8 +802,8 @@
     },
     "GAL/Orientacja i iloczyn wektorowy": {
       "children": [
-        "GAL/Orientacja i iloczyn wektorowy/Automorfizmy zachowujące orientację.md",
         "GAL/Orientacja i iloczyn wektorowy/Bazy zgodnie i przeciwnie zorientowane.md",
+        "GAL/Orientacja i iloczyn wektorowy/Automorfizmy zachowujące orientację.md",
         "GAL/Orientacja i iloczyn wektorowy/Iloczyn wektorowy.md",
         "GAL/Orientacja i iloczyn wektorowy/Orientacja.md",
         "GAL/Orientacja i iloczyn wektorowy/Orientacja i iloczyn wektorowy.md"
