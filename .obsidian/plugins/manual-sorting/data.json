@@ -236,14 +236,14 @@
     },
     "AM/Całka": {
       "children": [
+        "AM/Całka/Definicja całki.md",
+        "AM/Całka/Własności całek nieoznaczonych",
         "AM/Całka/Całka Newtona",
         "AM/Całka/Całka Riemanna",
         "AM/Całka/Całkowanie funkcji wymiernych",
         "AM/Całka/Podstawienia Eulera, podstawienia trygonometryczne",
-        "AM/Całka/Własności całek nieoznaczonych",
         "AM/Całka/Wzór Wallisa i Stirlinga",
         "AM/Całka/Całka.md",
-        "AM/Całka/Definicja całki.md",
         "AM/Całka/Interpretacja geometryczna całki.md",
         "AM/Całka/Twierdzenie o przybliżaniu całki sumami całkowymi.md"
       ],

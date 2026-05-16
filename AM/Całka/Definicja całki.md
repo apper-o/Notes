@@ -9,8 +9,7 @@ gdzie $F$ jest dowolnie wybraną funkcją pierwotną $f$ na danym przedziale.
 >[!hint] Funkcje lokalnie stałe
 >Jesli dziedziną funkcji $f$ nie jest przedział, tylko suma rozłącznych przedziałów, to wtedy różnica dwóch funkcji pierwotnych nie musi być stała.
 >
->Niech $f(x) = \frac{-1}{\sin^2 x} dla $x \in U = \R \setminus \{k\pi : k \in \Z\}$. Mamy $F_1(x) = \ctg x$ jako funkcję pierwotną na $U$, bo $(\ctg x)' = \frac{-1}{\sin ^ x}$. 
->Niech 
+>Niech $f(x) = \frac{-1}{\sin^2 x}$ dla $x \in U = \R \setminus \{k\pi : k \in \Z\}$. Mamy $F_1(x) = \ctg x$ jako funkcję pierwotną na $U$, bo $(\ctg x)' = \frac{-1}{\sin ^ x}$. Niech 
 >$$F_2(x) = \ctg x + k \quad \text{ dla } x \in (k\pi, (k+1)\pi), k\in \Z$$
 >Wtedy takze $F_2'(x) = \frac{-1}{\sin^2x}$ ale $F_2-F_1$ nie jest funkcją stałą na dziedzinie $\ctg$, tylko funkcją stałą na każdym przedziale zawartym w dziedzinie $\ctg$. O takich funkcjach mówi się, ze są stałe lokalnie. 
 >
