@@ -1,4 +1,3 @@
-
 Niech $A \subset \mathbb{R}$, a $x_0$ będzie punktem skupienia zbioru $A$. Oraz $f_n: A \to \mathbb{R}$. 
 
 Załóżmy, że:
