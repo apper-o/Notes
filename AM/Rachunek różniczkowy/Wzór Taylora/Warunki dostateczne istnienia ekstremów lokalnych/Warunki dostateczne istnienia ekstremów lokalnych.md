@@ -1,3 +1,3 @@
 #### [[Warunek dostateczny na ekstremum]]
 
-#### [[Waruenk dostateczny na brak ekstremum]]
+#### [[Warunek dostateczny na brak ekstremum]]

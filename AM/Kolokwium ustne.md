@@ -43,19 +43,47 @@ $$|f(x) - f(y)| \le L \cdot |x - y|$$
 ##### 7. Podać przykład funkcji ciągłej $f\colon \R\to \R$, która nie ma pochodnej w punktach $0,\pm 1, \pm 2, \ldots$, ale spełnia na $\R$ warunek Lipschitza ze stałą 1.
 
 ##### Odpowiedź
-$$f(x) = \min_{k\in \Z} |x-2k| $$
-a zatem funkcja $f$ zwraca odległość do najbliższej liczby parzystej od $x$.
-**Lipschitzowskość:** Niech $f(x) = |x - 2m|$. Wiemy, że $f(y) \le |y-2m|$. Zatem
-$$f(x) - f(y) \le |x-2m| - |y-2m| \le |x-y|$$
-Analogicznie możemy wykazać, że $f(y) - f(x) \le |y-x|$, a zatem $|f(x) - f(y)| \le |x-y|$.
 
-**Brak pochodnej w $k \in \Z$:** Niech $k$ będzie ustalonym punktem.
-Dla parzystej liczby:
-$$\lim_{x\to 0} \frac{f(2k+x)-f(2k)}{x} = \lim_{x\to 0} \frac{|x|}{x} = \pm 1$$
-granica lewostronna jest różna od prawostronnej
-Dla nieparzysttej liczby:
-$$\lim_{x\to 0^+} \frac{f(2k+1+x )-f(2k+1)}{x} = \lim_{x\to 0^=} \frac{1-x-1}{x} =\frac {-x}x$$
-$$\lim_{x\to 0^-} \frac{f(2k+1+x )-f(2k+1)}{x} = \lim_{x\to 0^-} \frac{|2k+1+x-2k|-1}{x} = \lim_{x\to 0^-} \frac{x}{x} = 1$$ 
+Rozważamy funkcję określoną jako odległość od najbliższej liczby parzystej:
+
+$$f(x) = \min_{k \in \mathbb{Z}} |x - 2k|$$
+
+**1. Dowód Lipschitzowskości ze stałą $L=1$:**
+Ustalmy dowolne $x, y \in \mathbb{R}$. Z definicji funkcji $f$, dla argumentu $y$ istnieje taka liczba całkowita $m \in \mathbb{Z}$, w której realizuje się minimum, zatem:
+$$f(y) = |y - 2m|$$
+Ponieważ dla argumentu $x$ wartość $f(x)$ jest najmniejszą możliwą odległością do dowolnej liczby parzystej (w tym do $2m$), musi zachodzić nierówność:
+$$f(x) \le |x - 2m|$$
+Szacujemy z góry różnicę wartości funkcji:
+$$f(x) - f(y) \le |x - 2m| - |y - 2m| \le |(x - 2m) - (y - 2m)| = |x - y|$$
+(Ostatnie przejście wynika z odwrotnej nierówności trójkąta: $|a| - |b| \le |a - b|$).
+
+Z uwagi na pełną symetrię ról $x$ i $y$, możemy powtórzyć powyższe rozumowanie dla $f(y) - f(x)$, co daje:
+$$f(y) - f(x) \le |y - x| = |x - y|$$
+Łącząc obie nierówności, otrzymujemy:
+$$|f(x) - f(y)| \le |x - y|$$
+Zatem funkcja spełnia warunek Lipschitza na $\mathbb{R}$ ze stałą $1$. Wynika stąd również bezpośrednio jej ciągłość.
+
+**2. Dowód braku pochodnej w punktach $n \in \mathbb{Z}$:**
+Niech $k \in \mathbb{Z}$ będzie ustalone. Badamy istnienie pochodnych w punktach parzystych i nieparzystych, korzystając z definicji ilorazu różnicowego (podstawiając przesunięcie $h \to 0$ zamiast Twojego $x \to 0$, co zwiększa czytelność). Zakładamy, że rozpatrujemy na tyle bliskie otoczenie, że $|h| < 1$.
+
+**Dla punktów parzystych $x_0 = 2k$:**
+Wartość funkcji to $f(2k) = 0$. Skoro $|h| < 1$, najbliższą liczbą parzystą dla $2k+h$ jest bezwzględnie $2k$. Zatem $f(2k+h) = |h|$.
+- Pochodna prawostronna:
+$$f'_+(2k) = \lim_{h \to 0^+} \frac{f(2k+h) - f(2k)}{h} = \lim_{h \to 0^+} \frac{|h|}{h} = 1$$
+- Pochodna lewostronna:
+$$f'_-(2k) = \lim_{h \to 0^-} \frac{f(2k+h) - f(2k)}{h} = \lim_{h \to 0^-} \frac{-h}{h} = -1$$
+Ponieważ $1 \neq -1$, pochodna w żadnym punkcie parzystym nie istnieje.
+
+**Dla punktów nieparzystych $x_0 = 2k+1$:**
+Wartość funkcji to $f(2k+1) = 1$.
+- Pochodna prawostronna ($h \to 0^+$). Skoro $0 < h < 1$, punkt $2k+1+h$ leży bliżej prawej liczby parzystej, czyli $2k+2$. Zatem $f(2k+1+h) = |2k+1+h - (2k+2)| = |h-1| = 1-h$.
+$$f'_+(2k+1) = \lim_{h \to 0^+} \frac{f(2k+1+h) - f(2k+1)}{h} = \lim_{h \to 0^+} \frac{1-h-1}{h} = -1$$
+- Pochodna lewostronna ($h \to 0^-$). Skoro $-1 < h < 0$, punkt $2k+1+h$ leży bliżej lewej liczby parzystej, czyli $2k$. Zatem $f(2k+1+h) = |2k+1+h - 2k| = |1+h| = 1+h$.
+$$f'_-(2k+1) = \lim_{h \to 0^-} \frac{f(2k+1+h) - f(2k+1)}{h} = \lim_{h \to 0^-} \frac{1+h-1}{h} = 1$$
+Ponieważ $-1 \neq 1$, pochodna w żadnym punkcie nieparzystym nie istnieje. $\blacksquare$
+
+Ciągłość wynika z spełniania warunku Lipschitza!
+
 ---
 ##### 8. Podać przykład funkcji ciągłej $f\colon \R\to \R$, która nie ma pochodnej w punktach $0,\pm 1, \pm 2, \ldots$ i nie spełnia na $\R$ warunku Lipschitza ze stałą 10. 
 
@@ -150,6 +178,7 @@ Otrzymana sprzeczność dowodzi, że $f$ jest ściśle rosnąca na $\mathbb{R}$.
 ##### 14.  Podać przykład funkcji ściśle wypukłej $f\colon (-1,1)\to \R$,  która ma ciągłą pierwszą pochodną, ale nie wszędzie ma drugą pochodną. 
 ##### Odpowiedź
 $$f(x) = x^\frac 43$$
+Ewentualnie, żeby pokazać, że pochodna druga faktycznie nie istnieje możemy $f(x) = x^2+\frac 12 x|x|$.
 **Ciągłość pierwszej pochodnej:**
 Obliczamy pierwszą pochodną:
 $$f'(x) = \left(x^{\frac{4}{3}}\right)' = \frac{4}{3}x^{\frac{1}{3}}$$
@@ -541,7 +570,9 @@ $$\limsup_{n\to\infty} a_n = \sup A \quad \quad \liminf_{n\to\infty} a_n = \inf 
 
 ##### 38. Podać przykład ciągu liczb rzeczywistych, który ma nieskończenie wiele granic częściowych. (granica częściowa to punkt skupienia)
 ##### Odpowiedź
-Rozważamy ciąg $(a_n)$ powstający poprzez wypisywanie kolejnych, coraz dłuższych ciągów skończonych (bloków) liczb naturalnych:
+Ciąg 1: $a_n = $0,1,\frac 1x, \frac 13, \frac 23, \frac 14, \frac 24, \frac 34, \frac 15, ...$ 
+
+Ciąg 2: Rozważamy ciąg $(a_n)$ powstający poprzez wypisywanie kolejnych, coraz dłuższych ciągów skończonych (bloków) liczb naturalnych:
 - Blok 1: $(1)$
 - Blok 2: $(1, 2)$
 - Blok 3: $(1, 2, 3)$
@@ -550,23 +581,7 @@ Rozważamy ciąg $(a_n)$ powstający poprzez wypisywanie kolejnych, coraz dłuż
 
 Wypisując je jednym ciągiem, otrzymujemy:
 $$(a_n) = (1, \;\; 1, 2, \;\; 1, 2, 3, \;\; 1, 2, 3, 4, \;\; 1, 2, 3, 4, 5, \dots)$$
-**Teza:**
-Zbiorem granic częściowych tego ciągu jest cały zbiór liczb naturalnych dodatnich $\mathbb{N}_+$. Ponieważ zbiór ten jest nieskończony, ciąg ma nieskończenie wiele (a dokładnie: przeliczalnie wiele) granic częściowych.
 
-**Krok 1: Występowanie dowolnej liczby w ciągu**
-Niech $k \in \mathbb{N}_+$ będzie dowolnie wybraną liczbą naturalną (np. $k = 3$, $k = 100$ czy $k = 1000000$).
-Zastanówmy się, w których blokach pojawia się liczba $k$.
-Z konstrukcji ciągu wynika, że $m$-ty blok składa się z liczb od $1$ do $m$. Zatem liczba $k$ znajduje się w każdym bloku o indeksie $m \ge k$.
-Ponieważ bloków jest nieskończenie wiele, każda ustalona liczba naturalna $k$ występuje w naszym ciągu **nieskończenie wiele razy**.
-
-**Krok 2: Konstrukcja zbieżnego podciągu**
-Z definicji granicy częściowej wiemy, że musimy wskazać podciąg zbieżny do naszej wybranej liczby $k$.
-Skoro liczba $k$ powtarza się w ciągu nieskończenie wiele razy (pojawia się dokładnie raz w każdym bloku począwszy od $k$-tego bloku), to możemy utworzyć podciąg $(a_{n_i})$ składający się _wyłącznie_ z samej liczby $k$.
-
-**Krok 3: Wniosek**
-Każdy ciąg stały jest w sposób oczywisty zbieżny, a jego granicą jest ta właśnie stała wartość. Zatem:
-$$\lim_{i \to \infty} a_{n_i} = k$$
-Wykazaliśmy, że dla dowolnej liczby naturalnej $k$ potrafimy skonstruować podciąg zbieżny dokładnie do $k$. Oznacza to, że każda liczba naturalna jest granicą częściową tego ciągu. $\blacksquare$
 
 
 ##### 39. Podać przykład szeregu potęgowego $\sum_{n=0}^\infty a_nz^n$, który ma promień zbieżności $R=2026$.

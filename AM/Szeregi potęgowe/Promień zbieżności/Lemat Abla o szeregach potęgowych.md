@@ -1,7 +1,7 @@
 Niech $$S(z) = \sum_{n=0}^\infty a_nz^n$$ będzie szeregiem potęgowym o środku w punkcie $z_0 = 0$.
 
 >[!definition] Zbieżność
-Załóżmy, że szereg $S(\xi)$ jest zbieżny w pewnym punkcie $\xi \in \C \setminus \{0\}$. Jeśli $0 < \rho < |\xi|$ to w kole domkniętym $D_\rho = \{z \in \C : |z| < \rho\}$ szereg $S(z)$ jest zbieżny jednostajnie i bezwzględnie. 
+Załóżmy, że szereg $S(\xi)$ jest zbieżny w pewnym punkcie $\xi \in \C \setminus \{0\}$. Jeśli $0 < \rho < |\xi|$ to w kole domkniętym $D_\rho = \{z \in \C : |z| \le \rho\}$ szereg $S(z)$ jest zbieżny jednostajnie i bezwzględnie. 
 >
 *Dowód.* Skoro $S(\xi)$ jest zbieżny to musi spełniać warunek konieczny zbieżności szeregu, a zatem
 $$|a_n \xi^n| \to 0$$
