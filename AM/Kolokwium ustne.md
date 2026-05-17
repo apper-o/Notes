@@ -1,3 +1,7 @@
+
+
+7, 10, 13, 15 22 29 34 36
+
 ##### 1. Podać definicję funkcji wypukłej.
 ##### Odpowiedź
 Niech $I$ będzie zbiorem wypukłym (zbiór, w którym każdy odcinek łączący dwa dowolne punkty tego zbioru leży w całości w jego wnętrzu). 
