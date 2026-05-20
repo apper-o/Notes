@@ -1,81 +1,78 @@
-Wyjątki to błędy czasu wykonania (Run-time errors). Kod kompiluje się poprawnie, ale w trakcie działania programu natrafia na "zepsutą" linijkę.
+### Definicja i mechanizm działania
+ **Błędy czasu wykonania (Run-time errors)**: Kod kompiluje się poprawnie, ale w trakcie działania programu natrafia na błędną instrukcję lub nieprzewidziany stan. Wystąpienie wyjątku natychmiast przerywa normalny przepływ sterowania. Kod znajdujący się bezpośrednio po błędnej linii nie zostaje wykonany. Jeśli wyjątek nie zostanie przechwycony i obsłużony, program ulega awarii (crash).
+### Analiza śladu stosu (Stack Trace)
+Gdy program przerywa działanie z powodu wyjątku, maszyna wirtualna Javy (JVM) wypisuje na standardowe wyjście błędów ślad stosu.
 
-Główna zasada wyjątków: **Wyjątek natychmiast przerywa normalne działanie programu**. Cały kod przed tą linijką wykonuje się normalnie, ale kod znajdujący się po niej nie wykona się wcale – program po prostu ulega awarii (crash).
+**Struktura komunikatu:**
+`Exception in thread "main" java.lang.ArithmeticException: / by zero at ArithmeticExceptionDemo.main(ArithmeticExceptionDemo.java:11)`
 
-### Jak czytać komunikat o wyjątku (Stack Trace)?
-Kiedy program przerywa działanie, konsola wyświetla na czerwono tzw. ślad stosu (Stack Trace). To darmowa wskazówka od maszyny wirtualnej Javy.
+- **Typ wyjątku:** Pełna nazwa klasy błędu (np. `java.lang.ArithmeticException`).
+- **Przyczyna (Cause):** Szczegółowy opis zjawiska (np. `/ by zero`).
+- **Lokalizacja:** Miejsce awarii w kodzie, zawierające nazwę pliku, nazwę klasy, nazwę metody oraz dokładny numer linii (np. `ArithmeticExceptionDemo.java:11`).
 
-Przykład z konsoli:
-`Exception in thread "main" java.lang.ArithmeticException: / by zero`
-`at ArithmeticExceptionDemo.main(ArithmeticExceptionDemo.java:11)`
-
-Jak to czytać?
-- **Typ wyjątku:** Co dokładnie się stało? (tutaj: `ArithmeticException`).
-- **Przyczyna (Cause):** Bardziej szczegółowy powód (tutaj: `/ by zero`, czyli dzielenie przez zero).
-- **Lokalizacja:** Gdzie dokładnie program wybuchł? Nazwa pliku (`ArithmeticExceptionDemo.java`), nazwa metody (`main`) i **konkretna linijka kodu** (11).
-
-### Hierarchia Wyjątków w Javie (Exceptions Hierarchy)
-Java jest językiem w pełni obiektowym. Oznacza to, że **każdy wyjątek jest obiektem** specjalnej klasy. Wszystkie błędy i wyjątki w Javie tworzą ścisłe drzewo dziedziczenia.
-
-##### Klasa Bazowa: `java.lang.Throwable`
-Absolutny korzeń dla wszystkich wyjątków i błędów w Javie. Ponieważ każdy wyjątek po niej dziedziczy, każdy z nich posiada dostęp do trzech fundamentalnych metod:
-- **`getMessage()`:** Zwraca szczegółowy opis błędu (tekst).
-- **`getCause()`:** Zwraca przyczynę (inny wyjątek, który wywołał ten obecny) lub `null`, jeśli nie jest znana.
-- **`printStackTrace()`:** Wypisuje na konsolę (standard error stream) pełny ślad stosu (plik, klasa, nazwa metody i numer linijki, w której program uległ awarii).
-
-##### Główne Gałęzie: `Error` kontra `Exception`
-Klasa `Throwable` dzieli się na dwie główne subklasy:
-Throwable (Korzeń)
- ├── Error (Błędy krytyczne JVM - UNCHECKED)
+### Hierarchia wyjątków
+Java jest językiem w pełni obiektowym, w którym każdy wyjątek jest instancją klasy dziedziczącej po wspólnym korzeniu.
+##### Klasa bazowa: `java.lang.Throwable`
+Korzeń całego drzewa błędów. Udostępnia trzy fundamentalne metody dziedziczone przez wszystkie wyjątki:
+- `getMessage()`: Zwraca szczegółowy opis błędu w postaci ciągu znaków.
+- `getCause()`: Zwraca obiekt wyjątku, który wywołał bieżący błąd, lub wartość `null`, jeśli przyczyna jest nieznana.
+- `printStackTrace()`: Wypisuje pełny ślad stosu na konsolę.
+##### Schemat dziedziczenia
+```
+Throwable
+ ├── Error (Błędy krytyczne JVM)
  │    ├── OutOfMemoryError
- │    ├── StackOverflowError
- │    └── ...
- │
+ │    └── StackOverflowError
  └── Exception (Wyjątki aplikacyjne)
-      ├── IOException (Błędy wejścia/wyjścia - CHECKED)
-      │    └── FileNotFoundException
-      ├── SQLException (Błędy bazy danych - CHECKED)
-      │
-      └── RuntimeException (Błędy w logice kodu - UNCHECKED)
+      ├── IOException (np. FileNotFoundException)
+      ├── SQLException
+      └── RuntimeException (Błędy w logice kodu)
            ├── NullPointerException
            ├── ArithmeticException
-           ├── IllegalArgumentException
-           │    └── NumberFormatException
-           └── IndexOutOfBoundsException
-###### `Error` (Błędy Krytyczne JVM)
-Reprezentują niskopoziomowe, krytyczne błędy samej Maszyny Wirtualnej Javy (JVM). Z reguły **nie próbujemy ich łapać ani obsługiwać**, ponieważ program zazwyczaj nie jest w stanie po nich "wstać".
-- _Przykłady:_ `OutOfMemoryError` (brak pamięci RAM), `StackOverflowError` (zbyt głęboka rekurencja).
-###### `Exception` (Wyjątki Aplikacyjne)
-Reprezentują błędy wewnątrz samej aplikacji, należy je obsługiwać. Dzielą się one na dwie drastycznie różne kategorie, co bezpośrednio wpływa na kompilator.
-##### Wyjątki Kontrolowane i Niekontrolowane (Checked vs Unchecked)
-To najważniejszy podział z perspektywy kompilatora. Różnią się tym, czy kompilator **zmusza Cię** do zabezpieczenia przed nimi kodu, zanim w ogóle pozwoli na jego uruchomienie.
-###### Wyjątki Kontrolowane (Checked Exceptions)
-Są to wszystkie klasy dziedziczące bezpośrednio po `Exception` (z wyjątkiem gałęzi `RuntimeException`).
-- **Działanie:** Kompilator aktywnie sprawdza, czy spodziewasz się tego wyjątku. Jeśli metoda może go wyrzucić, **musisz** go obsłużyć (np. w bloku `try-catch`) lub zadeklarować w sygnaturze metody za pomocą słowa kluczowego `throws`. Inaczej kod w ogóle się nie skompiluje.
-- **Kiedy powstają?** Zazwyczaj przy interakcji ze światem zewnętrznym (np. pliki, bazy danych, sieć), gdzie błąd może wystąpić niezależnie od jakości Twojego kodu.
-- _Przykład:_ `FileNotFoundException` (próba odczytu pliku, który może nie istnieć).
+           └── IllegalArgumentException
+                └── NumberFormatException
+```
+
+### Główne podziały w architekturze wyjątków
+
+##### `Error` vs `Exception`
+- **`Error` (Błędy systemowe):** Niskopoziomowe, krytyczne błędy samej maszyny JVM (np. brak pamięci RAM, przepełnienie stosu). Nie należy ich przechwytywać ani obsługiwać, ponieważ aplikacja nie jest w stanie odzyskać po nich stabilności.
+- **`Exception` (Błędy aplikacyjne):** Sytuacje wyjątkowe powstające wewnątrz samej aplikacji. Dzielą się na dwie kategorie w zależności od zachowania kompilatora.
+##### Wyjątki kontrolowane i niekontrolowane (Checked vs Unchecked)
+To kluczowy podział architektoniczny decydujący o rygorze nałożonym przez kompilator.
+**Wyjątki Kontrolowane (Checked Exceptions)**
+Wszystkie klasy dziedziczące po `Exception`, z pominięciem gałęzi `RuntimeException`.
+- **Zasada:** Kompilator bezwzględnie wymaga zadeklarowania tych wyjątków w sygnaturze metody (słowo kluczowe `throws`) lub obsłużenia ich wewnątrz metody (blok `try-catch`). Brak obsługi uniemożliwia kompilację kodu.
+- **Zastosowanie:** Błędy wynikające z interakcji z zasobami zewnętrznymi (system plików, bazy danych, sieć), na które programista nie ma pełnego wpływu.
 
 ```Java
-// Zadeklarowanie 'throws' jest OBOWIĄZKOWE, bo plik może nie istnieć.
 public static String readLineFromFile() throws FileNotFoundException {
     Scanner scanner = new Scanner(new File("file.txt")); 
     return scanner.nextLine();
 }
 ```
-#### Wyjątki Niekontrolowane (Unchecked Exceptions)
-Są to błędy reprezentowane przez klasę `RuntimeException` (oraz wszystkie jej podklasy). Formalnie do tej grupy zaliczają się również błędy z gałęzi `Error`.
-- **Działanie:** Kompilator **nie zmusza** Cię do ich obsługi ani deklarowania w sygnaturze metody. Możesz to zrobić, ale nie jest to wymagane (dodawanie `throws` dla każdego wyjątku runtime zaciemniłoby cały kod).
-- **Kiedy powstają?** Zazwyczaj są to błędy logiczne programisty, które mogą wystąpić dosłownie wszędzie i w dowolnym momencie.
-- _Przykłady:_ `ArithmeticException` (dzielenie przez 0), `NumberFormatException` (zły format liczby), `NullPointerException`.
-```Java
-// Kompilator pozwala na ten kod bez słowa 'throws', mimo że 
-// podanie "abc" wywoła wybuch (NumberFormatException).
+
+**Wyjątki Niekontrolowane (Unchecked Exceptions)**
+
+Błędy reprezentowane przez klasę `RuntimeException` i jej podklasy (formalnie zalicza się tu również gałąź `Error`).
+
+- **Zasada:** Kompilator nie wymaga ich obsługi ani deklaracji.
+    
+- **Zastosowanie:** Błędy wynikające z niedopatrzeń lub wadliwej logiki samego programisty (np. dzielenie przez zero, wyłuskanie wartości `null`). Mogą wystąpić w dowolnej linii kodu.
+    
+
+Java
+
+```
 public static Long convertStringToLong(String str) {
-    return Long.parseLong(str); 
+    return Long.parseLong(str); // Deklaracja throws nie jest wymagana
 }
 ```
 
-> **💡 Ściąga z Podziału:**
-> - `Throwable` -> `Error` = **Unchecked** (Kompilator to ignoruje)
-> - `Throwable` -> `Exception` = **Checked** (Kompilator wymusza obsługę)
-> - `Throwable` -> `Exception` -> `RuntimeException` = **Unchecked** (Kompilator to ignoruje)
+## 5. Podsumowanie weryfikacji kompilatora
+
+- `Throwable` -> `Error` = Niekontrolowane (Kompilator ignoruje).
+    
+- `Throwable` -> `Exception` = Kontrolowane (Kompilator wymusza obsługę).
+    
+- `Throwable` -> `Exception` -> `RuntimeException` = Niekontrolowane (Kompilator ignoruje).

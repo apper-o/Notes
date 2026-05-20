@@ -6,11 +6,10 @@
         "AM",
         "GAL",
         "JAiO",
-        "Images",
-        "kocham cię..md",
+        "PO",
         "preamble.sty",
         "Daily notes",
-        "PO"
+        "Images"
       ],
       "sortOrder": "custom"
     },
@@ -669,6 +668,7 @@
     },
     "Daily notes": {
       "children": [
+        "Daily notes/kocham cię..md",
         "Daily notes/11.05.2026.md",
         "Daily notes/Daily Notes.md"
       ],
