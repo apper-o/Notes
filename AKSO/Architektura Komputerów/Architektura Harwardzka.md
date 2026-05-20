@@ -1,5 +1,4 @@
 Architektura Harwardzka to architektura komputera, w której pamięć **danych** oraz pamięć **instrukcji (programu)** są od siebie **fizycznie oddzielone**. Oznacza to, że posiadają one niezależne magistrale (szyny) danych, adresowe i sterujące.
-
 ### Zasada działania i kluczowe cechy
 - **Osobne przestrzenie adresowe:** Procesor komunikuje się z pamięcią danych i pamięcią programu niezależnie.
 - **Równoległość operacji:** CPU może w tym samym cyklu zegara pobrać kolejną instrukcję do wykonania oraz odczytać/zapisać dane, co eliminuje tzw. **wąskie gardło von Neumanna**.

@@ -6,7 +6,6 @@
 - **Niska wydajność procesora:** Wykonanie programu poprzedzało długotrwałe, ręczne przygotowanie sprzętu, co skutkowało bardzo krótkimi okresami faktycznego wykorzystania procesora.
 
 **Praktyka (Jak to wyglądało fizycznie?):**
-
 - **Sam na sam z maszyną:** Programista był sam w klimatyzowanej sali wielkości boiska. Komputer przed pracą wymagał często fizycznego resetu zasilania.
 - **Bootstrapping ("z palca"):** Pamięć RAM była całkowicie pusta. Programista musiał stanąć przed konsolą z mechanicznymi przełącznikami i wklepać pierwsze kilkanaście instrukcji w kodzie binarnym. Dopiero te instrukcje mówiły procesorowi: "teraz uruchom czytnik papierowej taśmy".
 - **Krytyczne awarie:** Jeśli program wpadł w nieskończoną pętlę, komputer zawieszał się fizycznie, a programista musiał go zatrzymać fizycznym przyciskiem "STOP" na obudowie.
@@ -15,7 +14,6 @@
 > W tym okresie nie istniało pojęcie podziału na "tryb jądra" (zastrzeżony dla systemu) i "tryb użytkownika". Program był jedynym władcą sprzętu i nie było żadnej sprzętowej ochrony przed krytycznymi błędami.
 
 ### 2. Narodziny przetwarzania wsadowego i systemu rezydentnego (Lata 60. XX w.)
-
 **Koncepcja (Teoria):**
 - **Utrata dostępu i Operator:** Użytkownik traci bezpośredni dostęp do komputera. Pojawia się pośrednik – wyspecjalizowany operator.
 - **Wsady (Batches):** Powstaje mechanizm grupowania podobnych zadań w tzw. wsady, aby zoptymalizować czas działania sprzętu.

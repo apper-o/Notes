@@ -5,12 +5,12 @@
         "AKSO",
         "AM",
         "GAL",
-        "PO",
         "JAiO",
         "Images",
         "kocham cię..md",
         "preamble.sty",
-        "Daily notes"
+        "Daily notes",
+        "PO"
       ],
       "sortOrder": "custom"
     },
@@ -213,10 +213,26 @@
     "AKSO/Systemy Operacyjne/Współbieżność": {
       "children": [
         "AKSO/Systemy Operacyjne/Współbieżność/Podstawowe pojęcia.md",
-        "AKSO/Systemy Operacyjne/Współbieżność/Składowe procesu.md",
+        "AKSO/Systemy Operacyjne/Współbieżność/Składowe procesu",
         "AKSO/Systemy Operacyjne/Współbieżność/Współbieżność.md",
-        "AKSO/Systemy Operacyjne/Współbieżność/Przestrzeń adresowa procesu.md",
-        "AKSO/Systemy Operacyjne/Współbieżność/Zbiór rejestrów.md"
+        "AKSO/Systemy Operacyjne/Współbieżność/Tablica procesów, PCB.md",
+        "AKSO/Systemy Operacyjne/Współbieżność/Realizacja przełączania kontekstu.md",
+        "AKSO/Systemy Operacyjne/Współbieżność/Przerwania, wektor przerwań.md",
+        "AKSO/Systemy Operacyjne/Współbieżność/Operacje wejścia i wyjścia, DMA.md",
+        "AKSO/Systemy Operacyjne/Współbieżność/Stany procesów, kolejki procesów.md",
+        "AKSO/Systemy Operacyjne/Współbieżność/Ochrona zasobów w SO.md",
+        "AKSO/Systemy Operacyjne/Współbieżność/Cykl faz procesora i operacji wejścia-wyjścia (CPU & IO Bursts).md",
+        "AKSO/Systemy Operacyjne/Współbieżność/Klasyfikacja procesów (CPU-bound vs IO-bound).md",
+        "AKSO/Systemy Operacyjne/Współbieżność/Architektura szeregowania procesów.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "AKSO/Systemy Operacyjne/Współbieżność/Składowe procesu": {
+      "children": [
+        "AKSO/Systemy Operacyjne/Współbieżność/Składowe procesu/Składowe procesu.md",
+        "AKSO/Systemy Operacyjne/Współbieżność/Składowe procesu/Przestrzeń adresowa procesu.md",
+        "AKSO/Systemy Operacyjne/Współbieżność/Składowe procesu/Zbiór rejestrów.md",
+        "AKSO/Systemy Operacyjne/Współbieżność/Składowe procesu/Inne składowe.md"
       ],
       "sortOrder": "custom"
     },
@@ -1094,7 +1110,12 @@
         "Images/Pasted image 20260515124042.png",
         "Images/Pasted image 20260515124804.png",
         "Images/Pasted image 20260515125346.png",
-        "Images/Pasted image 20260515135808.png"
+        "Images/Pasted image 20260515135808.png",
+        "Images/Pasted image 20260518185548.png",
+        "Images/Pasted image 20260518185607.png",
+        "Images/Pasted image 20260519204931.png",
+        "Images/Pasted image 20260519205649.png",
+        "Images/Pasted image 20260519220555.png"
       ],
       "sortOrder": "custom"
     },
@@ -1264,14 +1285,14 @@
     },
     "PO/Java OOP": {
       "children": [
-        "PO/Java OOP/Abstract i Interface",
         "PO/Java OOP/Dziedziczenie",
         "PO/Java OOP/Hermetyzacja",
+        "PO/Java OOP/Abstract i Interface",
         "PO/Java OOP/Inne",
+        "PO/Java OOP/Java OOP.md",
         "PO/Java OOP/Klasy i obiekty",
         "PO/Java OOP/Organizacja i struktura kodu",
-        "PO/Java OOP/Wyjątki (Exceptions)",
-        "PO/Java OOP/Java OOP.md"
+        "PO/Java OOP/Wyjątki (Exceptions)"
       ],
       "sortOrder": "custom"
     },
@@ -1285,8 +1306,8 @@
     },
     "PO/Java OOP/Dziedziczenie": {
       "children": [
-        "PO/Java OOP/Dziedziczenie/Dziedziczenie.md",
         "PO/Java OOP/Dziedziczenie/Dziedziczenie (Inheritance).md",
+        "PO/Java OOP/Dziedziczenie/Dziedziczenie.md",
         "PO/Java OOP/Dziedziczenie/Klasa Object.md",
         "PO/Java OOP/Dziedziczenie/Polimorfizm.md",
         "PO/Java OOP/Dziedziczenie/Przesłanianie Metod (Method Overriding).md",
@@ -1307,8 +1328,8 @@
     "PO/Java OOP/Inne": {
       "children": [
         "PO/Java OOP/Inne/Adnotacje (Annotatnions).md",
-        "PO/Java OOP/Inne/Inne.md",
-        "PO/Java OOP/Inne/Inne przydatne informacje.md"
+        "PO/Java OOP/Inne/Inne przydatne informacje.md",
+        "PO/Java OOP/Inne/Inne.md"
       ],
       "sortOrder": "custom"
     },

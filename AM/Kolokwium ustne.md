@@ -1,6 +1,9 @@
 
+7, 10, 13, 15 22 29 34 36 45
 
-7, 10, 13, 15 22 29 34 36
+
+
+# Część 2
 
 ##### 1. Podać definicję funkcji wypukłej.
 ##### Odpowiedź
@@ -100,15 +103,38 @@ $$|f(\frac 12 ) - f(0) | = 10|1 - 0| = 10 > 10|\frac 12 - 0| = 5$$
 ##### 9. Podać przykład funkcji ciągłej $f\colon \R\to \R$, która jest ograniczona i nie spełnia na $\R$ warunku Lipschitza z żadną stałą $L>0$.
 
 ##### Odpowiedź:
-$$f(x) = \min \left (1, \sqrt{|x|} \right )$$
-**Ciągłość.**
-Z własności funkcji minimum dla dowolnych $a, b \in \mathbb{R}$ zachodzi $\min(a, b) = \frac{a + b - |a - b|}{2}$.Zatem dla każdego $x \in \mathbb{R}$ funkcję $f$ możemy zapisać w postaci:$$f(x) = \frac{1 + \sqrt{|x|} - |1 - \sqrt{|x|}|}{2}$$Funkcja ta jest ciągła na $\mathbb{R}$ jako złożenie funkcji ciągłych: stałej, wartości bezwzględnej oraz pierwiastka arytmetycznego.
+$$ f(x) = \sin(x^2) $$
 
-**Ograniczoność.** Dla każdego $x \in \mathbb{R}$ zachodzi $\sqrt{|x|} \ge 0$, stąd z definicji funkcji minimum $f(x) \ge \min(1, 0) = 0$. Z drugiej strony, wprost z definicji funkcji minimum wynika, że dla każdego $x \in \mathbb{R}$ zachodzi $f(x) \le 1$.Wobec tego $0 \le f(x) \le 1$, zatem funkcja jest ograniczona. 
+**Uzasadnienie formalne:**
 
-**Warunek Lipschitza.** Nie wprost. Załóżmy, że istnieje stała $L > 0$ taka, że dla wszystkich $x, y \in \mathbb{R}$ zachodzi:$$|f(x) - f(y)| \le L|x - y|$$Dla $y = 0$, otrzymujemy $|f(x) - f(0)| \le L|x|$. Ponieważ $f(0) = 0$, nierówność przyjmuje postać:$$|f(x)| \le L|x|$$Dla każdego $x \in (0, 1]$ musi zachodzić:$$\sqrt{x} \le Lx$$Dzieląc obustronnie przez $\sqrt{x}$ ($x > 0$), i przekształcając otrzymujemy: 
-$$x \ge \frac{1}{L^2}$$
-Zatem wystarczy wziąć $x < \frac 1{L^2}$ i wówczas warunek nie jest spełniony.
+**1. Ciągłość na $\mathbb{R}$:**
+
+Funkcja jest złożeniem dwóch klasycznych funkcji ciągłych: wielomianu $x^2$ oraz funkcji trygonometrycznej $\sin(y)$. Jako złożenie jest więc w pełni ciągła na całej prostej rzeczywistej.
+
+**2. Ograniczoność:**
+
+Dla dowolnego argumentu $y \in \mathbb{R}$, wartości funkcji sinus zawsze mieszczą się w przedziale $[-1, 1]$. Oznacza to, że dla każdego $x \in \mathbb{R}$ zachodzi:
+
+$$ -1 \le \sin(x^2) \le 1 $$
+
+Funkcja jest zatem globalnie ograniczona na całej dziedzinie.
+
+**3. Brak warunku Lipschitza:**
+
+Funkcja spełnia globalny warunek Lipschitza na $\mathbb{R}$, jeśli istnieje stała $L > 0$ taka, że dla każdych $x, y$ zachodzi $|f(x) - f(y)| \le L|x - y|$. Z twierdzenia o wartości średniej (Lagrange'a) wiemy, że dla funkcji różniczkowalnych warunek ten jest równoważny temu, że **jej pierwsza pochodna jest ograniczona** ($|f'(x)| \le L$).
+
+Sprawdźmy pierwszą pochodną naszej funkcji:
+
+$$ f'(x) = 2x \cos(x^2) $$
+
+Zbadajmy zachowanie tej pochodnej dla ciągu punktów $x_n = \sqrt{2n\pi}$, gdzie $n \in \mathbb{N}$:
+
+$$ f'(x_n) = 2\sqrt{2n\pi} \cdot \cos(2n\pi) = 2\sqrt{2n\pi} \cdot 1 = 2\sqrt{2n\pi} $$
+
+Gdy $n \to \infty$, wartość pochodnej dąży do nieskończoności. Skoro pochodna jest nieograniczona, niemożliwe jest znalezienie jednej globalnej stałej $L$, która ograniczyłaby stromość wykresu. Tym samym funkcja nie może spełniać warunku Lipschitza na całej prostej rzeczywistej. $\blacksquare$
+
+_(Jako alternatywę można też rozważyć $f(x) = \frac{\sqrt[3]{x}}{1+x^2}$ – jest ograniczona "z płaskości" w nieskończoności, ale jej pochodna ucieka do nieskończoności w zerze, łamiąc lokalnie warunek Lipschitza)._
+
 
 ---
 ##### 10. Podać przykład funkcji różniczkowalnej $f\colon \R\to \R$, której pochodna nie jest ciągła w zerze.
@@ -842,3 +868,253 @@ Niech
 Wówczas $f$ jest całkowalna w sensie Riemanna i definiujemy
 $$\int_a^b f(x) dx = \inf_{P\in\mathscr P} G(P, f) = \sup_{P \in \mathscr P} D(P, f)$$
 Zbiór wszystkich funkcji całkowalnych w sensie Riemanna na przedziale $[a,b]$ oznaczamy $\mathscr R([a,b])$.
+
+
+
+# Część 2
+##### 52. Podać przykład funkcji ciągłej na $[0,1]$, różniczkowalnej w $(0,1)$ i takiej, że zbiorem wartości $f'$ jest cała prosta $\R$.
+
+Rozważmy funkcję $f: [0, 1] \to \mathbb{R}$ określoną wzorem:
+$$ f(x) = \begin{cases} x \sin\left(\frac{1}{x}\right) & \text{dla } x \in (0, 1] \\ 0 & \text{dla } x = 0 \end{cases} $$
+**1. Ciągłość na $[0, 1]$:**
+Dla $x \in (0, 1]$ funkcja jest ciągła jako iloczyn i złożenie funkcji ciągłych. W punkcie $x = 0$ mamy:
+$$ \lim_{x \to 0^+} \left| x \sin\left(\frac{1}{x}\right) \right| \le \lim_{x \to 0^+} x = 0 = f(0) $$
+Zatem funkcja $f$ jest ciągła na całym przedziale domkniętym $[0, 1]$.
+
+**2. Różniczkowalność na $(0, 1)$:**
+W otwartym przedziale $(0, 1)$ funkcja $f$ jest różniczkowalna, a jej pochodna wyraża się wzorem:
+$$ f'(x) = \sin\left(\frac{1}{x}\right) - \frac{1}{x}\cos\left(\frac{1}{x}\right) $$
+
+**3. Zbiór wartości pochodnej:**
+Ponieważ $f'$ jest funkcją ciągłą na $(0, 1)$, z własności Darboux wynika, że obraz $f'((0, 1))$ musi być przedziałem. Aby zbadać granice tego przedziału, rozważmy dwa ciągi argumentów z przedziału $(0, 1)$ zbieżne do zera:
+
+Niech $x_n = \frac{1}{2n\pi}$. Wtedy:
+$$ f'(x_n) = \sin(2n\pi) - 2n\pi \cos(2n\pi) = -2n\pi $$
+Niech $y_n = \frac{1}{(2n+1)\pi}$. Wtedy:
+$$ f'(y_n) = \sin((2n+1)\pi) - (2n+1)\pi \cos((2n+1)\pi) = (2n+1)\pi $$
+Mamy $\lim_{n \to \infty} f'(x_n) = -\infty$ oraz $\lim_{n \to \infty} f'(y_n) = \infty$.
+Skoro zbiór wartości jest przedziałem nieograniczonym z góry i z dołu, zachodzi:
+$$ f'((0, 1)) = \mathbb{R} $$
+##### 53. Podać przykład funkcji różniczkowalnej $f\colon \R\to \R$, która w punkcie $x_0=0$ ma minimum lokalne właściwe i spełnia warunek: dla każdej liczby $\delta>0$ pochodna funkcji $f$ zmienia znak zarówno na przedziale $(0,\delta)$, jak i na przedziale $(-\delta,0)$.
+Rozważmy funkcję $f: \mathbb{R} \to \mathbb{R}$ określoną wzorem:
+
+$$ f(x) = \begin{cases} x^2 \left( 2 + \sin\left(\frac{1}{x}\right) \right) & \text{dla } x \neq 0 \\ 0 & \text{dla } x = 0 \end{cases} $$
+
+**1. Różniczkowalność funkcji:**
+Dla $x \neq 0$ funkcja jest różniczkowalna jako złożenie i iloczyn funkcji różniczkowalnych. W punkcie $x_0 = 0$ badamy z definicji:
+$$ f'(0) = \lim_{x \to 0} \frac{x^2 \left( 2 + \sin\left(\frac{1}{x}\right) \right) - 0}{x} = \lim_{x \to 0} x \left( 2 + \sin\left(\frac{1}{x}\right) \right) = 0 $$
+Zatem $f$ jest różniczkowalna na całym $\mathbb{R}$.
+
+**2. Minimum lokalne właściwe:**
+Dla każdego $x \neq 0$ prawdziwe jest oszacowanie $\sin\left(\frac{1}{x}\right) \ge -1$, stąd:
+$$ 2 + \sin\left(\frac{1}{x}\right) \ge 1 $$
+Wobec tego dla każdego $x \neq 0$ zachodzi:
+$$ f(x) \ge x^2 > 0 = f(0) $$
+Funkcja osiąga zatem w punkcie $x_0 = 0$ minimum właściwe (jest to minimum globalne, a więc tym bardziej lokalne).
+
+**3. Zmiana znaku pochodnej:**
+Dla $x \neq 0$ pochodna wyraża się wzorem:
+$$ f'(x) = 2x \left( 2 + \sin\left(\frac{1}{x}\right) \right) - \cos\left(\frac{1}{x}\right) $$
+Zbadajmy znak pochodnej w dowolnym prawostronnym otoczeniu zera, tj. na przedziale $(0, \delta)$. Rozważmy dwa ciągi zbieżne do zera od strony dodatniej:
+$x_n = \frac{1}{2n\pi} \implies f'(x_n) = \frac{1}{n\pi} - 1$
+$y_n = \frac{1}{(2n+1)\pi} \implies f'(y_n) = \frac{2}{(2n+1)\pi} + 1$
+Przy $n \to \infty$ mamy:
+$$ \lim_{n \to \infty} f'(x_n) = -1 < 0 $$
+$$ \lim_{n \to \infty} f'(y_n) = 1 > 0 $$
+Dla dostatecznie dużych $n$, punkty $x_n$ oraz $y_n$ należą do przedziału $(0, \delta)$. Skoro $f'(x_n) < 0$ oraz $f'(y_n) > 0$, pochodna zmienia znak na przedziale $(0, \delta)$.
+
+Dla przedziału $(-\delta, 0)$ wystarczy wziąć ciągi $-x_n$ oraz $-y_n$ i przeprowadzić analogiczne rozumowanie (co wynika z nieparzystości cosinusa i parzystości sinusa podzielonego przez $x$).
+##### 54. Podać przykład funkcji $f\colon \R\to \R$ klasy $C^\infty$, która w punkcie $x_0=0$ ma minimum lokalne właściwe i spełnia warunek $f^{(k)}(x_0)=0$ dla wszystkich$k=0,1,2,\ldots$
+Klasycznym przykładem takiej funkcji jest funkcja Cauchy'ego, określona wzorem:
+$$ f(x) = \begin{cases} e^{-\frac{1}{x^2}} & \text{dla } x \neq 0 \\ 0 & \text{dla } x = 0 \end{cases} $$
+**1. Minimum lokalne właściwe w $x_0 = 0$:**
+Dla każdego $x \neq 0$ wyrażenie $-\frac{1}{x^2}$ jest ujemne, a ponieważ funkcja wykładnicza przyjmuje wyłącznie wartości dodatnie, zachodzi:
+$$ f(x) = e^{-\frac{1}{x^2}} > 0 $$
+Ponieważ $f(0) = 0$, to dla każdego $x \neq 0$ mamy $f(x) > f(0)$. Oznacza to, że funkcja osiąga w punkcie $x_0 = 0$ minimum lokalne właściwe (jest to zresztą minimum globalne).
+
+**2. Gładkość funkcji (klasa $C^\infty$) i zerowanie się pochodnych:**
+Dla $x \neq 0$ funkcja jest nieskończenie wiele razy różniczkowalna, jako złożenie funkcji gładkich. Przez indukcję matematyczną można wykazać, że każda pochodna dla $x \neq 0$ jest postaci:
+$$ f^{(k)}(x) = P_k\left(\frac{1}{x}\right) e^{-\frac{1}{x^2}} $$
+gdzie $P_k(t)$ jest pewnym wielomianem zmiennej $t$.
+
+Aby zbadać zachowanie funkcji w zerze, korzystamy ze znanej granicy podstawowej: dla każdego wielomianu $P(t)$ zachodzi:
+$$ \lim_{t \to \pm\infty} \frac{P(t)}{e^{t^2}} = 0 $$
+Podstawiając $t = \frac{1}{x}$, dla $x \to 0$ otrzymujemy:
+$$ \lim_{x \to 0} P\left(\frac{1}{x}\right) e^{-\frac{1}{x^2}} = 0 $$
+Obliczając pochodne w punkcie $x_0 = 0$ z definicji, pokazujemy indukcyjnie, że:
+$$ f'(0) = \lim_{x \to 0} \frac{f(x) - f(0)}{x} = \lim_{x \to 0} \frac{1}{x} e^{-\frac{1}{x^2}} = 0 $$
+Ogólnie, zakładając, że $f^{(k-1)}(0) = 0$, dla $k$-tej pochodnej mamy:
+$$ f^{(k)}(0) = \lim_{x \to 0} \frac{f^{(k-1)}(x) - f^{(k-1)}(0)}{x} = \lim_{x \to 0} \frac{1}{x} P_{k-1}\left(\frac{1}{x}\right) e^{-\frac{1}{x^2}} = 0 $$
+Zatem funkcja $f$ jest klasy $C^\infty$ na całej prostej oraz $f^{(k)}(0) = 0$ dla wszystkich $k = 0, 1, 2, \ldots$
+
+##### 55. Podać przykład funkcji $f\colon \R\to \R$ klasy $C^\infty$, która w punkcie $x_0=0$ nie ma ekstremum lokalnego i spełnia warunki: $f^{(k)}(x_0)=0$ dla wszystkich $k=0,1,2,\ldots$ oraz $xf(x)>0$ dla wszystkich $x\not=0$.
+Rozważmy funkcję $f\colon \mathbb{R} \to \mathbb{R}$ zdefiniowaną wzorem:
+
+$$ f(x) = \begin{cases} x e^{-\frac{1}{x^2}} & \text{dla } x \neq 0 \\ 0 & \text{dla } x = 0 \end{cases} $$
+
+Funkcja ta spełnia wszystkie żądane warunki.
+
+**1. Brak ekstremum lokalnego w punkcie $x_0 = 0$**
+Dla $x > 0$ zachodzi $f(x) > 0$.
+Dla $x < 0$ zachodzi $f(x) < 0$.
+Ponieważ $f(0) = 0$, to w każdym dowolnie małym otoczeniu punktu $x_0 = 0$ funkcja przyjmuje zarówno wartości ostro większe, jak i ostro mniejsze od $f(0)$. Zatem w punkcie $x_0 = 0$ funkcja nie osiąga ekstremum lokalnego.
+
+**2. Warunek znaku $xf(x) > 0$ dla $x \neq 0$**
+Dla dowolnego $x \neq 0$ otrzymujemy:
+
+$$ xf(x) = x \cdot \left( x e^{-\frac{1}{x^2}} \right) = x^2 e^{-\frac{1}{x^2}} $$
+
+Ponieważ dla $x \neq 0$ mamy $x^2 > 0$ oraz dla dowolnego argumentu $e^{-\frac{1}{x^2}} > 0$, iloczyn ten jest ściśle dodatni. Warunek $xf(x) > 0$ jest więc spełniony.
+
+**3. Klasa $C^\infty$ oraz warunek $f^{(k)}(0) = 0$**
+Dla $x \neq 0$ funkcja $f$ jest nieskończenie wiele razy różniczkowalna jako iloczyn i złożenie funkcji gładkich. Każdą jej pochodną (podobnie jak dla standardowej funkcji Cauchy'ego $e^{-1/x^2}$) można zapisać w postaci:
+
+$$ f^{(k)}(x) = W_k\left(\frac{1}{x}\right) e^{-\frac{1}{x^2}} $$
+
+gdzie $W_k(t)$ jest pewnym wielomianem.
+Korzystając z fundamentalnej własności granicy $\lim_{t \to \pm\infty} P(t)e^{-t^2} = 0$ dla dowolnego wielomianu $P(t)$, po podstawieniu $t = \frac{1}{x}$ przy $x \to 0$ otrzymujemy:
+$$ \lim_{x \to 0} W_k\left(\frac{1}{x}\right) e^{-\frac{1}{x^2}} = 0 $$
+Dowód zerowania się pochodnych w zerze przebiega indukcyjnie z definicji. Dla pierwszej pochodnej:
+$$ f'(0) = \lim_{x \to 0} \frac{f(x) - f(0)}{x} = \lim_{x \to 0} \frac{x e^{-\frac{1}{x^2}}}{x} = \lim_{x \to 0} e^{-\frac{1}{x^2}} = 0 $$
+Załóżmy, że $f^{(k-1)}(0) = 0$. Wówczas dla $k$-tej pochodnej mamy:
+$$ f^{(k)}(0) = \lim_{x \to 0} \frac{f^{(k-1)}(x) - f^{(k-1)}(0)}{x} = \lim_{x \to 0} \frac{1}{x} W_{k-1}\left(\frac{1}{x}\right) e^{-\frac{1}{x^2}} = 0 $$
+Wniosek: funkcja jest gładka (klasy $C^\infty$) na całym $\mathbb{R}$, a w punkcie $x_0 = 0$ wszystkie jej pochodne wynoszą $0$.
+
+##### 56. Niech $f \colon \mathbb{R} \to \mathbb{R}$ będzie różniczkowalna i $a < b$. Załóżmy, że dla pewnych $x_n, y_n \to \infty$ jest $a = \lim_{n \to \infty} f'(x_n)$, $b = \lim_{n \to \infty} f'(y_n)$. Czy dla każdego $c \in (a,b)$ istnieje ciąg $z_n \to \infty$ taki, że $c = \lim_{n \to \infty} f'(z_n)$?
+
+**Tak.**
+
+**Dowód:**
+
+Rozważmy dowolne $c \in (a, b)$. Ponieważ $\lim_{n \to \infty} f'(x_n) = a$ oraz $\lim_{n \to \infty} f'(y_n) = b$, istnieje takie $N_0 \in \mathbb{N}$, że dla każdego $n > N_0$ zachodzą nierówności:
+$$f'(x_n) < c < f'(y_n)$$
+Dla dowolnego $M \in \mathbb{N}$, ponieważ $x_n \to \infty$ oraz $y_n \to \infty$, istnieje wskaźnik $n_M > N_0$ taki, że:
+$$x_{n_M} > M \quad \text{oraz} \quad y_{n_M} > M$$
+Na mocy twierdzenia Darboux o przyjmowaniu wartości pośrednich przez pochodną (funkcja $f$ jest różniczkowalna), ponieważ $f'(x_{n_M}) < c < f'(y_{n_M})$, na przedziale o końcach $x_{n_M}$ oraz $y_{n_M}$ funkcja $f'$ przyjmuje wartość $c$.
+
+Zatem istnieje punkt $z_M$ leżący pomiędzy $x_{n_M}$ i $y_{n_M}$, taki że:
+$$f'(z_M) = c$$
+Ponieważ $z_M$ leży pomiędzy wartościami ostro większymi od $M$, zachodzi:
+$$z_M > M$$
+Kładąc $M = 1, 2, 3, \ldots$, konstruujemy ciąg $(z_M)_{M=1}^{\infty}$. Ponieważ $z_M > M$, mamy $\lim_{M \to \infty} z_M = \infty$. Ponadto dla każdego elementu tego ciągu $f'(z_M) = c$, skąd trywialnie wynika, że:
+$$\lim_{M \to \infty} f'(z_M) = c$$
+co kończy dowód.
+
+##### 57. Podać definicję liczby przestępnej i opisać przykład Liouville'a.
+Liczba $z \in \C$ nazywa się algebraiczna, jeśli dla pewnych $a_0 , a_1 , . . . , a_n \in \Z, n ∈ \N$ zachodzi równość:
+$$a_0 + a_1 z + · · · + a_n z^n = 0$$
+Liczba zespolona, która nie jest algebraiczna, nazywa się przestępna.
+
+$$ \forall P \in \mathbb{Z}[x] \setminus \{0\} : P(\alpha) \neq 0 $$
+**Przykład** **Liouville'a**
+Pierwszym historycznym, jawnym i konstruktywnym przykładem liczby przestępnej (podanym w 1844 roku) jest **stała Liouville'a**, zdefiniowana za pomocą następującego szeregu:
+$$ L = \sum_{n=1}^{\infty} \frac{1}{10^{n!}} $$
+Rozwinięcie dziesiętne tej liczby ma cyfry $1$ wyłącznie na miejscach po przecinku odpowiadających silniom ($1, 2, 6, 24, 120, \dots$), natomiast wszystkie pozostałe cyfry to $0$.
+#### Dowód przestępności liczby $L$
+Rozumowanie opiera się na własności mówiącej, że liczby $L$ nie da się ograniczyć w sposób właściwy dla liczb algebraicznych, co formalizuje poniższe twierdzenie.
+
+**Twierdzenie Liouville'a o aproksymacji:**
+Jeżeli $\alpha$ jest niewymierną liczbą algebraiczną stopnia $d \ge 2$, to istnieje stała $c > 0$ taka, że dla dowolnych liczb całkowitych $p, q$ ($q > 0$) zachodzi:
+$$ \left| \alpha - \frac{p}{q} \right| \ge \frac{c}{q^d} $$
+**Przestępność $L$:**
+Rozważmy ciąg aproksymacji wymiernych będących sumami częściowymi szeregu definiującego $L$:
+$$ L_k = \sum_{n=1}^{k} \frac{1}{10^{n!}} = \frac{p_k}{q_k} $$
+gdzie $q_k = 10^{k!}$ oraz $p_k \in \mathbb{Z}$.
+Oszacujmy błąd tego przybliżenia (resztę szeregu):
+$$ \left| L - \frac{p_k}{q_k} \right| = \sum_{n=k+1}^{\infty} \frac{1}{10^{n!}} = \frac{1}{10^{(k+1)!}} \left( 1 + \frac{1}{10^{k+2}} + \frac{1}{10^{(k+2)(k+3)}} + \dots \right) $$
+Ponieważ wyrażenie w nawiasie jest mniejsze od $2$, otrzymujemy ostre szacowanie:
+$$ \left| L - \frac{p_k}{q_k} \right| < \frac{2}{10^{(k+1)!}} = \frac{2}{(10^{k!})^{k+1}} = \frac{2}{q_k^{k+1}} $$
+Załóżmy nie wprost, że $L$ jest liczbą algebraiczną stopnia $d$. Wtedy z Twierdzenia Liouville'a musi istnieć stała $c > 0$ taka, że:
+$$ \frac{c}{q_k^d} \le \left| L - \frac{p_k}{q_k} \right| < \frac{2}{q_k^{k+1}} $$
+Przekształcając, dostajemy:
+$$ q_k^{k+1-d} < \frac{2}{c} $$
+Ponieważ $q_k = 10^{k!}$, lewa strona nierówności dąży do nieskończoności dla $k \to \infty$, podczas gdy prawa strona jest stała. Prowadzi to do sprzeczności dla dostatecznie dużych $k$.
+Zatem $L$ nie może być liczbą algebraiczną żadnego stopnia, co oznacza, że z definicji jest liczbą przestępną.
+
+#### 58. 
+Przykładem spełniającym te warunki jest **funkcja Cantora** (nazywana również "diabelskimi schodami").
+
+Definiuje się ją w oparciu o rozwinięcie trójkowe argumentu. Każdą liczbę $x \in [0,1]$ można przedstawić w postaci szeregu:
+
+$$ x = \sum_{n=1}^{\infty} \frac{a_n}{3^n} $$
+
+gdzie współczynniki $a_n \in \{0, 1, 2\}$.
+
+Wybieramy rozwinięcie kanoniczne (jeśli liczba ma dwa rozwinięcia, z których jedno ma od pewnego miejsca same zera, a drugie same dwójki, nie ma to wpływu na ostateczną wartość funkcji, choć dla jednoznaczności algorytmu bierzemy to bez jedynek, jeśli to możliwe).
+
+Niech $N$ będzie indeksem pierwszej jedynki w rozwinięciu trójkowym liczby $x$:
+
+$$ N = \inf \{n \in \mathbb{N} \colon a_n = 1\} $$
+
+(jeśli w rozwinięciu nie ma cyfry $1$, co oznacza, że $x$ należy do zbioru Cantora, przyjmujemy $N = \infty$).
+
+Tworzymy nowy ciąg $(b_n)$ według reguły:
+
+$$ b_n = \begin{cases} \frac{a_n}{2} & \text{dla } n < N \\ 1 & \text{dla } n = N \\ 0 & \text{dla } n > N \end{cases} $$
+
+Wartość funkcji Cantora definiujemy jako:
+
+$$ f(x) = \sum_{n=1}^{\infty} \frac{b_n}{2^n} $$
+
+**Własności spełniające warunki zadania:**
+
+1. **Wartości na krańcach:**
+    
+    Dla $x = 0$ mamy $a_n = 0$ dla każdego $n$, więc $N = \infty$ i $b_n = 0$. Stąd:
+    
+    $$ f(0) = \sum_{n=1}^{\infty} \frac{0}{2^n} = 0 $$
+    
+    Dla $x = 1$ przyjmujemy rozwinięcie $1 = 0,222\dots_3$ (same dwójki). Wtedy $a_n = 2$, $N = \infty$, stąd $b_n = \frac{2}{2} = 1$. Otrzymujemy:
+    
+    $$ f(1) = \sum_{n=1}^{\infty} \frac{1}{2^n} = 1 $$
+    
+2. **Ciągłość:**
+    
+    Funkcja $f$ jest niemalejąca i przekształca zbiór $[0,1]$ "na" zbiór $[0,1]$. Z własności funkcji monotonicznych i surjektywnych na przedziałach wynika jej ciągłość na całym przedziale $[0,1]$.
+    
+3. **Pochodna zerowa poza zbiorem Cantora:**
+    
+    Uzupełnienie zbioru Cantora w przedziale $[0,1]$ jest sumą przeliczalnej rodziny rozłącznych przedziałów otwartych (tzw. przedziałów usuwanych). Z konstrukcji wynika, że na każdym takim przedziale funkcja Cantora jest stała.
+    
+    Rozważmy na przykład środkowy przedział otwarty $(1/3, 2/3)$. Dla każdego $x$ z tego przedziału pierwszą cyfrą rozwinięcia trójkowego jest zawsze $a_1 = 1$. Zatem $N = 1$, co daje $b_1 = 1$ oraz $b_n = 0$ dla $n > 1$. Wobec tego dla każdego $x \in (1/3, 2/3)$ zachodzi:
+    
+    $$ f(x) = \frac{1}{2^1} = \frac{1}{2} $$
+    
+    Ponieważ funkcja jest lokalnie stała na każdym przedziale otwartym leżącym poza zbiorem Cantora, jej pochodna istnieje w każdym punkcie takiego przedziału i wynosi zerowo:
+    
+    $$ f'(x) = 0 \quad \text{dla } x \notin C $$
+#### 59. Podać przykład funkcji ciągłej $f\colon \R\to\R$, która nie ma pochodnej w żadnym punkcie. Wyjaśnić ideę dowodu.
+Klasycznym przykładem jest **funkcja Weierstrassa**, określona wzorem:
+
+$$ f(x) = \sum_{n=0}^{\infty} a^n \cos(b^n \pi x) $$
+
+gdzie $a \in (0, 1)$, $b$ jest nieparzystą liczbą całkowitą, a parametry spełniają warunek $ab > 1 + \frac{3}{2}\pi$ (współcześnie, dzięki pracom Hardy'ego, wiadomo, że wystarczy założenie $ab \ge 1$).
+
+### Idea dowodu
+
+Dowód składa się z dwóch niezależnych części: wykazania ciągłości oraz wykazania braku różniczkowalności.
+
+**1. Ciągłość (kryterium Weierstrassa)**
+
+Dla każdego $x \in \mathbb{R}$ oraz $n \in \mathbb{N}$ zachodzi oczywiste oszacowanie:
+
+$$ \left| a^n \cos(b^n \pi x) \right| \le a^n $$
+
+Ponieważ z założenia $a \in (0, 1)$, szereg geometryczny $\sum_{n=0}^{\infty} a^n$ jest zbieżny. Na mocy kryterium Weierstrassa oznacza to, że szereg definiujący funkcję $f(x)$ jest **zbieżny jednostajnie** na całej prostej $\mathbb{R}$. Suma jednostajnie zbieżnego szeregu funkcji ciągłych jest funkcją ciągłą.
+
+**2. Brak różniczkowalności**
+
+Idea polega na tym, że funkcja ma strukturę fraktalną — z każdym kolejnym wyrazem dodajemy drgania o coraz mniejszej amplitudzie ($a^n \to 0$), ale o drastycznie rosnącej częstotliwości i stromości, ponieważ pochodna $n$-tego składnika jest proporcjonalna do $(ab)^n$, co przy założeniu $ab > 1$ dąży do nieskończoności.
+
+Aby sformalizować brak pochodnej w dowolnym punkcie $x \in \mathbb{R}$, analizuje się **iloraz różnicowy** dla specyficznie dobranego ciągu przyrostów $h_m \to 0$. Wybiera się przyrosty rzędu $h_m = \frac{\pm 1}{b^m}$, tak aby idealnie trafiały w ekstrema $m$-tego składnika szeregu.
+
+Iloraz różnicowy rozbija się wtedy na dwie sumy:
+
+$$ \frac{f(x+h_m) - f(x)}{h_m} = \sum_{n=0}^{m-1} \dots + \sum_{n=m}^{\infty} \dots = S_1 + S_2 $$
+
+- **Suma początkowa ($S_1$):** Reprezentuje wyrazy o niższych częstotliwościach. Z twierdzenia o wartości średniej można oszacować, że rośnie ona co najwyżej jak $(ab)^m$.
+    
+- **Reszta szeregu ($S_2$):** Reprezentuje "mikroskopowe" drgania o wysokich częstotliwościach. Dzięki doborowi $h_m$ i własnościom cosinusa dla nieparzystych $b$, wyrazy w tej sumie nie znoszą się (mają ten sam znak). Udowadnia się, że wartość bezwzględna $S_2$ rośnie znacznie szybciej (też rzędu $(ab)^m$, ale ze stałą dominującą nad $S_1$ dzięki warunkowi $ab > 1 + \frac{3}{2}\pi$).
+    
+
+W konsekwencji, przy $m \to \infty$ (czyli $h_m \to 0$), cały iloraz różnicowy rozbiega (jego moduł dąży do $\infty$ lub znak oscyluje), co oznacza, że skończona pochodna $f'(x)$ nie istnieje.
