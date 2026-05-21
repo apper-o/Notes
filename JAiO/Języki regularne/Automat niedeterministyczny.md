@@ -5,7 +5,7 @@ gdzie:
 * $I \subseteq Q$ to zbiór stanów początkowych
 * $F\subseteq Q$ to zbiór stanów końcowych
 * $\delta \subset Q \times \Sigma \times Q$ relacja tranzycji
-* 
+
 Jeśli $(p, a, q) \in \delta$ oznacza, że istnieje tranzycja $p \overset a \to q$.
 
 ![[Pasted image 20260508203341.png]]

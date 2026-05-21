@@ -5,8 +5,8 @@
         "AKSO",
         "AM",
         "GAL",
-        "JAiO",
         "PO",
+        "JAiO",
         "preamble.sty",
         "Daily notes",
         "Images"
@@ -227,6 +227,19 @@
         "AKSO/Systemy Operacyjne/Współbieżność/Ekspedytor (Dispatcher).md",
         "AKSO/Systemy Operacyjne/Współbieżność/Miary wykorzystania systemu.md",
         "AKSO/Systemy Operacyjne/Współbieżność/Algorytmy szeregujące"
+      ],
+      "sortOrder": "custom"
+    },
+    "AKSO/Systemy Operacyjne/Współbieżność/Algorytmy szeregujące": {
+      "children": [
+        "AKSO/Systemy Operacyjne/Współbieżność/Algorytmy szeregujące/Algorytmy szeregujące.md",
+        "AKSO/Systemy Operacyjne/Współbieżność/Algorytmy szeregujące/Klasy i cele algorytmów szeregujących.md",
+        "AKSO/Systemy Operacyjne/Współbieżność/Algorytmy szeregujące/Algorytm FCFS (First-Come, First-Served).md",
+        "AKSO/Systemy Operacyjne/Współbieżność/Algorytmy szeregujące/Algorytm SJF (Shortest Job First).md",
+        "AKSO/Systemy Operacyjne/Współbieżność/Algorytmy szeregujące/Algorytm SRTF (Shortest Remaining Time First).md",
+        "AKSO/Systemy Operacyjne/Współbieżność/Algorytmy szeregujące/Szeregowanie priorytetowe (Priority Scheduling).md",
+        "AKSO/Systemy Operacyjne/Współbieżność/Algorytmy szeregujące/Szeregowanie rotacyjne (Round-Robin).md",
+        "AKSO/Systemy Operacyjne/Współbieżność/Algorytmy szeregujące/Szeregowanie wielopoziomowe.md"
       ],
       "sortOrder": "custom"
     },
@@ -1120,7 +1133,16 @@
         "Images/Pasted image 20260519204931.png",
         "Images/Pasted image 20260519205649.png",
         "Images/Pasted image 20260519220555.png",
-        "Images/Pasted image 20260521151452.png"
+        "Images/Pasted image 20260521151452.png",
+        "Images/Pasted image 20260521161502.png",
+        "Images/Pasted image 20260521162842.png",
+        "Images/Pasted image 20260521163655.png",
+        "Images/Pasted image 20260521153835.png",
+        "Images/Pasted image 20260521153904.png",
+        "Images/Pasted image 20260521154003.png",
+        "Images/Pasted image 20260521170137.png",
+        "Images/Pasted image 20260521210047.png",
+        "Images/Pasted image 20260521220537.png"
       ],
       "sortOrder": "custom"
     },
@@ -1272,7 +1294,19 @@
         "JAiO/Języki regularne/Równoważność języków regularnych, NFA i DFA.md",
         "JAiO/Języki regularne/Podstawowe własności języków regularnych.md",
         "JAiO/Języki regularne/Nietrywialne własności języków regularnych.md",
-        "JAiO/Języki regularne/Lemat o pompowaniu.md"
+        "JAiO/Języki regularne/Lemat o pompowaniu.md",
+        "JAiO/Języki regularne/Minimalizacja"
+      ],
+      "sortOrder": "custom"
+    },
+    "JAiO/Języki regularne/Minimalizacja": {
+      "children": [
+        "JAiO/Języki regularne/Minimalizacja/Relacja Myhilla-Nerodego.md",
+        "JAiO/Języki regularne/Minimalizacja/Automat syntaktyczny (minimalny).md",
+        "JAiO/Języki regularne/Minimalizacja/Lemat automat syntaktyczny to zupełny DFA.md",
+        "JAiO/Języki regularne/Minimalizacja/Lemat automat syntaktyczny jest ilorazem DFA.md",
+        "JAiO/Języki regularne/Minimalizacja/Twierdzenie Myhila-Nerode'a.md",
+        "JAiO/Języki regularne/Minimalizacja/Algorytmy minimalizujące.md"
       ],
       "sortOrder": "custom"
     },
@@ -1359,16 +1393,10 @@
       "children": [
         "PO/Java OOP/Wyjątki (Exceptions)/Hierarchia wyjątków.md",
         "PO/Java OOP/Wyjątki (Exceptions)/NullPointerException.md",
-        "PO/Java OOP/Wyjątki (Exceptions)/Obsługa Wyjątków.md",
+        "PO/Java OOP/Wyjątki (Exceptions)/Obsługa Wyjątków - try-catch-finally.md",
         "PO/Java OOP/Wyjątki (Exceptions)/Rzucanie wyjątków.md",
-        "PO/Java OOP/Wyjątki (Exceptions)/Wyjątki (Exceptions).md"
-      ],
-      "sortOrder": "custom"
-    },
-    "AKSO/Systemy Operacyjne/Współbieżność/Algorytmy szeregujące": {
-      "children": [
-        "AKSO/Systemy Operacyjne/Współbieżność/Algorytmy szeregujące/Algorytmy szeregujące.md",
-        "AKSO/Systemy Operacyjne/Współbieżność/Algorytmy szeregujące/Klasy i cele algorytmów szeregujących.md"
+        "PO/Java OOP/Wyjątki (Exceptions)/Wyjątki (Exceptions).md",
+        "PO/Java OOP/Wyjątki (Exceptions)/Tworzenie wyjątków.md"
       ],
       "sortOrder": "custom"
     }
