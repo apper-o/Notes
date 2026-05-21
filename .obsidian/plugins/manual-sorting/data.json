@@ -222,7 +222,11 @@
         "AKSO/Systemy Operacyjne/Współbieżność/Ochrona zasobów w SO.md",
         "AKSO/Systemy Operacyjne/Współbieżność/Cykl faz procesora i operacji wejścia-wyjścia (CPU & IO Bursts).md",
         "AKSO/Systemy Operacyjne/Współbieżność/Klasyfikacja procesów (CPU-bound vs IO-bound).md",
-        "AKSO/Systemy Operacyjne/Współbieżność/Architektura szeregowania procesów.md"
+        "AKSO/Systemy Operacyjne/Współbieżność/Architektura szeregowania procesów.md",
+        "AKSO/Systemy Operacyjne/Współbieżność/Semafory i monitory.md",
+        "AKSO/Systemy Operacyjne/Współbieżność/Ekspedytor (Dispatcher).md",
+        "AKSO/Systemy Operacyjne/Współbieżność/Miary wykorzystania systemu.md",
+        "AKSO/Systemy Operacyjne/Współbieżność/Algorytmy szeregujące"
       ],
       "sortOrder": "custom"
     },
@@ -1115,7 +1119,8 @@
         "Images/Pasted image 20260518185607.png",
         "Images/Pasted image 20260519204931.png",
         "Images/Pasted image 20260519205649.png",
-        "Images/Pasted image 20260519220555.png"
+        "Images/Pasted image 20260519220555.png",
+        "Images/Pasted image 20260521151452.png"
       ],
       "sortOrder": "custom"
     },
@@ -1357,6 +1362,13 @@
         "PO/Java OOP/Wyjątki (Exceptions)/Obsługa Wyjątków.md",
         "PO/Java OOP/Wyjątki (Exceptions)/Rzucanie wyjątków.md",
         "PO/Java OOP/Wyjątki (Exceptions)/Wyjątki (Exceptions).md"
+      ],
+      "sortOrder": "custom"
+    },
+    "AKSO/Systemy Operacyjne/Współbieżność/Algorytmy szeregujące": {
+      "children": [
+        "AKSO/Systemy Operacyjne/Współbieżność/Algorytmy szeregujące/Algorytmy szeregujące.md",
+        "AKSO/Systemy Operacyjne/Współbieżność/Algorytmy szeregujące/Klasy i cele algorytmów szeregujących.md"
       ],
       "sortOrder": "custom"
     }
