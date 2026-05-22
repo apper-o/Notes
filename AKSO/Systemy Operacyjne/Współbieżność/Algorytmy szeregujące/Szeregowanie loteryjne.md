@@ -1,0 +1,11 @@
+Szeregowanie loteryjne to probabilistyczny algorytm planisty, opierający się na koncepcji proporcjonalnego udziału (proportional-share). Zamiast sztywnych priorytetów czy skomplikowanych wzorów matematycznych, wykorzystuje on mechanizm losowy do zarządzania dostępem do zasobów.
+### Mechanika algorytmu
+- **Losy (Tickets):** Podstawowa waluta w systemie. Każdy proces otrzymuje od systemu operacyjnego określoną pulę wirtualnych losów uprawniających do korzystania z zasobu (np. czasu procesora).
+- **Cykliczna loteria:** Planista z dużą częstotliwością (np. 50 razy na sekundę) "wyciąga" losowo jeden numer z całej dostępnej puli biletów w systemie.
+- **Przydział zasobu:** Proces, do którego należy wylosowany bilet, zostaje zwycięzcą i natychmiast otrzymuje układ CPU na określony kwant czasu (np. 20 ms).
+### Zarządzanie priorytetami
+- **Statystyczna przewaga:** Algorytm nie wymaga stosowania osobnych kolejek priorytetowych. Aby nadać procesowi wyższy priorytet, system operacyjny po prostu przydziela mu proporcjonalnie więcej losów. Proces posiadający 20% wszystkich biletów w systemie, w dłuższej perspektywie czasowej, otrzyma dokładnie 20% czasu procesora.
+- **Eliminacja głodzenia:** W przeciwieństwie do sztywnych algorytmów priorytetowych, w systemie loteryjnym nie występuje zjawisko permanentnego zagłodzenia. Nawet proces posiadający zaledwie jeden los ma matematyczną (niezerową) szansę na przydział procesora.
+### Zaawansowane cechy algorytmu
+- **Wymiana biletów (Delegacja uprawnień):** Unikalną i potężną cechą tego modelu jest możliwość przekazywania losów między współpracującymi zadaniami. Jeśli proces klienta wysyła żądanie obliczeniowe do procesu serwera i wstrzymuje swoje działanie, może tymczasowo "przekazać" serwerowi wszystkie swoje bilety, znacząco przyspieszając generowanie odpowiedzi.
+- **Szeregowanie zorientowane na użytkownika (Fair-share):** Loteria idealnie sprawdza się w systemach wielodostępnych, pozwalając na uczciwy podział czasu między użytkownikami, a nie samymi procesami. Jeśli użytkownik A uruchomił 1 proces, a użytkownik B uruchomił 99 procesów, system może rozdać każdemu użytkownikowi po równo (np. po 1000 losów). Zapobiega to sytuacji, w której użytkownik B zmonopolizowałby procesor.

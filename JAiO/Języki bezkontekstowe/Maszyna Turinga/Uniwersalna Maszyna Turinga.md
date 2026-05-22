@@ -1,1 +1,0 @@
-Uniwersalna Maszyna Turinga to maszyna, która otrzymawszy na wejściu słowo $w$ oraz kod maszyny $\mathcal M$ oblicza wynik uruchomienia $\mathcal M$ na słowie $w$. Uniwersalna maszyna Turinga przechowuje na taśmie reprezentację konfiguracji $\mathcal M$ i aktualizuje ją krok po kroku.

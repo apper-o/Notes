@@ -226,7 +226,8 @@
         "AKSO/Systemy Operacyjne/Współbieżność/Semafory i monitory.md",
         "AKSO/Systemy Operacyjne/Współbieżność/Ekspedytor (Dispatcher).md",
         "AKSO/Systemy Operacyjne/Współbieżność/Miary wykorzystania systemu.md",
-        "AKSO/Systemy Operacyjne/Współbieżność/Algorytmy szeregujące"
+        "AKSO/Systemy Operacyjne/Współbieżność/Algorytmy szeregujące",
+        "AKSO/Systemy Operacyjne/Współbieżność/Systemy czasu rzeczywistego i systemy wbudowane"
       ],
       "sortOrder": "custom"
     },
@@ -239,7 +240,11 @@
         "AKSO/Systemy Operacyjne/Współbieżność/Algorytmy szeregujące/Algorytm SRTF (Shortest Remaining Time First).md",
         "AKSO/Systemy Operacyjne/Współbieżność/Algorytmy szeregujące/Szeregowanie priorytetowe (Priority Scheduling).md",
         "AKSO/Systemy Operacyjne/Współbieżność/Algorytmy szeregujące/Szeregowanie rotacyjne (Round-Robin).md",
-        "AKSO/Systemy Operacyjne/Współbieżność/Algorytmy szeregujące/Szeregowanie wielopoziomowe.md"
+        "AKSO/Systemy Operacyjne/Współbieżność/Algorytmy szeregujące/Szeregowanie wielopoziomowe (MQ).md",
+        "AKSO/Systemy Operacyjne/Współbieżność/Algorytmy szeregujące/Szeregowanie ze sprzężeniem zwrotnym (MLFQ).md",
+        "AKSO/Systemy Operacyjne/Współbieżność/Algorytmy szeregujące/Szeregowanie loteryjne.md",
+        "AKSO/Systemy Operacyjne/Współbieżność/Algorytmy szeregujące/Szeregowanie w Linuksie.md",
+        "AKSO/Systemy Operacyjne/Współbieżność/Algorytmy szeregujące/Szeregowanie w MINIX-ie.md"
       ],
       "sortOrder": "custom"
     },
@@ -1142,7 +1147,9 @@
         "Images/Pasted image 20260521154003.png",
         "Images/Pasted image 20260521170137.png",
         "Images/Pasted image 20260521210047.png",
-        "Images/Pasted image 20260521220537.png"
+        "Images/Pasted image 20260521220537.png",
+        "Images/Pasted image 20260522141627.png",
+        "Images/Pasted image 20260522155158.png"
       ],
       "sortOrder": "custom"
     },
@@ -1151,8 +1158,9 @@
         "JAiO/Podstawowe pojęcia",
         "JAiO/Języki regularne",
         "JAiO/Języki bezkontekstowe",
+        "JAiO/Maszyna Turinga",
         "JAiO/JAiO.md",
-        "JAiO/Podstawienia.md"
+        "JAiO/Nierozstrzygalność, problem stopu"
       ],
       "sortOrder": "custom"
     },
@@ -1160,7 +1168,6 @@
       "children": [
         "JAiO/Języki bezkontekstowe/Automaty ze stosem",
         "JAiO/Języki bezkontekstowe/Definicje",
-        "JAiO/Języki bezkontekstowe/Maszyna Turinga",
         "JAiO/Języki bezkontekstowe/Operacje na językach bezkontekstowych",
         "JAiO/Języki bezkontekstowe/Twierdzenia",
         "JAiO/Języki bezkontekstowe/Języki bezkontekstowe.md"
@@ -1211,23 +1218,6 @@
         "JAiO/Języki bezkontekstowe/Definicje/Gramatyki bezkontekstowe/Zbiór nieterminali.md",
         "JAiO/Języki bezkontekstowe/Definicje/Gramatyki bezkontekstowe/Zbiór produkcji.md",
         "JAiO/Języki bezkontekstowe/Definicje/Gramatyki bezkontekstowe/Zbiór terminali.md"
-      ],
-      "sortOrder": "custom"
-    },
-    "JAiO/Języki bezkontekstowe/Maszyna Turinga": {
-      "children": [
-        "JAiO/Języki bezkontekstowe/Maszyna Turinga/Bieg, wynik, terminowanie.md",
-        "JAiO/Języki bezkontekstowe/Maszyna Turinga/Definicja wariantu deterministycznego jednotaśmowego.md",
-        "JAiO/Języki bezkontekstowe/Maszyna Turinga/Enumeratory.md",
-        "JAiO/Języki bezkontekstowe/Maszyna Turinga/Języki częściowo obliczalne.md",
-        "JAiO/Języki bezkontekstowe/Maszyna Turinga/Konfiguracja maszyny.md",
-        "JAiO/Języki bezkontekstowe/Maszyna Turinga/Maszyna Turinga.md",
-        "JAiO/Języki bezkontekstowe/Maszyna Turinga/Niedeterministyczna maszyna Turinga.md",
-        "JAiO/Języki bezkontekstowe/Maszyna Turinga/Równoważność deterministycznych i niedeterministycznych MT.md",
-        "JAiO/Języki bezkontekstowe/Maszyna Turinga/Równoważność MT jednotaśmowych i wielotaśmowych.md",
-        "JAiO/Języki bezkontekstowe/Maszyna Turinga/Uniwersalna Maszyna Turinga.md",
-        "JAiO/Języki bezkontekstowe/Maszyna Turinga/Wariant deterministyczny jednotaśmowy.md",
-        "JAiO/Języki bezkontekstowe/Maszyna Turinga/Wielotaśmowa maszyna Turinga.md"
       ],
       "sortOrder": "custom"
     },
@@ -1310,6 +1300,60 @@
       ],
       "sortOrder": "custom"
     },
+    "JAiO/Maszyna Turinga": {
+      "children": [
+        "JAiO/Maszyna Turinga/Wariant deterministyczny jednotaśmowy",
+        "JAiO/Maszyna Turinga/Wielotaśmowe MT",
+        "JAiO/Maszyna Turinga/Niedeterministyczna maszyna Turinga",
+        "JAiO/Maszyna Turinga/Języki obliczalne i częściowo obliczalne",
+        "JAiO/Maszyna Turinga/Maszyna Turinga.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "JAiO/Maszyna Turinga/Języki obliczalne i częściowo obliczalne": {
+      "children": [
+        "JAiO/Maszyna Turinga/Języki obliczalne i częściowo obliczalne/Języki obliczalne i częściowo obliczalne.md",
+        "JAiO/Maszyna Turinga/Języki obliczalne i częściowo obliczalne/Definicja.md",
+        "JAiO/Maszyna Turinga/Języki obliczalne i częściowo obliczalne/Twierdzenia o obliczalności.md",
+        "JAiO/Maszyna Turinga/Języki obliczalne i częściowo obliczalne/Języki nieobliczalne.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "JAiO/Maszyna Turinga/Niedeterministyczna maszyna Turinga": {
+      "children": [
+        "JAiO/Maszyna Turinga/Niedeterministyczna maszyna Turinga/Niedeterministyczna maszyna Turinga.md",
+        "JAiO/Maszyna Turinga/Niedeterministyczna maszyna Turinga/Równoważność deterministycznych i niedeterministycznych MT.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "JAiO/Maszyna Turinga/Wariant deterministyczny jednotaśmowy": {
+      "children": [
+        "JAiO/Maszyna Turinga/Wariant deterministyczny jednotaśmowy/Wariant deterministyczny jednotaśmowy.md",
+        "JAiO/Maszyna Turinga/Wariant deterministyczny jednotaśmowy/Definicja wariantu deterministycznego jednotaśmowego.md",
+        "JAiO/Maszyna Turinga/Wariant deterministyczny jednotaśmowy/Konfiguracja maszyny.md",
+        "JAiO/Maszyna Turinga/Wariant deterministyczny jednotaśmowy/Bieg, wynik, terminowanie.md",
+        "JAiO/Maszyna Turinga/Wariant deterministyczny jednotaśmowy/Języki częściowo obliczalne.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "JAiO/Maszyna Turinga/Wielotaśmowe MT": {
+      "children": [
+        "JAiO/Maszyna Turinga/Wielotaśmowe MT/Wielotaśmowe MT.md",
+        "JAiO/Maszyna Turinga/Wielotaśmowe MT/Wielotaśmowa maszyna Turinga.md",
+        "JAiO/Maszyna Turinga/Wielotaśmowe MT/Równoważność MT jednotaśmowych i wielotaśmowych.md",
+        "JAiO/Maszyna Turinga/Wielotaśmowe MT/Uniwersalna Maszyna Turinga.md",
+        "JAiO/Maszyna Turinga/Wielotaśmowe MT/Enumeratory.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "JAiO/Nierozstrzygalność, problem stopu": {
+      "children": [
+        "JAiO/Nierozstrzygalność, problem stopu/Nierozstrzygalność, problem stopu.md",
+        "JAiO/Nierozstrzygalność, problem stopu/Podstawowa terminologia teorii obliczeń.md",
+        "JAiO/Nierozstrzygalność, problem stopu/Problem stopu.md"
+      ],
+      "sortOrder": "custom"
+    },
     "JAiO/Podstawowe pojęcia": {
       "children": [
         "JAiO/Podstawowe pojęcia/Podstawowe pojęcia.md"
@@ -1331,7 +1375,9 @@
         "PO/Java OOP/Java OOP.md",
         "PO/Java OOP/Klasy i obiekty",
         "PO/Java OOP/Organizacja i struktura kodu",
-        "PO/Java OOP/Wyjątki (Exceptions)"
+        "PO/Java OOP/Wyjątki (Exceptions)",
+        "PO/Java OOP/Generics",
+        "PO/Java OOP/Kolekcje (Collections)"
       ],
       "sortOrder": "custom"
     },
@@ -1352,6 +1398,16 @@
         "PO/Java OOP/Dziedziczenie/Przesłanianie Metod (Method Overriding).md",
         "PO/Java OOP/Dziedziczenie/Super.md",
         "PO/Java OOP/Dziedziczenie/Typy referencyjne, Upcasting i Downcasting.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "PO/Java OOP/Generics": {
+      "children": [
+        "PO/Java OOP/Generics/Generics.md",
+        "PO/Java OOP/Generics/Klasy Opakowujące (Wrapper Classes).md",
+        "PO/Java OOP/Generics/Programowanie Generyczne (Generics).md",
+        "PO/Java OOP/Generics/Typy Generyczne a klasa Object.md",
+        "PO/Java OOP/Generics/Inne ważne zagadnienia.md"
       ],
       "sortOrder": "custom"
     },
@@ -1381,6 +1437,18 @@
       ],
       "sortOrder": "custom"
     },
+    "PO/Java OOP/Kolekcje (Collections)": {
+      "children": [
+        "PO/Java OOP/Kolekcje (Collections)/Kolekcje (Collections).md",
+        "PO/Java OOP/Kolekcje (Collections)/Java Collections Framework.md",
+        "PO/Java OOP/Kolekcje (Collections)/Trochę dokładniej o kolekcjach.md",
+        "PO/Java OOP/Kolekcje (Collections)/Stack.md",
+        "PO/Java OOP/Kolekcje (Collections)/ArrayList.md",
+        "PO/Java OOP/Kolekcje (Collections)/List.md",
+        "PO/Java OOP/Kolekcje (Collections)/Set.md"
+      ],
+      "sortOrder": "custom"
+    },
     "PO/Java OOP/Organizacja i struktura kodu": {
       "children": [
         "PO/Java OOP/Organizacja i struktura kodu/Moduły (Modules).md",
@@ -1392,11 +1460,20 @@
     "PO/Java OOP/Wyjątki (Exceptions)": {
       "children": [
         "PO/Java OOP/Wyjątki (Exceptions)/Hierarchia wyjątków.md",
-        "PO/Java OOP/Wyjątki (Exceptions)/NullPointerException.md",
+        "PO/Java OOP/Wyjątki (Exceptions)/Tworzenie wyjątków.md",
         "PO/Java OOP/Wyjątki (Exceptions)/Obsługa Wyjątków - try-catch-finally.md",
-        "PO/Java OOP/Wyjątki (Exceptions)/Rzucanie wyjątków.md",
+        "PO/Java OOP/Wyjątki (Exceptions)/Rzucanie wyjątków (thorw i thorws).md",
+        "PO/Java OOP/Wyjątki (Exceptions)/NullPointerException.md",
         "PO/Java OOP/Wyjątki (Exceptions)/Wyjątki (Exceptions).md",
-        "PO/Java OOP/Wyjątki (Exceptions)/Tworzenie wyjątków.md"
+        "PO/Java OOP/Wyjątki (Exceptions)/try-with-resources.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "AKSO/Systemy Operacyjne/Współbieżność/Systemy czasu rzeczywistego i systemy wbudowane": {
+      "children": [
+        "AKSO/Systemy Operacyjne/Współbieżność/Systemy czasu rzeczywistego i systemy wbudowane/Systemy czasu rzeczywistego i systemy wbudowane.md",
+        "AKSO/Systemy Operacyjne/Współbieżność/Systemy czasu rzeczywistego i systemy wbudowane/Definicje, parametry procesów, klasyfikacje.md",
+        "AKSO/Systemy Operacyjne/Współbieżność/Systemy czasu rzeczywistego i systemy wbudowane/Szeregowanie synchroniczne.md"
       ],
       "sortOrder": "custom"
     }

@@ -1,4 +1,5 @@
-[[Wariant deterministyczny jednotaśmowy]]
+#### [[Wariant deterministyczny jednotaśmowy]]
+---
 [[Wielotaśmowa maszyna Turinga]]
 [[Równoważność MT jednotaśmowych i wielotaśmowych]]
 [[Niedeterministyczna maszyna Turinga]]
