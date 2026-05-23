@@ -5,10 +5,8 @@
 
 **Dowód:** (nie wprost)
 Zakładamy nie wprost, że istnieje deterministyczna, zawsze terminująca maszyna $\mathcal{M}_H$ obliczająca język $Halt$. Dla wejścia $v = w\#kod$:
-
 $$\mathcal{M}_H(w\#kod) = \begin{cases} 1, & \text{jeśli } \mathcal{M} \text{ (o kodzie } kod\text{) terminuje na } w \\ 0, & \text{w przeciwnym wypadku} \end{cases}$$
-
-**2. Konstrukcja maszyny przekornej ($\mathcal{M}_S$):**
+**2. Konstrukcja maszyny $\mathcal{M}_S$**
 Na bazie $\mathcal{M}_H$ konstruujemy nową maszynę $\mathcal{M}_S$ o kodzie $\mathcal{S}$. Dla dowolnego wejścia $w$, maszyna $\mathcal{M}_S$ działa następująco:
 - Formatuje wejście do postaci $w\#w$ (traktując wejście jednocześnie jako dane i jako kod programu).
 - Uruchamia podprogram $\mathcal{M}_H$ na słowie $w\#w$.
@@ -24,8 +22,7 @@ Maszyna $\mathcal{M}_S$ na wejściu $\mathcal{S}$ nie może ani zaterminować, a
 
 ### Wniosek o częściowej obliczalności
 Mimo że $Halt$ nie jest w pełni obliczalny, jest on **częściowo obliczalny** (należy do klasy języków rekurencyjnie przeliczalnych).
-Wynika to z faktu, że umiemy zbudować **Uniwersalną Maszynę Turinga** (UMT), która po prostu symuluje krok po kroku działanie $\mathcal{M}$ na $w$:
-- Jeśli $\mathcal{M}$ zaterminuje, nasza symulacja też zaterminuje, poprawnie akceptując słowo.
-- Jeśli $\mathcal{M}$ się zapętli, symulacja będzie trwać w nieskończoność (co jest zachowaniem dopuszczalnym z definicji częściowej obliczalności dla słów nie należących do języka).
+Wynika to z faktu, że umiemy zbudować **Uniwersalną Maszynę Turinga** (UMT), która po prostu symuluje krok po kroku działanie $\mathcal{M}$ na $w$.
 
-Dopełnienie języka Halt nie jest częściowo obliczalne, ponieważ Halt byłoby wówczas obliczalne.
+*Dopełnienie języka Halt* nie jest częściowo obliczalne, ponieważ Halt byłoby wówczas obliczalne.
+

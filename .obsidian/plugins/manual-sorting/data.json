@@ -257,6 +257,14 @@
       ],
       "sortOrder": "custom"
     },
+    "AKSO/Systemy Operacyjne/Współbieżność/Systemy czasu rzeczywistego i systemy wbudowane": {
+      "children": [
+        "AKSO/Systemy Operacyjne/Współbieżność/Systemy czasu rzeczywistego i systemy wbudowane/Systemy czasu rzeczywistego i systemy wbudowane.md",
+        "AKSO/Systemy Operacyjne/Współbieżność/Systemy czasu rzeczywistego i systemy wbudowane/Definicje, parametry procesów, klasyfikacje.md",
+        "AKSO/Systemy Operacyjne/Współbieżność/Systemy czasu rzeczywistego i systemy wbudowane/Szeregowanie synchroniczne.md"
+      ],
+      "sortOrder": "custom"
+    },
     "AM": {
       "children": [
         "AM/Ciągi",
@@ -1350,7 +1358,8 @@
       "children": [
         "JAiO/Nierozstrzygalność, problem stopu/Nierozstrzygalność, problem stopu.md",
         "JAiO/Nierozstrzygalność, problem stopu/Podstawowa terminologia teorii obliczeń.md",
-        "JAiO/Nierozstrzygalność, problem stopu/Problem stopu.md"
+        "JAiO/Nierozstrzygalność, problem stopu/Problem stopu.md",
+        "JAiO/Nierozstrzygalność, problem stopu/Redukcja obliczalna, problem stopu na pustym wejściu.md"
       ],
       "sortOrder": "custom"
     },
@@ -1466,14 +1475,6 @@
         "PO/Java OOP/Wyjątki (Exceptions)/NullPointerException.md",
         "PO/Java OOP/Wyjątki (Exceptions)/Wyjątki (Exceptions).md",
         "PO/Java OOP/Wyjątki (Exceptions)/try-with-resources.md"
-      ],
-      "sortOrder": "custom"
-    },
-    "AKSO/Systemy Operacyjne/Współbieżność/Systemy czasu rzeczywistego i systemy wbudowane": {
-      "children": [
-        "AKSO/Systemy Operacyjne/Współbieżność/Systemy czasu rzeczywistego i systemy wbudowane/Systemy czasu rzeczywistego i systemy wbudowane.md",
-        "AKSO/Systemy Operacyjne/Współbieżność/Systemy czasu rzeczywistego i systemy wbudowane/Definicje, parametry procesów, klasyfikacje.md",
-        "AKSO/Systemy Operacyjne/Współbieżność/Systemy czasu rzeczywistego i systemy wbudowane/Szeregowanie synchroniczne.md"
       ],
       "sortOrder": "custom"
     }
