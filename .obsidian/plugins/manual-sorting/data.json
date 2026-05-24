@@ -1333,6 +1333,7 @@
         "JAiO/Maszyna Turinga/Wariant deterministyczny jednotaśmowy",
         "JAiO/Maszyna Turinga/Wielotaśmowe MT",
         "JAiO/Maszyna Turinga/Niedeterministyczna maszyna Turinga",
+        "JAiO/Maszyna Turinga/Kod maszyny Turinga.md",
         "JAiO/Maszyna Turinga/Języki obliczalne i częściowo obliczalne",
         "JAiO/Maszyna Turinga/Maszyna Turinga.md"
       ],
@@ -1341,10 +1342,9 @@
     "JAiO/Maszyna Turinga/Języki obliczalne i częściowo obliczalne": {
       "children": [
         "JAiO/Maszyna Turinga/Języki obliczalne i częściowo obliczalne/Języki obliczalne i częściowo obliczalne.md",
-        "JAiO/Maszyna Turinga/Języki obliczalne i częściowo obliczalne/Definicja.md",
+        "JAiO/Maszyna Turinga/Języki obliczalne i częściowo obliczalne/Definicje.md",
         "JAiO/Maszyna Turinga/Języki obliczalne i częściowo obliczalne/Twierdzenia o obliczalności.md",
-        "JAiO/Maszyna Turinga/Języki obliczalne i częściowo obliczalne/Języki nieobliczalne.md",
-        "JAiO/Maszyna Turinga/Języki obliczalne i częściowo obliczalne/Kod maszyny Turinga.md"
+        "JAiO/Maszyna Turinga/Języki obliczalne i częściowo obliczalne/Języki nieobliczalne.md"
       ],
       "sortOrder": "custom"
     },
@@ -1380,7 +1380,8 @@
         "JAiO/Nierozstrzygalność, problem stopu/Nierozstrzygalność, problem stopu.md",
         "JAiO/Nierozstrzygalność, problem stopu/Podstawowa terminologia teorii obliczeń.md",
         "JAiO/Nierozstrzygalność, problem stopu/Problem stopu.md",
-        "JAiO/Nierozstrzygalność, problem stopu/Redukcja obliczalna, problem stopu na pustym wejściu.md"
+        "JAiO/Nierozstrzygalność, problem stopu/Redukcja obliczalna.md",
+        "JAiO/Nierozstrzygalność, problem stopu/Problem stopu na pustym wejściu.md"
       ],
       "sortOrder": "custom"
     },
