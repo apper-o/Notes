@@ -36,4 +36,4 @@
 ---
 #### [[Orientacja i iloczyn wektorowy]]
 ---
-#### [[Izometrie liniowe i afiniczne. Macierze ortogonalne.]]
+#### [[Izometrie liniowe i afiniczne. Macierze ortogonalne]]

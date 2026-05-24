@@ -257,6 +257,14 @@
       ],
       "sortOrder": "custom"
     },
+    "AKSO/Systemy Operacyjne/Współbieżność/Systemy czasu rzeczywistego i systemy wbudowane": {
+      "children": [
+        "AKSO/Systemy Operacyjne/Współbieżność/Systemy czasu rzeczywistego i systemy wbudowane/Systemy czasu rzeczywistego i systemy wbudowane.md",
+        "AKSO/Systemy Operacyjne/Współbieżność/Systemy czasu rzeczywistego i systemy wbudowane/Definicje, parametry procesów, klasyfikacje.md",
+        "AKSO/Systemy Operacyjne/Współbieżność/Systemy czasu rzeczywistego i systemy wbudowane/Szeregowanie synchroniczne.md"
+      ],
+      "sortOrder": "custom"
+    },
     "AM": {
       "children": [
         "AM/Ciągi",
@@ -718,7 +726,9 @@
         "GAL/Macierz Grama. Miara k-wymiarowa",
         "GAL/Orientacja i iloczyn wektorowy",
         "GAL/Izometrie liniowe i afiniczne. Macierze ortogonalne",
-        "GAL/GAL.md"
+        "GAL/GAL.md",
+        "GAL/Składanie izometrii",
+        "GAL/Przekształcenia samosprzężone. Twierdzenie spektralne"
       ],
       "sortOrder": "custom"
     },
@@ -787,12 +797,16 @@
     },
     "GAL/Izometrie liniowe i afiniczne. Macierze ortogonalne": {
       "children": [
-        "GAL/Izometrie liniowe i afiniczne. Macierze ortogonalne/Izometria a bazy ortonormalne.md",
+        "GAL/Izometrie liniowe i afiniczne. Macierze ortogonalne/Izometrie liniowe i afiniczne. Macierze ortogonalne.md",
+        "GAL/Izometrie liniowe i afiniczne. Macierze ortogonalne/Zachowanie iloczynu i długości wektorów.md",
         "GAL/Izometrie liniowe i afiniczne. Macierze ortogonalne/Izometria przestrzeni euklidesowej.md",
-        "GAL/Izometrie liniowe i afiniczne. Macierze ortogonalne/Izometrie liniowe i afiniczne. Macierze ortogonalne..md",
-        "GAL/Izometrie liniowe i afiniczne. Macierze ortogonalne/Macierz ortogonalna.md",
         "GAL/Izometrie liniowe i afiniczne. Macierze ortogonalne/Obrót wokół podprzestrzeni prostopadłej.md",
-        "GAL/Izometrie liniowe i afiniczne. Macierze ortogonalne/Zachowanie iloczynu i długości wektorów.md"
+        "GAL/Izometrie liniowe i afiniczne. Macierze ortogonalne/Izometria a bazy ortonormalne.md",
+        "GAL/Izometrie liniowe i afiniczne. Macierze ortogonalne/Macierz ortogonalna.md",
+        "GAL/Izometrie liniowe i afiniczne. Macierze ortogonalne/Izometrie w 2D i 3D.md",
+        "GAL/Izometrie liniowe i afiniczne. Macierze ortogonalne/Wyznacznik izometrii i wartości własne.md",
+        "GAL/Izometrie liniowe i afiniczne. Macierze ortogonalne/Izometria przestrzeni euklidesowej afinicznej.md",
+        "GAL/Izometrie liniowe i afiniczne. Macierze ortogonalne/Zachowywanie odległości punktów.md"
       ],
       "sortOrder": "custom"
     },
@@ -868,6 +882,12 @@
         "GAL/Przekształcenia afiniczne/Przekształcenia afiniczne.md",
         "GAL/Przekształcenia afiniczne/Przykłady przekształceń afinicznych.md",
         "GAL/Przekształcenia afiniczne/Wzór na przekształcenie afiniczne.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "GAL/Przekształcenia samosprzężone. Twierdzenie spektralne": {
+      "children": [
+        "GAL/Przekształcenia samosprzężone. Twierdzenie spektralne/Przekształcenia samosprzężone. Twierdzenie spektralne.md"
       ],
       "sortOrder": "custom"
     },
@@ -972,6 +992,12 @@
         "GAL/Rzut prostopadły i ortogonalizacja/Rzut prostopadły i ortogonalizacja.md",
         "GAL/Rzut prostopadły i ortogonalizacja/Układ ortonormalny.md",
         "GAL/Rzut prostopadły i ortogonalizacja/Współrzędne wektora w bazie prostopadłej.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "GAL/Składanie izometrii": {
+      "children": [
+        "GAL/Składanie izometrii/Składanie izometrii.md"
       ],
       "sortOrder": "custom"
     },
@@ -1149,7 +1175,9 @@
         "Images/Pasted image 20260521210047.png",
         "Images/Pasted image 20260521220537.png",
         "Images/Pasted image 20260522141627.png",
-        "Images/Pasted image 20260522155158.png"
+        "Images/Pasted image 20260522155158.png",
+        "Images/Pasted image 20260522182021.png",
+        "Images/Pasted image 20260522183444.png"
       ],
       "sortOrder": "custom"
     },
@@ -1466,14 +1494,6 @@
         "PO/Java OOP/Wyjątki (Exceptions)/NullPointerException.md",
         "PO/Java OOP/Wyjątki (Exceptions)/Wyjątki (Exceptions).md",
         "PO/Java OOP/Wyjątki (Exceptions)/try-with-resources.md"
-      ],
-      "sortOrder": "custom"
-    },
-    "AKSO/Systemy Operacyjne/Współbieżność/Systemy czasu rzeczywistego i systemy wbudowane": {
-      "children": [
-        "AKSO/Systemy Operacyjne/Współbieżność/Systemy czasu rzeczywistego i systemy wbudowane/Systemy czasu rzeczywistego i systemy wbudowane.md",
-        "AKSO/Systemy Operacyjne/Współbieżność/Systemy czasu rzeczywistego i systemy wbudowane/Definicje, parametry procesów, klasyfikacje.md",
-        "AKSO/Systemy Operacyjne/Współbieżność/Systemy czasu rzeczywistego i systemy wbudowane/Szeregowanie synchroniczne.md"
       ],
       "sortOrder": "custom"
     }
