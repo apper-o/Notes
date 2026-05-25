@@ -9,7 +9,7 @@
 ### Formalne parametry procesów
 Modelowanie matematyczne procesów w systemach czasu rzeczywistego opiera się na ścisłym zdefiniowaniu ich parametrów na osi czasu.
 - **Termin uwolnienia (Release Time):** Fizyczny moment, w którym zadanie pojawia się w systemie, dołącza do kolejki procesów gotowych i zgłasza zapotrzebowanie na przydział układu CPU.
-- **Czas wykonania (Execution Time):** Z góry zdefiniowany, maksymalny czas niezbędny procesorowi na pełne zrealizowanie i zakończenie zadania (często szacowany jako WCET - _Worst-Case Execution Time_).
+- **Czas wykonania (Execution Time):** Z góry zdefiniowany, maksymalny czas niezbędny procesorowi na pełne zrealizowanie i zakończenie zadania (często szacowany jako WCET - _Worst-Case Execution Time_). Inaczej różnica między czasem wyjścia i wejścia do procesora. 
 - **Czas reakcji (Response Time):** Rzeczywisty interwał czasowy mierzony od terminu uwolnienia zadania do fizycznego momentu zakończenia jego wykonywania.
 - **Termin ostateczny (Deadline):** Odgórnie narzucony, maksymalny dopuszczalny czas odpowiedzi zadania. Aby system spełniał warunki determinizmu czasowego, czas reakcji zadania musi zawsze zawierać się w przedziale wyznaczonym przez termin ostateczny.
 

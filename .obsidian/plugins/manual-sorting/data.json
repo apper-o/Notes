@@ -227,7 +227,8 @@
         "AKSO/Systemy Operacyjne/Współbieżność/Ekspedytor (Dispatcher).md",
         "AKSO/Systemy Operacyjne/Współbieżność/Miary wykorzystania systemu.md",
         "AKSO/Systemy Operacyjne/Współbieżność/Algorytmy szeregujące",
-        "AKSO/Systemy Operacyjne/Współbieżność/Systemy czasu rzeczywistego i systemy wbudowane"
+        "AKSO/Systemy Operacyjne/Współbieżność/Systemy czasu rzeczywistego i systemy wbudowane",
+        "AKSO/Systemy Operacyjne/Współbieżność/Zakleszczenia"
       ],
       "sortOrder": "custom"
     },
@@ -261,7 +262,17 @@
       "children": [
         "AKSO/Systemy Operacyjne/Współbieżność/Systemy czasu rzeczywistego i systemy wbudowane/Systemy czasu rzeczywistego i systemy wbudowane.md",
         "AKSO/Systemy Operacyjne/Współbieżność/Systemy czasu rzeczywistego i systemy wbudowane/Definicje, parametry procesów, klasyfikacje.md",
-        "AKSO/Systemy Operacyjne/Współbieżność/Systemy czasu rzeczywistego i systemy wbudowane/Szeregowanie synchroniczne.md"
+        "AKSO/Systemy Operacyjne/Współbieżność/Systemy czasu rzeczywistego i systemy wbudowane/Szeregowanie synchroniczne.md",
+        "AKSO/Systemy Operacyjne/Współbieżność/Systemy czasu rzeczywistego i systemy wbudowane/Szeregowanie asynchroniczne.md",
+        "AKSO/Systemy Operacyjne/Współbieżność/Systemy czasu rzeczywistego i systemy wbudowane/Odwrócenie priorytetów.md",
+        "AKSO/Systemy Operacyjne/Współbieżność/Systemy czasu rzeczywistego i systemy wbudowane/Dziedziczenie priorytetów.md",
+        "AKSO/Systemy Operacyjne/Współbieżność/Systemy czasu rzeczywistego i systemy wbudowane/Sensowność i optymalność algorytmów szeregoania RTOS.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "AKSO/Systemy Operacyjne/Współbieżność/Zakleszczenia": {
+      "children": [
+        "AKSO/Systemy Operacyjne/Współbieżność/Zakleszczenia/Zakleszczenia.md"
       ],
       "sortOrder": "custom"
     },
@@ -806,7 +817,8 @@
         "GAL/Izometrie liniowe i afiniczne. Macierze ortogonalne/Izometrie w 2D i 3D.md",
         "GAL/Izometrie liniowe i afiniczne. Macierze ortogonalne/Wyznacznik izometrii i wartości własne.md",
         "GAL/Izometrie liniowe i afiniczne. Macierze ortogonalne/Izometria przestrzeni euklidesowej afinicznej.md",
-        "GAL/Izometrie liniowe i afiniczne. Macierze ortogonalne/Zachowywanie odległości punktów.md"
+        "GAL/Izometrie liniowe i afiniczne. Macierze ortogonalne/Zachowywanie odległości punktów.md",
+        "GAL/Izometrie liniowe i afiniczne. Macierze ortogonalne/Twierdzenie Mazura-Ulama.md"
       ],
       "sortOrder": "custom"
     },
@@ -887,7 +899,14 @@
     },
     "GAL/Przekształcenia samosprzężone. Twierdzenie spektralne": {
       "children": [
-        "GAL/Przekształcenia samosprzężone. Twierdzenie spektralne/Przekształcenia samosprzężone. Twierdzenie spektralne.md"
+        "GAL/Przekształcenia samosprzężone. Twierdzenie spektralne/Przekształcenia samosprzężone. Twierdzenie spektralne.md",
+        "GAL/Przekształcenia samosprzężone. Twierdzenie spektralne/Endomorfizm samosprzężony.md",
+        "GAL/Przekształcenia samosprzężone. Twierdzenie spektralne/Macierze endomorfizmów samosprzężonych.md",
+        "GAL/Przekształcenia samosprzężone. Twierdzenie spektralne/Dopełnienie podprzestrzeni phi-niezmienniczej jest phi-niezmiennicze.md",
+        "GAL/Przekształcenia samosprzężone. Twierdzenie spektralne/Wektory własne przekształcenia samosprzężonego o różnych w.w. są prostopadłe.md",
+        "GAL/Przekształcenia samosprzężone. Twierdzenie spektralne/Twierdzenie o rozkładzie macierzy symetrycznej.md",
+        "GAL/Przekształcenia samosprzężone. Twierdzenie spektralne/Twierdzenie spektralne (R).md",
+        "GAL/Przekształcenia samosprzężone. Twierdzenie spektralne/Fakty o macierzach symetrycznych.md"
       ],
       "sortOrder": "custom"
     },
@@ -997,7 +1016,9 @@
     },
     "GAL/Składanie izometrii": {
       "children": [
-        "GAL/Składanie izometrii/Składanie izometrii.md"
+        "GAL/Składanie izometrii/Składanie izometrii.md",
+        "GAL/Składanie izometrii/Rozkład izometrii na podprzestrzeniach niezmienniczych.md",
+        "GAL/Składanie izometrii/Odbicie.md"
       ],
       "sortOrder": "custom"
     },
@@ -1177,7 +1198,11 @@
         "Images/Pasted image 20260522141627.png",
         "Images/Pasted image 20260522155158.png",
         "Images/Pasted image 20260522182021.png",
-        "Images/Pasted image 20260522183444.png"
+        "Images/Pasted image 20260522183444.png",
+        "Images/BenAri.png",
+        "Images/Pasted image 20260524151228.png",
+        "Images/Pasted image 20260524151235.png",
+        "Images/Pasted image 20260524152152.png"
       ],
       "sortOrder": "custom"
     },
