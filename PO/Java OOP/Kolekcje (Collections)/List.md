@@ -22,7 +22,7 @@ List<Integer> numbers = Arrays.asList(1, 2, 3); // Zwraca listę o stałym rozmi
 numbers = Collections.unmodifiableList(numbers); // Całkowite zablokowanie modyfikacji
 ```
 
-## 3. Listy Mutowalne: ArrayList vs LinkedList
+### Listy Mutowalne: ArrayList vs LinkedList
 Jeśli potrzebujesz modyfikować listę po jej utworzeniu, musisz wybrać jedną z dwóch głównych implementacji. Jeśli posiadasz już listę niemutowalną, możesz łatwo utworzyć jej mutowalną kopię, przekazując ją do konstruktora: `new ArrayList<>(List.of("one", "two"))`.
 
 | **Cecha**                        | **ArrayList**                                                                        | **LinkedList**                                                                                               |

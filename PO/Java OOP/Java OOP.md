@@ -11,3 +11,7 @@
 #### [[PO/Java OOP/Inne/Inne|Inne]]
 ---
 #### [[Wyjątki (Exceptions)]]
+---
+#### [[Generics]]
+---
+#### [[Kolekcje (Collections)]]

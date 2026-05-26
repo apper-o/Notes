@@ -1,7 +1,4 @@
-Algorytm całkowania funkcji wymiernych oparty jest na następującym twierdzeniu.
-
 Każda funkcja wymierna $W(x) = P(x)/ Q(x)$ jest sumą pewnego wielomianu oraz skończonej liczby [[Ułamki proste pierwszego rodzaju|ułamków prostych pierwszego]] i [[Ułamki proste drugiego rodzaju|drugiego]] rodzaju. Mianowniki tych ułamków prostych są dzielnikami wielomianu $Q$.
-
 #### Dowód. 
 **Krok 1: Sprowadzenie do ułamka właściwego**
 Wykonując dzielenie wielomianu $P$ przez $Q$ z resztą, możemy zapisać $W(x) = P_1(x) + \frac{P_2(x)}{Q(x)}$, gdzie $\deg P_2 < \deg Q$. Wielomian $P_1$ stanowi pierwszą część naszej tezy. Wystarczy więc udowodnić twierdzenie dla ułamka $\frac{P(x)}{Q(x)}$ przy założeniu, że $\deg P < \deg Q$.

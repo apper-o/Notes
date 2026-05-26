@@ -13,10 +13,11 @@ $$\int _a ^b f(g(x))g'(x) dx = \int_{g(a)}^{g(b)}f(t)dt = F(g(b)) - F(g(a))$$
 #### 4. Addytywność całki jako funkcji przedziału
 Załóżmy, że $f$ jest ciągła na $I$ i niech $a,b,c \in I$. Wtedy
 $$\int_a^b f(x) dx = - \int _b^a f(x) dx$$
-*Dowód.* Wynika z równości $F(b) - F(a) + F(c) - F(b) = F(c) - F(a)$.
+$$\int _a ^b f(x) dx + \int _b ^c f(x) dx = \int_a^c f(x)dx$$
+*Dowód.* Pierwsza część wynika z definicji całki oznaczonej. Druga część wynika z równości $F(b) - F(a) + F(c) - F(b) = F(c) - F(a)$.
 #### 5. Monotoniczność całki
 Jeśli $f, g : [a,b] \to \R$ są ciągłe i $f \ge g$ na $[a,b]$ to wówczas
 $$\int_a^b f(x)dx \ge \int _a^bg(x)dx$$
 Analogicznie ścisła nierówność.
-*Dowód.* Niech $\Psi$ będzie funkcją pierwotną $f-g$ na $[a,b]$. Skoro $\Psi' - f-g \ge 0$ to $\Psi$ jest niemalejąca. Zatem
+*Dowód.* Niech $\Psi$ będzie funkcją pierwotną $f-g$ na $[a,b]$. Skoro $\Psi' = f-g \ge 0$ to $\Psi$ jest niemalejąca. Zatem
 $$0 \le \Psi(b) - \Psi(a) = \int_a^b (f(x)-g(x))dx = \int_a^bf(x)dx - \int_a^bg(x)dx$$

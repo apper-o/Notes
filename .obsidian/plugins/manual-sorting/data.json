@@ -272,12 +272,20 @@
     },
     "AKSO/Systemy Operacyjne/Współbieżność/Zakleszczenia": {
       "children": [
-        "AKSO/Systemy Operacyjne/Współbieżność/Zakleszczenia/Zakleszczenia.md"
+        "AKSO/Systemy Operacyjne/Współbieżność/Zakleszczenia/Zakleszczenia.md",
+        "AKSO/Systemy Operacyjne/Współbieżność/Zakleszczenia/Definicja zakelszczeń (Deadlocks).md",
+        "AKSO/Systemy Operacyjne/Współbieżność/Zakleszczenia/Graf przydziału zasobów.md",
+        "AKSO/Systemy Operacyjne/Współbieżność/Zakleszczenia/Zapobieganie zakleszczeniom.md",
+        "AKSO/Systemy Operacyjne/Współbieżność/Zakleszczenia/Unikanie zakleszczeń - stany bezpieczne.md",
+        "AKSO/Systemy Operacyjne/Współbieżność/Zakleszczenia/Algorytm bankiera.md",
+        "AKSO/Systemy Operacyjne/Współbieżność/Zakleszczenia/Wykrywanie zakleszczeń.md",
+        "AKSO/Systemy Operacyjne/Współbieżność/Zakleszczenia/Usuwanie zakleszczeń.md"
       ],
       "sortOrder": "custom"
     },
     "AM": {
       "children": [
+        "AM/Kolokwium ustne.md",
         "AM/Ciągi",
         "AM/Szeregi liczbowe",
         "AM/Funkcje ciągłe",
@@ -286,7 +294,7 @@
         "AM/Szeregi potęgowe",
         "AM/Całka",
         "AM/AM.md",
-        "AM/Kolokwium ustne.md"
+        "AM/Całki niewłaściwe"
       ],
       "sortOrder": "custom"
     },
@@ -294,12 +302,13 @@
       "children": [
         "AM/Całka/Definicja całki.md",
         "AM/Całka/Własności całek nieoznaczonych",
-        "AM/Całka/Podstawienia Eulera, podstawienia trygonometryczne",
         "AM/Całka/Całkowanie funkcji wymiernych",
+        "AM/Całka/Podstawienia Eulera, podstawienia trygonometryczne",
         "AM/Całka/Całka Newtona",
         "AM/Całka/Całka Riemanna",
         "AM/Całka/Wzór Wallisa i Stirlinga",
-        "AM/Całka/Całka.md"
+        "AM/Całka/Całka.md",
+        "AM/Całka/Geometryczne zastosowania całki"
       ],
       "sortOrder": "custom"
     },
@@ -310,6 +319,7 @@
         "AM/Całka/Całka Newtona/Własności całki oznaczonej.md",
         "AM/Całka/Całka Newtona/Wnioski z własności całki oznaczonej.md",
         "AM/Całka/Całka Newtona/Twierdzenie o przybliżaniu całki sumami całkowymi.md",
+        "AM/Całka/Całka Newtona/Wniosek z twierdzenia o przybliżaniu całki sumami.md",
         "AM/Całka/Całka Newtona/Całka Newtona a zbieżność jednostajna.md",
         "AM/Całka/Całka Newtona/Funkcja kawałkami liniowa.md"
       ],
@@ -324,6 +334,7 @@
         "AM/Całka/Całka Riemanna/Górna i dolna całka Riemanna.md",
         "AM/Całka/Całka Riemanna/Funkcje całkowalne w sensie Riemanna.md",
         "AM/Całka/Całka Riemanna/Twierdzenie o funkcji całkowalnej w sensie Riemanna.md",
+        "AM/Całka/Całka Riemanna/Całkowalność funkcji klasy C.md",
         "AM/Całka/Całka Riemanna/Funkcja monotoniczna i jej całkowalność.md",
         "AM/Całka/Całka Riemanna/Zbiór miary zero (Lebesgue'a).md"
       ],
@@ -339,11 +350,17 @@
       ],
       "sortOrder": "custom"
     },
+    "AM/Całka/Geometryczne zastosowania całki": {
+      "children": [
+        "AM/Całka/Geometryczne zastosowania całki/Geometryczne zastosowania całki.md"
+      ],
+      "sortOrder": "custom"
+    },
     "AM/Całka/Podstawienia Eulera, podstawienia trygonometryczne": {
       "children": [
+        "AM/Całka/Podstawienia Eulera, podstawienia trygonometryczne/Wielomian dwóch zmiennych.md",
         "AM/Całka/Podstawienia Eulera, podstawienia trygonometryczne/Obliczanie niektórych całek dwóch zmiennych.md",
-        "AM/Całka/Podstawienia Eulera, podstawienia trygonometryczne/Podstawienia Eulera, podstawienia trygonometryczne.md",
-        "AM/Całka/Podstawienia Eulera, podstawienia trygonometryczne/Wielomian dwóch zmiennych.md"
+        "AM/Całka/Podstawienia Eulera, podstawienia trygonometryczne/Podstawienia Eulera, podstawienia trygonometryczne.md"
       ],
       "sortOrder": "custom"
     },
@@ -352,7 +369,8 @@
         "AM/Całka/Własności całek nieoznaczonych/Liniowość całki.md",
         "AM/Całka/Własności całek nieoznaczonych/Własności całek nieoznaczonych.md",
         "AM/Całka/Własności całek nieoznaczonych/Wzór na całkowanie przez części.md",
-        "AM/Całka/Własności całek nieoznaczonych/Wzór na całkowanie przez podstawienie.md"
+        "AM/Całka/Własności całek nieoznaczonych/Wzór na całkowanie przez podstawienie.md",
+        "AM/Całka/Własności całek nieoznaczonych/Interpretacja symboli dx, dy.md"
       ],
       "sortOrder": "custom"
     },
@@ -364,6 +382,10 @@
         "AM/Całka/Wzór Wallisa i Stirlinga/Wzór Taylora z resztą w postaci całkowej.md",
         "AM/Całka/Wzór Wallisa i Stirlinga/Wzór Wallisa i Stirlinga.md"
       ],
+      "sortOrder": "custom"
+    },
+    "AM/Całki niewłaściwe": {
+      "children": [],
       "sortOrder": "custom"
     },
     "AM/Ciągi": {
@@ -739,7 +761,10 @@
         "GAL/Izometrie liniowe i afiniczne. Macierze ortogonalne",
         "GAL/GAL.md",
         "GAL/Składanie izometrii",
-        "GAL/Przekształcenia samosprzężone. Twierdzenie spektralne"
+        "GAL/Przekształcenia samosprzężone. Twierdzenie spektralne",
+        "GAL/Iloczyn hermitowski. Przestrzenie i przekształcenia unitarne",
+        "GAL/Przestrzenie dwuliniowe i ich bazy prostopadłe",
+        "GAL/Kongruentność macierzy rzeczywistych i zespolonych"
       ],
       "sortOrder": "custom"
     },
@@ -806,6 +831,16 @@
       ],
       "sortOrder": "custom"
     },
+    "GAL/Iloczyn hermitowski. Przestrzenie i przekształcenia unitarne": {
+      "children": [
+        "GAL/Iloczyn hermitowski. Przestrzenie i przekształcenia unitarne/Iloczyn hermitowski. Przestrzenie i przekształcenia unitarne.md",
+        "GAL/Iloczyn hermitowski. Przestrzenie i przekształcenia unitarne/Forma półtoraliniowa, iloczyn hermitowski, przestrzeń unitarna.md",
+        "GAL/Iloczyn hermitowski. Przestrzenie i przekształcenia unitarne/Wzór na formę półtoraliniową.md",
+        "GAL/Iloczyn hermitowski. Przestrzenie i przekształcenia unitarne/Wektory prostopadłe (C).md",
+        "GAL/Iloczyn hermitowski. Przestrzenie i przekształcenia unitarne/Układ prostopadły.md"
+      ],
+      "sortOrder": "custom"
+    },
     "GAL/Izometrie liniowe i afiniczne. Macierze ortogonalne": {
       "children": [
         "GAL/Izometrie liniowe i afiniczne. Macierze ortogonalne/Izometrie liniowe i afiniczne. Macierze ortogonalne.md",
@@ -819,6 +854,15 @@
         "GAL/Izometrie liniowe i afiniczne. Macierze ortogonalne/Izometria przestrzeni euklidesowej afinicznej.md",
         "GAL/Izometrie liniowe i afiniczne. Macierze ortogonalne/Zachowywanie odległości punktów.md",
         "GAL/Izometrie liniowe i afiniczne. Macierze ortogonalne/Twierdzenie Mazura-Ulama.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "GAL/Kongruentność macierzy rzeczywistych i zespolonych": {
+      "children": [
+        "GAL/Kongruentność macierzy rzeczywistych i zespolonych/Kongruentność macierzy rzeczywistych i zespolonych.md",
+        "GAL/Kongruentność macierzy rzeczywistych i zespolonych/Kanoniczna postać macierzy formy dwuliniowej symetrycznej.md",
+        "GAL/Kongruentność macierzy rzeczywistych i zespolonych/Twierdzenie Sylvestera o bbezwładności (inercji).md",
+        "GAL/Kongruentność macierzy rzeczywistych i zespolonych/Sygnatura rzeczywistej formy dwuliniowej.md"
       ],
       "sortOrder": "custom"
     },
@@ -985,6 +1029,20 @@
         "GAL/Przestrzenie afiniczne/Wymiar przecięcia przestrzeni afinicznych/Suma podprzestrzeni afinicznych.md",
         "GAL/Przestrzenie afiniczne/Wymiar przecięcia przestrzeni afinicznych/Warunek niepustości przekroju.md",
         "GAL/Przestrzenie afiniczne/Wymiar przecięcia przestrzeni afinicznych/Wymiar przecięcia przestrzeni afinicznych.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "GAL/Przestrzenie dwuliniowe i ich bazy prostopadłe": {
+      "children": [
+        "GAL/Przestrzenie dwuliniowe i ich bazy prostopadłe/Przestrzenie dwuliniowe i ich bazy prostopadłe.md",
+        "GAL/Przestrzenie dwuliniowe i ich bazy prostopadłe/Obserwacja o relacji kongruencji.md",
+        "GAL/Przestrzenie dwuliniowe i ich bazy prostopadłe/Przestrzeń dwuliniowa.md",
+        "GAL/Przestrzenie dwuliniowe i ich bazy prostopadłe/Wektory prostopadłe i izotropowe.md",
+        "GAL/Przestrzenie dwuliniowe i ich bazy prostopadłe/Przestrzeń i forma nieosobliwa, całkowicie zdegenerowana.md",
+        "GAL/Przestrzenie dwuliniowe i ich bazy prostopadłe/Rząd przestrzeni.md",
+        "GAL/Przestrzenie dwuliniowe i ich bazy prostopadłe/Twierdzenie o podprzestrzeni nieosobliwej.md",
+        "GAL/Przestrzenie dwuliniowe i ich bazy prostopadłe/Układ prostopadły wektorów nieizotropowych jest lin. niezależny.md",
+        "GAL/Przestrzenie dwuliniowe i ich bazy prostopadłe/Twierdzenie o bazie prostopadłej (formy dwuliniowej).md"
       ],
       "sortOrder": "custom"
     },
@@ -1202,7 +1260,11 @@
         "Images/BenAri.png",
         "Images/Pasted image 20260524151228.png",
         "Images/Pasted image 20260524151235.png",
-        "Images/Pasted image 20260524152152.png"
+        "Images/Pasted image 20260524152152.png",
+        "Images/Pasted image 20260525163016.png",
+        "Images/Pasted image 20260525163251.png",
+        "Images/Pasted image 20260525163324.png",
+        "Images/Pasted image 20260525225057.png"
       ],
       "sortOrder": "custom"
     },
@@ -1213,7 +1275,8 @@
         "JAiO/Języki bezkontekstowe",
         "JAiO/Maszyna Turinga",
         "JAiO/JAiO.md",
-        "JAiO/Nierozstrzygalność, problem stopu"
+        "JAiO/Nierozstrzygalność, problem stopu",
+        "JAiO/Untitled.md"
       ],
       "sortOrder": "custom"
     },
@@ -1498,10 +1561,14 @@
         "PO/Java OOP/Kolekcje (Collections)/Kolekcje (Collections).md",
         "PO/Java OOP/Kolekcje (Collections)/Java Collections Framework.md",
         "PO/Java OOP/Kolekcje (Collections)/Trochę dokładniej o kolekcjach.md",
+        "PO/Java OOP/Kolekcje (Collections)/Hierarchia dziedziczenia.md",
         "PO/Java OOP/Kolekcje (Collections)/Stack.md",
         "PO/Java OOP/Kolekcje (Collections)/ArrayList.md",
         "PO/Java OOP/Kolekcje (Collections)/List.md",
-        "PO/Java OOP/Kolekcje (Collections)/Set.md"
+        "PO/Java OOP/Kolekcje (Collections)/Set.md",
+        "PO/Java OOP/Kolekcje (Collections)/Mapa.md",
+        "PO/Java OOP/Kolekcje (Collections)/Comparable.md",
+        "PO/Java OOP/Kolekcje (Collections)/Comparator.md"
       ],
       "sortOrder": "custom"
     },

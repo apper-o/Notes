@@ -12,10 +12,12 @@ $$
 &\le \sum_{i=1}^n \left | \int_{x_{i-1}}^{x_i} f(x)dx - \sum_{i=1}^n f(t_i)(x_i-x_{i-1})\right| = \Delta
 \end{align*}
 $$
-Szacujemy $\Delta$ korzystając z jednostajnej ciągłości $f$. Wybierzmy $\delta$ tak, że dla $|s-t| < \delta$ otrzymujemy $|f(s) - f(t)| < \eta$. Z własności całki oznaczonej wynika, że istnieje $\xi_i \in (x_{i-1}, x_i)$ takie, że
+Szacujemy $\Delta$ korzystając z jednostajnej ciągłości $f$ na $[a,b]$ ([[Funkcja ciągła na przedziale obustronnie domkniętym]]). Wybierzmy $\delta$ tak, że dla $|s-t| < \delta$ otrzymujemy $|f(s) - f(t)| < \eta$. Z własności całki oznaczonej ([[Wnioski z własności całki oznaczonej]]) wynika, że istnieje $\xi_i \in (x_{i-1}, x_i)$ takie, że
 $$\int_{x_{i-1}}^{x_i} f(x)dx = f(\xi_i)(x_i - x_{i-1})$$
 Skoro przedział $[x_{i-1}, x_i]$ jest mniejszy, niż $\delta$ to otrzymujemy
 $$\left| f(t_i)(x_{i}- x_{i-1}) - \int_{x_{i-1}}^{x_i} f(x)dx \right| = |f(t_i) - f(\xi_i)|(x_i-x_{i-1}) \le \eta(x_i-x_{i-1})$$
 Wracając do nierówności otrzymujemy
 $$\Delta = \sum_{n=1}^n |\int_{x_{i-1}}^{x_i} f(x)dx - f(t_i)(x_i-x_{i-1})| < \eta \sum_{i=1}^n (x_i - x_{i-1}) < \eta(b-a) < \eps$$
 $$\qed$$
+>[!warning] Interpretacja geometryczna
+>To twierdzenie nawiązuje bezpośrednio do interpretacji geometrycznej całki opisanej w pliku [[Interpretacja geometryczna całki]].
