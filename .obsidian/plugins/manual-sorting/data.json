@@ -189,7 +189,7 @@
     "AKSO/Assembler/Zestaw rozkazów/Sterowanie przepływem": {
       "children": [
         "AKSO/Assembler/Zestaw rozkazów/Sterowanie przepływem/Instrukcje warunkowe.md",
-        "AKSO/Assembler/Zestaw rozkazów/Sterowanie przepływem/Modyfikacja flag.md",
+        "AKSO/Assembler/Zestaw rozkazów/Sterowanie przepływem/Modyfikacja flag, TEST, CMP.md",
         "AKSO/Assembler/Zestaw rozkazów/Sterowanie przepływem/Rotacje bitowe (ROL, ROR, RCL, RCR).md",
         "AKSO/Assembler/Zestaw rozkazów/Sterowanie przepływem/Skok bezwarunkowy JMP.md",
         "AKSO/Assembler/Zestaw rozkazów/Sterowanie przepływem/Skoki warunkowe.md",
@@ -301,7 +301,8 @@
         "AKSO/Systemy Operacyjne/Zarządzanie pamięcia/Techniki niewirtualne/Pojedynczy obszar pamięci (Single Contiguous Allocation).md",
         "AKSO/Systemy Operacyjne/Zarządzanie pamięcia/Techniki niewirtualne/Wymiana (Swapping).md",
         "AKSO/Systemy Operacyjne/Zarządzanie pamięcia/Techniki niewirtualne/Przydział pamięci - Strefy statyczne (MFT).md",
-        "AKSO/Systemy Operacyjne/Zarządzanie pamięcia/Techniki niewirtualne/Przydział ciągły pamięci (Dynamiczne strefy).md"
+        "AKSO/Systemy Operacyjne/Zarządzanie pamięcia/Techniki niewirtualne/Przydział ciągły pamięci (Dynamiczne strefy).md",
+        "AKSO/Systemy Operacyjne/Zarządzanie pamięcia/Techniki niewirtualne/Stronicowanie pamięci (Paging)"
       ],
       "sortOrder": "custom"
     },
@@ -452,6 +453,13 @@
         "AM/Całki niewłaściwe/Całki niewłaściwe na przedziale skończonym.md",
         "AM/Całki niewłaściwe/Wzory rachunkowe dla całek niewłaściwych.md",
         "AM/Całki niewłaściwe/Funkcje gamma i beta Eulera"
+      ],
+      "sortOrder": "custom"
+    },
+    "AM/Całki niewłaściwe/Funkcje gamma i beta Eulera": {
+      "children": [
+        "AM/Całki niewłaściwe/Funkcje gamma i beta Eulera/Funkcje gamma i beta Eulera.md",
+        "AM/Całki niewłaściwe/Funkcje gamma i beta Eulera/Funkcja gamma Eulera.md"
       ],
       "sortOrder": "custom"
     },
@@ -1337,7 +1345,10 @@
         "Images/Pasted image 20260527202928.png",
         "Images/Pasted image 20260527205200.png",
         "Images/Pasted image 20260527205512.png",
-        "Images/Pasted image 20260527210103.png"
+        "Images/Pasted image 20260527210103.png",
+        "Images/Pasted image 20260528184719.png",
+        "Images/Pasted image 20260528192032.png",
+        "Images/Pasted image 20260528193846.png"
       ],
       "sortOrder": "custom"
     },
@@ -1665,10 +1676,11 @@
       ],
       "sortOrder": "custom"
     },
-    "AM/Całki niewłaściwe/Funkcje gamma i beta Eulera": {
+    "AKSO/Systemy Operacyjne/Zarządzanie pamięcia/Techniki niewirtualne/Stronicowanie pamięci (Paging)": {
       "children": [
-        "AM/Całki niewłaściwe/Funkcje gamma i beta Eulera/Funkcje gamma i beta Eulera.md",
-        "AM/Całki niewłaściwe/Funkcje gamma i beta Eulera/Funkcja gamma Eulera.md"
+        "AKSO/Systemy Operacyjne/Zarządzanie pamięcia/Techniki niewirtualne/Stronicowanie pamięci (Paging)/Stronicowanie pamięci (Paging).md",
+        "AKSO/Systemy Operacyjne/Zarządzanie pamięcia/Techniki niewirtualne/Stronicowanie pamięci (Paging)/Translacja adresu w stronicowaniu.md",
+        "AKSO/Systemy Operacyjne/Zarządzanie pamięcia/Techniki niewirtualne/Stronicowanie pamięci (Paging)/Tablica ramek i tablica stron.md"
       ],
       "sortOrder": "custom"
     }
