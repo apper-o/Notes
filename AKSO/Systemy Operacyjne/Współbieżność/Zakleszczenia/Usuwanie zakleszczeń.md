@@ -1,4 +1,3 @@
-# Usuwanie zakleszczeń (Deadlock Recovery)
 Kiedy system operacyjny korzysta ze strategii detekcji zakleszczeń i pomyślnie wykryje martwy punkt (cykl w grafie), musi podjąć działania naprawcze w celu przywrócenia funkcjonalności. W teorii systemów operacyjnych wyróżnia się dwie główne metody siłowego rozerwania cyklu zakleszczenia.
 ### Kończenie (aburcja) procesów
 Pierwsza strategia polega na fizycznym unicestwieniu procesów biorących udział w zakleszczeniu. Implementuje się ją w dwóch wariantach:

@@ -11,4 +11,3 @@ $$\int \tg x \; dx = \int \frac {\sin x}{\cos x} dx = - \int f(g(x))g'(x) = -F(g
 Otrzymujemy tutaj też wzór
 $$\int \frac{f'(x)}{f(x)} = \log |f(x) | + C$$
 *Dowód.* Można zróżniczkować obie strony. Alternatywnie, wynika z wzoru na całkowanie przez podstawienie.
-

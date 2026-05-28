@@ -38,7 +38,7 @@ bool czyStanBezpieczny() {
                 for (int i = 0; i < M; i++) {
                     if (potrzebne[p][i] > roboczy[i]) {
                         mozna_zaspokoic = false;
-                        break; // Optymalizacja: zrywamy pętlę, jeśli brakuje choć jednego zasobu
+                        break; // Zrywamy pętlę, jeśli brakuje choć jednego zasobu
                     }
                 }
 

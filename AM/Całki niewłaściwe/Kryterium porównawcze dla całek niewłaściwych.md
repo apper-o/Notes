@@ -1,0 +1,1 @@
+Jeśli $f, g$ są nieujemny i ciągłe na przedziale $[a, \infty)$ i istnieją $a_1 \ge a$ i $C > 0$ takie, że $C \cdot f(x) \ge g(x)$ dla wszystkich $x > a_1$ to ze zbieżności całki $\int_a^\infty f(x)dx$ wynika zbieżność całki $\int_a^{\infty} g(x)dx$, natomiast z rozbieżności całki $\int_a^\infty g(x)dx$ wynika rozbieżność całki $\int_a^\infty f(x)dx$.

@@ -1,3 +1,4 @@
+### Definicja języków obliczalnych i częściowo obliczalnych
 Język $L \subseteq \Sigma^*$ jest **obliczalny**, jeśli istnieje maszyna Turinga (MT), która oblicza funkcję charakterystyczną tego języka. Oznacza to, że wynikiem jej obliczenia rozpoczętego na słowie $w$ jest:
 - 1 – gdy $w \in L$
 - 0 – gdy $w \notin L$

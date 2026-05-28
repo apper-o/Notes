@@ -8,7 +8,6 @@ Architektura unikania zakleszczeń opiera się na kategoryzacji bieżącego stan
 	- zasobów aktualnie wolnych (dostępnych) w systemie,
 	- zasobów obecnie przetrzymywanych przez wszystkie procesy poprzedzające go w tym ciągu (czyli procesy $P_j$ dla $j < i$).
   Założenie jest proste: proces $P_i$ w najgorszym razie poczeka, aż poprzedzające go procesy zakończą działanie i zwolnią zajmowane zasoby do wspólnej puli.
-
 ### Stany zagrożenia (Unsafe States) a zakleszczenie
 Jeśli w systemie nie istnieje ani jedna permutacja procesów stanowiąca bezpieczny ciąg, system przechodzi w **stan zagrożenia**.
 Należy ściśle odróżniać stan zagrożenia od samego zakleszczenia:

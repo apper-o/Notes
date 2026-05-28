@@ -1,3 +1,10 @@
+### Wstęp
+
+| **Sformułowanie algorytmiczne**                                                       | **Formalizacja Turinga**                                                                                |
+| ------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------- |
+| Algorytm $A$                                                                          | Maszyna Turinga $\mathcal{M}$                                                                           |
+| **Problem obliczeniowy $P$**<br>Istnieje algorytm rozwiązujący problem $P$.           | __Funkcja__ $f: A^* \to B^*$<br>Istnieje maszyna Turinga obliczająca $f$ (funkcja $f$ jest obliczalna). |
+| **Problem decyzyjny $P$**<br>• rozstrzygalny / nierozstrzygalny<br>• półrozstrzygalny | **Język $L$**<br>• obliczalny / nieobliczalny<br>• częściowo obliczalny                                 |
 ### Klasyfikacja problemów
 - **Problem obliczeniowy:** Definiowany jako funkcja $f: \Sigma^* \to \Gamma^*$. Rozwiązanie polega na skonstruowaniu maszyny Turinga, która dla każdego wejścia $w$ zawsze terminuje i zwraca wynik $f(w)$.
 - **Problem decyzyjny:** Definiowany jako funkcja $f: \Sigma^* \to \{0, 1\}$ lub równoważnie jako język $L = f^{-1}(1) \subseteq \Sigma^*$. Rozwiązanie polega na skonstruowaniu maszyny Turinga, która zwraca $1$ dla $w \in L$ oraz $0$ dla $w \notin L$.

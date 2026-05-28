@@ -205,7 +205,9 @@
         "AKSO/Systemy Operacyjne/Systemy rozproszone, wbudowane, czasu rzeczywistego.md",
         "AKSO/Systemy Operacyjne/Wieloprogramowość (Multiprogramming).md",
         "AKSO/Systemy Operacyjne/Wielozadaniowość (Time-Sharing).md",
-        "AKSO/Systemy Operacyjne/Współbieżność"
+        "AKSO/Systemy Operacyjne/Współbieżność",
+        "AKSO/Systemy Operacyjne/Zarządzanie pamięcią",
+        "AKSO/Systemy Operacyjne/Zarządzanie pamięcia"
       ],
       "sortOrder": "custom"
     },
@@ -280,6 +282,58 @@
         "AKSO/Systemy Operacyjne/Współbieżność/Zakleszczenia/Algorytm bankiera.md",
         "AKSO/Systemy Operacyjne/Współbieżność/Zakleszczenia/Wykrywanie zakleszczeń.md",
         "AKSO/Systemy Operacyjne/Współbieżność/Zakleszczenia/Usuwanie zakleszczeń.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "AKSO/Systemy Operacyjne/Zarządzanie pamięcia": {
+      "children": [
+        "AKSO/Systemy Operacyjne/Zarządzanie pamięcia/Zarządzanie pamięcia.md",
+        "AKSO/Systemy Operacyjne/Zarządzanie pamięcia/Zarządca pamięci (Memory Manager).md",
+        "AKSO/Systemy Operacyjne/Zarządzanie pamięcia/Techniki niewirtualne",
+        "AKSO/Systemy Operacyjne/Zarządzanie pamięcia/Techniki wirtualne"
+      ],
+      "sortOrder": "custom"
+    },
+    "AKSO/Systemy Operacyjne/Zarządzanie pamięcia/Techniki niewirtualne": {
+      "children": [
+        "AKSO/Systemy Operacyjne/Zarządzanie pamięcia/Techniki niewirtualne/Techniki niewirtualne.md",
+        "AKSO/Systemy Operacyjne/Zarządzanie pamięcia/Techniki niewirtualne/Brak zarządzania pamięcią (Bezpośredni dostęp).md",
+        "AKSO/Systemy Operacyjne/Zarządzanie pamięcia/Techniki niewirtualne/Pojedynczy obszar pamięci (Single Contiguous Allocation).md",
+        "AKSO/Systemy Operacyjne/Zarządzanie pamięcia/Techniki niewirtualne/Wymiana (Swapping).md",
+        "AKSO/Systemy Operacyjne/Zarządzanie pamięcia/Techniki niewirtualne/Przydział pamięci - Strefy statyczne (MFT).md",
+        "AKSO/Systemy Operacyjne/Zarządzanie pamięcia/Techniki niewirtualne/Przydział ciągły pamięci (Dynamiczne strefy).md"
+      ],
+      "sortOrder": "custom"
+    },
+    "AKSO/Systemy Operacyjne/Zarządzanie pamięcia/Techniki wirtualne": {
+      "children": [
+        "AKSO/Systemy Operacyjne/Zarządzanie pamięcia/Techniki wirtualne/Techniki wirtualne.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "AKSO/Systemy Operacyjne/Zarządzanie pamięcią": {
+      "children": [
+        "AKSO/Systemy Operacyjne/Zarządzanie pamięcią/Zarządzanie pamięcią.md",
+        "AKSO/Systemy Operacyjne/Zarządzanie pamięcią/Sprzętowy dostęp do pamięci.md",
+        "AKSO/Systemy Operacyjne/Zarządzanie pamięcią/Fazy transformacji programu do działającego procesu.md",
+        "AKSO/Systemy Operacyjne/Zarządzanie pamięcią/Wiązanie adresów pamięci"
+      ],
+      "sortOrder": "custom"
+    },
+    "AKSO/Systemy Operacyjne/Zarządzanie pamięcią/Wiązanie adresów pamięci": {
+      "children": [
+        "AKSO/Systemy Operacyjne/Zarządzanie pamięcią/Wiązanie adresów pamięci/Wiązanie adresów pamięci.md",
+        "AKSO/Systemy Operacyjne/Zarządzanie pamięcią/Wiązanie adresów pamięci/Programy jednomodułowe.md",
+        "AKSO/Systemy Operacyjne/Zarządzanie pamięcią/Wiązanie adresów pamięci/Programy wielomodułowe"
+      ],
+      "sortOrder": "custom"
+    },
+    "AKSO/Systemy Operacyjne/Zarządzanie pamięcią/Wiązanie adresów pamięci/Programy wielomodułowe": {
+      "children": [
+        "AKSO/Systemy Operacyjne/Zarządzanie pamięcią/Wiązanie adresów pamięci/Programy wielomodułowe/Programy wielomodułowe.md",
+        "AKSO/Systemy Operacyjne/Zarządzanie pamięcią/Wiązanie adresów pamięci/Programy wielomodułowe/Łączenie statyczne.md",
+        "AKSO/Systemy Operacyjne/Zarządzanie pamięcią/Wiązanie adresów pamięci/Programy wielomodułowe/Ładowanie dynamiczne.md",
+        "AKSO/Systemy Operacyjne/Zarządzanie pamięcią/Wiązanie adresów pamięci/Programy wielomodułowe/Łączenie dynamiczne (Dynamic Linking).md"
       ],
       "sortOrder": "custom"
     },
@@ -385,7 +439,20 @@
       "sortOrder": "custom"
     },
     "AM/Całki niewłaściwe": {
-      "children": [],
+      "children": [
+        "AM/Całki niewłaściwe/Całki niewłaściwe.md",
+        "AM/Całki niewłaściwe/Definicja całki niewłaściwej na przedziale nieskończonym.md",
+        "AM/Całki niewłaściwe/Warunek Cauchy'go dla całek niewłaściwych.md",
+        "AM/Całki niewłaściwe/Całkowalność bezwzględna i warunkowa.md",
+        "AM/Całki niewłaściwe/Warunek 1 równoważny zbieżności całki niewłaściwej.md",
+        "AM/Całki niewłaściwe/Warunek 2 równoważny zbieżności całki niewłaściwej.md",
+        "AM/Całki niewłaściwe/Kryterium porównawcze dla całek niewłaściwych.md",
+        "AM/Całki niewłaściwe/Drugie twierdzenie o wartości średniej dla całki.md",
+        "AM/Całki niewłaściwe/Kryterium Abela-Dirichleta dla całek.md",
+        "AM/Całki niewłaściwe/Całki niewłaściwe na przedziale skończonym.md",
+        "AM/Całki niewłaściwe/Wzory rachunkowe dla całek niewłaściwych.md",
+        "AM/Całki niewłaściwe/Funkcje gamma i beta Eulera"
+      ],
       "sortOrder": "custom"
     },
     "AM/Ciągi": {
@@ -1264,7 +1331,13 @@
         "Images/Pasted image 20260525163016.png",
         "Images/Pasted image 20260525163251.png",
         "Images/Pasted image 20260525163324.png",
-        "Images/Pasted image 20260525225057.png"
+        "Images/Pasted image 20260525225057.png",
+        "Images/Pasted image 20260526173540.png",
+        "Images/Pasted image 20260527194115.png",
+        "Images/Pasted image 20260527202928.png",
+        "Images/Pasted image 20260527205200.png",
+        "Images/Pasted image 20260527205512.png",
+        "Images/Pasted image 20260527210103.png"
       ],
       "sortOrder": "custom"
     },
@@ -1275,8 +1348,7 @@
         "JAiO/Języki bezkontekstowe",
         "JAiO/Maszyna Turinga",
         "JAiO/JAiO.md",
-        "JAiO/Nierozstrzygalność, problem stopu",
-        "JAiO/Untitled.md"
+        "JAiO/Nierozstrzygalność, problem stopu"
       ],
       "sortOrder": "custom"
     },
@@ -1421,7 +1493,6 @@
         "JAiO/Maszyna Turinga/Wariant deterministyczny jednotaśmowy",
         "JAiO/Maszyna Turinga/Wielotaśmowe MT",
         "JAiO/Maszyna Turinga/Niedeterministyczna maszyna Turinga",
-        "JAiO/Maszyna Turinga/Kod maszyny Turinga.md",
         "JAiO/Maszyna Turinga/Języki obliczalne i częściowo obliczalne",
         "JAiO/Maszyna Turinga/Maszyna Turinga.md"
       ],
@@ -1439,6 +1510,7 @@
     "JAiO/Maszyna Turinga/Niedeterministyczna maszyna Turinga": {
       "children": [
         "JAiO/Maszyna Turinga/Niedeterministyczna maszyna Turinga/Niedeterministyczna maszyna Turinga.md",
+        "JAiO/Maszyna Turinga/Niedeterministyczna maszyna Turinga/Definicja.md",
         "JAiO/Maszyna Turinga/Niedeterministyczna maszyna Turinga/Równoważność deterministycznych i niedeterministycznych MT.md"
       ],
       "sortOrder": "custom"
@@ -1466,6 +1538,7 @@
     "JAiO/Nierozstrzygalność, problem stopu": {
       "children": [
         "JAiO/Nierozstrzygalność, problem stopu/Nierozstrzygalność, problem stopu.md",
+        "JAiO/Nierozstrzygalność, problem stopu/Kod maszyny Turinga.md",
         "JAiO/Nierozstrzygalność, problem stopu/Podstawowa terminologia teorii obliczeń.md",
         "JAiO/Nierozstrzygalność, problem stopu/Problem stopu.md",
         "JAiO/Nierozstrzygalność, problem stopu/Redukcja obliczalna.md",
@@ -1589,6 +1662,13 @@
         "PO/Java OOP/Wyjątki (Exceptions)/NullPointerException.md",
         "PO/Java OOP/Wyjątki (Exceptions)/Wyjątki (Exceptions).md",
         "PO/Java OOP/Wyjątki (Exceptions)/try-with-resources.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "AM/Całki niewłaściwe/Funkcje gamma i beta Eulera": {
+      "children": [
+        "AM/Całki niewłaściwe/Funkcje gamma i beta Eulera/Funkcje gamma i beta Eulera.md",
+        "AM/Całki niewłaściwe/Funkcje gamma i beta Eulera/Funkcja gamma Eulera.md"
       ],
       "sortOrder": "custom"
     }

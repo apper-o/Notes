@@ -2,7 +2,7 @@
 - **Dane:** Maszyna Turinga $\mathcal{M}$ oraz słowo $w$
 - **Rozstrzygnąć:** Czy $\mathcal{M}$ terminuje uruchomiona na słowie $w$?
 
-_Dowód._ Załóżmy nie wprost, że istnieje maszyna $\mathcal{M}_H$ która na dowolnym słowie $v \in \Sigma^*$ terminuje i zwraca:
+_Dowód - Metoda przekątniowa (paradoks Russella)._ Załóżmy nie wprost, że istnieje maszyna $\mathcal{M}_H$ która na dowolnym słowie $v \in \Sigma^*$ terminuje i zwraca:
 - $1$ – gdy $v = w\#kod$, gdzie $kod$ jest kodem MT terminującej na słowie $w$,
 - $0$ – w przeciwnym przypadku.
 
