@@ -306,6 +306,14 @@
       ],
       "sortOrder": "custom"
     },
+    "AKSO/Systemy Operacyjne/Zarządzanie pamięcia/Techniki niewirtualne/Stronicowanie pamięci (Paging)": {
+      "children": [
+        "AKSO/Systemy Operacyjne/Zarządzanie pamięcia/Techniki niewirtualne/Stronicowanie pamięci (Paging)/Stronicowanie pamięci (Paging).md",
+        "AKSO/Systemy Operacyjne/Zarządzanie pamięcia/Techniki niewirtualne/Stronicowanie pamięci (Paging)/Translacja adresu w stronicowaniu.md",
+        "AKSO/Systemy Operacyjne/Zarządzanie pamięcia/Techniki niewirtualne/Stronicowanie pamięci (Paging)/Tablica ramek i tablica stron.md"
+      ],
+      "sortOrder": "custom"
+    },
     "AKSO/Systemy Operacyjne/Zarządzanie pamięcia/Techniki wirtualne": {
       "children": [
         "AKSO/Systemy Operacyjne/Zarządzanie pamięcia/Techniki wirtualne/Techniki wirtualne.md"
@@ -1673,14 +1681,6 @@
         "PO/Java OOP/Wyjątki (Exceptions)/NullPointerException.md",
         "PO/Java OOP/Wyjątki (Exceptions)/Wyjątki (Exceptions).md",
         "PO/Java OOP/Wyjątki (Exceptions)/try-with-resources.md"
-      ],
-      "sortOrder": "custom"
-    },
-    "AKSO/Systemy Operacyjne/Zarządzanie pamięcia/Techniki niewirtualne/Stronicowanie pamięci (Paging)": {
-      "children": [
-        "AKSO/Systemy Operacyjne/Zarządzanie pamięcia/Techniki niewirtualne/Stronicowanie pamięci (Paging)/Stronicowanie pamięci (Paging).md",
-        "AKSO/Systemy Operacyjne/Zarządzanie pamięcia/Techniki niewirtualne/Stronicowanie pamięci (Paging)/Translacja adresu w stronicowaniu.md",
-        "AKSO/Systemy Operacyjne/Zarządzanie pamięcia/Techniki niewirtualne/Stronicowanie pamięci (Paging)/Tablica ramek i tablica stron.md"
       ],
       "sortOrder": "custom"
     }
