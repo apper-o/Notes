@@ -1,4 +1,4 @@
-## Zwykłe tablice vs ArrayList
+### Zwykłe tablice vs ArrayList
 Standardowe tablice w Javie (np. `String[]`) mają z góry zdefiniowany, stały rozmiar, którego nie można zmienić po utworzeniu. Jeśli zabraknie w nich miejsca, trzeba ręcznie tworzyć nową, większą tablicę i przepisywać dane.
 Rozwiązaniem tego problemu jest klasa `ArrayList` (z pakietu `java.util`).
 - **Dynamiczny rozmiar:** Automatycznie rośnie przy dodawaniu elementów i kurczy się przy ich usuwaniu.

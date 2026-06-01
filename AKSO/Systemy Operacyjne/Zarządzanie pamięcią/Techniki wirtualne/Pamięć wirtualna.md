@@ -1,0 +1,7 @@
+Głównym założeniem pamięci wirtualnej jest zasada, według której **nie wszystkie strony procesu muszą znajdować się w pamięci operacyjnej (RAM)** w czasie jego działania. Zamiast tego, część stron może rezydować w tańszej, ale wolniejszej pamięci pomocniczej (zazwyczaj na dysku twardym/SSD).
+Technika ta najczęściej implementowana jest jako naturalne rozszerzenie mechanizmu stronicowania i oferuje systemowi oraz użytkownikom szereg kluczowych korzyści:
+### Główne zalety i cechy
+- **Wykonywanie procesów większych niż RAM:** System operacyjny może uruchamiać programy, których sumaryczne zapotrzebowanie na pamięć przekracza fizyczny rozmiar dostępnej pamięci operacyjnej komputera. Tworzy to iluzję dostępu do jednej, ogromnej i jednorodnej przestrzeni adresowej.
+- **Większy stopień wieloprogramowości:** Skoro pojedynczy proces utrzymuje w RAM-ie tylko ułamek swoich stron, system może w tym samym czasie załadować strony należące do znacznie większej liczby procesów.
+- **Skrócony czas uruchamiania:** Aplikacje startują szybciej, ponieważ system operacyjny nie musi od razu kopiować z dysku do pamięci RAM całego pliku wykonywalnego. Ładowane są wyłącznie te strony, które są niezbędne do zainicjowania działania (tzw. [[Stronicowanie na żądanie (Demand Paging)]]).
+- **Wygoda programisty (Abstrakcja):** Twórca oprogramowania nie jest sztucznie ograniczany fizyczną wielkością dostępnej pamięci w urządzeniu docelowym. Może operować na pełnej, teoretycznej przestrzeni adresowej oferowanej przez architekturę procesora.

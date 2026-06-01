@@ -1,6 +1,6 @@
 Przed pojawieniem się typów generycznych w Javie 5, aby stworzyć klasę mogącą przechowywać dowolny typ danych, programiści korzystali z faktu, że każda klasa w Javie dziedziczy po klasie `Object`.
 Możemy zatem spojrzeć na dwa różne sposoby reużywania kodu: **stare podejście (Object)** oraz **nowoczesne podejście (Generics)**.
-## 1. Stare podejście: Użycie klasy Object (Przed Java 5)
+### Stare podejście: Użycie klasy Object (Przed Java 5)
 Jeśli pole w klasie zadeklarujemy jako `Object`, możemy przypisać do niego instancję absolutnie każdego typu referencyjnego.
 ```Java
 class NonGenericClass {
@@ -31,7 +31,7 @@ NonGenericClass instance3 = new NonGenericClass(123);
 // Rzuca java.lang.ClassCastException!
 String str = (String) instance3.get(); 
 ```
-## 2. Nowoczesne podejście: Typy Generyczne
+### Nowoczesne podejście: Typy Generyczne
 Zamiast twardo wpisywać typ `Object`, używamy parametru typu `<T>`.
 ```Java
 class GenericType<T> { 
@@ -52,7 +52,7 @@ String str = instance4.get(); // Zwraca String - zero rzutowania!
 // Błąd kompilacji - czerwona linia w edytorze.
 Integer num = instance4.get(); 
 ```
-## 3. Typy Surowe (Raw Types) - Przestroga
+### Typy Surowe (Raw Types) - Przestroga
 Możliwe jest stworzenie obiektu klasy generycznej z pominięciem nawiasów ostrych. Jest to tzw. **Typ Surowy (Raw Type)**, pozostawiony w Javie wyłącznie dla kompatybilności ze starym kodem sprzed Javy 5.
 ```Java
 // Stworzenie instancji bez podania typu (Złe praktyki!)

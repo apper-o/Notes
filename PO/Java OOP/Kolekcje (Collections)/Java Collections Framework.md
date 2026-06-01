@@ -3,7 +3,7 @@
 - **Brak obsługi typów prostych:** Kolekcje przyjmują wyłącznie typy referencyjne. Próba przechowania typu prostego (np. `int`, `double`) wymusza użycie klas opakowujących (Wrapper classes, np. `Integer`, `Double`).
 - **Zmienność (Mutability):** Dzielą się na kolekcje mutowalne (pozwalające na modyfikacje) oraz niemutowalne (tylko do odczytu).
 ### Przykład z użyciem `ArrayList`
-`ArrayList` to najprostsza kolekcja, przypominająca w działaniu standardową tablicę, lecz niewymagająca ręcznego zarządzania rozmiarem.
+`ArrayList` to najprostsza kolekcja, przypominająca w działaniu standardową tablicę, lecz niewymagająca ręcznegoWrapper zarządzania rozmiarem.
 ```Java
 import java.util.ArrayList;
 

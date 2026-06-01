@@ -1,12 +1,11 @@
 Każdy typ prosty (primitive type) w Javie posiada swój odpowiednik w postaci klasy referencyjnej. Klasy te nazywane są klasami opakowującymi (wrappers). Podobnie jak klasa `String`, obiekty klas opakowujących są niezmienne (immutable).
-
-## 1. Zastosowanie klas opakowujących
+### Zastosowanie klas opakowujących
 Używamy ich zamiast typów prostych w trzech głównych przypadkach:
 - Gdy zmienna musi dopuszczać wartość `null` (brak przypisanej wartości).
 - Podczas pracy z kolekcjami generycznymi (np. listy, zbiory), które nie obsługują typów prostych.
 - Kiedy potrzebujemy dostępu do wbudowanych metod pomocniczych tych klas (np. do konwersji ze stringów).
 
-## 2. Mapa typów prostych i ich opakowań
+### Mapa typów prostych i ich opakowań
 
 | **Typ prosty (Primitive)** | **Klasa opakowująca (Wrapper)** |
 | -------------------------- | ------------------------------- |
@@ -19,7 +18,7 @@ Używamy ich zamiast typów prostych w trzech głównych przypadkach:
 | `char`                     | `Character`                     |
 | `boolean`                  | `Boolean`                       |
 
-## 3. Boxing i Unboxing
+### Boxing i Unboxing
 - **Boxing:** Konwersja typu prostego na odpowiadający mu obiekt klasy opakowującej.
 - **Unboxing:** Proces odwrotny – wyciągnięcie wartości typu prostego z obiektu.
 Kompilator Javy potrafi wykonywać te konwersje automatycznie. Mówimy wtedy o **autoboxingu** i **auto-unboxingu**.
@@ -43,7 +42,7 @@ Integer n2 = 10; // Poprawne: int do Integer
 Long n3 = 10;    // BŁĄD KOMPILACJI: int do Long
 ```
 
-## 4. Konwersja ze Stringów
+### Konwersja ze Stringów
 Obiekty klas opakowujących można tworzyć na podstawie wartości tekstowych. Służą do tego wbudowane metody statyczne. Jeśli podany String nie jest poprawną liczbą, wyrzucony zostanie wyjątek `NumberFormatException`.
 ```Java
 Long longVal = Long.parseLong("1000");      // Zwraca typ prosty long
@@ -51,7 +50,7 @@ Long anotherLongVal = Long.valueOf("2000"); // Zwraca obiekt Long
 ```
 Uwaga architektoniczna: Używanie konstruktorów (np. `new Integer("100")`) jest uznane za przestarzałe (deprecated) od wersji Java 9. Należy używać metod `valueOf()` lub `parse...()`.
 
-## 5. Pułapki klas opakowujących
+### Pułapki klas opakowujących
 ### Porównywanie obiektów
 Klasy opakowujące to typy referencyjne. Operator `==` sprawdza, czy zmienne wskazują na to samo miejsce w pamięci. Do porównywania faktycznych wartości należy zawsze używać metody `.equals()`.
 
@@ -73,6 +72,6 @@ Integer n1 = 50;
 Integer n2 = null;
 Integer result = n1 / n2; // Wyrzuca NullPointerException
 ```
-## 6. Wybór: Typy proste vs Klasy opakowujące 
+### Wybór: Typy proste vs Klasy opakowujące 
 - Przetwarzanie i operacje arytmetyczne na typach prostych są zawsze znacznie szybsze i zużywają mniej pamięci. Należy ich używać domyślnie.
 - Klas opakowujących należy używać wyłącznie, gdy wymusza to architektura (np. przechowywanie w listach/mapach) lub gdy konieczne jest rozróżnienie pomiędzy wartością domyślną (np. `0`) a brakiem wartości (`null`).

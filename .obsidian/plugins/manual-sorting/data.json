@@ -206,8 +206,7 @@
         "AKSO/Systemy Operacyjne/Wieloprogramowość (Multiprogramming).md",
         "AKSO/Systemy Operacyjne/Wielozadaniowość (Time-Sharing).md",
         "AKSO/Systemy Operacyjne/Współbieżność",
-        "AKSO/Systemy Operacyjne/Zarządzanie pamięcią",
-        "AKSO/Systemy Operacyjne/Zarządzanie pamięcia"
+        "AKSO/Systemy Operacyjne/Zarządzanie pamięcią"
       ],
       "sortOrder": "custom"
     },
@@ -285,47 +284,49 @@
       ],
       "sortOrder": "custom"
     },
-    "AKSO/Systemy Operacyjne/Zarządzanie pamięcia": {
-      "children": [
-        "AKSO/Systemy Operacyjne/Zarządzanie pamięcia/Zarządzanie pamięcia.md",
-        "AKSO/Systemy Operacyjne/Zarządzanie pamięcia/Zarządca pamięci (Memory Manager).md",
-        "AKSO/Systemy Operacyjne/Zarządzanie pamięcia/Techniki niewirtualne",
-        "AKSO/Systemy Operacyjne/Zarządzanie pamięcia/Techniki wirtualne"
-      ],
-      "sortOrder": "custom"
-    },
-    "AKSO/Systemy Operacyjne/Zarządzanie pamięcia/Techniki niewirtualne": {
-      "children": [
-        "AKSO/Systemy Operacyjne/Zarządzanie pamięcia/Techniki niewirtualne/Techniki niewirtualne.md",
-        "AKSO/Systemy Operacyjne/Zarządzanie pamięcia/Techniki niewirtualne/Brak zarządzania pamięcią (Bezpośredni dostęp).md",
-        "AKSO/Systemy Operacyjne/Zarządzanie pamięcia/Techniki niewirtualne/Pojedynczy obszar pamięci (Single Contiguous Allocation).md",
-        "AKSO/Systemy Operacyjne/Zarządzanie pamięcia/Techniki niewirtualne/Wymiana (Swapping).md",
-        "AKSO/Systemy Operacyjne/Zarządzanie pamięcia/Techniki niewirtualne/Przydział pamięci - Strefy statyczne (MFT).md",
-        "AKSO/Systemy Operacyjne/Zarządzanie pamięcia/Techniki niewirtualne/Przydział ciągły pamięci (Dynamiczne strefy).md",
-        "AKSO/Systemy Operacyjne/Zarządzanie pamięcia/Techniki niewirtualne/Stronicowanie pamięci (Paging)"
-      ],
-      "sortOrder": "custom"
-    },
-    "AKSO/Systemy Operacyjne/Zarządzanie pamięcia/Techniki niewirtualne/Stronicowanie pamięci (Paging)": {
-      "children": [
-        "AKSO/Systemy Operacyjne/Zarządzanie pamięcia/Techniki niewirtualne/Stronicowanie pamięci (Paging)/Stronicowanie pamięci (Paging).md",
-        "AKSO/Systemy Operacyjne/Zarządzanie pamięcia/Techniki niewirtualne/Stronicowanie pamięci (Paging)/Translacja adresu w stronicowaniu.md",
-        "AKSO/Systemy Operacyjne/Zarządzanie pamięcia/Techniki niewirtualne/Stronicowanie pamięci (Paging)/Tablica ramek i tablica stron.md"
-      ],
-      "sortOrder": "custom"
-    },
-    "AKSO/Systemy Operacyjne/Zarządzanie pamięcia/Techniki wirtualne": {
-      "children": [
-        "AKSO/Systemy Operacyjne/Zarządzanie pamięcia/Techniki wirtualne/Techniki wirtualne.md"
-      ],
-      "sortOrder": "custom"
-    },
     "AKSO/Systemy Operacyjne/Zarządzanie pamięcią": {
       "children": [
         "AKSO/Systemy Operacyjne/Zarządzanie pamięcią/Zarządzanie pamięcią.md",
         "AKSO/Systemy Operacyjne/Zarządzanie pamięcią/Sprzętowy dostęp do pamięci.md",
         "AKSO/Systemy Operacyjne/Zarządzanie pamięcią/Fazy transformacji programu do działającego procesu.md",
-        "AKSO/Systemy Operacyjne/Zarządzanie pamięcią/Wiązanie adresów pamięci"
+        "AKSO/Systemy Operacyjne/Zarządzanie pamięcią/Wiązanie adresów pamięci",
+        "AKSO/Systemy Operacyjne/Zarządzanie pamięcią/Zarządca pamięci (Memory Manager).md",
+        "AKSO/Systemy Operacyjne/Zarządzanie pamięcią/Techniki niewirtualne",
+        "AKSO/Systemy Operacyjne/Zarządzanie pamięcią/Techniki wirtualne"
+      ],
+      "sortOrder": "custom"
+    },
+    "AKSO/Systemy Operacyjne/Zarządzanie pamięcią/Techniki niewirtualne": {
+      "children": [
+        "AKSO/Systemy Operacyjne/Zarządzanie pamięcią/Techniki niewirtualne/Techniki niewirtualne.md",
+        "AKSO/Systemy Operacyjne/Zarządzanie pamięcią/Techniki niewirtualne/Brak zarządzania pamięcią (Bezpośredni dostęp).md",
+        "AKSO/Systemy Operacyjne/Zarządzanie pamięcią/Techniki niewirtualne/Pojedynczy obszar pamięci (Single Contiguous Allocation).md",
+        "AKSO/Systemy Operacyjne/Zarządzanie pamięcią/Techniki niewirtualne/Wymiana (Swapping).md",
+        "AKSO/Systemy Operacyjne/Zarządzanie pamięcią/Techniki niewirtualne/Przydział pamięci - Strefy statyczne (MFT).md",
+        "AKSO/Systemy Operacyjne/Zarządzanie pamięcią/Techniki niewirtualne/Przydział ciągły pamięci (Dynamiczne strefy).md",
+        "AKSO/Systemy Operacyjne/Zarządzanie pamięcią/Techniki niewirtualne/Stronicowanie pamięci (Paging)"
+      ],
+      "sortOrder": "custom"
+    },
+    "AKSO/Systemy Operacyjne/Zarządzanie pamięcią/Techniki niewirtualne/Stronicowanie pamięci (Paging)": {
+      "children": [
+        "AKSO/Systemy Operacyjne/Zarządzanie pamięcią/Techniki niewirtualne/Stronicowanie pamięci (Paging)/Stronicowanie pamięci (Paging).md",
+        "AKSO/Systemy Operacyjne/Zarządzanie pamięcią/Techniki niewirtualne/Stronicowanie pamięci (Paging)/Wstęp.md",
+        "AKSO/Systemy Operacyjne/Zarządzanie pamięcią/Techniki niewirtualne/Stronicowanie pamięci (Paging)/Translacja adresu w stronicowaniu.md",
+        "AKSO/Systemy Operacyjne/Zarządzanie pamięcią/Techniki niewirtualne/Stronicowanie pamięci (Paging)/Tablica ramek i tablica stron.md",
+        "AKSO/Systemy Operacyjne/Zarządzanie pamięcią/Techniki niewirtualne/Stronicowanie pamięci (Paging)/Zalety i problemy ze stronnicowaniem.md",
+        "AKSO/Systemy Operacyjne/Zarządzanie pamięcią/Techniki niewirtualne/Stronicowanie pamięci (Paging)/Bufor translacji adresów (TLB).md",
+        "AKSO/Systemy Operacyjne/Zarządzanie pamięcią/Techniki niewirtualne/Stronicowanie pamięci (Paging)/Wielopoziomowe tablice stron.md",
+        "AKSO/Systemy Operacyjne/Zarządzanie pamięcią/Techniki niewirtualne/Stronicowanie pamięci (Paging)/Haszowana tablica stron.md",
+        "AKSO/Systemy Operacyjne/Zarządzanie pamięcią/Techniki niewirtualne/Stronicowanie pamięci (Paging)/Odwrotna tablica stron (Inverted Page Table).md"
+      ],
+      "sortOrder": "custom"
+    },
+    "AKSO/Systemy Operacyjne/Zarządzanie pamięcią/Techniki wirtualne": {
+      "children": [
+        "AKSO/Systemy Operacyjne/Zarządzanie pamięcią/Techniki wirtualne/Techniki wirtualne.md",
+        "AKSO/Systemy Operacyjne/Zarządzanie pamięcią/Techniki wirtualne/Pamięć wirtualna.md",
+        "AKSO/Systemy Operacyjne/Zarządzanie pamięcią/Techniki wirtualne/Stronicowanie na żądanie (Demand Paging).md"
       ],
       "sortOrder": "custom"
     },
@@ -384,7 +385,10 @@
         "AM/Całka/Całka Newtona/Twierdzenie o przybliżaniu całki sumami całkowymi.md",
         "AM/Całka/Całka Newtona/Wniosek z twierdzenia o przybliżaniu całki sumami.md",
         "AM/Całka/Całka Newtona/Całka Newtona a zbieżność jednostajna.md",
-        "AM/Całka/Całka Newtona/Funkcja kawałkami liniowa.md"
+        "AM/Całka/Całka Newtona/Funkcja kawałkami liniowa.md",
+        "AM/Całka/Całka Newtona/Zasadnicze twierdzenie analizy.md",
+        "AM/Całka/Całka Newtona/Wielokrotne całkowanie przez części.md",
+        "AM/Całka/Całka Newtona/Wzór Taylora z resztą w postaci całkowej.md"
       ],
       "sortOrder": "custom"
     },
@@ -442,7 +446,6 @@
         "AM/Całka/Wzór Wallisa i Stirlinga/Równość całki Riemanna i Newtona dla funkcji ciągłych.md",
         "AM/Całka/Wzór Wallisa i Stirlinga/Wzór Stirlinga.md",
         "AM/Całka/Wzór Wallisa i Stirlinga/Wzór Wallisa.md",
-        "AM/Całka/Wzór Wallisa i Stirlinga/Wzór Taylora z resztą w postaci całkowej.md",
         "AM/Całka/Wzór Wallisa i Stirlinga/Wzór Wallisa i Stirlinga.md"
       ],
       "sortOrder": "custom"
@@ -993,10 +996,11 @@
     "GAL/Orientacja i iloczyn wektorowy": {
       "children": [
         "GAL/Orientacja i iloczyn wektorowy/Bazy zgodnie i przeciwnie zorientowane.md",
+        "GAL/Orientacja i iloczyn wektorowy/Orientacja.md",
         "GAL/Orientacja i iloczyn wektorowy/Automorfizmy zachowujące orientację.md",
         "GAL/Orientacja i iloczyn wektorowy/Iloczyn wektorowy.md",
-        "GAL/Orientacja i iloczyn wektorowy/Orientacja.md",
-        "GAL/Orientacja i iloczyn wektorowy/Orientacja i iloczyn wektorowy.md"
+        "GAL/Orientacja i iloczyn wektorowy/Orientacja i iloczyn wektorowy.md",
+        "GAL/Orientacja i iloczyn wektorowy/Iloczyn wektorowy w przestrzeni trójwymiarowej euklidesowej liniowej.md"
       ],
       "sortOrder": "custom"
     },
@@ -1356,7 +1360,14 @@
         "Images/Pasted image 20260527210103.png",
         "Images/Pasted image 20260528184719.png",
         "Images/Pasted image 20260528192032.png",
-        "Images/Pasted image 20260528193846.png"
+        "Images/Pasted image 20260528193846.png",
+        "Images/Pasted image 20260531214641.png",
+        "Images/Pasted image 20260531214643.png",
+        "Images/Pasted image 20260531215002.png",
+        "Images/Pasted image 20260531215059.png",
+        "Images/Pasted image 20260601184958.png",
+        "Images/Pasted image 20260601185621.png",
+        "Images/Pasted image 20260601191307.png"
       ],
       "sortOrder": "custom"
     },
@@ -1367,7 +1378,8 @@
         "JAiO/Języki bezkontekstowe",
         "JAiO/Maszyna Turinga",
         "JAiO/JAiO.md",
-        "JAiO/Nierozstrzygalność, problem stopu"
+        "JAiO/Nierozstrzygalność, problem stopu",
+        "JAiO/Teoria złożoności"
       ],
       "sortOrder": "custom"
     },
@@ -1568,6 +1580,21 @@
     "JAiO/Podstawowe pojęcia": {
       "children": [
         "JAiO/Podstawowe pojęcia/Podstawowe pojęcia.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "JAiO/Teoria złożoności": {
+      "children": [
+        "JAiO/Teoria złożoności/Czas i pamięć.md",
+        "JAiO/Teoria złożoności/Podstawowe klasy zlożoności.md",
+        "JAiO/Teoria złożoności/Główne klasy złożoności.md",
+        "JAiO/Teoria złożoności/Redukcja wielomianowa.md",
+        "JAiO/Teoria złożoności/Trudność i NP-zupełność.md",
+        "JAiO/Teoria złożoności/Dowód NP-zupełności SAT.md",
+        "JAiO/Teoria złożoności/Klasa co-NP.md",
+        "JAiO/Teoria złożoności/Klasa PSPACE i Twierdzenie Savitcha.md",
+        "JAiO/Teoria złożoności/Języki kontekstowe i Maszyny Liniowo Ograniczone.md",
+        "JAiO/Teoria złożoności/Teoria złożoności.md"
       ],
       "sortOrder": "custom"
     },

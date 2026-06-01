@@ -1,7 +1,7 @@
 Translacja adresu to proces zamiany adresu logicznego (wygenerowanego przez uruchomiony program) na rzeczywisty adres fizyczny w pamięci RAM. Przebiega on według następującego schematu:
 - **Realizacja sprzętowa:** Operacja ta jest wykonywana w całości przez dedykowany sprzęt wewnątrz procesora (jednostkę MMU). Jest to konieczne, aby zapewnić maksymalną szybkość przy każdym pojedynczym odwołaniu do pamięci.
 - **Rola tablicy stron:** Tablica stron pełni funkcję mapy pośredniczącej, która przechowuje informacje o tym, gdzie w fizycznej pamięci znajdują się fragmenty pamięci logicznej.
-- **Mechanizm zamiany (Krok po kroku):**
+- **Mechanizm zamiany:**
     1. **Procesor** generuje adres logiczny, z którego sprzętowo wyodrębniane są dwie części: **numer strony (`s`)** oraz **przesunięcie (`o`)**.
     2. Numer strony (`s`) służy jako indeks (wskaźnik) do odszukania odpowiedniego wpisu w **tablicy stron**.
     3. Z odnalezionego wpisu w tablicy odczytywany jest **numer ramki (`r`)**, czyli informacja o rzeczywistym położeniu strony w kości RAM.

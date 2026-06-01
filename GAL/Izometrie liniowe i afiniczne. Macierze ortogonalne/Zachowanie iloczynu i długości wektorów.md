@@ -1,5 +1,9 @@
 #### Definicja
-$\phi$ zachowuje iloczyn 
+Niech $(V_1, \langle , \rangle_1), (V_2, \langle, \rangle_2)$ będą przestrzeniami euklidesowymi liniowymi i niech $\phi : V_1 t\to V_2$ będzie przekształceniem liniowym. 
+1. $\phi$ zachowuje iloczyn skalarny jeśli dla każdych $\alpha, \beta \in V_1$ mamy
+$$\langle \alpha, \beta \rangle_1 = \langle \phi(\alpha), \phi(\beta)\rangle _2$$
+2. $\phi$ zachowuje długość wektorów jeśli
+$$||\alpha||_1 = ||\phi(\alpha)||_2$$
 
 #### Obserwacja
 Niech będą przestrzeniami euklidesowymi liniowymi oraz niech $\phi \in L(V_1, V_2)$. Wówczas $\phi$ zachowuje iloczyn skalarny $\iff$ $\phi$ zachowuje długość wektorów

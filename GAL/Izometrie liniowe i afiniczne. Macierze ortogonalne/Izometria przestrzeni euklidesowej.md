@@ -1,5 +1,5 @@
 Niech $(V_1, \langle, \rangle_1), (V_2, \langle, \rangle_2)$ będą przestrzeniami euklidesowymi liniowymi. Mówimy że przekształcenie liniowe $\phi : V_1 \to V_2$ jest **izometrią** przestrzeni $(V_1, \langle, \rangle_1)$ na przestrzeń $(V_2, \langle, \rangle_2)$ jeśli:
-1. $\phi$ jest izometrią przestrzeni liniowej $V_1$ na przestrzeń liniową $V_2$
+1. $\phi$ jest izomorfizmem przestrzeni liniowej $V_1$ na przestrzeń liniową $V_2$
 2. $\phi$ zachowuje iloczyn skalarny
 Izometrię przestrzeni $(V, \langle, \rangle)$ na $(V, \langle, \rangle)$ nazywamy izometrią przestrzeni euklidesowej $(V, \langle ,\rangle)$.
 
