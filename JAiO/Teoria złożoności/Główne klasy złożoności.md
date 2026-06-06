@@ -3,7 +3,7 @@ W teorii złożoności obliczeniowej, w celu uniezależnienia definicji klas od 
 Klasa problemów decyzyjnych, które mogą być rozstrzygnięte przez deterministyczną maszynę Turinga w czasie wielomianowym. Uznawana za formalną definicję problemów efektywnie obliczalnych.
 $$\mathrm{P} = \mathrm{PTIME} = \bigcup_{p \in \mathcal{P}}\mathrm{DTIME}(p(n))$$
 #### 2. Klasa $\mathrm{NP}$ (Złożoność czasowa niedeterministyczna)
-Klasa problemów decyzyjnych rozstrzyganych przez niedeterministyczną maszynę Turinga w czasie wielomianowym. Alternatywnie: klasa problemów, dla których rozwiązanie może być *zweryfikowane* deterministycznie w czasie wielomianowym.
+Klasa problemów decyzyjnych rozstrzyganych przez niedeterministyczną maszynę Turinga w czasie wielomianowym.
 $$\mathrm{NP} = \mathrm{NPTIME} = \bigcup_{p \in \mathcal{P}}\mathrm{NTIME}(p(n))$$
 #### 3. Klasa $\mathrm{PSPACE}$ (Złożoność pamięciowa)
 Klasa problemów, które wymagają wielomianowej pamięci. Na mocy **twierdzenia Savitcha** ($\mathrm{NSPACE}(f(n)) \subseteq \mathrm{DSPACE}(f^2(n))$), dla ograniczeń wielomianowych model deterministyczny i niedeterministyczny są równoważne, ponieważ $(p(n))^2$ nadal jest wielomianem.

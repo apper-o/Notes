@@ -1,0 +1,3 @@
+Niech $(V, h)$ będzie przestrzenią dwuliniową taką, że wiodące minory główne $\Delta _i = det A^{(i)}$ macierzy symetrycznej $A = G(h, \mathcal A)$ są niezerowe, dla pewnej bazy $\mathcal A$ przestrzeni $V$. Wówczas istnieje baza $\mathcal B$ przestrzeni $V$ taka, że
+$$G(h, \mathcal B) = \operatorname{diag}\Big ( \frac{\Delta_1}{\Delta_0}, \ldots, \frac {\Delta_n}{\Delta_{n-1}}\Big)$$
+gdzie $\Delta_0 = 1$.

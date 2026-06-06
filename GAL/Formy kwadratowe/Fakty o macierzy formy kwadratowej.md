@@ -1,0 +1,4 @@
+Niech $q$ będzie formą kwadratową na skończenie wymiarowej przestrzeni liniowej $V$ nad ciałem $K$.
+1. Jeśli $A = [a_{ij}]$ jest macierzą formy kwadratowej $q$ w bazie $\mathcal A = (\alpha_1, \ldots, \alpha_n)$ to dla dowolnych elementów $x_1,\ldots, x_n \in K$ zachodzi równość $q(x_1\alpha_1 + \ldots + x_n\alpha_n) = \sum_{i,j = 1}^n a_{ij}x_ix_j$
+2. Jeśli $A, B$ są macierzami formy kwadratowej $q$ w bazach $\mathcal A, \mathcal B$ odpowiednio, to $B = C^TAC$, gdzie $C = M(\id)_\mathcal B^\mathcal A$.
+3. Jeśli charakterystyka ciała $K$ jest różna od $2$ to istnieje taka baza, w której macierz $q$ ma macierz diagonalną, czyli taka baza $\mathcal A = (\alpha_1, \ldots , \alpha_n)$ przestrzeni $V$, że zachodzi równość $q(x_1 \alpha_1 + \ldots + x_n\alpha_n) = a_1x_1^2 + a_2x_2^2 + \ldots + a_nx_n^2$

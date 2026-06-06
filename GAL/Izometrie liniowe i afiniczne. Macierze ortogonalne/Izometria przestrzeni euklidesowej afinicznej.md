@@ -1,8 +1,8 @@
-Przekształcenie afiniczne $f : H_1 \to H_2$ jest **izometrią** **przestrzeni euklidesowej afinicznej** $(H_1, \langle \cdot, \cdot \rangle_1)$ na przestrzeń euklidesową afiniczną $(H_2, \langle \cdot, \cdot \rangle_2)$ jeśli:
+Przekształcenie afiniczne $f : H_1 \to H_2$ jest **izometrią** **przestrzeni euklidesowej afinicznej** $(H_1, \langle , \rangle_1)$ na przestrzeń euklidesową afiniczną $(H_2, \langle , \rangle_2)$ jeśli:
 - $f$ jest izomorfizmem przestrzeni afinicznej $H_1$ na przestrzeń afiniczną $H_2$
-- $f' : T(H_1) \to T(H_2)$ jest izometrią $(T(H_1), \langle \cdot, \cdot \rangle_1)$ na $(T(H_2), \langle \cdot, \cdot \rangle_2)$.
+- $f' : T(H_1) \to T(H_2)$ jest izometrią $(T(H_1), \langle , \rangle_1)$ na $(T(H_2), \langle ,\rangle_2)$.
 
-Dla każdej przestrzeni euklidesowej afinicznej $(H, \langle \cdot, \cdot \rangle)$ izometrię przestrzeni $(H, \langle \cdot, \cdot \rangle)$ na $(H, \langle \cdot, \cdot \rangle)$ nazywamy **izometrią przestrzeni euklidesowej afinicznej** $(H, \langle \cdot, \cdot \rangle)$.
+Dla każdej przestrzeni euklidesowej afinicznej $(H, \langle , \rangle)$ izometrię przestrzeni $(H, \langle ,  \rangle)$ na $(H, \langle ,  \rangle)$ nazywamy **izometrią przestrzeni euklidesowej afinicznej** $(H, \langle,  \rangle)$.
 
 ### Przykłady
 **Przesunięcie.**
@@ -19,5 +19,3 @@ Dla $\dim M \ge 2$ przekształcenie afiniczne $f : M \to M$ jest obrotem o kąt 
 - dla każdego $p \in W$ mamy $f(p) = p$,
 - $f'|_{T(W)^\perp}$ jest obrotem o kąt $\theta$ (na $T(W)^\perp$ musi być zadana orientacja).
 
-### Obserwacja 17.8
-Jeśli $(H_1, \langle \cdot, \cdot \rangle_1)$, $(H_2, \langle \cdot, \cdot \rangle_2)$ są przestrzeniami euklidesowymi afinicznymi oraz $\mathcal{A}_i$ jest bazą ortonormalną przestrzeni $(T(H_i), \langle \cdot, \cdot \rangle_i)$, dla $i = 1, 2$, to przekształcenie afiniczne $f : H_1 \to H_2$ jest izometrią wtedy i tylko wtedy, gdy macierz $M(f')_{\mathcal{A}_1}^{\mathcal{A}_2}$ jest ortogonalna.

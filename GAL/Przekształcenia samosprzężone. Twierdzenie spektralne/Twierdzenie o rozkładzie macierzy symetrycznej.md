@@ -22,4 +22,5 @@ Lewą stronę uzyskanej równości przepisać możemy korzystając z założenia
 $$
 a_{11}|z_1|^2 + \ldots + a_{nn}|z_n|^2 + \sum_{i < j} a_{ij}(z_j\overline{z_i} + z_i\overline{z_j}).
 $$
-Występujące w tej sumie wyrażenia $z_j\overline{z_i} + z_i\overline{z_j}$ są liczbami rzeczywistymi, bo są sumami liczb zespolonych i ich sprzężeń. Pozostałe składniki wypisanej sumy też są rzeczywiste, a zatem cała suma jest liczbą rzeczywistą. W szczególności także prawa strona równości, czyli $c(|z_1|^2 + \ldots + |z_n|^2)$ jest liczbą rzeczywistą. Co więcej, $|z_1|^2 + \ldots + |z_n|^2 \neq 0$, bo $(z_1, \ldots, z_n)$ jest wektorem własnym. A więc także $c \in \mathbb{R}$, jako iloraz liczby rzeczywistej przez niezerową liczbę rzeczywistą. $\square$
+Występujące w tej sumie wyrażenia $z_j\overline{z_i} + z_i\overline{z_j}$ są liczbami rzeczywistymi, bo są sumami liczb zespolonych i ich sprzężeń. Pozostałe składniki wypisanej sumy też są rzeczywiste, a zatem cała suma jest liczbą rzeczywistą. W szczególności także prawa strona równości, czyli $c(|z_1|^2 + \ldots + |z_n|^2)$ jest liczbą rzeczywistą. Co więcej, $|z_1|^2 + \ldots + |z_n|^2 \neq 0$, bo $(z_1, \ldots, z_n)$ jest wektorem własnym. A więc także $c \in \mathbb{R}$, jako iloraz liczby rzeczywistej przez niezerową liczbę rzeczywistą. 
+$$\qed$$

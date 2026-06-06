@@ -1,0 +1,12 @@
+Każdy węzeł (node) pamięci jest wewnętrznie podzielony na **strefy**. Strefa to ciągły zakres adresów fizycznych w danym banku pamięci, wydzielony ze względu na specyficzne ograniczenia lub wymagania sprzętowe.
+### Architektura 32-bitowa x86 (Przykład podziału)
+W klasycznej architekturze 32-bitowej jądro nie potrafiło bezpośrednio zaadresować całego dostępnego RAM-u, dlatego pamięć kategoryzowano następująco:
+- **`ZONE_DMA` (0 – 16 MiB):** Najniższy obszar pamięci. Jest rygorystycznie rezerwowany dla starszych urządzeń peryferyjnych (np. magistrali ISA), których układy sprzętowe potrafią wykonywać operacje _Direct Memory Access_ (DMA) tylko w pierwszych 16 megabajtach fizycznego RAM-u.
+- **`ZONE_NORMAL` (16 MiB – 896 MiB):** Pamięć bezpośrednio używana i na stałe odwzorowana w wirtualnej przestrzeni adresowej jądra systemu operacyjnego (kernel space). Zawiera krytyczne struktury danych systemu.
+- **`ZONE_HIGHMEM` (Powyżej 896 MiB):** Tak zwana pamięć wysoka. Jądro systemu w architekturze 32-bitowej nie mogło jej bezpośrednio mapować na stałe. Służyła więc jako rezerwuar przydzielany na żądanie – głównie na potrzeby przestrzeni adresowej procesów użytkownika (_user space_) lub jako bufor plików.
+_Uwaga: W nowoczesnych architekturach 64-bitowych strefa `ZONE_HIGHMEM` zazwyczaj nie występuje, ponieważ powiększona przestrzeń adresowa pozwala jądru na bezpośrednie mapowanie wszystkich zainstalowanych kości RAM w `ZONE_NORMAL`._
+### Zarządzanie wolnymi ramkami (Progi wodne)
+Aby zapobiec paraliżowi systemu z powodu braku dostępnych zasobów, alokator pamięci musi stale utrzymywać pewną rezerwę wolnych stron wewnątrz każdej strefy. Służą do tego tzw. progi wodne (_watermarks_):
+- **`pages_high`**: Stan optymalny. Kiedy liczba wolnych stron przekracza ten próg, system jest bezpieczny.
+- **`pages_low`**: Próg ostrzegawczy. Spadek liczby wolnych stron poniżej tej wartości budzi proces jądra `kswapd`, który w tle zaczyna skanować i zrzucać nieużywane strony na dysk.
+- **`pages_min`**: Stan krytyczny (rezerwa absolutna). Jeśli liczba wolnych stron przebije to dno, system wstrzymuje bieżące alokacje procesów i wymusza tzw. _direct reclaim_ (bezpośrednie odzyskiwanie), co drastycznie spowalnia działanie programów.

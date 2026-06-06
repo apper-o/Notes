@@ -15,5 +15,5 @@ Gdy procesor generuje adres logiczny składający się z numeru strony (`s`) ora
 5. Pobrany numer ramki (`r`) jest łączony z nienaruszonym przesunięciem (`o`), tworząc docelowy adres fizyczny przesyłany do pamięci RAM.
 ![[Pasted image 20260601184958.png]]
 
-## 3. Warianty optymalizacyjne
+### Warianty optymalizacyjne
 **Tablice stron grupowanych (Clustered Page Tables):** Modyfikacja architektury polegająca na tym, że pojedynczy element listy zamiast informacji o jednej stronie przechowuje mapowania dla całej spójnej grupy sąsiadujących ze sobą ramek fizycznych. Rozwiązanie to jest szczególnie efektywne w przypadku rzadkich (poszatkowanych) przestrzeni adresowych.

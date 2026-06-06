@@ -7,8 +7,7 @@ $$X \perp Y$$
   $$\forall_{i \neq j} \quad \alpha_i \perp \alpha_j \quad (\text{czyli } h(\alpha_i, \alpha_j) = 0)$$
 **Baza prostopadła (ortogonalna):** Bazę przestrzeni dwuliniowej $(V, h)$ nazywamy prostopadłą, jeśli jest ona układem prostopadłym.
  
-> [!warning]
- Uwaga dotycząca ogólnych przestrzeni dwuliniowych > O ile w przestrzeniach euklidesowych relacja $\perp$ jest symetryczna ze względu na symetrię iloczynu skalarnego, o tyle w ogólnych przestrzeniach dwuliniowych warunek $h(\alpha, \beta) = 0$ **nie musi** implikować $h(\beta, \alpha) = 0$. Powyższa definicja $X^\perp$ określa standardowe dopełnienie prawostronne.
-
+> [!warning] Uwaga dotycząca ogólnych przestrzeni dwuliniowych
+> O ile w przestrzeniach euklidesowych relacja $\perp$ jest symetryczna ze względu na symetrię iloczynu skalarnego, o tyle w ogólnych przestrzeniach dwuliniowych warunek $h(\alpha, \beta) = 0$ **nie musi** implikować $h(\beta, \alpha) = 0$. Powyższa definicja $X^\perp$ określa standardowe dopełnienie prawostronne.
 ### Wektory izotropowe
 Wektor $\alpha \in V$ jest izotropowy, jeśli $h(\alpha, \alpha) = 0$, a zatem $\alpha \perp \alpha$.

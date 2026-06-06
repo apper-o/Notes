@@ -8,8 +8,7 @@ Jeśli $f : [a , \infty) \to \R$ jest bezwzględnie całkowalna na $[a, \infty)$
 *Dowód.* Stosujemy [[Warunek Cauchy'go dla całek niewłaściwych]] i nierówność trójkąta dla całek:
 $$\Big  | \int_{y_1}^{y_2} f(x)dx \Big | < \int_{y_1}^{y_2} |f(x)|dx$$
 jeśli całki z prawej strony nierówności są dowolnie małe dla wszystkich $y_2 > y_1$ dostatecznie dużych, to i całki z lewej strony są dowolnie małe dla wszystkich $y_2 > y_1$ dostatecznie dużych.
-
-### Odwrotne twierdzenie nie jest prawdziwe
+##### Odwrotne twierdzenie nie jest prawdziwe
 Niech $f(x) = \frac{\sin x}{x}$ dla $x>0$ i $f(0) = 1$. Wtedy funkcja $f$ jest ciągła na $[0, \infty)$, bo $\frac{\sin x}{x} \to 1$ dla $x \to 0$. Wykażemy, że całka niewłaściwa funkcji $f$ (tzw. całka Dirichleta) postaci:
 $$\int_0^\infty \frac{\sin x}x dx$$
 jest zbieżna tylko warunkowo, tzn. zbieżna, ale nie bezwzględnie zbieżna.
@@ -37,5 +36,16 @@ $$\begin{align*}
 \end{align*}$$
 co wynika z okresowości modułu sinusa oraz z nierówności
 $$\frac 1x \ge \frac{1}{(k+1)\pi} \ge \frac 1y \quad \text{ dla wszystkich } 0\le k\pi < x \le (k+1)\pi \le y$$
+Zatem znaki liczb $I_k$ zmieniają się na przemian, a ciąg $|I_k|$ jest malejący. Wnioskujemy też z szacowań w kroku 1, że $$|I_{k+1}| \le \frac 2 \pi (k+1)$$
+Spełnione są więc wszystkie założenia kryterium Leibniza (ciąg monotoniczny). Na mocy kryterium szereg $\sum I_k$ jest zbieżny do pewnej sumy $S$.
 
-TO DO
+Ustalmy teraz $\eps > 0$ i $M \in \N$ takie, że
+$$|\sum_{k=0}^{n-1} I_k -S| < \frac \eps 2 \quad \quad \text{ dla } n > M$$
+oraz $\frac 1x < \frac \eps{2\pi}$ dla $x > M$.
+
+
+?????
+$$\begin{align*}|\int_0^y \frac{\sin x}{x} dx - S| &= |\sum_{k=0}^{n-1}I_k + \int_{n\pi}^y \frac{\sin x}{x}dx - S| \\
+&\le |\sum_{k=0}^{n-1}I_k -S| + \int_{n\pi}^y \frac{|\sin x|}{x}dx < \frac \eps 2 + (y - n\pi) \frac {\eps}{2\pi} < \eps \end{align*}$$
+
+

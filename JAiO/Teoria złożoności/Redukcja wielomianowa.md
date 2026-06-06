@@ -27,3 +27,31 @@ $$\left( L \le_p K \quad \wedge \quad K \in \mathcal{C} \right) \implies L \in \
 W szczególności:
 - Jeśli $L \le_p K$ i $K \in \mathrm{P}$, to $L \in \mathrm{P}$.
 - Jeśli $L \le_p K$ i $K \in \mathrm{NP}$, to $L \in \mathrm{NP}$.
+
+
+### 4. Przykład redukcji: Problem KLIKA $\le_p$ ZBIÓR NIEZALEŻNY (IS)
+Aby pokazać, w jaki sposób w praktyce dowodzi się redukcji wielomianowej, rozważmy dwa klasyczne problemy grafowe z klasy $\text{NP}$.
+
+**Problem 1: KLIKA (CLIQUE)**
+- **Dane:** Graf nieskierowany $G = (V, E)$ oraz liczba naturalna $k$.
+- **Rozstrzygnąć:** Czy w grafie $G$ istnieje klika (podgraf pełny, czyli wszystkie wierzchołki połączone) o rozmiarze co najmniej $k$?
+**Problem 2: ZBIÓR NIEZALEŻNY (Independent Set)**
+- **Dane:** Graf nieskierowany $G' = (V', E')$ oraz liczba naturalna $k'$.
+- **Rozstrzygnąć:** Czy w grafie $G'$ istnieje zbiór niezależny (zbiór wierzchołków, z których żadne dwa nie są połączone krawędzią) o rozmiarze co najmniej $k'$?
+
+**Konstrukcja funkcji redukującej $f$**
+Chcemy udowodnić, że $\text{KLIKA} \le_p \text{IS}$. Musimy wskazać funkcję $f$, która przetransformuje instancję problemu KLIKA, czyli parę $\langle G, k \rangle$, na instancję problemu IS, czyli parę $\langle G', k' \rangle$.
+
+Definiujemy funkcję $f$ następująco:
+$$f(\langle G, k \rangle) = \langle \overline{G}, k \rangle$$
+gdzie $\overline{G} = (V, \overline{E})$ jest **grafem dopełniającym** do grafu $G$. Zbiór wierzchołków pozostaje bez zmian, a krawędź istnieje w $\overline{G}$ wtedy i tylko wtedy, gdy nie istnieje w $G$. Rozmiar szukanego podzbioru $k$ również pozostaje bez zmian.
+
+**Krok 1: Ograniczenie zasobów (Czas wielomianowy)**
+Skonstruowanie grafu $\overline{G}$ wymaga przejrzenia wszystkich możliwych par wierzchołków i dodania krawędzi, jeśli nie było jej w grafie $G$. W grafie o $|V|$ wierzchołkach liczba wszystkich par wynosi $\frac{|V|(|V|-1)}{2}$. Algorytm budujący $\overline{G}$ działa więc w czasie $\mathcal{O}(|V|^2)$, co jest czasem wielomianowym ze względu na rozmiar wejścia.
+**Krok 2: Zachowanie równoważności (Poprawność)**
+Należy wykazać, że odpowiedź dla początkowego problemu jest taka sama jak dla problemu przetransformowanego:
+$$\langle G, k \rangle \in \text{KLIKA} \iff \langle \overline{G}, k \rangle \in \text{IS}$$
+- $\implies$ Załóżmy, że w $G$ istnieje klika $C$ o rozmiarze $k$. Z definicji kliki, każde dwa wierzchołki w $C$ są połączone krawędzią w zbiorze $E$. Z konstrukcji grafu dopełniającego $\overline{G}$ wynika, że żadne dwa wierzchołki z $C$ nie będą połączone krawędzią w $\overline{E}$. Oznacza to wprost, że zbiór $C$ tworzy zbiór niezależny o rozmiarze $k$ w grafie $\overline{G}$.
+- $\impliedby$ Załóżmy, że w $\overline{G}$ istnieje zbiór niezależny $I$ o rozmiarze $k$. Z definicji, żadne dwa wierzchołki z $I$ nie są połączone krawędzią w $\overline{E}$. Zatem w pierwotnym grafie $G$, każde dwa wierzchołki z $I$ muszą być połączone krawędzią w $E$. Oznacza to, że ten sam zbiór $I$ tworzy klikę o rozmiarze $k$ w grafie $G$.
+
+Skoro transformacja jest wielomianowa, a jej wynik w pełni zachowuje równoważność odpowiedzi, ostatecznie i formalnie wykazaliśmy, że $\text{KLIKA} \le_p \text{IS}$. Z tego wynika że jeśli $\text{KLIKA}$ jest $\text{NP}$ to również $\text{IS}$ jest $\text{NP}$. Bo inaczej $\text{KLIKA} \to \text{IS} \to \text{P}$. 

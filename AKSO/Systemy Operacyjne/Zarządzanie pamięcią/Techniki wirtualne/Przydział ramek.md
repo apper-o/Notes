@@ -1,0 +1,14 @@
+Mechanizm przydziału ramek fizycznych dla działających programów musi rozwiązać dwa fundamentalne problemy: określić absolutne minimum zasobów wymaganych do działania procesu oraz zdefiniować algorytm podziału dostępnej pamięci pomiędzy wiele procesów.
+### Minimalny przydział ramek
+Zasady projektowania systemów operacyjnych wymuszają przydzielenie każdemu procesowi pewnej minimalnej liczby ramek. Wartość ta **zależy ściśle od architektury sprzętowej procesora** (ISA).
+Głównym kryterium jest zasada: _każdy rozkaz maszynowy musi mieć fizyczną możliwość wykonania się do końca_. Zapotrzebowanie na ramki dla pojedynczej instrukcji drastycznie rośnie ze względu na następujące czynniki architektoniczne:
+- **Rozkazy na granicy stron:** Kod maszynowy instrukcji (szczególnie w architekturach CISC o zmiennej długości, jak x86-64) może fizycznie leżeć na przełomie dwóch sąsiadujących stron.
+- **Liczba argumentów:** Instrukcja może jednocześnie operować na wielu operandach pamięciowych, z których każdy może znajdować się na osobnej stronie (a w najgorszym przypadku również na przełomie stron).
+- **Adresowanie pośrednie:** Użycie wskaźników sprawia, że procesor musi w ramach jednego rozkazu odczytać adres z jednej strony (ramki), a następnie docelowe dane z zupełnie innej.
+Jeśli minimalna liczba ramek nie zostanie spełniona, procesor może wpaść w nieskończoną pętlę błędów braku strony (_page fault_) podczas próby zdekodowania pojedynczej, złożonej instrukcji.
+
+### Strategie podziału ramek między procesy
+Kiedy system operacyjny dysponuje określoną pulą wolnych ramek, musi je dystrybuować pomiędzy współbieżne procesy. Stosuje się do tego trzy główne heurystyki:
+- **Przydział równy (Equal allocation):** Najprostsze rozwiązanie. Każdy ze współbieżnie działających procesów otrzymuje dokładnie taką samą pulę ramek. Przy $N$ wolnych ramkach i $M$ procesach, każdy proces otrzymuje $\lfloor N/M \rfloor$ ramek. Może to prowadzić do marnotrawstwa u małych procesów i "duszenia się" dużych.
+- **Przydział proporcjonalny (Proportional allocation):** Pula ramek jest rozdzielana na podstawie wielkości (zapotrzebowania) każdego procesu. Duże aplikacje i bazy danych otrzymują proporcjonalnie więcej ramek niż małe narzędzia systemowe, co optymalizuje ogólną wydajność systemu.
+- **Przydział priorytetowy (Priority allocation):** Wariant przydziału proporcjonalnego, w którym wagą decydującą nie jest fizyczny rozmiar procesu, lecz jego priorytet ustalony przez planistę (scheduler) jądra. System faworyzuje kluczowe procesy (np. procesy czasu rzeczywistego), przydzielając im nadmiarowe ramki w celu zminimalizowania u nich współczynnika błędów braku strony i zagwarantowania szybkiego wykonania.

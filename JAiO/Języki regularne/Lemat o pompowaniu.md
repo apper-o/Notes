@@ -13,7 +13,7 @@ Mając taki podział widzimy, że $|w_1w_2| \le N$, $w_2 \ne \eps$ oraz możemy
 >[!hint] Wielkość stałej
 >Jeśli wiemy, że $0 < |L| <\infty$, to wystarczy wziąc za stałą $N$ wartość nie mniejszą od długości wszystkich słów należących do języka $L$, na przykład $N = \max_{w \in L} |w|$. 
 ### Wzmocnienie lematu o pompowaniu
-Dla kazdego języka regularnego $L$ istnieje stała $N$ taka, że dla każdego słowa $w \in L$ i każdego podziału $w = utv$ spełniającego $|t| > N$ istnieje podział $w = uxyzv$ taki, że
+Dla każdego języka regularnego $L$ istnieje stała $N$ taka, że dla każdego słowa $w \in L$ i każdego podziału $w = utv$ spełniającego $|t| > N$ istnieje podział $w = uxyzv$ taki, że
 1. $y \ne \eps$
 2. $|xy| \le N$
 3. $\forall k \ge 0. \; uxy^kzv \in L$

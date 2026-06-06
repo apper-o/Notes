@@ -1,1 +1,0 @@
-Niech $(V, h)$ będzie przestrzenią dwuliniową. **Rząd przestrzeni** $(V, h)$ (albo formy dwuliniowej $h$) to rząd macierzy $G(h;  \mathcal A)$ dla dowolnej bazy $\mathcal A$. Oznaczamy $r(V, h)$ lub $r(h)$.

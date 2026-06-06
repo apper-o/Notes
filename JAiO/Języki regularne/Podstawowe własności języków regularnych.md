@@ -1,9 +1,7 @@
 ### Języki skończone
 Wszystkie języki skończone należą do klasy języków regularnych, bo wystarczy skonstruować wyrażenie będące sumą skończonej liczby języków jednoelementowych. 
-
 ### Suma
 Języki regularne są zamknięte na operację sumy, bo $L_1 = L(\mathcal E_1), L_2 = L(\mathcal E_2)$ to wyrażenie $\mathcal E_1 + \mathcal E_2$ generuje język $L_1 \cup L_2$.
-
 ### Dopełnienie
 Języki regularne są zamknięte na dopełnienie
 

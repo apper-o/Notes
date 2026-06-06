@@ -5,4 +5,4 @@ Każda macierz symetryczna $A \in M_n(\R)$ jest diagonalizowalna nad $\R$. Co wi
 ### Wniosek 2
 Macierz $A \in M_n(\R)$ jest diagonalizowalna nad $\R$ $\iff$ jest podobna do macierzy symetrycznej.
 
-*Dowód.* Wprost z definicji
+*Dowód.* Wprost z definicji i [[Twierdzenie o rozkładzie macierzy symetrycznej]] (albo [[Twierdzenie spektralne (R)]]).

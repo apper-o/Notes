@@ -18,7 +18,11 @@
         "AKSO/Architektura Komputerów",
         "AKSO/Assembler",
         "AKSO/Systemy Operacyjne",
-        "AKSO/AKSO.md"
+        "AKSO/AKSO.md",
+        "AKSO/fork().md",
+        "AKSO/wait().md",
+        "AKSO/exec().md",
+        "AKSO/exit().md"
       ],
       "sortOrder": "custom"
     },
@@ -206,7 +210,31 @@
         "AKSO/Systemy Operacyjne/Wieloprogramowość (Multiprogramming).md",
         "AKSO/Systemy Operacyjne/Wielozadaniowość (Time-Sharing).md",
         "AKSO/Systemy Operacyjne/Współbieżność",
-        "AKSO/Systemy Operacyjne/Zarządzanie pamięcią"
+        "AKSO/Systemy Operacyjne/Zarządzanie pamięcią",
+        "AKSO/Systemy Operacyjne/Pamięć wirtualna w Linuxie",
+        "AKSO/Systemy Operacyjne/Urządzenia wejścia-wyjścia"
+      ],
+      "sortOrder": "custom"
+    },
+    "AKSO/Systemy Operacyjne/Pamięć wirtualna w Linuxie": {
+      "children": [
+        "AKSO/Systemy Operacyjne/Pamięć wirtualna w Linuxie/Pamięć wirtualna w Linuxie.md",
+        "AKSO/Systemy Operacyjne/Pamięć wirtualna w Linuxie/Hierarchia struktur.md",
+        "AKSO/Systemy Operacyjne/Pamięć wirtualna w Linuxie/Węzły (Nodes).md",
+        "AKSO/Systemy Operacyjne/Pamięć wirtualna w Linuxie/Strefy (Zones).md",
+        "AKSO/Systemy Operacyjne/Pamięć wirtualna w Linuxie/Ramki (Frames).md",
+        "AKSO/Systemy Operacyjne/Pamięć wirtualna w Linuxie/Wielopoziomowe tablice stron (Linux).md",
+        "AKSO/Systemy Operacyjne/Pamięć wirtualna w Linuxie/Wirtualna przestrzeń adresowa.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "AKSO/Systemy Operacyjne/Urządzenia wejścia-wyjścia": {
+      "children": [
+        "AKSO/Systemy Operacyjne/Urządzenia wejścia-wyjścia/Urządzenia wejścia-wyjścia.md",
+        "AKSO/Systemy Operacyjne/Urządzenia wejścia-wyjścia/I-O Devices.md",
+        "AKSO/Systemy Operacyjne/Urządzenia wejścia-wyjścia/Poziomy abstrakcji urządzeń wejścia-wyjścia.md",
+        "AKSO/Systemy Operacyjne/Urządzenia wejścia-wyjścia/Urządzenia blokowe i znakowe.md",
+        "AKSO/Systemy Operacyjne/Urządzenia wejścia-wyjścia/Szybkość transmisji danych.md"
       ],
       "sortOrder": "custom"
     },
@@ -326,7 +354,25 @@
       "children": [
         "AKSO/Systemy Operacyjne/Zarządzanie pamięcią/Techniki wirtualne/Techniki wirtualne.md",
         "AKSO/Systemy Operacyjne/Zarządzanie pamięcią/Techniki wirtualne/Pamięć wirtualna.md",
-        "AKSO/Systemy Operacyjne/Zarządzanie pamięcią/Techniki wirtualne/Stronicowanie na żądanie (Demand Paging).md"
+        "AKSO/Systemy Operacyjne/Zarządzanie pamięcią/Techniki wirtualne/Stronicowanie na żądanie (Demand Paging).md",
+        "AKSO/Systemy Operacyjne/Zarządzanie pamięcią/Techniki wirtualne/Algorytmy zastępowania stron",
+        "AKSO/Systemy Operacyjne/Zarządzanie pamięcią/Techniki wirtualne/Sztuczki przy wymianie stron.md",
+        "AKSO/Systemy Operacyjne/Zarządzanie pamięcią/Techniki wirtualne/Zasięg zastępowania stron (Globalne vs Lokalne).md",
+        "AKSO/Systemy Operacyjne/Zarządzanie pamięcią/Techniki wirtualne/Przydział ramek.md",
+        "AKSO/Systemy Operacyjne/Zarządzanie pamięcią/Techniki wirtualne/Migotanie stron (Thrashing).md",
+        "AKSO/Systemy Operacyjne/Zarządzanie pamięcią/Techniki wirtualne/Model zbioru roboczego (Working Set Model).md",
+        "AKSO/Systemy Operacyjne/Zarządzanie pamięcią/Techniki wirtualne/Inne techniki wykorzystujące pamięć wirtualną.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "AKSO/Systemy Operacyjne/Zarządzanie pamięcią/Techniki wirtualne/Algorytmy zastępowania stron": {
+      "children": [
+        "AKSO/Systemy Operacyjne/Zarządzanie pamięcią/Techniki wirtualne/Algorytmy zastępowania stron/Algorytmy zastępowania stron.md",
+        "AKSO/Systemy Operacyjne/Zarządzanie pamięcią/Techniki wirtualne/Algorytmy zastępowania stron/FIFO.md",
+        "AKSO/Systemy Operacyjne/Zarządzanie pamięcią/Techniki wirtualne/Algorytmy zastępowania stron/Algorytm optymalny (OPT).md",
+        "AKSO/Systemy Operacyjne/Zarządzanie pamięcią/Techniki wirtualne/Algorytmy zastępowania stron/LRU (Least Recently Used).md",
+        "AKSO/Systemy Operacyjne/Zarządzanie pamięcią/Techniki wirtualne/Algorytmy zastępowania stron/Inne algorytmy wymiany (LFU, MFU).md",
+        "AKSO/Systemy Operacyjne/Zarządzanie pamięcią/Techniki wirtualne/Algorytmy zastępowania stron/Algorytm WSClock (Working Set Clock).md"
       ],
       "sortOrder": "custom"
     },
@@ -358,7 +404,9 @@
         "AM/Szeregi potęgowe",
         "AM/Całka",
         "AM/AM.md",
-        "AM/Całki niewłaściwe"
+        "AM/Całki niewłaściwe",
+        "AM/Przed egzaminem.md",
+        "AM/Nierówność Holdera dla całek.md"
       ],
       "sortOrder": "custom"
     },
@@ -419,7 +467,14 @@
     },
     "AM/Całka/Geometryczne zastosowania całki": {
       "children": [
-        "AM/Całka/Geometryczne zastosowania całki/Geometryczne zastosowania całki.md"
+        "AM/Całka/Geometryczne zastosowania całki/Geometryczne zastosowania całki.md",
+        "AM/Całka/Geometryczne zastosowania całki/Łamana wpisana w krzywą.md",
+        "AM/Całka/Geometryczne zastosowania całki/Długość łamanej.md",
+        "AM/Całka/Geometryczne zastosowania całki/Długość krzywej.md",
+        "AM/Całka/Geometryczne zastosowania całki/Wzór na długość krzywej.md",
+        "AM/Całka/Geometryczne zastosowania całki/Długość wykresu funkcji.md",
+        "AM/Całka/Geometryczne zastosowania całki/Objętość bryły obrotowej. Pole powierzchni obrotowej.md",
+        "AM/Całka/Geometryczne zastosowania całki/Twierdzenie Archimedesa.md"
       ],
       "sortOrder": "custom"
     },
@@ -850,7 +905,8 @@
         "GAL/Przekształcenia samosprzężone. Twierdzenie spektralne",
         "GAL/Iloczyn hermitowski. Przestrzenie i przekształcenia unitarne",
         "GAL/Przestrzenie dwuliniowe i ich bazy prostopadłe",
-        "GAL/Kongruentność macierzy rzeczywistych i zespolonych"
+        "GAL/Kongruentność macierzy rzeczywistych i zespolonych",
+        "GAL/Formy kwadratowe"
       ],
       "sortOrder": "custom"
     },
@@ -917,13 +973,35 @@
       ],
       "sortOrder": "custom"
     },
+    "GAL/Formy kwadratowe": {
+      "children": [
+        "GAL/Formy kwadratowe/Formy kwadratowe.md",
+        "GAL/Formy kwadratowe/Definicja formy kwadratowej.md",
+        "GAL/Formy kwadratowe/Wnioski o formach kwadratowych.md",
+        "GAL/Formy kwadratowe/Postać diagonalna formy kwadratowej.md",
+        "GAL/Formy kwadratowe/Jednoznaczność formy kwadratowej.md",
+        "GAL/Formy kwadratowe/Fakty o macierzy formy kwadratowej.md",
+        "GAL/Formy kwadratowe/Sposoby na diagonalizajcę formy kwadratowej.md",
+        "GAL/Formy kwadratowe/Równoważność form kwadratowych.md",
+        "GAL/Formy kwadratowe/Twierdzenie Lagrange'a.md",
+        "GAL/Formy kwadratowe/Rząd formy kwadratowej.md",
+        "GAL/Formy kwadratowe/Określoność formy kwadratowej.md"
+      ],
+      "sortOrder": "custom"
+    },
     "GAL/Iloczyn hermitowski. Przestrzenie i przekształcenia unitarne": {
       "children": [
         "GAL/Iloczyn hermitowski. Przestrzenie i przekształcenia unitarne/Iloczyn hermitowski. Przestrzenie i przekształcenia unitarne.md",
         "GAL/Iloczyn hermitowski. Przestrzenie i przekształcenia unitarne/Forma półtoraliniowa, iloczyn hermitowski, przestrzeń unitarna.md",
         "GAL/Iloczyn hermitowski. Przestrzenie i przekształcenia unitarne/Wzór na formę półtoraliniową.md",
         "GAL/Iloczyn hermitowski. Przestrzenie i przekształcenia unitarne/Wektory prostopadłe (C).md",
-        "GAL/Iloczyn hermitowski. Przestrzenie i przekształcenia unitarne/Układ prostopadły.md"
+        "GAL/Iloczyn hermitowski. Przestrzenie i przekształcenia unitarne/Układ prostopadły.md",
+        "GAL/Iloczyn hermitowski. Przestrzenie i przekształcenia unitarne/Norma.md",
+        "GAL/Iloczyn hermitowski. Przestrzenie i przekształcenia unitarne/Uogólnienie znanych nierówności w przestrzeni z iloczynem hermitowskim.md",
+        "GAL/Iloczyn hermitowski. Przestrzenie i przekształcenia unitarne/Sprzężenie hermitowskie i macierz hermitowska.md",
+        "GAL/Iloczyn hermitowski. Przestrzenie i przekształcenia unitarne/Endomorfizm samosprzężony.md",
+        "GAL/Iloczyn hermitowski. Przestrzenie i przekształcenia unitarne/Przekształcenia unitarne i macierz unitarna.md",
+        "GAL/Iloczyn hermitowski. Przestrzenie i przekształcenia unitarne/Wartości własne endomorfizmu unitarnego.md"
       ],
       "sortOrder": "custom"
     },
@@ -938,6 +1016,7 @@
         "GAL/Izometrie liniowe i afiniczne. Macierze ortogonalne/Izometrie w 2D i 3D.md",
         "GAL/Izometrie liniowe i afiniczne. Macierze ortogonalne/Wyznacznik izometrii i wartości własne.md",
         "GAL/Izometrie liniowe i afiniczne. Macierze ortogonalne/Izometria przestrzeni euklidesowej afinicznej.md",
+        "GAL/Izometrie liniowe i afiniczne. Macierze ortogonalne/Macierz pochodnej izometrii afinicznej.md",
         "GAL/Izometrie liniowe i afiniczne. Macierze ortogonalne/Zachowywanie odległości punktów.md",
         "GAL/Izometrie liniowe i afiniczne. Macierze ortogonalne/Twierdzenie Mazura-Ulama.md"
       ],
@@ -947,8 +1026,10 @@
       "children": [
         "GAL/Kongruentność macierzy rzeczywistych i zespolonych/Kongruentność macierzy rzeczywistych i zespolonych.md",
         "GAL/Kongruentność macierzy rzeczywistych i zespolonych/Kanoniczna postać macierzy formy dwuliniowej symetrycznej.md",
-        "GAL/Kongruentność macierzy rzeczywistych i zespolonych/Twierdzenie Sylvestera o bbezwładności (inercji).md",
-        "GAL/Kongruentność macierzy rzeczywistych i zespolonych/Sygnatura rzeczywistej formy dwuliniowej.md"
+        "GAL/Kongruentność macierzy rzeczywistych i zespolonych/Twierdzenie Sylvestera o bezwładności (inercji).md",
+        "GAL/Kongruentność macierzy rzeczywistych i zespolonych/Sygnatura rzeczywistej formy dwuliniowej.md",
+        "GAL/Kongruentność macierzy rzeczywistych i zespolonych/Wniosek o kongruencji macierzy rzeczywistych.md",
+        "GAL/Kongruentność macierzy rzeczywistych i zespolonych/Twierdzenie Jacobiego.md"
       ],
       "sortOrder": "custom"
     },
@@ -1018,7 +1099,7 @@
     },
     "GAL/Przekształcenia afiniczne": {
       "children": [
-        "GAL/Przekształcenia afiniczne/Definicja przekształcenia afinicznego'.md",
+        "GAL/Przekształcenia afiniczne/Definicja przekształcenia afinicznego.md",
         "GAL/Przekształcenia afiniczne/Izomorfizm afiniczny.md",
         "GAL/Przekształcenia afiniczne/Jednoznaczność przekształcenia afinicznego na bazie punktowej.md",
         "GAL/Przekształcenia afiniczne/Klasy przekształceń afinicznych.md",
@@ -1034,7 +1115,7 @@
         "GAL/Przekształcenia samosprzężone. Twierdzenie spektralne/Endomorfizm samosprzężony.md",
         "GAL/Przekształcenia samosprzężone. Twierdzenie spektralne/Macierze endomorfizmów samosprzężonych.md",
         "GAL/Przekształcenia samosprzężone. Twierdzenie spektralne/Dopełnienie podprzestrzeni phi-niezmienniczej jest phi-niezmiennicze.md",
-        "GAL/Przekształcenia samosprzężone. Twierdzenie spektralne/Wektory własne przekształcenia samosprzężonego o różnych w.w. są prostopadłe.md",
+        "GAL/Przekształcenia samosprzężone. Twierdzenie spektralne/Wektory własne przekształcenia samosprzężonego o różnych wartościach własnych są prostopadłe.md",
         "GAL/Przekształcenia samosprzężone. Twierdzenie spektralne/Twierdzenie o rozkładzie macierzy symetrycznej.md",
         "GAL/Przekształcenia samosprzężone. Twierdzenie spektralne/Twierdzenie spektralne (R).md",
         "GAL/Przekształcenia samosprzężone. Twierdzenie spektralne/Fakty o macierzach symetrycznych.md"
@@ -1126,10 +1207,12 @@
         "GAL/Przestrzenie dwuliniowe i ich bazy prostopadłe/Przestrzeń dwuliniowa.md",
         "GAL/Przestrzenie dwuliniowe i ich bazy prostopadłe/Wektory prostopadłe i izotropowe.md",
         "GAL/Przestrzenie dwuliniowe i ich bazy prostopadłe/Przestrzeń i forma nieosobliwa, całkowicie zdegenerowana.md",
-        "GAL/Przestrzenie dwuliniowe i ich bazy prostopadłe/Rząd przestrzeni.md",
+        "GAL/Przestrzenie dwuliniowe i ich bazy prostopadłe/Rząd przestrzeni i kilka faktów.md",
         "GAL/Przestrzenie dwuliniowe i ich bazy prostopadłe/Twierdzenie o podprzestrzeni nieosobliwej.md",
-        "GAL/Przestrzenie dwuliniowe i ich bazy prostopadłe/Układ prostopadły wektorów nieizotropowych jest lin. niezależny.md",
-        "GAL/Przestrzenie dwuliniowe i ich bazy prostopadłe/Twierdzenie o bazie prostopadłej (formy dwuliniowej).md"
+        "GAL/Przestrzenie dwuliniowe i ich bazy prostopadłe/Układ prostopadły wektorów nieizotropowych jest liniowo niezależny.md",
+        "GAL/Przestrzenie dwuliniowe i ich bazy prostopadłe/Twierdzenie o bazie prostopadłej formy dwuliniowej.md",
+        "GAL/Przestrzenie dwuliniowe i ich bazy prostopadłe/Wyznaczanie bazy prostopadłej nad ciałem charakterystyki różnej od 2.md",
+        "GAL/Przestrzenie dwuliniowe i ich bazy prostopadłe/Dopełnienie układu prostopadłego wektorów nieizotropowych do bazy ortogonalnej.md"
       ],
       "sortOrder": "custom"
     },
@@ -1367,7 +1450,25 @@
         "Images/Pasted image 20260531215059.png",
         "Images/Pasted image 20260601184958.png",
         "Images/Pasted image 20260601185621.png",
-        "Images/Pasted image 20260601191307.png"
+        "Images/Pasted image 20260601191307.png",
+        "Images/Pasted image 20260601192502.png",
+        "Images/Pasted image 20260602082517.png",
+        "Images/Pasted image 20260602082530.png",
+        "Images/Pasted image 20260602082656.png",
+        "Images/Pasted image 20260602082705.png",
+        "Images/Pasted image 20260602083004.png",
+        "Images/Pasted image 20260602083033.png",
+        "Images/Pasted image 20260602092454.png",
+        "Images/Pasted image 20260602092500.png",
+        "Images/Pasted image 20260603075810.png",
+        "Images/Pasted image 20260603075901.png",
+        "Images/Screencast from 2026-05-13 20-11-39 1.webm",
+        "Images/Screencast from 2026-06-03 09-28-32.webm",
+        "Images/Screencast from 2026-06-03 18-46-04.webm",
+        "Images/Pasted image 20260604094512.png",
+        "Images/Pasted image 20260604164929.png",
+        "Images/Screencast from 2026-06-04 20-24-37.webm",
+        "Images/Pasted image 20260605214947.png"
       ],
       "sortOrder": "custom"
     },
@@ -1379,7 +1480,8 @@
         "JAiO/Maszyna Turinga",
         "JAiO/JAiO.md",
         "JAiO/Nierozstrzygalność, problem stopu",
-        "JAiO/Teoria złożoności"
+        "JAiO/Teoria złożoności",
+        "JAiO/Potencjalne rzeczy na egzamin.md"
       ],
       "sortOrder": "custom"
     },

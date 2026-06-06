@@ -5,7 +5,7 @@ Dla każdego języka $L \subseteq \Sigma ^*$ następujące warunki są równowa�
 
 *Dowód.*
 $(2) \implies (1)$ DFA to szczególny przypadek NFA.
-$(1) \implies (2)$ Niech $\mathcal A = \langle \Sigma, Q, I, F, \delta \rangle$. Konstruujemy tak zwany automat potęgowy $\mathcal B$, w którym stanami będą podzbiory stanów automatu $\mathcal A$. Zdefiniujmy
+$(1) \implies (2)$ Niech $\mathcal A = \langle \Sigma, Q, I, F, \delta \rangle$. Konstruujemy tak zwany **automat potęgowy** $\mathcal B$, w którym stanami będą podzbiory stanów automatu $\mathcal A$. Zdefiniujmy
 $$\mathcal B = \langle \Sigma, Q_\mathcal B, I_\mathcal B, F_\mathcal B, \delta_\mathcal B \rangle$$
 gdzie
 * $Q_\mathcal B = P(Q)$

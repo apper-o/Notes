@@ -2,7 +2,7 @@ Niech $f : [a, \infty) \to \R$ będzie funkcją ciągłą. Jeśli istnieje sko�
 $$\lim_{y\to \infty} \int_a^y f(x)dx$$
 to nazywamy ją całką niewłaściwą funkcji $f$ na przedziale $[a, \infty)$ i oznaczamy
 $$\int _a^\infty f(x) dx$$
-Mówimy wtedy, że całka niewłaściwa $f$ na $[a, \infty)$ jest zbieżna. Jeśli granica nie istnieje, to mówimy, że całka $\int_a^\infty f(x)dx$ jest rozbieżna. 
+Mówimy wtedy, że całka niewłaściwa $f$ na $[a, \infty)$ jest zbieżna. Jeśli granica nie istnieje, to mówimy, że całka $\int_a^\infty f(x)dx$ jest rozbieżna.
 Analogicznie definiujemy całkę niewłaściwą funkcji $f : (-\infty, a] \to \R$, a także dla funkcji całkowalnych w sensie Riemanna.
 ### Przykłady
 >[!example] Przykład 1
