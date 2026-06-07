@@ -1,17 +1,19 @@
-## 1. Architektura komputera
-Definiuje logiczny punkt widzenia systemu, czyli "co" komputer robi z perspektywy programisty. Stanowi ona kontrakt między twórcą sprzętu a twórcą oprogramowania (**Instruction Set Architecture - ISA**).
-- **Atrybuty widzialne dla programisty:** Zbiór instrukcji, liczba bitów używana do reprezentacji danych, mechanizmy wejścia-wyjścia, techniki adresowania pamięci.
-- **Wpływ na programowanie:** Architektura bezpośrednio determinuje, jak pisany jest kod niskopoziomowy (np. w Assemblerze).
-- **Trwałość:** Jest stabilna w czasie. Standardy takie jak x86 czy ARM trwają dziesięciolecia, pozwalając na uruchamianie starego oprogramowania na nowym sprzęcie (kompatybilność wsteczna).
-
-## 2. Organizacja komputera (Organization)
-
-Dotyczy fizycznej implementacji architektury, czyli tego, "jak" dany system został zbudowany. Często nazywana **mikroarchitekturą**.
+### Architektura Komputera
+**Architektura komputera** to logiczny projekt systemu. Określa **co** komputer potrafi zrobić, ignorując szczegóły tego, jak fizycznie został zbudowany.
+##### ISA (Instruction Set Architecture)
+ISA to oficjalny **kontrakt** łączący programistę i inżyniera sprzętu. Działa jak uniwersalna instrukcja obsługi procesora:
+- **Z perspektywy programisty:** To spis reguł i narzędzi. Mówi Ci, jakie masz do dyspozycji rejestry (szufladki na dane), jak adresować pamięć, ile bitów ma słowo procesora oraz jaki zestaw instrukcji (komend) masz do wyboru, pisząc kod w Asemblerze.
+- **Z perspektywy twórcy sprzętu:** To specyfikacja techniczna. Inżynier musi tak zaprojektować fizyczne obwody i tranzystory, aby procesor bezbłędnie wykonywał każdą komendę z tej instrukcji.
+##### Skutki
+- **Bezpośredni wpływ na kod:** Architektura determinuje strukturę programów niskopoziomowych. Nie musisz wiedzieć, ile nanometrów mają tranzystory w procesorze, ale musisz znać jego ISA, by napisać na niego działający program.
+- **Trwałość (Kompatybilność wsteczna):** Fizyczna budowa procesorów zmienia się co roku, ale ich ISA pozostaje stabilna przez dekady. Dzięki temu, że architektury takie jak x86 czy ARM są niezmiennym kontraktem, program napisany 15 lat temu uruchomi się na dzisiejszym, wielokrotnie szybszym procesorze.
+### Organizacja komputera (Organization)
+Dotyczy fizycznej implementacji architektury, czyli tego, **jak został zbudowany** dany system. Często nazywana **mikroarchitekturą**.
 - **Sposób realizacji:** Obejmuje szczegóły techniczne, które są zazwyczaj niewidoczne dla programisty wysokiego poziomu.
 - **Elementy składowe:** Sygnały sterujące, interfejsy między komputerem a urządzeniami peryferyjnymi, technologia pamięci, częstotliwość taktowania zegara, liczba jednostek wykonawczych (ALU).
 - **Dynamika zmian:** Zmienia się bardzo szybko wraz z postępem technologicznym (np. przejście na niższy proces technologiczny, zwiększenie pamięci Cache, wprowadzenie nowej szyny danych).
 
-## Porównanie (Zasada rozróżnienia)
+### Porównanie (Zasada rozróżnienia)
 
 | **Cecha**     | **Architektura**                | **Organizacja**                                          |
 | ------------- | ------------------------------- | -------------------------------------------------------- |

@@ -5,6 +5,5 @@
 #### [[Architektura Harwardzka]]
 
 
-
 #### [[CISC vs RISC]]
 

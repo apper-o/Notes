@@ -15,21 +15,17 @@
     },
     "AKSO": {
       "children": [
+        "AKSO/Assembler i komendy Linuxowe",
         "AKSO/Architektura Komputerów",
-        "AKSO/Assembler",
         "AKSO/Systemy Operacyjne",
-        "AKSO/AKSO.md",
-        "AKSO/fork().md",
-        "AKSO/wait().md",
-        "AKSO/exec().md",
-        "AKSO/exit().md"
+        "AKSO/AKSO.md"
       ],
       "sortOrder": "custom"
     },
     "AKSO/Architektura Komputerów": {
       "children": [
-        "AKSO/Architektura Komputerów/Architektura von Neumanna",
         "AKSO/Architektura Komputerów/Pojęcia wstępne",
+        "AKSO/Architektura Komputerów/Architektura von Neumanna",
         "AKSO/Architektura Komputerów/Architektura Harwardzka.md",
         "AKSO/Architektura Komputerów/Architektura Komputerów.md",
         "AKSO/Architektura Komputerów/CISC vs RISC.md",
@@ -65,139 +61,143 @@
     },
     "AKSO/Architektura Komputerów/Pojęcia wstępne": {
       "children": [
-        "AKSO/Architektura Komputerów/Pojęcia wstępne/Architektura a organizacja komputera.md",
-        "AKSO/Architektura Komputerów/Pojęcia wstępne/Hierarchia pamięci.md",
         "AKSO/Architektura Komputerów/Pojęcia wstępne/Podstawowe jednostki danych.md",
-        "AKSO/Architektura Komputerów/Pojęcia wstępne/Pojęcia wstępne.md",
         "AKSO/Architektura Komputerów/Pojęcia wstępne/Słowo maszynowe.md",
-        "AKSO/Architektura Komputerów/Pojęcia wstępne/Szyna danych i szyna adresowa.md"
+        "AKSO/Architektura Komputerów/Pojęcia wstępne/Szyna danych i szyna adresowa.md",
+        "AKSO/Architektura Komputerów/Pojęcia wstępne/Hierarchia pamięci.md",
+        "AKSO/Architektura Komputerów/Pojęcia wstępne/Architektura a organizacja komputera.md",
+        "AKSO/Architektura Komputerów/Pojęcia wstępne/Pojęcia wstępne.md"
       ],
       "sortOrder": "custom"
     },
-    "AKSO/Assembler": {
+    "AKSO/Assembler i komendy Linuxowe": {
       "children": [
-        "AKSO/Assembler/Application Binary Interface",
-        "AKSO/Assembler/Wstęp",
-        "AKSO/Assembler/Zestaw rozkazów",
-        "AKSO/Assembler/Assembler.md"
+        "AKSO/Assembler i komendy Linuxowe/fork().md",
+        "AKSO/Assembler i komendy Linuxowe/wait().md",
+        "AKSO/Assembler i komendy Linuxowe/exec().md",
+        "AKSO/Assembler i komendy Linuxowe/exit().md",
+        "AKSO/Assembler i komendy Linuxowe/Application Binary Interface",
+        "AKSO/Assembler i komendy Linuxowe/Wstęp",
+        "AKSO/Assembler i komendy Linuxowe/Zestaw rozkazów",
+        "AKSO/Assembler i komendy Linuxowe/Assembler i komendy Linuxowe.md"
       ],
       "sortOrder": "custom"
     },
-    "AKSO/Assembler/Application Binary Interface": {
+    "AKSO/Assembler i komendy Linuxowe/Application Binary Interface": {
       "children": [
-        "AKSO/Assembler/Application Binary Interface/Application Binary Interface.md",
-        "AKSO/Assembler/Application Binary Interface/Łączenie plików C + Assembly.md",
-        "AKSO/Assembler/Application Binary Interface/Przekazywanie argumentów.md",
-        "AKSO/Assembler/Application Binary Interface/Wyrównywanie stosu.md",
-        "AKSO/Assembler/Application Binary Interface/Zarządzanie rejestrami.md",
-        "AKSO/Assembler/Application Binary Interface/Zwracanie wartości.md"
+        "AKSO/Assembler i komendy Linuxowe/Application Binary Interface/Application Binary Interface.md",
+        "AKSO/Assembler i komendy Linuxowe/Application Binary Interface/Łączenie plików C + Assembly.md",
+        "AKSO/Assembler i komendy Linuxowe/Application Binary Interface/Przekazywanie argumentów.md",
+        "AKSO/Assembler i komendy Linuxowe/Application Binary Interface/Wyrównywanie stosu.md",
+        "AKSO/Assembler i komendy Linuxowe/Application Binary Interface/Zarządzanie rejestrami.md",
+        "AKSO/Assembler i komendy Linuxowe/Application Binary Interface/Zwracanie wartości.md"
       ],
       "sortOrder": "custom"
     },
-    "AKSO/Assembler/Wstęp": {
+    "AKSO/Assembler i komendy Linuxowe/Wstęp": {
       "children": [
-        "AKSO/Assembler/Wstęp/Rejestry procesora",
-        "AKSO/Assembler/Wstęp/Tryby adresowania w x86",
-        "AKSO/Assembler/Wstęp/Kod maszynowy, a Assembler.md",
-        "AKSO/Assembler/Wstęp/Konwencje notacyjne.md",
-        "AKSO/Assembler/Wstęp/Wstęp.md"
+        "AKSO/Assembler i komendy Linuxowe/Wstęp/Rejestry procesora",
+        "AKSO/Assembler i komendy Linuxowe/Wstęp/Tryby adresowania w x86",
+        "AKSO/Assembler i komendy Linuxowe/Wstęp/Kod maszynowy, a Assembler.md",
+        "AKSO/Assembler i komendy Linuxowe/Wstęp/Konwencje notacyjne.md",
+        "AKSO/Assembler i komendy Linuxowe/Wstęp/Wstęp.md"
       ],
       "sortOrder": "custom"
     },
-    "AKSO/Assembler/Wstęp/Rejestry procesora": {
+    "AKSO/Assembler i komendy Linuxowe/Wstęp/Rejestry procesora": {
       "children": [
-        "AKSO/Assembler/Wstęp/Rejestry procesora/Architektura x86",
-        "AKSO/Assembler/Wstęp/Rejestry procesora/Procesory 8080 i Z80",
-        "AKSO/Assembler/Wstęp/Rejestry procesora/Rejestry procesora.md"
+        "AKSO/Assembler i komendy Linuxowe/Wstęp/Rejestry procesora/Architektura x86",
+        "AKSO/Assembler i komendy Linuxowe/Wstęp/Rejestry procesora/Procesory 8080 i Z80",
+        "AKSO/Assembler i komendy Linuxowe/Wstęp/Rejestry procesora/Rejestry procesora.md"
       ],
       "sortOrder": "custom"
     },
-    "AKSO/Assembler/Wstęp/Rejestry procesora/Architektura x86": {
+    "AKSO/Assembler i komendy Linuxowe/Wstęp/Rejestry procesora/Architektura x86": {
       "children": [
-        "AKSO/Assembler/Wstęp/Rejestry procesora/Architektura x86/Architektura x86.md",
-        "AKSO/Assembler/Wstęp/Rejestry procesora/Architektura x86/Główne cechy architektury x86.md",
-        "AKSO/Assembler/Wstęp/Rejestry procesora/Architektura x86/Nowe rejestry (R8 - R15).md",
-        "AKSO/Assembler/Wstęp/Rejestry procesora/Architektura x86/Rejestry ogólnego przeznaczenia w trybie 64-bitowym.md",
-        "AKSO/Assembler/Wstęp/Rejestry procesora/Architektura x86/Rejestry specjalne.md",
-        "AKSO/Assembler/Wstęp/Rejestry procesora/Architektura x86/Rejestry stanu.md"
+        "AKSO/Assembler i komendy Linuxowe/Wstęp/Rejestry procesora/Architektura x86/Architektura x86.md",
+        "AKSO/Assembler i komendy Linuxowe/Wstęp/Rejestry procesora/Architektura x86/Główne cechy architektury x86.md",
+        "AKSO/Assembler i komendy Linuxowe/Wstęp/Rejestry procesora/Architektura x86/Nowe rejestry (R8 - R15).md",
+        "AKSO/Assembler i komendy Linuxowe/Wstęp/Rejestry procesora/Architektura x86/Rejestry ogólnego przeznaczenia w trybie 64-bitowym.md",
+        "AKSO/Assembler i komendy Linuxowe/Wstęp/Rejestry procesora/Architektura x86/Rejestry specjalne.md",
+        "AKSO/Assembler i komendy Linuxowe/Wstęp/Rejestry procesora/Architektura x86/Rejestry stanu.md"
       ],
       "sortOrder": "custom"
     },
-    "AKSO/Assembler/Wstęp/Rejestry procesora/Procesory 8080 i Z80": {
+    "AKSO/Assembler i komendy Linuxowe/Wstęp/Rejestry procesora/Procesory 8080 i Z80": {
       "children": [
-        "AKSO/Assembler/Wstęp/Rejestry procesora/Procesory 8080 i Z80/Procesory 8080 i Z80.md",
-        "AKSO/Assembler/Wstęp/Rejestry procesora/Procesory 8080 i Z80/Untitled.md"
+        "AKSO/Assembler i komendy Linuxowe/Wstęp/Rejestry procesora/Procesory 8080 i Z80/Procesory 8080 i Z80.md",
+        "AKSO/Assembler i komendy Linuxowe/Wstęp/Rejestry procesora/Procesory 8080 i Z80/Untitled.md"
       ],
       "sortOrder": "custom"
     },
-    "AKSO/Assembler/Wstęp/Tryby adresowania w x86": {
+    "AKSO/Assembler i komendy Linuxowe/Wstęp/Tryby adresowania w x86": {
       "children": [
-        "AKSO/Assembler/Wstęp/Tryby adresowania w x86/Tryb bezpośredni (Direct).md",
-        "AKSO/Assembler/Wstęp/Tryby adresowania w x86/Tryb indeksowany (Indexed).md",
-        "AKSO/Assembler/Wstęp/Tryby adresowania w x86/Tryb natychmiastowy (Immediate).md",
-        "AKSO/Assembler/Wstęp/Tryby adresowania w x86/Tryb pośredni (Indirect).md",
-        "AKSO/Assembler/Wstęp/Tryby adresowania w x86/Tryb pośredni z post lub preinkrementacją rejestrów.md",
-        "AKSO/Assembler/Wstęp/Tryby adresowania w x86/Tryb rejestrowy (Register).md",
-        "AKSO/Assembler/Wstęp/Tryby adresowania w x86/Tryb stosowy (Stack).md",
-        "AKSO/Assembler/Wstęp/Tryby adresowania w x86/Tryby adresowania w x86.md",
-        "AKSO/Assembler/Wstęp/Tryby adresowania w x86/Względem licznika rozkazów.md"
+        "AKSO/Assembler i komendy Linuxowe/Wstęp/Tryby adresowania w x86/Tryb bezpośredni (Direct).md",
+        "AKSO/Assembler i komendy Linuxowe/Wstęp/Tryby adresowania w x86/Tryb indeksowany (Indexed).md",
+        "AKSO/Assembler i komendy Linuxowe/Wstęp/Tryby adresowania w x86/Tryb natychmiastowy (Immediate).md",
+        "AKSO/Assembler i komendy Linuxowe/Wstęp/Tryby adresowania w x86/Tryb pośredni (Indirect).md",
+        "AKSO/Assembler i komendy Linuxowe/Wstęp/Tryby adresowania w x86/Tryb pośredni z post lub preinkrementacją rejestrów.md",
+        "AKSO/Assembler i komendy Linuxowe/Wstęp/Tryby adresowania w x86/Tryb rejestrowy (Register).md",
+        "AKSO/Assembler i komendy Linuxowe/Wstęp/Tryby adresowania w x86/Tryb stosowy (Stack).md",
+        "AKSO/Assembler i komendy Linuxowe/Wstęp/Tryby adresowania w x86/Tryby adresowania w x86.md",
+        "AKSO/Assembler i komendy Linuxowe/Wstęp/Tryby adresowania w x86/Względem licznika rozkazów.md"
       ],
       "sortOrder": "custom"
     },
-    "AKSO/Assembler/Zestaw rozkazów": {
+    "AKSO/Assembler i komendy Linuxowe/Zestaw rozkazów": {
       "children": [
-        "AKSO/Assembler/Zestaw rozkazów/Arytmetyka i operacje na bitach",
-        "AKSO/Assembler/Zestaw rozkazów/Operacje na blokach pamięci",
-        "AKSO/Assembler/Zestaw rozkazów/Przesyłanie danych i stos",
-        "AKSO/Assembler/Zestaw rozkazów/Sterowanie przepływem",
-        "AKSO/Assembler/Zestaw rozkazów/RET.md",
-        "AKSO/Assembler/Zestaw rozkazów/Zestaw rozkazów.md"
+        "AKSO/Assembler i komendy Linuxowe/Zestaw rozkazów/Arytmetyka i operacje na bitach",
+        "AKSO/Assembler i komendy Linuxowe/Zestaw rozkazów/Operacje na blokach pamięci",
+        "AKSO/Assembler i komendy Linuxowe/Zestaw rozkazów/Przesyłanie danych i stos",
+        "AKSO/Assembler i komendy Linuxowe/Zestaw rozkazów/Sterowanie przepływem",
+        "AKSO/Assembler i komendy Linuxowe/Zestaw rozkazów/RET.md",
+        "AKSO/Assembler i komendy Linuxowe/Zestaw rozkazów/Zestaw rozkazów.md"
       ],
       "sortOrder": "custom"
     },
-    "AKSO/Assembler/Zestaw rozkazów/Arytmetyka i operacje na bitach": {
+    "AKSO/Assembler i komendy Linuxowe/Zestaw rozkazów/Arytmetyka i operacje na bitach": {
       "children": [
-        "AKSO/Assembler/Zestaw rozkazów/Arytmetyka i operacje na bitach/Arytmetyka i operacje na bitach.md",
-        "AKSO/Assembler/Zestaw rozkazów/Arytmetyka i operacje na bitach/Dodawanie i odejmowanie (ADD, SUB).md",
-        "AKSO/Assembler/Zestaw rozkazów/Arytmetyka i operacje na bitach/Dodawanie i odejmowanie z przeniesieniem (ADC, SBB).md",
-        "AKSO/Assembler/Zestaw rozkazów/Arytmetyka i operacje na bitach/Dzielenie (DIV, IDIV).md",
-        "AKSO/Assembler/Zestaw rozkazów/Arytmetyka i operacje na bitach/Inkrementacja i dekrementacja (INC, DEC).md",
-        "AKSO/Assembler/Zestaw rozkazów/Arytmetyka i operacje na bitach/main.c",
-        "AKSO/Assembler/Zestaw rozkazów/Arytmetyka i operacje na bitach/math_128.asm",
-        "AKSO/Assembler/Zestaw rozkazów/Arytmetyka i operacje na bitach/Mnożenie bez znaku (MUL).md",
-        "AKSO/Assembler/Zestaw rozkazów/Arytmetyka i operacje na bitach/Mnożenie ze znakiem (IMUL).md",
-        "AKSO/Assembler/Zestaw rozkazów/Arytmetyka i operacje na bitach/Negowanie (NEG).md",
-        "AKSO/Assembler/Zestaw rozkazów/Arytmetyka i operacje na bitach/NOT.md",
-        "AKSO/Assembler/Zestaw rozkazów/Arytmetyka i operacje na bitach/Operacje logiczne (AND, OR, XOR, NOT).md",
-        "AKSO/Assembler/Zestaw rozkazów/Arytmetyka i operacje na bitach/Przesunięcia bitowe (SHL, SHR, SAR).md"
+        "AKSO/Assembler i komendy Linuxowe/Zestaw rozkazów/Arytmetyka i operacje na bitach/Arytmetyka i operacje na bitach.md",
+        "AKSO/Assembler i komendy Linuxowe/Zestaw rozkazów/Arytmetyka i operacje na bitach/Dodawanie i odejmowanie (ADD, SUB).md",
+        "AKSO/Assembler i komendy Linuxowe/Zestaw rozkazów/Arytmetyka i operacje na bitach/Dodawanie i odejmowanie z przeniesieniem (ADC, SBB).md",
+        "AKSO/Assembler i komendy Linuxowe/Zestaw rozkazów/Arytmetyka i operacje na bitach/Dzielenie (DIV, IDIV).md",
+        "AKSO/Assembler i komendy Linuxowe/Zestaw rozkazów/Arytmetyka i operacje na bitach/Inkrementacja i dekrementacja (INC, DEC).md",
+        "AKSO/Assembler i komendy Linuxowe/Zestaw rozkazów/Arytmetyka i operacje na bitach/main.c",
+        "AKSO/Assembler i komendy Linuxowe/Zestaw rozkazów/Arytmetyka i operacje na bitach/math_128.asm",
+        "AKSO/Assembler i komendy Linuxowe/Zestaw rozkazów/Arytmetyka i operacje na bitach/Mnożenie bez znaku (MUL).md",
+        "AKSO/Assembler i komendy Linuxowe/Zestaw rozkazów/Arytmetyka i operacje na bitach/Mnożenie ze znakiem (IMUL).md",
+        "AKSO/Assembler i komendy Linuxowe/Zestaw rozkazów/Arytmetyka i operacje na bitach/Negowanie (NEG).md",
+        "AKSO/Assembler i komendy Linuxowe/Zestaw rozkazów/Arytmetyka i operacje na bitach/NOT.md",
+        "AKSO/Assembler i komendy Linuxowe/Zestaw rozkazów/Arytmetyka i operacje na bitach/Operacje logiczne (AND, OR, XOR, NOT).md",
+        "AKSO/Assembler i komendy Linuxowe/Zestaw rozkazów/Arytmetyka i operacje na bitach/Przesunięcia bitowe (SHL, SHR, SAR).md"
       ],
       "sortOrder": "custom"
     },
-    "AKSO/Assembler/Zestaw rozkazów/Operacje na blokach pamięci": {
+    "AKSO/Assembler i komendy Linuxowe/Zestaw rozkazów/Operacje na blokach pamięci": {
       "children": [
-        "AKSO/Assembler/Zestaw rozkazów/Operacje na blokach pamięci/Operacje łańcuchowe.md",
-        "AKSO/Assembler/Zestaw rozkazów/Operacje na blokach pamięci/Operacje na blokach pamięci.md"
+        "AKSO/Assembler i komendy Linuxowe/Zestaw rozkazów/Operacje na blokach pamięci/Operacje łańcuchowe.md",
+        "AKSO/Assembler i komendy Linuxowe/Zestaw rozkazów/Operacje na blokach pamięci/Operacje na blokach pamięci.md"
       ],
       "sortOrder": "custom"
     },
-    "AKSO/Assembler/Zestaw rozkazów/Przesyłanie danych i stos": {
+    "AKSO/Assembler i komendy Linuxowe/Zestaw rozkazów/Przesyłanie danych i stos": {
       "children": [
-        "AKSO/Assembler/Zestaw rozkazów/Przesyłanie danych i stos/LEA.md",
-        "AKSO/Assembler/Zestaw rozkazów/Przesyłanie danych i stos/MOV.md",
-        "AKSO/Assembler/Zestaw rozkazów/Przesyłanie danych i stos/Przesyłanie danych i stos.md",
-        "AKSO/Assembler/Zestaw rozkazów/Przesyłanie danych i stos/Przesyłanie danych z konwersją rozmiaru.md",
-        "AKSO/Assembler/Zestaw rozkazów/Przesyłanie danych i stos/Stos.md"
+        "AKSO/Assembler i komendy Linuxowe/Zestaw rozkazów/Przesyłanie danych i stos/LEA.md",
+        "AKSO/Assembler i komendy Linuxowe/Zestaw rozkazów/Przesyłanie danych i stos/MOV.md",
+        "AKSO/Assembler i komendy Linuxowe/Zestaw rozkazów/Przesyłanie danych i stos/Przesyłanie danych i stos.md",
+        "AKSO/Assembler i komendy Linuxowe/Zestaw rozkazów/Przesyłanie danych i stos/Przesyłanie danych z konwersją rozmiaru.md",
+        "AKSO/Assembler i komendy Linuxowe/Zestaw rozkazów/Przesyłanie danych i stos/Stos.md"
       ],
       "sortOrder": "custom"
     },
-    "AKSO/Assembler/Zestaw rozkazów/Sterowanie przepływem": {
+    "AKSO/Assembler i komendy Linuxowe/Zestaw rozkazów/Sterowanie przepływem": {
       "children": [
-        "AKSO/Assembler/Zestaw rozkazów/Sterowanie przepływem/Instrukcje warunkowe.md",
-        "AKSO/Assembler/Zestaw rozkazów/Sterowanie przepływem/Modyfikacja flag, TEST, CMP.md",
-        "AKSO/Assembler/Zestaw rozkazów/Sterowanie przepływem/Rotacje bitowe (ROL, ROR, RCL, RCR).md",
-        "AKSO/Assembler/Zestaw rozkazów/Sterowanie przepływem/Skok bezwarunkowy JMP.md",
-        "AKSO/Assembler/Zestaw rozkazów/Sterowanie przepływem/Skoki warunkowe.md",
-        "AKSO/Assembler/Zestaw rozkazów/Sterowanie przepływem/Sterowanie przepływem.md"
+        "AKSO/Assembler i komendy Linuxowe/Zestaw rozkazów/Sterowanie przepływem/Instrukcje warunkowe.md",
+        "AKSO/Assembler i komendy Linuxowe/Zestaw rozkazów/Sterowanie przepływem/Modyfikacja flag, TEST, CMP.md",
+        "AKSO/Assembler i komendy Linuxowe/Zestaw rozkazów/Sterowanie przepływem/Rotacje bitowe (ROL, ROR, RCL, RCR).md",
+        "AKSO/Assembler i komendy Linuxowe/Zestaw rozkazów/Sterowanie przepływem/Skok bezwarunkowy JMP.md",
+        "AKSO/Assembler i komendy Linuxowe/Zestaw rozkazów/Sterowanie przepływem/Skoki warunkowe.md",
+        "AKSO/Assembler i komendy Linuxowe/Zestaw rozkazów/Sterowanie przepływem/Sterowanie przepływem.md"
       ],
       "sortOrder": "custom"
     },
@@ -234,7 +234,27 @@
         "AKSO/Systemy Operacyjne/Urządzenia wejścia-wyjścia/I-O Devices.md",
         "AKSO/Systemy Operacyjne/Urządzenia wejścia-wyjścia/Poziomy abstrakcji urządzeń wejścia-wyjścia.md",
         "AKSO/Systemy Operacyjne/Urządzenia wejścia-wyjścia/Urządzenia blokowe i znakowe.md",
-        "AKSO/Systemy Operacyjne/Urządzenia wejścia-wyjścia/Szybkość transmisji danych.md"
+        "AKSO/Systemy Operacyjne/Urządzenia wejścia-wyjścia/Szybkość transmisji danych.md",
+        "AKSO/Systemy Operacyjne/Urządzenia wejścia-wyjścia/Rodzaje dostępu do urządzeń.md",
+        "AKSO/Systemy Operacyjne/Urządzenia wejścia-wyjścia/Rodzaj komunikacji (Synchroniczna i Asynchroniczna).md",
+        "AKSO/Systemy Operacyjne/Urządzenia wejścia-wyjścia/Sposób współdzielenia urządzeń.md",
+        "AKSO/Systemy Operacyjne/Urządzenia wejścia-wyjścia/Obsługa urządzeń przez SO.md",
+        "AKSO/Systemy Operacyjne/Urządzenia wejścia-wyjścia/Geometria i parametry dysku (HDD).md",
+        "AKSO/Systemy Operacyjne/Urządzenia wejścia-wyjścia/Sposoby upakowania danych na nośnikach wirujących.md",
+        "AKSO/Systemy Operacyjne/Urządzenia wejścia-wyjścia/Adresowanie dysków.md",
+        "AKSO/Systemy Operacyjne/Urządzenia wejścia-wyjścia/Planowanie dostępu do dysku (I-O Scheduling).md",
+        "AKSO/Systemy Operacyjne/Urządzenia wejścia-wyjścia/FCFS (First Come First Served).md",
+        "AKSO/Systemy Operacyjne/Urządzenia wejścia-wyjścia/SSTF (Shortest Seek Time First).md",
+        "AKSO/Systemy Operacyjne/Urządzenia wejścia-wyjścia/SCAN (Algorytm windy).md",
+        "AKSO/Systemy Operacyjne/Urządzenia wejścia-wyjścia/C-SCAN (Circular SCAN).md",
+        "AKSO/Systemy Operacyjne/Urządzenia wejścia-wyjścia/LOOK i C-LOOK.md",
+        "AKSO/Systemy Operacyjne/Urządzenia wejścia-wyjścia/Kryteria wyboru strategii planowania dysku.md",
+        "AKSO/Systemy Operacyjne/Urządzenia wejścia-wyjścia/Miejsce szeregowania - SO czy Konroler?.md",
+        "AKSO/Systemy Operacyjne/Urządzenia wejścia-wyjścia/Formatowanie dysku.md",
+        "AKSO/Systemy Operacyjne/Urządzenia wejścia-wyjścia/Podłączenie urządzenia z komputerem - Warstwa sprzętowa.md",
+        "AKSO/Systemy Operacyjne/Urządzenia wejścia-wyjścia/Metody komunikacji procesora z urządzeniami.md",
+        "AKSO/Systemy Operacyjne/Urządzenia wejścia-wyjścia/Podprogramy obsługi przerwań (ISR).md",
+        "AKSO/Systemy Operacyjne/Urządzenia wejścia-wyjścia/Untitled.md"
       ],
       "sortOrder": "custom"
     },
@@ -1468,7 +1488,16 @@
         "Images/Pasted image 20260604094512.png",
         "Images/Pasted image 20260604164929.png",
         "Images/Screencast from 2026-06-04 20-24-37.webm",
-        "Images/Pasted image 20260605214947.png"
+        "Images/Pasted image 20260605214947.png",
+        "Images/Screencast from 2026-06-06 19-23-42.webm",
+        "Images/Screencast from 2026-06-07 05-55-39.webm",
+        "Images/Screencast from 2026-06-07 06-05-23.webm",
+        "Images/Pasted image 20260607070755.png",
+        "Images/Pasted image 20260607071334.png",
+        "Images/Pasted image 20260607071912.png",
+        "Images/Pasted image 20260607071924.png",
+        "Images/Pasted image 20260607072303.png",
+        "Images/Pasted image 20260607085620.png"
       ],
       "sortOrder": "custom"
     },
@@ -1717,7 +1746,8 @@
         "PO/Java OOP/Organizacja i struktura kodu",
         "PO/Java OOP/Wyjątki (Exceptions)",
         "PO/Java OOP/Generics",
-        "PO/Java OOP/Kolekcje (Collections)"
+        "PO/Java OOP/Kolekcje (Collections)",
+        "PO/Java OOP/Lambda function.md"
       ],
       "sortOrder": "custom"
     },

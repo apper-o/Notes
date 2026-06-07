@@ -6,7 +6,7 @@ Rozwiązaniem tego problemu jest klasa `ArrayList` (z pakietu `java.util`).
 - **Ograniczenie (Tylko typy referencyjne):** Jako klasa generyczna, `ArrayList` nie może przechowywać typów prostych (jak `int`, `double`). Należy używać klas opakowujących (np. `Integer`, `Double`).
 ## 2. Inicjalizacja (Tworzenie obiektu)
 Aby użyć tej klasy, należy ją najpierw zaimportować: `import java.util.ArrayList;`.
-Masz trzy główne sposoby tworzenia instancji:
+Trzy główne sposoby tworzenia instancji:
 1. **Pusta lista (Domyślna pojemność 10):**
 ```Java
 ArrayList<String> list = new ArrayList<>();
@@ -19,7 +19,7 @@ ArrayList<String> list = new ArrayList<>(50);
 ```Java
 ArrayList<String> list = new ArrayList<>(anotherList);
 ```
-## 3. Podstawowe operacje i metody
+### Podstawowe operacje i metody
 W przeciwieństwie do zwykłych tablic, w kolekcjach nie używamy operatora nawiasów kwadratowych `[]`. Operujemy wyłącznie za pomocą wbudowanych metod. Zauważ, że **indeksowanie zaczyna się od 0**.
 - **Odczyt stanu:**
     - `size()` – Zwraca aktualną liczbę elementów w liście (odpowiednik `.length` w zwykłej tablicy).
@@ -32,7 +32,7 @@ W przeciwieństwie do zwykłych tablic, w kolekcjach nie używamy operatora nawi
     - `remove(Object o)` – Usuwa **pierwsze wystąpienie** podanego obiektu.
     - `remove(int index)` – Usuwa element z podanej pozycji (przesuwając resztę w lewo, aby załatać dziurę).
     - `clear()` – Całkowicie czyści listę (usuwa wszystkie elementy).
-## 4. Zaawansowane metody pomocnicze
+### Zaawansowane metody pomocnicze
 `ArrayList` dostarcza również metody ułatwiające przeszukiwanie i łączenie danych:
 - `addAll(Collection c)` – Dokleja wszystkie elementy z innej kolekcji na koniec obecnej listy.
 - `contains(Object o)` – Sprawdza, czy lista zawiera dany element (zwraca `true` lub `false`).

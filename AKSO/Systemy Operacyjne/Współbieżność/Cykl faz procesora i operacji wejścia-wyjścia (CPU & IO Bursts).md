@@ -3,8 +3,7 @@ Aby system operacyjny mógł optymalnie szeregować procesy, musi opierać się 
 Każdy proces podczas swojego życia przechodzi na przemian przez dwa stany aktywności:
 1. **Faza procesora (CPU Burst):** Czas, w którym proces wykonuje ciągłe obliczenia i w pełni wykorzystuje przydzielony mu układ CPU (np. mnożenie macierzy, kompilacja kodu). Proces rozpoczyna i zazwyczaj kończy swoje życie właśnie taką fazą.
 2. **Faza wejścia-wyjścia (I/O Burst):** Czas, w którym proces dobrowolnie zrzeka się procesora i przechodzi w stan "Wstrzymany", oczekując na dostarczenie danych z zewnątrz (np. wczytanie pliku z dysku przez układ DMA, oczekiwanie na kliknięcie użytkownika, pobranie pakietu z sieci).
-
-## Rozkład długości faz procesora (Krzywa Silberschatza)
+### Rozkład długości faz procesora (Krzywa Silberschatza)
 Badania empiryczne rzeczywistych systemów komputerowych (opisane m.in. w literaturze Silberschatza) dowodzą, że długość faz procesora nie jest rozłożona równomiernie. Przesłany wykres przedstawia tę zależność:
 ![[Pasted image 20260519220555.png]]
 - **Oś X (pozioma):** Długość pojedynczej, nieprzerwanej fazy procesora (w milisekundach).

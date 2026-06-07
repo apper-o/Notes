@@ -1,0 +1,11 @@
+Zarządzanie kolejką żądań dyskowych rodzi naturalny konflikt kompetencji między oprogramowaniem (jądrem systemu) a sprzętem (układem elektronicznym dysku). Każda ze stron ma inne informacje i inne priorytety.
+### Szeregowanie przez System Operacyjny (SO)
+Historycznie to system operacyjny brał na siebie cały ciężar planowania (używając algorytmów takich jak SCAN czy C-LOOK).
+- **Problem abstrakcji (LBA):** We współczesnych dyskach SO komunikuje się z urządzeniem wyłącznie poprzez płaską adresację logiczną (LBA). Jądro systemu nie wie o mapowaniu uszkodzonych sektorów ani o rzeczywistym, fizycznym rozkładzie ścieżek na talerzach. Próby optymalizacji ruchu głowicy przez SO są więc tylko estymacją, która często nie pokrywa się z fizyczną rzeczywistością sprzętu.
+### Szeregowanie przez Sterownik Dysku (Sprzęt)
+Skoro wbudowany kontroler doskonale zna fizyczną geometrię talerzy, wydawałoby się, że to on powinien przejąć 100% odpowiedzialności za planowanie ruchu.
+- **Problem spójności (Semantyka):** Kontroler dysku widzi tylko numery bloków, nie rozumie, czym są pliki. System operacyjny często **wymaga bezwzględnego zachowania kolejności zapisów**, aby utrzymać spójność systemu plików (np. mechanizm księgowania – _journaling_ wymaga zapisu metadanych przed zapisem faktycznych danych). Gdyby sprzęt samowolnie przetasował te operacje dla optymalizacji mechanicznej, nagła utrata zasilania mogłaby trwale uszkodzić strukturę plików.
+### Współczesny kompromis (Podejście hybrydowe)
+Dzisiejsze systemy informatyczne rozwiązują ten konflikt poprzez ścisłą współpracę:
+- **System Operacyjny:** Wykonuje wstępne, zgrubne sortowanie i scalanie sąsiadujących żądań w większe bloki. Przede wszystkim jednak dba o spójność, wstawiając do kolejki tzw. **bariery zapisu (write barriers)** lub wymuszając zrzut buforów (flush). Bariera to instrukcja dla dysku: "nie wolno ci zapisać niczego z nowej puli, dopóki nie ukończysz wszystkich zapisów sprzed bariery".
+- **Kontroler Dysku:** Pobiera z systemu paczkę żądań (np. za pomocą protokołu _NCQ – Native Command Queuing_ w dyskach SATA) i dokonuje ostatecznej, fizycznej mikro-optymalizacji ruchu głowicy lub komórek pamięci flash, rygorystycznie respektując jednak granice wyznaczone przez bariery SO.
