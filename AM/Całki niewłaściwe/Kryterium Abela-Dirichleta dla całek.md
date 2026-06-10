@@ -7,7 +7,7 @@ Wówczas całka
 $$\int_a^\infty f(x)g(x)dx$$
 jest zbieżna
 
-*Dowód.* Sprawdzimy warunek Cuachy'ego dla całek niewłaściwych. Ustalmy $\eps > 0$. DObierzmy $K > a$ tak, aby mieć $|g(x)| < \frac{\eps} {2M}$ dla wszystkich $x > K$. Z [[Drugie twierdzenie o wartości średniej dla całki]] wynika, że dla dowolynch $y_2 > y_1 > K$ znajdzie się punkt $\xi \in [y_1, y_2]$ taki, że
+*Dowód.* Sprawdzimy warunek Cuachy'ego dla całek niewłaściwych. Ustalmy $\eps > 0$. Dobierzmy $K > a$ tak, aby mieć $|g(x)| < \frac{\eps} {2M}$ dla wszystkich $x > K$. Z [[Drugie twierdzenie o wartości średniej dla całki]] wynika, że dla dowolynch $y_2 > y_1 > K$ znajdzie się punkt $\xi \in [y_1, y_2]$ taki, że
 $$\begin{align*} \left | \int_{y_1}^{y_2} f(x)g(x) dx\right | &= \left | g(y_1)\int _{y_1}^\xi f(x)dx + g(y_2)\int_\xi^{y_2}f(x)dx\right | \\
 &\le \left | g(y_1)\int _{y_1}^\xi f(x)dx \right | + \left | g(y_2)\int_\xi^{y_2}f(x)dx\right |\\
 &< 2 \cdot \frac{\eps}{2M} \cdot M = \eps

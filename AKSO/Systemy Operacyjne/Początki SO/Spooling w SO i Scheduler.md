@@ -8,7 +8,7 @@
 ### Pula zadań i narodziny Planisty (Schedulera)
 Dysk twardy pełni rolę gigantycznego magazynu przejściowego. Ponieważ pojemność dysku jest duża, zaczyna się na nim gromadzić cała **pula zadań (Job Pool)** oczekujących na wykonanie. System Operacyjny musiał zostać rozbudowany o nowy, inteligentny moduł - planista *(scheduler)* to algorytm, który przegląda pulę zadań na dysku i decyduje, co wrzucić do procesora jako następne (np. bazując na priorytecie lub zapotrzebowaniu na pamięć).
 
-### 3. Praktyka (Jak to zmieniło fizyczną pracę?)
+### Praktyka (Jak to zmieniło fizyczną pracę?)
 - **Koniec "Sneakernetu":** Spooling ostatecznie wyeliminował potrzebę pracy w _trybie pośrednim_ (gdzie operator fizycznie przenosił taśmy z wolnego komputera do szybkiego).
 - **Wszystko On-Line:** Powolne czytniki i drukarki zostały podłączone bezpośrednio do głównego komputera ("on-line"), ale dzięki buforowaniu na dysku nie spowalniały już jego pracy. Cały proces został zautomatyzowany w obrębie jednej szafy centralnej.
 

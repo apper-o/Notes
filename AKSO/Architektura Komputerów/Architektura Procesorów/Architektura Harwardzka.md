@@ -14,12 +14,10 @@ Architektura Harwardzka to architektura komputera, w której pamięć **danych**
 - **Większa złożoność sprzętowa:** Wymaga fizycznie więcej wyprowadzeń z procesora (pinów) i bardziej skomplikowanej płyty głównej.
 - **Brak elastyczności:** Niewykorzystana przestrzeń w pamięci danych nie może zostać użyta na instrukcje programu (sztywne granice).
 - Utrudnione przechowywanie stałych wartości (np. tablic) w pamięci programu – wymaga to specjalnych instrukcji odczytu.
-
 ## Zastosowania
 Czysta architektura harwardzka jest stosowana tam, gdzie priorytetem jest przewidywalność czasowa i szybkość wykonywania pojedynczych operacji:
 - **Mikrokontrolery:** np. rodzina **AVR** (popularne w Arduino), układy PIC.
 - **Procesory DSP (Digital Signal Processors):** Do szybkiego przetwarzania sygnałów audio/wideo w czasie rzeczywistym.
-
 ### Zmodyfikowana architektura harwardzka
 To kompromis stosowany w niemal wszystkich współczesnych procesorach (np. x86, ARM):
 - Pamięć operacyjna (RAM) jest **wspólna** (cecha architektury von Neumanna).

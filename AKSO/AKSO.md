@@ -1,2 +1,3 @@
-[[Architektura Komputerów]]
-[[Assembler i komendy Linuxowe]]
+#### [[Assembler i komendy Linuxowe]]
+
+#### [[Architektura Komputerów]]

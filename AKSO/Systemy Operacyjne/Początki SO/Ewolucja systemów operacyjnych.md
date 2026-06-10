@@ -1,4 +1,4 @@
-### 1. Era maszyn jednoprocesorowych i bezpośredniego dostępu (Lata 40. i 50. XX w.)
+### Era maszyn jednoprocesorowych i bezpośredniego dostępu (Lata 40. i 50. XX w.)
 
 **Koncepcja (Teoria):**
 - **Pełna kontrola:** Użytkownik musiał rezerwować czas maszyny i miał komputer na wyłączność.
@@ -7,13 +7,14 @@
 
 **Praktyka (Jak to wyglądało fizycznie?):**
 - **Sam na sam z maszyną:** Programista był sam w klimatyzowanej sali wielkości boiska. Komputer przed pracą wymagał często fizycznego resetu zasilania.
-- **Bootstrapping ("z palca"):** Pamięć RAM była całkowicie pusta. Programista musiał stanąć przed konsolą z mechanicznymi przełącznikami i wklepać pierwsze kilkanaście instrukcji w kodzie binarnym. Dopiero te instrukcje mówiły procesorowi: "teraz uruchom czytnik papierowej taśmy".
+- Pamięć RAM była całkowicie pusta. Programista musiał stanąć przed konsolą z mechanicznymi przełącznikami i wklepać pierwsze kilkanaście instrukcji w kodzie binarnym. Dopiero te instrukcje mówiły procesorowi: "teraz uruchom czytnik papierowej taśmy".
 - **Krytyczne awarie:** Jeśli program wpadł w nieskończoną pętlę, komputer zawieszał się fizycznie, a programista musiał go zatrzymać fizycznym przyciskiem "STOP" na obudowie.
 
 > **Klucz do zrozumienia: Architektura "Bare metal"**
 > W tym okresie nie istniało pojęcie podziału na "tryb jądra" (zastrzeżony dla systemu) i "tryb użytkownika". Program był jedynym władcą sprzętu i nie było żadnej sprzętowej ochrony przed krytycznymi błędami.
 
-### 2. Narodziny przetwarzania wsadowego i systemu rezydentnego (Lata 60. XX w.)
+### Narodziny przetwarzania wsadowego i systemu rezydentnego (Lata 60. XX w.)
+
 **Koncepcja (Teoria):**
 - **Utrata dostępu i Operator:** Użytkownik traci bezpośredni dostęp do komputera. Pojawia się pośrednik – wyspecjalizowany operator.
 - **Wsady (Batches):** Powstaje mechanizm grupowania podobnych zadań w tzw. wsady, aby zoptymalizować czas działania sprzętu.
@@ -28,7 +29,7 @@
 > **Klucz do zrozumienia: JCL i Ochrona Pamięci**
 > Skąd prosty system rezydentny wiedział, co ma zrobić z kartami? Dzięki kartom sterującym (JCL - _Job Control Language_), które operator kładł na górze stosu (np. polecenie `$LOAD_FORTRAN`). Co więcej, ponieważ SO działał teraz w pamięci RAM obok programów użytkownika, **pojawiła się absolutna konieczność sprzętowej ochrony pamięci**, aby błędny kod nie nadpisał samego systemu operacyjnego.
 
-### 3. Problem wąskiego gardła i praca w trybie pośrednim
+### Problem wąskiego gardła i praca w trybie pośrednim
 
 **Koncepcja (Teoria):**
 - **Wąskie gardło I/O (Wejścia/Wyjścia):** Wykonywał się nadal tylko jeden program naraz, a ogromnym problemem stała się drastyczna różnica prędkości. Urządzenia mechaniczne (czytniki kart) pracowały bardzo wolno (dziesiątki Hz), podczas gdy procesor liczył miliony operacji na sekundę (MHz). Procesor ciągle musiał czekać.

@@ -1,0 +1,1 @@
+Rzędem funkcji wielomianowej $f : H \to K$ stopnia $2$ nazywamy rząd macierzy części kwadratowej wielomianu, który odpowiada $f$ w pewnym układzie bazowym przestrzeni $H$. Rząd funkcji $f$ oznaczamy $r(f)$.

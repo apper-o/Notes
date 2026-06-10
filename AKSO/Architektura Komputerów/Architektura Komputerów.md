@@ -1,6 +1,6 @@
 #### [[Pojęcia wstępne]]
 ---
-#### [[Architektura von Neumanna]]
+#### [[AKSO/Architektura Komputerów/Architektura von Neumanna/Architektura von Neumanna]]
 ---
 #### [[Architektura Harwardzka]]
 

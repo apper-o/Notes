@@ -1,4 +1,4 @@
-Niech $(V, h)$ będzie przestrzenią dwuliniową nad ciałem $K$.
+Niech $(V, h)$ będzie przestrzenią dwuliniową nad ciałem $K$. Niech $h$ będzie formą symetryczną. Na mocy [[Twierdzenie o bazie prostopadłej formy dwuliniowej]]:
 1. Jeśli $K = \C$ to istnieje taka baza prostopadła $(\alpha_1, \ldots, \alpha_n)$ przestrzeni $V$, taka że $h(\alpha_i, \alpha_i) \in \{0, 1\}$ dla $i = 1 , \ldots , n$. Zatem dla $i, j= 1, \ldots , n$ mamy:
 $$h(\alpha_i, \alpha_j) = \begin{cases} 0 \text{ lub } 1 & \text{gdy } i= j \\ 0 & \text{gdy } i \ne j\end{cases}$$
 2. Jeśli $K = \R$ to istnieje taka baza prostopadła $(\alpha_1, \ldots, \alpha_n)$ przestrzeni $V$, taka że $h(\alpha_i, \alpha_i) \in \{0, 1\}$ dla $i = 1 , \ldots , n$. Zatem dal $i, j= 1, \ldots , n$ mamy:
@@ -6,7 +6,7 @@ $$h(\alpha_i, \alpha_j) = \begin{cases} 0, 1 \text{ lub } -1 & \text{gdy } i= j 
 
 
 *Dowód.* W obu przypadkach mamy ciała charakterystyki różnej od $2$, a zatem na mocy [[Twierdzenie o bazie prostopadłej formy dwuliniowej]] istnieje baza prostopadła przestrzeni $V$ - oznaczmy ją $(\beta_1, \ldots, \beta_n)$. Definiujemy bazę $(\alpha_1, \ldots, \alpha_n)$ przestrzeni $V$ jako
-$$\alpha_i = \begin{cases} \beta_i & \text{dla } h(\beta_i, \beta_i) = 0 \\ \frac 1 {a_i}\beta_i & \text{dla} h(\beta_i, \beta_i) \ne 0\end{cases}$$
+$$\alpha_i = \begin{cases} \beta_i & \text{dla } h(\beta_i, \beta_i) = 0 \\ \frac 1 {a_i}\beta_i & \text{dla } h(\beta_i, \beta_i) \ne 0\end{cases}$$
 przy czym dla $i=1,\ldots, n$ element $a_i \in K$ jest:
 * dowolną liczbą spełniającą $a_i^2 = h(\beta_i, \beta_i)$ dla $K = \C$.
 * taki, że $a_i^2 = |h(\beta_i, \beta_i)|$, gdy $K = \R$.

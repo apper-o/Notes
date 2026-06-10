@@ -1,4 +1,5 @@
-Problem pojawia się przy instrukcjach skoków warunkowych. Zanim procesor na etapie Wykonania (E) wyliczy, czy skok ma nastąpić, do potoku zostały już pobrane kolejne instrukcje (fazy F i D). **Opróżnianie potoku:** Jeśli rozkaz warunkowy faktycznie wykona skok (_branch taken_), potok musi zostać opróżniony z błędnie pobranych rozkazów.
+Problem pojawia się przy instrukcjach skoków warunkowych. Zanim procesor na etapie Wykonania (E) wyliczy, czy skok ma nastąpić, do potoku zostały już pobrane kolejne instrukcje (fazy F i D). 
+**Opróżnianie potoku:** Jeśli rozkaz warunkowy faktycznie wykona skok (_branch taken_), potok musi zostać opróżniony z błędnie pobranych rozkazów.
 
 **Latency:** Oznacza to stratę cykli zegara (np. dodatkowe opóźnienie wynoszące dwa takty w modelu 5-fazowym), zanim potok wznowi pracę z nowym adresem.
 ![[Pasted image 20260510203827.png]]

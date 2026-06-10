@@ -1,4 +1,4 @@
-Niech $(V, h)$ będzie przestrzenią dwuliniową nad ciałem charakterystyki różnej od $2$, to znaczy takim, że $1 + 1 \ne 0$. Wówczas $(V, h)$ ma bazę prostopadłą.
+Niech $(V, h)$ będzie przestrzenią dwuliniową nad ciałem charakterystyki różnej od $2$, to znaczy takim, że $1 + 1 \ne 0$. Niech $h$ będzie formą symetryczną. Wówczas $(V, h)$ ma bazę prostopadłą.
 
 *Dowód.* Indukcja po $\dim V$. Dla $\dim V = 1$ twierdzenie jest oczywiste.
 

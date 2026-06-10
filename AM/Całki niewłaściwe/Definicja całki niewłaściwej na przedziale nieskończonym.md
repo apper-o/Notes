@@ -22,5 +22,3 @@ Dla pozostałych $s$ całka $\int_1^\infty x^{-s}dx$ jest rozbieżna.
 >[!hint] 
 >Jeśli istnieje całka $\int_a ^\infty f(x)dx$ to dla każdego $b > a$ istnieje $\int_b^\infty f(x)dx$ i prawdziwa jest równość
 $$\int _a^\infty f(x)dx = \int_a^b f(x)dx + \int_b^\infty f(x)dx$$
-
-

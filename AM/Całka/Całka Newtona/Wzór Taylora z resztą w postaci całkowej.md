@@ -1,5 +1,5 @@
 Niech $g \in C^{n+1}([a,b])$, gdzie $a < x < b$. Wówczas
-$$g(x) = g(a) + \sum_{k=1}^n \frac{g^{(k)}(a)}{j!}(x-a)^j + \int_a^x \frac{(x-t)^k}{k!} g^{(k+1)}(t) dt$$
+$$g(x) = g(a) + \sum_{k=1}^n \frac{g^{(k)}(a)}{k!}(x-a)^k + \int_a^x \frac{(x-t)^n}{n!} g^{(n+1)}(t) dt$$
 **Dowód.** Ustalmy $x \in (a, b)$. Obliczymy całkę we wzorze, posługując się wzorem na [[Wielokrotne całkowanie przez części]] na przedziale $[a, x]$. 
 
 Niech $N = k + 1$ oraz $f(t) = \frac{(x - t)^k}{k!}$. Przy takich oznaczeniach:

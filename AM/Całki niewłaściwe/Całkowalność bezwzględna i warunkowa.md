@@ -1,6 +1,6 @@
 Niech $f : [a, \infty) \to \R$. Całka $\int_a^\infty f(x)dx$ jest **zbieżna bezwzględnie**, a funkcja $f$ jest **bezwzględnie całkowalna** na $[a, \infty)$ wtw, gdy zbieżna jest całka
 $$\int_a^\infty|f(y)|dy$$
-Jesli całka $\int_a^\infty f(x)dx$ jest zbieżna, ale nie jest zbieżna bezwzględnie, to jest zbieżna **warunkowo**. Wtedy $f$ jest **warunkowo całkowalna** na $[a, \infty)$.
+Jeśli całka $\int_a^\infty f(x)dx$ jest zbieżna, ale nie jest zbieżna bezwzględnie, to jest zbieżna **warunkowo**. Wtedy $f$ jest **warunkowo całkowalna** na $[a, \infty)$.
 
 ### Obserwacja
 Jeśli $f : [a , \infty) \to \R$ jest bezwzględnie całkowalna na $[a, \infty)$ to całka $\int _a^\infty f(x)dx$ jest zbieżna.

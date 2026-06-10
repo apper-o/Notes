@@ -25,37 +25,42 @@
     "AKSO/Architektura Komputerów": {
       "children": [
         "AKSO/Architektura Komputerów/Pojęcia wstępne",
-        "AKSO/Architektura Komputerów/Architektura von Neumanna",
-        "AKSO/Architektura Komputerów/Architektura Harwardzka.md",
-        "AKSO/Architektura Komputerów/Architektura Komputerów.md",
-        "AKSO/Architektura Komputerów/CISC vs RISC.md",
-        "AKSO/Architektura Komputerów/Przetwarzanie potokowe (Pipelining).md",
-        "AKSO/Architektura Komputerów/Przetwarzanie wielopotokowe.md",
-        "AKSO/Architektura Komputerów/Przykładowe architektury równoległe i metody zrównoleglania.md",
-        "AKSO/Architektura Komputerów/Zależności danych typu define-use.md",
-        "AKSO/Architektura Komputerów/Zależności danych typu load-use.md",
-        "AKSO/Architektura Komputerów/Zależności sterowania.md",
-        "AKSO/Architektura Komputerów/Zależności strukturalne zasobów.md"
+        "AKSO/Architektura Komputerów/Architektura Procesorów",
+        "AKSO/Architektura Komputerów/Architektura Komputerów.md"
       ],
       "sortOrder": "custom"
     },
-    "AKSO/Architektura Komputerów/Architektura von Neumanna": {
+    "AKSO/Architektura Komputerów/Architektura Procesorów": {
       "children": [
-        "AKSO/Architektura Komputerów/Architektura von Neumanna/Arytmetyka procesora",
-        "AKSO/Architektura Komputerów/Architektura von Neumanna/Architektura von Neumanna.md",
-        "AKSO/Architektura Komputerów/Architektura von Neumanna/CPU - z czego składa się procesor.md",
-        "AKSO/Architektura Komputerów/Architektura von Neumanna/Cykl rozkazowy (FDE - Fetch, Decode, Execute).md",
-        "AKSO/Architektura Komputerów/Architektura von Neumanna/Urządzenia Wejścia-Wyjścia (I-O).md",
-        "AKSO/Architektura Komputerów/Architektura von Neumanna/Wąskie gardło von Neumanna (Von Neumann bottleneck).md",
-        "AKSO/Architektura Komputerów/Architektura von Neumanna/Zegar (Clock) i taktowanie.md"
+        "AKSO/Architektura Komputerów/Architektura Procesorów/Architektura Procesorów.md",
+        "AKSO/Architektura Komputerów/Architektura Procesorów/Architektura Harwardzka.md",
+        "AKSO/Architektura Komputerów/Architektura Procesorów/Architektura von Neumanna.md",
+        "AKSO/Architektura Komputerów/Architektura Procesorów/Zegar (Clock) i taktowanie.md",
+        "AKSO/Architektura Komputerów/Architektura Procesorów/Wąskie gardło von Neumanna (Von Neumann bottleneck).md",
+        "AKSO/Architektura Komputerów/Architektura Procesorów/Arytmetyka procesora",
+        "AKSO/Architektura Komputerów/Architektura Procesorów/CISC vs RISC.md",
+        "AKSO/Architektura Komputerów/Architektura Procesorów/Przetwarzanie potokowe"
       ],
       "sortOrder": "custom"
     },
-    "AKSO/Architektura Komputerów/Architektura von Neumanna/Arytmetyka procesora": {
+    "AKSO/Architektura Komputerów/Architektura Procesorów/Arytmetyka procesora": {
       "children": [
-        "AKSO/Architektura Komputerów/Architektura von Neumanna/Arytmetyka procesora/Arytmetyka procesora.md",
-        "AKSO/Architektura Komputerów/Architektura von Neumanna/Arytmetyka procesora/Dlaczego powszechnie używamy kodu U2?.md",
-        "AKSO/Architektura Komputerów/Architektura von Neumanna/Arytmetyka procesora/Organizacja bajtów w pamięci (Endianness).md"
+        "AKSO/Architektura Komputerów/Architektura Procesorów/Arytmetyka procesora/Arytmetyka procesora.md",
+        "AKSO/Architektura Komputerów/Architektura Procesorów/Arytmetyka procesora/Dlaczego powszechnie używamy kodu U2?.md",
+        "AKSO/Architektura Komputerów/Architektura Procesorów/Arytmetyka procesora/Organizacja bajtów w pamięci (Endianness).md"
+      ],
+      "sortOrder": "custom"
+    },
+    "AKSO/Architektura Komputerów/Architektura Procesorów/Przetwarzanie potokowe": {
+      "children": [
+        "AKSO/Architektura Komputerów/Architektura Procesorów/Przetwarzanie potokowe/Cykl rozkazowy (FDE - Fetch, Decode, Execute).md",
+        "AKSO/Architektura Komputerów/Architektura Procesorów/Przetwarzanie potokowe/Przetwarzanie potokowe (Pipelining).md",
+        "AKSO/Architektura Komputerów/Architektura Procesorów/Przetwarzanie potokowe/Zależności danych typu define-use.md",
+        "AKSO/Architektura Komputerów/Architektura Procesorów/Przetwarzanie potokowe/Zależności danych typu load-use.md",
+        "AKSO/Architektura Komputerów/Architektura Procesorów/Przetwarzanie potokowe/Zależności sterowania.md",
+        "AKSO/Architektura Komputerów/Architektura Procesorów/Przetwarzanie potokowe/Zależności strukturalne zasobów.md",
+        "AKSO/Architektura Komputerów/Architektura Procesorów/Przetwarzanie potokowe/Przetwarzanie wielopotokowe.md",
+        "AKSO/Architektura Komputerów/Architektura Procesorów/Przetwarzanie potokowe/Przykładowe architektury równoległe i metody zrównoleglania.md"
       ],
       "sortOrder": "custom"
     },
@@ -203,12 +208,9 @@
     },
     "AKSO/Systemy Operacyjne": {
       "children": [
-        "AKSO/Systemy Operacyjne/Ewolucja systemów operacyjnych - od bezpośredniego dostępu do przetwarzania wsadowego.md",
-        "AKSO/Systemy Operacyjne/Spooling w systemach operacyjnych.md",
-        "AKSO/Systemy Operacyjne/Systemy Operacyjne.md",
         "AKSO/Systemy Operacyjne/Systemy rozproszone, wbudowane, czasu rzeczywistego.md",
-        "AKSO/Systemy Operacyjne/Wieloprogramowość (Multiprogramming).md",
-        "AKSO/Systemy Operacyjne/Wielozadaniowość (Time-Sharing).md",
+        "AKSO/Systemy Operacyjne/Początki SO",
+        "AKSO/Systemy Operacyjne/Systemy Operacyjne.md",
         "AKSO/Systemy Operacyjne/Współbieżność",
         "AKSO/Systemy Operacyjne/Zarządzanie pamięcią",
         "AKSO/Systemy Operacyjne/Pamięć wirtualna w Linuxie",
@@ -225,6 +227,15 @@
         "AKSO/Systemy Operacyjne/Pamięć wirtualna w Linuxie/Ramki (Frames).md",
         "AKSO/Systemy Operacyjne/Pamięć wirtualna w Linuxie/Wielopoziomowe tablice stron (Linux).md",
         "AKSO/Systemy Operacyjne/Pamięć wirtualna w Linuxie/Wirtualna przestrzeń adresowa.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "AKSO/Systemy Operacyjne/Początki SO": {
+      "children": [
+        "AKSO/Systemy Operacyjne/Początki SO/Ewolucja systemów operacyjnych.md",
+        "AKSO/Systemy Operacyjne/Początki SO/Spooling w SO i Scheduler.md",
+        "AKSO/Systemy Operacyjne/Początki SO/Wieloprogramowość (Multiprogramming).md",
+        "AKSO/Systemy Operacyjne/Początki SO/Wielozadaniowość (Time-Sharing).md"
       ],
       "sortOrder": "custom"
     },
@@ -425,8 +436,7 @@
         "AM/Całka",
         "AM/AM.md",
         "AM/Całki niewłaściwe",
-        "AM/Przed egzaminem.md",
-        "AM/Nierówność Holdera dla całek.md"
+        "AM/Exam"
       ],
       "sortOrder": "custom"
     },
@@ -437,8 +447,8 @@
         "AM/Całka/Całkowanie funkcji wymiernych",
         "AM/Całka/Podstawienia Eulera, podstawienia trygonometryczne",
         "AM/Całka/Całka Newtona",
-        "AM/Całka/Całka Riemanna",
         "AM/Całka/Wzór Wallisa i Stirlinga",
+        "AM/Całka/Całka Riemanna",
         "AM/Całka/Całka.md",
         "AM/Całka/Geometryczne zastosowania całki"
       ],
@@ -471,7 +481,8 @@
         "AM/Całka/Całka Riemanna/Twierdzenie o funkcji całkowalnej w sensie Riemanna.md",
         "AM/Całka/Całka Riemanna/Całkowalność funkcji klasy C.md",
         "AM/Całka/Całka Riemanna/Funkcja monotoniczna i jej całkowalność.md",
-        "AM/Całka/Całka Riemanna/Zbiór miary zero (Lebesgue'a).md"
+        "AM/Całka/Całka Riemanna/Zbiór miary zero (Lebesgue'a).md",
+        "AM/Całka/Całka Riemanna/Równość całki Riemanna i Newtona dla funkcji ciągłych.md"
       ],
       "sortOrder": "custom"
     },
@@ -518,9 +529,8 @@
     },
     "AM/Całka/Wzór Wallisa i Stirlinga": {
       "children": [
-        "AM/Całka/Wzór Wallisa i Stirlinga/Równość całki Riemanna i Newtona dla funkcji ciągłych.md",
-        "AM/Całka/Wzór Wallisa i Stirlinga/Wzór Stirlinga.md",
         "AM/Całka/Wzór Wallisa i Stirlinga/Wzór Wallisa.md",
+        "AM/Całka/Wzór Wallisa i Stirlinga/Wzór Stirlinga.md",
         "AM/Całka/Wzór Wallisa i Stirlinga/Wzór Wallisa i Stirlinga.md"
       ],
       "sortOrder": "custom"
@@ -538,6 +548,7 @@
         "AM/Całki niewłaściwe/Kryterium Abela-Dirichleta dla całek.md",
         "AM/Całki niewłaściwe/Całki niewłaściwe na przedziale skończonym.md",
         "AM/Całki niewłaściwe/Wzory rachunkowe dla całek niewłaściwych.md",
+        "AM/Całki niewłaściwe/Kryteria całkowalności.md",
         "AM/Całki niewłaściwe/Funkcje gamma i beta Eulera"
       ],
       "sortOrder": "custom"
@@ -545,7 +556,15 @@
     "AM/Całki niewłaściwe/Funkcje gamma i beta Eulera": {
       "children": [
         "AM/Całki niewłaściwe/Funkcje gamma i beta Eulera/Funkcje gamma i beta Eulera.md",
-        "AM/Całki niewłaściwe/Funkcje gamma i beta Eulera/Funkcja gamma Eulera.md"
+        "AM/Całki niewłaściwe/Funkcje gamma i beta Eulera/Funkcja gamma Eulera.md",
+        "AM/Całki niewłaściwe/Funkcje gamma i beta Eulera/Własności funkcji gamma.md",
+        "AM/Całki niewłaściwe/Funkcje gamma i beta Eulera/Funkcja logarytmicznie wypukła.md",
+        "AM/Całki niewłaściwe/Funkcje gamma i beta Eulera/Twierdzenie o iloczynie funkcji logarytmicznie wypukłych.md",
+        "AM/Całki niewłaściwe/Funkcje gamma i beta Eulera/Nierówność Holdera dla całek.md",
+        "AM/Całki niewłaściwe/Funkcje gamma i beta Eulera/Twierdzenie o logarytmicznej wypukłości funkcji Gamma.md",
+        "AM/Całki niewłaściwe/Funkcje gamma i beta Eulera/Twierdzenie Bohra.md",
+        "AM/Całki niewłaściwe/Funkcje gamma i beta Eulera/Iloczynowa definicja funkcji Gamma.md",
+        "AM/Całki niewłaściwe/Funkcje gamma i beta Eulera/Całka Poissona.md"
       ],
       "sortOrder": "custom"
     },
@@ -555,6 +574,13 @@
         "AM/Ciągi/Granica dolna i górna.md",
         "AM/Ciągi/Hierarchia ciągów.md",
         "AM/Ciągi/Twierdzenie Bolzano-Weierstrassa.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "AM/Exam": {
+      "children": [
+        "AM/Exam/Przed egzaminem.md",
+        "AM/Exam/Zasadnicze twierdzenie algebry.md"
       ],
       "sortOrder": "custom"
     },
@@ -926,7 +952,9 @@
         "GAL/Iloczyn hermitowski. Przestrzenie i przekształcenia unitarne",
         "GAL/Przestrzenie dwuliniowe i ich bazy prostopadłe",
         "GAL/Kongruentność macierzy rzeczywistych i zespolonych",
-        "GAL/Formy kwadratowe"
+        "GAL/Formy kwadratowe",
+        "GAL/Wielomiany i funkcje wielomianowe. Zbiory algebraiczne.",
+        "GAL/Hiperpowierzchnie stopnia 2"
       ],
       "sortOrder": "custom"
     },
@@ -1006,6 +1034,16 @@
         "GAL/Formy kwadratowe/Twierdzenie Lagrange'a.md",
         "GAL/Formy kwadratowe/Rząd formy kwadratowej.md",
         "GAL/Formy kwadratowe/Określoność formy kwadratowej.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "GAL/Hiperpowierzchnie stopnia 2": {
+      "children": [
+        "GAL/Hiperpowierzchnie stopnia 2/Hiperpowierzchnie stopnia 2.md",
+        "GAL/Hiperpowierzchnie stopnia 2/Hiperpłaszyzna.md",
+        "GAL/Hiperpowierzchnie stopnia 2/Wyznaczanie wielomianów stopnia 2.md",
+        "GAL/Hiperpowierzchnie stopnia 2/Zamiana bazy.md",
+        "GAL/Hiperpowierzchnie stopnia 2/Rząd funkcji wielomianowej.md"
       ],
       "sortOrder": "custom"
     },
@@ -1330,6 +1368,18 @@
       ],
       "sortOrder": "custom"
     },
+    "GAL/Wielomiany i funkcje wielomianowe. Zbiory algebraiczne.": {
+      "children": [
+        "GAL/Wielomiany i funkcje wielomianowe. Zbiory algebraiczne./Wielomiany i funkcje wielomianowe. Zbiory algebraiczne..md",
+        "GAL/Wielomiany i funkcje wielomianowe. Zbiory algebraiczne./Wielomian od n (przemiennych) zmiennych.md",
+        "GAL/Wielomiany i funkcje wielomianowe. Zbiory algebraiczne./Funkcja wielomianowa.md",
+        "GAL/Wielomiany i funkcje wielomianowe. Zbiory algebraiczne./Zbiór algebraiczny, hiperpowierzchnia, stopień hiperpowierzchni.md",
+        "GAL/Wielomiany i funkcje wielomianowe. Zbiory algebraiczne./Każdy zbiór algebraiczny w przestrzeni afinicznej nad ciałem R jest hiperpowierzchnią.md",
+        "GAL/Wielomiany i funkcje wielomianowe. Zbiory algebraiczne./Afiniczny izomorfizm hiperpowierzchni, typ afiniczny hiperpowierzchni.md",
+        "GAL/Wielomiany i funkcje wielomianowe. Zbiory algebraiczne./Fakt o afinizmie izomorficznym.md"
+      ],
+      "sortOrder": "custom"
+    },
     "GAL/Wyznacznik": {
       "children": [
         "GAL/Wyznacznik/Macierz stowarzyszona.md",
@@ -1497,7 +1547,9 @@
         "Images/Pasted image 20260607071912.png",
         "Images/Pasted image 20260607071924.png",
         "Images/Pasted image 20260607072303.png",
-        "Images/Pasted image 20260607085620.png"
+        "Images/Pasted image 20260607085620.png",
+        "Images/Pasted image 20260607151124.png",
+        "Images/Pasted image 20260610114038.png"
       ],
       "sortOrder": "custom"
     },
@@ -1510,14 +1562,23 @@
         "JAiO/JAiO.md",
         "JAiO/Nierozstrzygalność, problem stopu",
         "JAiO/Teoria złożoności",
-        "JAiO/Potencjalne rzeczy na egzamin.md"
+        "JAiO/Potencjalne rzeczy na egzamin.md",
+        "JAiO/Exam"
+      ],
+      "sortOrder": "custom"
+    },
+    "JAiO/Exam": {
+      "children": [
+        "JAiO/Exam/Regularne.md",
+        "JAiO/Exam/Bezkontekstowe.md",
+        "JAiO/Exam/Bezkontekstowe przykłady.md"
       ],
       "sortOrder": "custom"
     },
     "JAiO/Języki bezkontekstowe": {
       "children": [
-        "JAiO/Języki bezkontekstowe/Automaty ze stosem",
         "JAiO/Języki bezkontekstowe/Definicje",
+        "JAiO/Języki bezkontekstowe/Automaty ze stosem",
         "JAiO/Języki bezkontekstowe/Operacje na językach bezkontekstowych",
         "JAiO/Języki bezkontekstowe/Twierdzenia",
         "JAiO/Języki bezkontekstowe/Języki bezkontekstowe.md"
