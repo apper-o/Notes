@@ -550,7 +550,7 @@
         "AM/Całki niewłaściwe/Całki niewłaściwe na przedziale skończonym.md",
         "AM/Całki niewłaściwe/Wzory rachunkowe dla całek niewłaściwych.md",
         "AM/Całki niewłaściwe/Inne kryteria całkowalności.md",
-        "AM/Całki niewłaściwe/Funkcja gamma",
+        "AM/Całki niewłaściwe/Funkcja Gamma",
         "AM/Całki niewłaściwe/Funkcja Beta"
       ],
       "sortOrder": "custom"
@@ -559,21 +559,6 @@
       "children": [
         "AM/Całki niewłaściwe/Funkcja Beta/Funkcja Beta.md",
         "AM/Całki niewłaściwe/Funkcja Beta/Definicja fukncji beta.md"
-      ],
-      "sortOrder": "custom"
-    },
-    "AM/Całki niewłaściwe/Funkcja gamma": {
-      "children": [
-        "AM/Całki niewłaściwe/Funkcja gamma/Funkcja gamma.md",
-        "AM/Całki niewłaściwe/Funkcja gamma/Funkcja gamma Eulera.md",
-        "AM/Całki niewłaściwe/Funkcja gamma/Własności funkcji gamma.md",
-        "AM/Całki niewłaściwe/Funkcja gamma/Funkcja logarytmicznie wypukła.md",
-        "AM/Całki niewłaściwe/Funkcja gamma/Twierdzenie o iloczynie funkcji logarytmicznie wypukłych.md",
-        "AM/Całki niewłaściwe/Funkcja gamma/Nierówność Holdera dla całek.md",
-        "AM/Całki niewłaściwe/Funkcja gamma/Twierdzenie o logarytmicznej wypukłości funkcji Gamma.md",
-        "AM/Całki niewłaściwe/Funkcja gamma/Twierdzenie Bohra.md",
-        "AM/Całki niewłaściwe/Funkcja gamma/Iloczynowa definicja funkcji Gamma.md",
-        "AM/Całki niewłaściwe/Funkcja gamma/Całka Poissona.md"
       ],
       "sortOrder": "custom"
     },
@@ -1910,6 +1895,21 @@
         "PO/Java OOP/Wyjątki (Exceptions)/NullPointerException.md",
         "PO/Java OOP/Wyjątki (Exceptions)/Wyjątki (Exceptions).md",
         "PO/Java OOP/Wyjątki (Exceptions)/try-with-resources.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "AM/Całki niewłaściwe/Funkcja Gamma": {
+      "children": [
+        "AM/Całki niewłaściwe/Funkcja Gamma/Funkcja Gamma.md",
+        "AM/Całki niewłaściwe/Funkcja Gamma/Funkcja gamma Eulera.md",
+        "AM/Całki niewłaściwe/Funkcja Gamma/Własności funkcji gamma.md",
+        "AM/Całki niewłaściwe/Funkcja Gamma/Funkcja logarytmicznie wypukła.md",
+        "AM/Całki niewłaściwe/Funkcja Gamma/Twierdzenie o iloczynie funkcji logarytmicznie wypukłych.md",
+        "AM/Całki niewłaściwe/Funkcja Gamma/Nierówność Holdera dla całek.md",
+        "AM/Całki niewłaściwe/Funkcja Gamma/Twierdzenie o logarytmicznej wypukłości funkcji Gamma.md",
+        "AM/Całki niewłaściwe/Funkcja Gamma/Twierdzenie Bohra.md",
+        "AM/Całki niewłaściwe/Funkcja Gamma/Iloczynowa definicja funkcji Gamma.md",
+        "AM/Całki niewłaściwe/Funkcja Gamma/Całka Poissona.md"
       ],
       "sortOrder": "custom"
     }
