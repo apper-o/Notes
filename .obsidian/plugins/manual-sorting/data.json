@@ -539,6 +539,7 @@
       "children": [
         "AM/Całki niewłaściwe/Całki niewłaściwe.md",
         "AM/Całki niewłaściwe/Definicja całki niewłaściwej na przedziale nieskończonym.md",
+        "AM/Całki niewłaściwe/Całki obustronnie niewłaściwe.md",
         "AM/Całki niewłaściwe/Warunek Cauchy'go dla całek niewłaściwych.md",
         "AM/Całki niewłaściwe/Całkowalność bezwzględna i warunkowa.md",
         "AM/Całki niewłaściwe/Warunek 1 równoważny zbieżności całki niewłaściwej.md",
@@ -548,23 +549,31 @@
         "AM/Całki niewłaściwe/Kryterium Abela-Dirichleta dla całek.md",
         "AM/Całki niewłaściwe/Całki niewłaściwe na przedziale skończonym.md",
         "AM/Całki niewłaściwe/Wzory rachunkowe dla całek niewłaściwych.md",
-        "AM/Całki niewłaściwe/Kryteria całkowalności.md",
-        "AM/Całki niewłaściwe/Funkcje gamma i beta Eulera"
+        "AM/Całki niewłaściwe/Inne kryteria całkowalności.md",
+        "AM/Całki niewłaściwe/Funkcja gamma",
+        "AM/Całki niewłaściwe/Funkcja Beta"
       ],
       "sortOrder": "custom"
     },
-    "AM/Całki niewłaściwe/Funkcje gamma i beta Eulera": {
+    "AM/Całki niewłaściwe/Funkcja Beta": {
       "children": [
-        "AM/Całki niewłaściwe/Funkcje gamma i beta Eulera/Funkcje gamma i beta Eulera.md",
-        "AM/Całki niewłaściwe/Funkcje gamma i beta Eulera/Funkcja gamma Eulera.md",
-        "AM/Całki niewłaściwe/Funkcje gamma i beta Eulera/Własności funkcji gamma.md",
-        "AM/Całki niewłaściwe/Funkcje gamma i beta Eulera/Funkcja logarytmicznie wypukła.md",
-        "AM/Całki niewłaściwe/Funkcje gamma i beta Eulera/Twierdzenie o iloczynie funkcji logarytmicznie wypukłych.md",
-        "AM/Całki niewłaściwe/Funkcje gamma i beta Eulera/Nierówność Holdera dla całek.md",
-        "AM/Całki niewłaściwe/Funkcje gamma i beta Eulera/Twierdzenie o logarytmicznej wypukłości funkcji Gamma.md",
-        "AM/Całki niewłaściwe/Funkcje gamma i beta Eulera/Twierdzenie Bohra.md",
-        "AM/Całki niewłaściwe/Funkcje gamma i beta Eulera/Iloczynowa definicja funkcji Gamma.md",
-        "AM/Całki niewłaściwe/Funkcje gamma i beta Eulera/Całka Poissona.md"
+        "AM/Całki niewłaściwe/Funkcja Beta/Funkcja Beta.md",
+        "AM/Całki niewłaściwe/Funkcja Beta/Definicja fukncji beta.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "AM/Całki niewłaściwe/Funkcja gamma": {
+      "children": [
+        "AM/Całki niewłaściwe/Funkcja gamma/Funkcja gamma.md",
+        "AM/Całki niewłaściwe/Funkcja gamma/Funkcja gamma Eulera.md",
+        "AM/Całki niewłaściwe/Funkcja gamma/Własności funkcji gamma.md",
+        "AM/Całki niewłaściwe/Funkcja gamma/Funkcja logarytmicznie wypukła.md",
+        "AM/Całki niewłaściwe/Funkcja gamma/Twierdzenie o iloczynie funkcji logarytmicznie wypukłych.md",
+        "AM/Całki niewłaściwe/Funkcja gamma/Nierówność Holdera dla całek.md",
+        "AM/Całki niewłaściwe/Funkcja gamma/Twierdzenie o logarytmicznej wypukłości funkcji Gamma.md",
+        "AM/Całki niewłaściwe/Funkcja gamma/Twierdzenie Bohra.md",
+        "AM/Całki niewłaściwe/Funkcja gamma/Iloczynowa definicja funkcji Gamma.md",
+        "AM/Całki niewłaściwe/Funkcja gamma/Całka Poissona.md"
       ],
       "sortOrder": "custom"
     },
