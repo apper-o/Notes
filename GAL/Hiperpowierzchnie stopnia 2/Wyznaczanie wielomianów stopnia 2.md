@@ -1,4 +1,4 @@
 Każdy wielomian $F$ stopnia $2$ zmiennych $x_1,\ldots , x_n$ o współczynnikach w ciele $K$, jest jednoznacznie wyznaczony przez macierz symetryczną $A \in M_n(K)$, macierz $B \in M_{1 \times n}(K)$ oraz element $c \in K$ w następujący sposób: jeśli $x = [x_1 \ldots x_n]^2$ to
 $$F = x^TA x + Bx + c$$
 
-*Dowód.* 
+*Dowód.* Niech $F$ bdzie dowolnym wielomianem stopnia $2$ i niech $F = F_2 + F_1 + F_0$ gdzie $F_i \in K[x_1, \ldots, x_n]$ oraz $F_i$ jest sumą jednomianów stopnia $i$. Niech $f, f_0,f_1,f_2$ będą opdpowiadającymi tym wilomianą funkcjami fwielomianowymi w układzie bazowym $(0, \ldots, 0); st$. Wówczas istnieje forma kwadratowea $q$, przekształcenie liniowe $g$ oraz funkcja stała $c$ takie, że $(q+g+c)(t_1 , \ldots, t_n)$ równje jest $f_2() + f_1 () + f_0() = f()$. Zatem przyjmując za $A$ macierz formy $q$ w bazie standardowej, za $B$ macierz $g$ w baize standardowej oraz $c = f(0, \ldots, 0)$ dostajemy żądany wynik. 

@@ -9,7 +9,6 @@ Z punktu widzenia algorytmów szeregowania i utylizacji zasobów, procesy dzieli
 - **Charakterystyka:** Proces ten zajmuje się intensywnymi obliczeniami matematycznymi lub logicznymi. Pożąda ciągłego dostępu do układu CPU, a żądania dostępu do urządzeń zewnętrznych wykonuje sporadycznie.
 - **Wzorzec faz:** Charakteryzuje się bardzo **długimi fazami procesora**. Z reguły taki proces rzadko oddaje procesor dobrowolnie – niemal zawsze pracuje aż do wyczerpania przydzielonego mu kwantu czasu i musi być brutalnie wywłaszczony przez przerwanie zegarowe.
 - **Przykłady:** Kompilatory dużych projektów, renderowanie grafiki 3D, uczenie modeli sztucznej inteligencji, obliczenia kryptograficzne.
-    
 
 > **Klucz do zrozumienia: Balans systemu (Zadanie planisty)**
 > Podział ten jest krytyczny dla _szeregowania długoterminowego_. Idealny system operacyjny stara się utrzymać w pamięci zbalansowaną mieszankę procesów obu typów.

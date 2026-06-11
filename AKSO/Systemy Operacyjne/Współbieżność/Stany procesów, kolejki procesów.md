@@ -2,7 +2,7 @@ Każdy proces w systemie operacyjnym znajduje się w danej chwili w jednym ze ś
 ### Klasyfikacja stanów
 ##### Nowy (New)
 - **Opis:** Proces jest w trakcie tworzenia (np. na skutek wywołania systemowego `fork()`).
-- **Akcje SO:** System operacyjny rezerwuje dla niego numer PID, alokuje nową strukturę PCB w tablicy procesów i przygotowuje dla niego wirtualną przestrzeń adresową, ale proces _nie rywalizuje_ jeszcze o przydział procesora.
+- **Akcje SO:** System operacyjny rezerwuje dla niego numer PID, alokuje nową strukturę PCB w tablicy procesów i przygotowuje dla niego wirtualną przestrzeń adresową, ale proces _nie rywalizuje_ jeszcze o przydział procesora (bo nie ma jeszcze wczytanych wszystkich danych do pamięci RAM).
 ##### Gotowy (Ready)
 - **Opis:** Proces posiada wszystkie niezbędne zasoby do działania (kod wczytany do pamięci, przydzielone struktury) z jednym, krytycznym wyjątkiem – brakuje mu jedynie dostępu do układu procesora (CPU).
 - **Położenie:** Procesy w tym stanie oczekują w tzw. kolejce procesów gotowych (Ready Queue), z której planista zadań (scheduler) wybiera kolejny do wykonania.
@@ -25,7 +25,8 @@ Każdy proces w systemie operacyjnym znajduje się w danej chwili w jednym ze ś
 ![[Pasted image 20260519204931.png]]
 ### Kolejki procesów (Zarządzanie strukturami PCB)
 System operacyjny nie szuka procesów w pamięci w sposób losowy. Fizycznie, zarządzanie stanami procesów sprowadza się do przepinania wskaźników ich struktur PCB (Bloków Kontrolnych Procesu) pomiędzy odpowiednimi listami powiązanymi (kolejkami) w jądrze systemu.
-- **Kolejka procesów gotowych (Ready Queue):** * Przechowuje wskaźniki do PCB wszystkich procesów, które mogą natychmiast rozpocząć wykonywanie instrukcji (czekają tylko na wolny procesor).
+- **Kolejka procesów gotowych (Ready Queue):** 
+	* Przechowuje wskaźniki do PCB wszystkich procesów, które mogą natychmiast rozpocząć wykonywanie instrukcji (czekają tylko na wolny procesor).
     - Z tej kolejki planista (scheduler) wybiera proces przy przełączaniu kontekstu.
     - Choć koncepcyjnie jest to prosta lista jednokierunkowa, w nowoczesnych systemach (np. Linux) implementuje się ją jako złożoną, **wielopoziomową kolejkę priorytetową** (często posiadającą ponad 100 osobnych poziomów priorytetów), aby zoptymalizować czas wyboru zadania.
 - **Kolejki procesów wstrzymanych / oczekujących (Wait / Device Queues):**

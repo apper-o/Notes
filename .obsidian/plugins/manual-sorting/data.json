@@ -271,7 +271,7 @@
     },
     "AKSO/Systemy Operacyjne/Współbieżność": {
       "children": [
-        "AKSO/Systemy Operacyjne/Współbieżność/Podstawowe pojęcia.md",
+        "AKSO/Systemy Operacyjne/Współbieżność/Podstawowe pojęcia związane z współbieżnością.md",
         "AKSO/Systemy Operacyjne/Współbieżność/Składowe procesu",
         "AKSO/Systemy Operacyjne/Współbieżność/Współbieżność.md",
         "AKSO/Systemy Operacyjne/Współbieżność/Tablica procesów, PCB.md",
@@ -551,14 +551,35 @@
         "AM/Całki niewłaściwe/Wzory rachunkowe dla całek niewłaściwych.md",
         "AM/Całki niewłaściwe/Inne kryteria całkowalności.md",
         "AM/Całki niewłaściwe/Funkcja Gamma",
-        "AM/Całki niewłaściwe/Funkcja Beta"
+        "AM/Całki niewłaściwe/Funkcja Beta",
+        "AM/Całki niewłaściwe/Wzór iloczynowy Weierstrassa.md",
+        "AM/Całki niewłaściwe/Wzór Legendre'a.md",
+        "AM/Całki niewłaściwe/Alternatywna definicja funkcji Gamma.md",
+        "AM/Całki niewłaściwe/Związaek między Gamma i sinusem.md"
       ],
       "sortOrder": "custom"
     },
     "AM/Całki niewłaściwe/Funkcja Beta": {
       "children": [
         "AM/Całki niewłaściwe/Funkcja Beta/Funkcja Beta.md",
-        "AM/Całki niewłaściwe/Funkcja Beta/Definicja fukncji beta.md"
+        "AM/Całki niewłaściwe/Funkcja Beta/Definicja fukncji beta.md",
+        "AM/Całki niewłaściwe/Funkcja Beta/Logarytmiczna wypukłość funkcji beta.md",
+        "AM/Całki niewłaściwe/Funkcja Beta/Własności funkcji Beta.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "AM/Całki niewłaściwe/Funkcja Gamma": {
+      "children": [
+        "AM/Całki niewłaściwe/Funkcja Gamma/Funkcja Gamma.md",
+        "AM/Całki niewłaściwe/Funkcja Gamma/Funkcja gamma Eulera.md",
+        "AM/Całki niewłaściwe/Funkcja Gamma/Własności funkcji gamma.md",
+        "AM/Całki niewłaściwe/Funkcja Gamma/Funkcja logarytmicznie wypukła.md",
+        "AM/Całki niewłaściwe/Funkcja Gamma/Twierdzenie o iloczynie funkcji logarytmicznie wypukłych.md",
+        "AM/Całki niewłaściwe/Funkcja Gamma/Nierówność Holdera dla całek.md",
+        "AM/Całki niewłaściwe/Funkcja Gamma/Twierdzenie o logarytmicznej wypukłości funkcji Gamma.md",
+        "AM/Całki niewłaściwe/Funkcja Gamma/Twierdzenie Bohra.md",
+        "AM/Całki niewłaściwe/Funkcja Gamma/Iloczynowa definicja funkcji Gamma.md",
+        "AM/Całki niewłaściwe/Funkcja Gamma/Całka Poissona.md"
       ],
       "sortOrder": "custom"
     },
@@ -1037,7 +1058,11 @@
         "GAL/Hiperpowierzchnie stopnia 2/Hiperpłaszyzna.md",
         "GAL/Hiperpowierzchnie stopnia 2/Wyznaczanie wielomianów stopnia 2.md",
         "GAL/Hiperpowierzchnie stopnia 2/Zamiana bazy.md",
-        "GAL/Hiperpowierzchnie stopnia 2/Rząd funkcji wielomianowej.md"
+        "GAL/Hiperpowierzchnie stopnia 2/Rząd funkcji wielomianowej.md",
+        "GAL/Hiperpowierzchnie stopnia 2/Twierdzenie.md",
+        "GAL/Hiperpowierzchnie stopnia 2/Hiperpowierzchnia właściwa.md",
+        "GAL/Hiperpowierzchnie stopnia 2/Klasyfikacja właściwych hiperpowierzchni (krzywych) stopnia 2 w R2.md",
+        "GAL/Hiperpowierzchnie stopnia 2/Klasyfikacja właściwych hiperpowierzchni stopnia 2 w 3D R.md"
       ],
       "sortOrder": "custom"
     },
@@ -1543,7 +1568,10 @@
         "Images/Pasted image 20260607072303.png",
         "Images/Pasted image 20260607085620.png",
         "Images/Pasted image 20260607151124.png",
-        "Images/Pasted image 20260610114038.png"
+        "Images/Pasted image 20260610114038.png",
+        "Images/Pasted image 20260610190626.png",
+        "Images/Pasted image 20260611132811.png",
+        "Images/Pasted image 20260611132824.png"
       ],
       "sortOrder": "custom"
     },
@@ -1565,7 +1593,9 @@
       "children": [
         "JAiO/Exam/Regularne.md",
         "JAiO/Exam/Bezkontekstowe.md",
-        "JAiO/Exam/Bezkontekstowe przykłady.md"
+        "JAiO/Exam/Bezkontekstowe przykłady.md",
+        "JAiO/Exam/Redukcje i dopełnienia.md",
+        "JAiO/Exam/NP problemy.md"
       ],
       "sortOrder": "custom"
     },
@@ -1802,7 +1832,8 @@
         "PO/Java OOP/Wyjątki (Exceptions)",
         "PO/Java OOP/Generics",
         "PO/Java OOP/Kolekcje (Collections)",
-        "PO/Java OOP/Lambda function.md"
+        "PO/Java OOP/Lambda function.md",
+        "PO/Java OOP/Wzorce projektowe.md"
       ],
       "sortOrder": "custom"
     },
@@ -1895,21 +1926,6 @@
         "PO/Java OOP/Wyjątki (Exceptions)/NullPointerException.md",
         "PO/Java OOP/Wyjątki (Exceptions)/Wyjątki (Exceptions).md",
         "PO/Java OOP/Wyjątki (Exceptions)/try-with-resources.md"
-      ],
-      "sortOrder": "custom"
-    },
-    "AM/Całki niewłaściwe/Funkcja Gamma": {
-      "children": [
-        "AM/Całki niewłaściwe/Funkcja Gamma/Funkcja Gamma.md",
-        "AM/Całki niewłaściwe/Funkcja Gamma/Funkcja gamma Eulera.md",
-        "AM/Całki niewłaściwe/Funkcja Gamma/Własności funkcji gamma.md",
-        "AM/Całki niewłaściwe/Funkcja Gamma/Funkcja logarytmicznie wypukła.md",
-        "AM/Całki niewłaściwe/Funkcja Gamma/Twierdzenie o iloczynie funkcji logarytmicznie wypukłych.md",
-        "AM/Całki niewłaściwe/Funkcja Gamma/Nierówność Holdera dla całek.md",
-        "AM/Całki niewłaściwe/Funkcja Gamma/Twierdzenie o logarytmicznej wypukłości funkcji Gamma.md",
-        "AM/Całki niewłaściwe/Funkcja Gamma/Twierdzenie Bohra.md",
-        "AM/Całki niewłaściwe/Funkcja Gamma/Iloczynowa definicja funkcji Gamma.md",
-        "AM/Całki niewłaściwe/Funkcja Gamma/Całka Poissona.md"
       ],
       "sortOrder": "custom"
     }
