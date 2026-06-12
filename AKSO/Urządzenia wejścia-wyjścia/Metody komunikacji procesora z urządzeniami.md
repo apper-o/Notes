@@ -27,7 +27,7 @@ Aby wyeliminować problem aktywnego czekania i marnowania cykli procesora, wspó
     - **Maskowalne:** Procesor może je programowo zablokować (zignorować) na czas wykonywania krytycznych, niepodzielnych operacji jądra systemu.
     - **Niemaskowalne (NMI):** Przerwania o najwyższym priorytecie (np. błędy sprzętowe pamięci RAM), których zablokowanie jest architektonicznie niemożliwe.
 - **Wielopoziomowość:** Przerwania posiadają ustalone priorytety. Przerwanie o wyższym priorytecie (np. zegar systemowy) może wywłaszczyć procedurę obsługi przerwania o niższym priorytecie (np. klawiatura).
-# Zewnętrzny kontroler transferu: Bezpośredni dostęp do pamięci (DMA)
+##### Zewnętrzny kontroler transferu: Bezpośredni dostęp do pamięci (DMA)
 Choć przerwania rozwiązują problem oczekiwania na wolne urządzenia (jak klawiatura czy mysz), stają się wąskim gardłem przy transferze ogromnych ilości danych (np. bloków z dysku twardego). Zgłaszanie przerwania po każdym przesłanym bajcie doprowadziłoby do całkowitego paraliżu procesora narzutem na ciągłe wywoływanie procedur ISR.
 Rozwiązaniem tego problemu jest **DMA (Direct Memory Access)**:
 - **Zasada działania:** System komputerowy wyposażony jest w dedykowany układ – sterownik DMA, który potrafi przejąć kontrolę nad magistralą systemową.

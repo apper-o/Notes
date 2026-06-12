@@ -5,7 +5,7 @@ Są to urządzenia przeznaczone głównie do trwałego przechowywania danych. Ic
 - **Adresowalność:** Każdy blok na urządzeniu posiada swój unikalny, fizyczny adres (numer).
 - **Niezależność operacji:** System operacyjny może zażądać odczytu lub zapisu dowolnego bloku (np. bloku nr 1045) w dowolnym momencie, całkowicie niezależnie od innych bloków. Nie trzeba czytać całego dysku od początku, aby dostać się do pliku na końcu.
 - **Przykłady:** Dyski twarde (HDD), dyski SSD, pamięci USB (pendrive), napędy CD/DVD.
-## 2. Urządzenia znakowe (Character Devices)
+### Urządzenia znakowe (Character Devices)
 Są to urządzenia służące do bezpośredniej komunikacji z użytkownikiem lub środowiskiem. Działają one w czasie rzeczywistym i opierają się na ciągłym przepływie danych (tzw. dostęp sekwencyjny).
 - **Struktura danych:** Urządzenie generuje lub przyjmuje ciągły, nieustrukturyzowany **strumień znaków (bajtów)**.
 - **Brak adresowalności:** Strumień płynie tylko w jednym kierunku w czasie. Nie ma możliwości "cofnięcia się" i zaadresowania konkretnego znaku. Nie można poprosić myszki o to, aby "jeszcze raz wysłała współrzędne sprzed 5 minut", ani kazać klawiaturze "odczytać 10. wciśnięty klawisz". System musi odbierać bajty na bieżąco, w kolejności ich nadejścia.

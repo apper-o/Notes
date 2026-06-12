@@ -18,6 +18,9 @@
         "AKSO/Assembler i komendy Linuxowe",
         "AKSO/Architektura Komputerów",
         "AKSO/Systemy Operacyjne",
+        "AKSO/Zarządzanie pamięcią",
+        "AKSO/Urządzenia wejścia-wyjścia",
+        "AKSO/Pliki",
         "AKSO/AKSO.md"
       ],
       "sortOrder": "custom"
@@ -206,27 +209,19 @@
       ],
       "sortOrder": "custom"
     },
+    "AKSO/Pliki": {
+      "children": [
+        "AKSO/Pliki/Plik.md",
+        "AKSO/Pliki/Wprowadzenie do systemów plików - Pojęcie i atrybuty pliku.md"
+      ],
+      "sortOrder": "custom"
+    },
     "AKSO/Systemy Operacyjne": {
       "children": [
         "AKSO/Systemy Operacyjne/Systemy rozproszone, wbudowane, czasu rzeczywistego.md",
         "AKSO/Systemy Operacyjne/Początki SO",
         "AKSO/Systemy Operacyjne/Systemy Operacyjne.md",
-        "AKSO/Systemy Operacyjne/Współbieżność",
-        "AKSO/Systemy Operacyjne/Zarządzanie pamięcią",
-        "AKSO/Systemy Operacyjne/Pamięć wirtualna w Linuxie",
-        "AKSO/Systemy Operacyjne/Urządzenia wejścia-wyjścia"
-      ],
-      "sortOrder": "custom"
-    },
-    "AKSO/Systemy Operacyjne/Pamięć wirtualna w Linuxie": {
-      "children": [
-        "AKSO/Systemy Operacyjne/Pamięć wirtualna w Linuxie/Pamięć wirtualna w Linuxie.md",
-        "AKSO/Systemy Operacyjne/Pamięć wirtualna w Linuxie/Hierarchia struktur.md",
-        "AKSO/Systemy Operacyjne/Pamięć wirtualna w Linuxie/Węzły (Nodes).md",
-        "AKSO/Systemy Operacyjne/Pamięć wirtualna w Linuxie/Strefy (Zones).md",
-        "AKSO/Systemy Operacyjne/Pamięć wirtualna w Linuxie/Ramki (Frames).md",
-        "AKSO/Systemy Operacyjne/Pamięć wirtualna w Linuxie/Wielopoziomowe tablice stron (Linux).md",
-        "AKSO/Systemy Operacyjne/Pamięć wirtualna w Linuxie/Wirtualna przestrzeń adresowa.md"
+        "AKSO/Systemy Operacyjne/Współbieżność"
       ],
       "sortOrder": "custom"
     },
@@ -236,36 +231,6 @@
         "AKSO/Systemy Operacyjne/Początki SO/Spooling w SO i Scheduler.md",
         "AKSO/Systemy Operacyjne/Początki SO/Wieloprogramowość (Multiprogramming).md",
         "AKSO/Systemy Operacyjne/Początki SO/Wielozadaniowość (Time-Sharing).md"
-      ],
-      "sortOrder": "custom"
-    },
-    "AKSO/Systemy Operacyjne/Urządzenia wejścia-wyjścia": {
-      "children": [
-        "AKSO/Systemy Operacyjne/Urządzenia wejścia-wyjścia/Urządzenia wejścia-wyjścia.md",
-        "AKSO/Systemy Operacyjne/Urządzenia wejścia-wyjścia/I-O Devices.md",
-        "AKSO/Systemy Operacyjne/Urządzenia wejścia-wyjścia/Poziomy abstrakcji urządzeń wejścia-wyjścia.md",
-        "AKSO/Systemy Operacyjne/Urządzenia wejścia-wyjścia/Urządzenia blokowe i znakowe.md",
-        "AKSO/Systemy Operacyjne/Urządzenia wejścia-wyjścia/Szybkość transmisji danych.md",
-        "AKSO/Systemy Operacyjne/Urządzenia wejścia-wyjścia/Rodzaje dostępu do urządzeń.md",
-        "AKSO/Systemy Operacyjne/Urządzenia wejścia-wyjścia/Rodzaj komunikacji (Synchroniczna i Asynchroniczna).md",
-        "AKSO/Systemy Operacyjne/Urządzenia wejścia-wyjścia/Sposób współdzielenia urządzeń.md",
-        "AKSO/Systemy Operacyjne/Urządzenia wejścia-wyjścia/Obsługa urządzeń przez SO.md",
-        "AKSO/Systemy Operacyjne/Urządzenia wejścia-wyjścia/Geometria i parametry dysku (HDD).md",
-        "AKSO/Systemy Operacyjne/Urządzenia wejścia-wyjścia/Sposoby upakowania danych na nośnikach wirujących.md",
-        "AKSO/Systemy Operacyjne/Urządzenia wejścia-wyjścia/Adresowanie dysków.md",
-        "AKSO/Systemy Operacyjne/Urządzenia wejścia-wyjścia/Planowanie dostępu do dysku (I-O Scheduling).md",
-        "AKSO/Systemy Operacyjne/Urządzenia wejścia-wyjścia/FCFS (First Come First Served).md",
-        "AKSO/Systemy Operacyjne/Urządzenia wejścia-wyjścia/SSTF (Shortest Seek Time First).md",
-        "AKSO/Systemy Operacyjne/Urządzenia wejścia-wyjścia/SCAN (Algorytm windy).md",
-        "AKSO/Systemy Operacyjne/Urządzenia wejścia-wyjścia/C-SCAN (Circular SCAN).md",
-        "AKSO/Systemy Operacyjne/Urządzenia wejścia-wyjścia/LOOK i C-LOOK.md",
-        "AKSO/Systemy Operacyjne/Urządzenia wejścia-wyjścia/Kryteria wyboru strategii planowania dysku.md",
-        "AKSO/Systemy Operacyjne/Urządzenia wejścia-wyjścia/Miejsce szeregowania - SO czy Konroler?.md",
-        "AKSO/Systemy Operacyjne/Urządzenia wejścia-wyjścia/Formatowanie dysku.md",
-        "AKSO/Systemy Operacyjne/Urządzenia wejścia-wyjścia/Podłączenie urządzenia z komputerem - Warstwa sprzętowa.md",
-        "AKSO/Systemy Operacyjne/Urządzenia wejścia-wyjścia/Metody komunikacji procesora z urządzeniami.md",
-        "AKSO/Systemy Operacyjne/Urządzenia wejścia-wyjścia/Podprogramy obsługi przerwań (ISR).md",
-        "AKSO/Systemy Operacyjne/Urządzenia wejścia-wyjścia/Untitled.md"
       ],
       "sortOrder": "custom"
     },
@@ -343,84 +308,127 @@
       ],
       "sortOrder": "custom"
     },
-    "AKSO/Systemy Operacyjne/Zarządzanie pamięcią": {
+    "AKSO/Urządzenia wejścia-wyjścia": {
       "children": [
-        "AKSO/Systemy Operacyjne/Zarządzanie pamięcią/Zarządzanie pamięcią.md",
-        "AKSO/Systemy Operacyjne/Zarządzanie pamięcią/Sprzętowy dostęp do pamięci.md",
-        "AKSO/Systemy Operacyjne/Zarządzanie pamięcią/Fazy transformacji programu do działającego procesu.md",
-        "AKSO/Systemy Operacyjne/Zarządzanie pamięcią/Wiązanie adresów pamięci",
-        "AKSO/Systemy Operacyjne/Zarządzanie pamięcią/Zarządca pamięci (Memory Manager).md",
-        "AKSO/Systemy Operacyjne/Zarządzanie pamięcią/Techniki niewirtualne",
-        "AKSO/Systemy Operacyjne/Zarządzanie pamięcią/Techniki wirtualne"
+        "AKSO/Urządzenia wejścia-wyjścia/Urządzenia wejścia-wyjścia.md",
+        "AKSO/Urządzenia wejścia-wyjścia/I-O Devices.md",
+        "AKSO/Urządzenia wejścia-wyjścia/Poziomy abstrakcji urządzeń wejścia-wyjścia.md",
+        "AKSO/Urządzenia wejścia-wyjścia/Urządzenia blokowe i znakowe.md",
+        "AKSO/Urządzenia wejścia-wyjścia/Szybkość transmisji danych.md",
+        "AKSO/Urządzenia wejścia-wyjścia/Rodzaje dostępu do urządzeń.md",
+        "AKSO/Urządzenia wejścia-wyjścia/Rodzaj komunikacji (Synchroniczna i Asynchroniczna).md",
+        "AKSO/Urządzenia wejścia-wyjścia/Sposób współdzielenia urządzeń.md",
+        "AKSO/Urządzenia wejścia-wyjścia/Obsługa urządzeń przez SO.md",
+        "AKSO/Urządzenia wejścia-wyjścia/Geometria i parametry dysku (HDD).md",
+        "AKSO/Urządzenia wejścia-wyjścia/Sposoby upakowania danych na nośnikach wirujących.md",
+        "AKSO/Urządzenia wejścia-wyjścia/Adresowanie dysków.md",
+        "AKSO/Urządzenia wejścia-wyjścia/Planowanie dostępu do dysku (I-O Scheduling).md",
+        "AKSO/Urządzenia wejścia-wyjścia/FCFS (First Come First Served).md",
+        "AKSO/Urządzenia wejścia-wyjścia/SSTF (Shortest Seek Time First).md",
+        "AKSO/Urządzenia wejścia-wyjścia/SCAN (Algorytm windy).md",
+        "AKSO/Urządzenia wejścia-wyjścia/C-SCAN (Circular SCAN).md",
+        "AKSO/Urządzenia wejścia-wyjścia/LOOK i C-LOOK.md",
+        "AKSO/Urządzenia wejścia-wyjścia/Kryteria wyboru strategii planowania dysku.md",
+        "AKSO/Urządzenia wejścia-wyjścia/Miejsce szeregowania - SO czy Konroler?.md",
+        "AKSO/Urządzenia wejścia-wyjścia/Formatowanie dysku.md",
+        "AKSO/Urządzenia wejścia-wyjścia/Podłączenie urządzenia z komputerem - Warstwa sprzętowa.md",
+        "AKSO/Urządzenia wejścia-wyjścia/Metody komunikacji procesora z urządzeniami.md",
+        "AKSO/Urządzenia wejścia-wyjścia/Podprogramy obsługi przerwań (ISR).md",
+        "AKSO/Urządzenia wejścia-wyjścia/Pamięć dzielona kanału IO.md"
       ],
       "sortOrder": "custom"
     },
-    "AKSO/Systemy Operacyjne/Zarządzanie pamięcią/Techniki niewirtualne": {
+    "AKSO/Zarządzanie pamięcią": {
       "children": [
-        "AKSO/Systemy Operacyjne/Zarządzanie pamięcią/Techniki niewirtualne/Techniki niewirtualne.md",
-        "AKSO/Systemy Operacyjne/Zarządzanie pamięcią/Techniki niewirtualne/Brak zarządzania pamięcią (Bezpośredni dostęp).md",
-        "AKSO/Systemy Operacyjne/Zarządzanie pamięcią/Techniki niewirtualne/Pojedynczy obszar pamięci (Single Contiguous Allocation).md",
-        "AKSO/Systemy Operacyjne/Zarządzanie pamięcią/Techniki niewirtualne/Wymiana (Swapping).md",
-        "AKSO/Systemy Operacyjne/Zarządzanie pamięcią/Techniki niewirtualne/Przydział pamięci - Strefy statyczne (MFT).md",
-        "AKSO/Systemy Operacyjne/Zarządzanie pamięcią/Techniki niewirtualne/Przydział ciągły pamięci (Dynamiczne strefy).md",
-        "AKSO/Systemy Operacyjne/Zarządzanie pamięcią/Techniki niewirtualne/Stronicowanie pamięci (Paging)"
+        "AKSO/Zarządzanie pamięcią/Techniki niewirtualne",
+        "AKSO/Zarządzanie pamięcią/Techniki wirtualne",
+        "AKSO/Zarządzanie pamięcią/Wiązanie adresów pamięci",
+        "AKSO/Zarządzanie pamięcią/Fazy transformacji programu do działającego procesu.md",
+        "AKSO/Zarządzanie pamięcią/Sprzętowy dostęp do pamięci.md",
+        "AKSO/Zarządzanie pamięcią/Zarządca pamięci (Memory Manager).md",
+        "AKSO/Zarządzanie pamięcią/Pamięć wirtualna w Linuxie",
+        "AKSO/Zarządzanie pamięcią/Zarządzanie pamięcią.md"
       ],
       "sortOrder": "custom"
     },
-    "AKSO/Systemy Operacyjne/Zarządzanie pamięcią/Techniki niewirtualne/Stronicowanie pamięci (Paging)": {
+    "AKSO/Zarządzanie pamięcią/Pamięć wirtualna w Linuxie": {
       "children": [
-        "AKSO/Systemy Operacyjne/Zarządzanie pamięcią/Techniki niewirtualne/Stronicowanie pamięci (Paging)/Stronicowanie pamięci (Paging).md",
-        "AKSO/Systemy Operacyjne/Zarządzanie pamięcią/Techniki niewirtualne/Stronicowanie pamięci (Paging)/Wstęp.md",
-        "AKSO/Systemy Operacyjne/Zarządzanie pamięcią/Techniki niewirtualne/Stronicowanie pamięci (Paging)/Translacja adresu w stronicowaniu.md",
-        "AKSO/Systemy Operacyjne/Zarządzanie pamięcią/Techniki niewirtualne/Stronicowanie pamięci (Paging)/Tablica ramek i tablica stron.md",
-        "AKSO/Systemy Operacyjne/Zarządzanie pamięcią/Techniki niewirtualne/Stronicowanie pamięci (Paging)/Zalety i problemy ze stronnicowaniem.md",
-        "AKSO/Systemy Operacyjne/Zarządzanie pamięcią/Techniki niewirtualne/Stronicowanie pamięci (Paging)/Bufor translacji adresów (TLB).md",
-        "AKSO/Systemy Operacyjne/Zarządzanie pamięcią/Techniki niewirtualne/Stronicowanie pamięci (Paging)/Wielopoziomowe tablice stron.md",
-        "AKSO/Systemy Operacyjne/Zarządzanie pamięcią/Techniki niewirtualne/Stronicowanie pamięci (Paging)/Haszowana tablica stron.md",
-        "AKSO/Systemy Operacyjne/Zarządzanie pamięcią/Techniki niewirtualne/Stronicowanie pamięci (Paging)/Odwrotna tablica stron (Inverted Page Table).md"
+        "AKSO/Zarządzanie pamięcią/Pamięć wirtualna w Linuxie/Pamięć wirtualna w Linuxie.md",
+        "AKSO/Zarządzanie pamięcią/Pamięć wirtualna w Linuxie/Hierarchia struktur.md",
+        "AKSO/Zarządzanie pamięcią/Pamięć wirtualna w Linuxie/Węzły (Nodes).md",
+        "AKSO/Zarządzanie pamięcią/Pamięć wirtualna w Linuxie/Strefy (Zones).md",
+        "AKSO/Zarządzanie pamięcią/Pamięć wirtualna w Linuxie/Ramki (Frames).md",
+        "AKSO/Zarządzanie pamięcią/Pamięć wirtualna w Linuxie/Wielopoziomowe tablice stron (Linux).md",
+        "AKSO/Zarządzanie pamięcią/Pamięć wirtualna w Linuxie/Wirtualna przestrzeń adresowa.md"
       ],
       "sortOrder": "custom"
     },
-    "AKSO/Systemy Operacyjne/Zarządzanie pamięcią/Techniki wirtualne": {
+    "AKSO/Zarządzanie pamięcią/Techniki niewirtualne": {
       "children": [
-        "AKSO/Systemy Operacyjne/Zarządzanie pamięcią/Techniki wirtualne/Techniki wirtualne.md",
-        "AKSO/Systemy Operacyjne/Zarządzanie pamięcią/Techniki wirtualne/Pamięć wirtualna.md",
-        "AKSO/Systemy Operacyjne/Zarządzanie pamięcią/Techniki wirtualne/Stronicowanie na żądanie (Demand Paging).md",
-        "AKSO/Systemy Operacyjne/Zarządzanie pamięcią/Techniki wirtualne/Algorytmy zastępowania stron",
-        "AKSO/Systemy Operacyjne/Zarządzanie pamięcią/Techniki wirtualne/Sztuczki przy wymianie stron.md",
-        "AKSO/Systemy Operacyjne/Zarządzanie pamięcią/Techniki wirtualne/Zasięg zastępowania stron (Globalne vs Lokalne).md",
-        "AKSO/Systemy Operacyjne/Zarządzanie pamięcią/Techniki wirtualne/Przydział ramek.md",
-        "AKSO/Systemy Operacyjne/Zarządzanie pamięcią/Techniki wirtualne/Migotanie stron (Thrashing).md",
-        "AKSO/Systemy Operacyjne/Zarządzanie pamięcią/Techniki wirtualne/Model zbioru roboczego (Working Set Model).md",
-        "AKSO/Systemy Operacyjne/Zarządzanie pamięcią/Techniki wirtualne/Inne techniki wykorzystujące pamięć wirtualną.md"
+        "AKSO/Zarządzanie pamięcią/Techniki niewirtualne/Stronicowanie pamięci (Paging)",
+        "AKSO/Zarządzanie pamięcią/Techniki niewirtualne/Brak zarządzania pamięcią (Bezpośredni dostęp).md",
+        "AKSO/Zarządzanie pamięcią/Techniki niewirtualne/Pojedynczy obszar pamięci (Single Contiguous Allocation).md",
+        "AKSO/Zarządzanie pamięcią/Techniki niewirtualne/Przydział ciągły pamięci (Dynamiczne strefy).md",
+        "AKSO/Zarządzanie pamięcią/Techniki niewirtualne/Przydział pamięci - Strefy statyczne (MFT).md",
+        "AKSO/Zarządzanie pamięcią/Techniki niewirtualne/Techniki niewirtualne.md",
+        "AKSO/Zarządzanie pamięcią/Techniki niewirtualne/Wymiana (Swapping).md"
       ],
       "sortOrder": "custom"
     },
-    "AKSO/Systemy Operacyjne/Zarządzanie pamięcią/Techniki wirtualne/Algorytmy zastępowania stron": {
+    "AKSO/Zarządzanie pamięcią/Techniki niewirtualne/Stronicowanie pamięci (Paging)": {
       "children": [
-        "AKSO/Systemy Operacyjne/Zarządzanie pamięcią/Techniki wirtualne/Algorytmy zastępowania stron/Algorytmy zastępowania stron.md",
-        "AKSO/Systemy Operacyjne/Zarządzanie pamięcią/Techniki wirtualne/Algorytmy zastępowania stron/FIFO.md",
-        "AKSO/Systemy Operacyjne/Zarządzanie pamięcią/Techniki wirtualne/Algorytmy zastępowania stron/Algorytm optymalny (OPT).md",
-        "AKSO/Systemy Operacyjne/Zarządzanie pamięcią/Techniki wirtualne/Algorytmy zastępowania stron/LRU (Least Recently Used).md",
-        "AKSO/Systemy Operacyjne/Zarządzanie pamięcią/Techniki wirtualne/Algorytmy zastępowania stron/Inne algorytmy wymiany (LFU, MFU).md",
-        "AKSO/Systemy Operacyjne/Zarządzanie pamięcią/Techniki wirtualne/Algorytmy zastępowania stron/Algorytm WSClock (Working Set Clock).md"
+        "AKSO/Zarządzanie pamięcią/Techniki niewirtualne/Stronicowanie pamięci (Paging)/Bufor translacji adresów (TLB).md",
+        "AKSO/Zarządzanie pamięcią/Techniki niewirtualne/Stronicowanie pamięci (Paging)/Haszowana tablica stron.md",
+        "AKSO/Zarządzanie pamięcią/Techniki niewirtualne/Stronicowanie pamięci (Paging)/Odwrotna tablica stron (Inverted Page Table).md",
+        "AKSO/Zarządzanie pamięcią/Techniki niewirtualne/Stronicowanie pamięci (Paging)/Stronicowanie pamięci (Paging).md",
+        "AKSO/Zarządzanie pamięcią/Techniki niewirtualne/Stronicowanie pamięci (Paging)/Tablica ramek i tablica stron.md",
+        "AKSO/Zarządzanie pamięcią/Techniki niewirtualne/Stronicowanie pamięci (Paging)/Translacja adresu w stronicowaniu.md",
+        "AKSO/Zarządzanie pamięcią/Techniki niewirtualne/Stronicowanie pamięci (Paging)/Wielopoziomowe tablice stron.md",
+        "AKSO/Zarządzanie pamięcią/Techniki niewirtualne/Stronicowanie pamięci (Paging)/Wstęp.md",
+        "AKSO/Zarządzanie pamięcią/Techniki niewirtualne/Stronicowanie pamięci (Paging)/Zalety i problemy ze stronnicowaniem.md"
       ],
       "sortOrder": "custom"
     },
-    "AKSO/Systemy Operacyjne/Zarządzanie pamięcią/Wiązanie adresów pamięci": {
+    "AKSO/Zarządzanie pamięcią/Techniki wirtualne": {
       "children": [
-        "AKSO/Systemy Operacyjne/Zarządzanie pamięcią/Wiązanie adresów pamięci/Wiązanie adresów pamięci.md",
-        "AKSO/Systemy Operacyjne/Zarządzanie pamięcią/Wiązanie adresów pamięci/Programy jednomodułowe.md",
-        "AKSO/Systemy Operacyjne/Zarządzanie pamięcią/Wiązanie adresów pamięci/Programy wielomodułowe"
+        "AKSO/Zarządzanie pamięcią/Techniki wirtualne/Algorytmy zastępowania stron",
+        "AKSO/Zarządzanie pamięcią/Techniki wirtualne/Inne techniki wykorzystujące pamięć wirtualną.md",
+        "AKSO/Zarządzanie pamięcią/Techniki wirtualne/Migotanie stron (Thrashing).md",
+        "AKSO/Zarządzanie pamięcią/Techniki wirtualne/Model zbioru roboczego (Working Set Model).md",
+        "AKSO/Zarządzanie pamięcią/Techniki wirtualne/Pamięć wirtualna.md",
+        "AKSO/Zarządzanie pamięcią/Techniki wirtualne/Przydział ramek.md",
+        "AKSO/Zarządzanie pamięcią/Techniki wirtualne/Stronicowanie na żądanie (Demand Paging).md",
+        "AKSO/Zarządzanie pamięcią/Techniki wirtualne/Sztuczki przy wymianie stron.md",
+        "AKSO/Zarządzanie pamięcią/Techniki wirtualne/Techniki wirtualne.md",
+        "AKSO/Zarządzanie pamięcią/Techniki wirtualne/Zasięg zastępowania stron (Globalne vs Lokalne).md"
       ],
       "sortOrder": "custom"
     },
-    "AKSO/Systemy Operacyjne/Zarządzanie pamięcią/Wiązanie adresów pamięci/Programy wielomodułowe": {
+    "AKSO/Zarządzanie pamięcią/Techniki wirtualne/Algorytmy zastępowania stron": {
       "children": [
-        "AKSO/Systemy Operacyjne/Zarządzanie pamięcią/Wiązanie adresów pamięci/Programy wielomodułowe/Programy wielomodułowe.md",
-        "AKSO/Systemy Operacyjne/Zarządzanie pamięcią/Wiązanie adresów pamięci/Programy wielomodułowe/Łączenie statyczne.md",
-        "AKSO/Systemy Operacyjne/Zarządzanie pamięcią/Wiązanie adresów pamięci/Programy wielomodułowe/Ładowanie dynamiczne.md",
-        "AKSO/Systemy Operacyjne/Zarządzanie pamięcią/Wiązanie adresów pamięci/Programy wielomodułowe/Łączenie dynamiczne (Dynamic Linking).md"
+        "AKSO/Zarządzanie pamięcią/Techniki wirtualne/Algorytmy zastępowania stron/Algorytm optymalny (OPT).md",
+        "AKSO/Zarządzanie pamięcią/Techniki wirtualne/Algorytmy zastępowania stron/Algorytm WSClock (Working Set Clock).md",
+        "AKSO/Zarządzanie pamięcią/Techniki wirtualne/Algorytmy zastępowania stron/Algorytmy zastępowania stron.md",
+        "AKSO/Zarządzanie pamięcią/Techniki wirtualne/Algorytmy zastępowania stron/FIFO.md",
+        "AKSO/Zarządzanie pamięcią/Techniki wirtualne/Algorytmy zastępowania stron/Inne algorytmy wymiany (LFU, MFU).md",
+        "AKSO/Zarządzanie pamięcią/Techniki wirtualne/Algorytmy zastępowania stron/LRU (Least Recently Used).md"
+      ],
+      "sortOrder": "custom"
+    },
+    "AKSO/Zarządzanie pamięcią/Wiązanie adresów pamięci": {
+      "children": [
+        "AKSO/Zarządzanie pamięcią/Wiązanie adresów pamięci/Programy wielomodułowe",
+        "AKSO/Zarządzanie pamięcią/Wiązanie adresów pamięci/Programy jednomodułowe.md",
+        "AKSO/Zarządzanie pamięcią/Wiązanie adresów pamięci/Wiązanie adresów pamięci.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "AKSO/Zarządzanie pamięcią/Wiązanie adresów pamięci/Programy wielomodułowe": {
+      "children": [
+        "AKSO/Zarządzanie pamięcią/Wiązanie adresów pamięci/Programy wielomodułowe/Łączenie dynamiczne (Dynamic Linking).md",
+        "AKSO/Zarządzanie pamięcią/Wiązanie adresów pamięci/Programy wielomodułowe/Łączenie statyczne.md",
+        "AKSO/Zarządzanie pamięcią/Wiązanie adresów pamięci/Programy wielomodułowe/Ładowanie dynamiczne.md",
+        "AKSO/Zarządzanie pamięcią/Wiązanie adresów pamięci/Programy wielomodułowe/Programy wielomodułowe.md"
       ],
       "sortOrder": "custom"
     },
