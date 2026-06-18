@@ -5,7 +5,6 @@ W przeciwieństwie do łączenia statycznego, łączenie dynamiczne opóźnia mo
 - Łączenie z właściwym kodem może nastąpić w dwóch momentach:
     - **W chwili ładowania programu:** Program ładujący (_loader_) przy starcie aplikacji rozwiązuje wszystkie referencje.
     - **W chwili wystąpienia odwołania:** Rozwiązanie następuje leniwie (_lazy binding_), dopiero gdy kod programu faktycznie wywoła funkcję z danego modułu.
-
 ### Mechanizm namiastek procedur (Stubs)
 Aby opóźnione łączenie było możliwe, kompilator umieszcza w kodzie programu tzw. **namiastki procedur** (_stubs_) w miejscach wywołań funkcji bibliotecznych.
 - Namiastka to krótki fragment kodu, który "wie", gdzie na dysku szukać odpowiedniej biblioteki i jak zlecić jej załadowanie do pamięci.

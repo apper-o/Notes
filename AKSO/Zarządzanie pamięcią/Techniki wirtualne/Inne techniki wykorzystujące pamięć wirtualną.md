@@ -12,7 +12,7 @@ Technika ta drastycznie optymalizuje tworzenie nowych procesów (np. obsługę f
 Dzięki temu fizycznie kopiowane są _tylko_ te strony, które faktycznie uległy modyfikacji. Mamy tu przykład strategii: "Jeśli nie musisz czegoś robić od razu, odkładaj to w czasie, bo być może nie będziesz musiał tego zrobić wcale" używanej w systemach operacyjnych.
 ### Odwzorowanie pliku w pamięci (Memory-Mapped Files)
 Standardowe przetwarzanie plików opiera się na klasycznym interfejsie wejścia/wyjścia (funkcje systemowe takie jak `read()` i `write()`). Wymaga to każdorazowego przełączenia kontekstu między trybem użytkownika a trybem jądra oraz kopiowania danych między buforami systemu operacyjnego a przestrzenią procesu. Odwzorowanie pliku w pamięci (realizowane w systemach uniksowych m.in. przez wywołanie `mmap`) eliminuje ten narzut.
-### Mechanizm działania
+##### Mechanizm działania
 Zamiast przesyłać dane strumieniowo, system operacyjny rezerwuje spójny obszar w logicznej przestrzeni adresowej procesu i przypisuje mu (odwzorowuje) bezpośrednio bloki danych z pliku na dysku.
 - **Dostęp bezpośredni:** Od momentu odwzorowania, proces operuje na zawartości pliku przy użyciu standardowych rozkazów maszynowych odczytu i zapisu do pamięci (np. `MOV`).
 - **Stronicowanie na żądanie (Lazy Loading):** Samo odwzorowanie nie wczytuje całego pliku do RAM-u od razu. Zastosowanie ma tu standardowy mechanizm wirtualnej pamięci:

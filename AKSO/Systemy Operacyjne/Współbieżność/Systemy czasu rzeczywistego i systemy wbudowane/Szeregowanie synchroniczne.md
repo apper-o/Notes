@@ -1,7 +1,7 @@
 Szeregowanie synchroniczne to wysoce deterministyczne i statyczne podejście do zarządzania zadaniami, stosowane w rygorystycznych systemach czasu rzeczywistego (z twardymi terminami ostatecznymi).
 ### Główna zasada działania
 - **Ramy czasowe (Frames):** Czas procesora jest sztywno podzielony na przedziały o identycznej, z góry ustalonej długości, nazywane ramami.
-- **Granulacja zadań:** Kod całego systemu operacyjnego i aplikacji zostaje rozbity na pojedyncze zadania. Podstawowym wymogiem architektury jest to, aby każde zadanie (nawet w najgorszym możliwym scenariuszu wykonania - WCET) bezwzględnie kończyło się w obrębie jednej ramy czasowej.
+- **Granulacja zadań:** Kod całego systemu operacyjnego i aplikacji zostaje rozbity na pojedyncze zadania. Podstawowym wymogiem architektury jest to, aby każde zadanie bezwzględnie kończyło się w obrębie jednej ramy czasowej.
 - **Tablica szeregująca (Scheduling Table):** Struktura danych określająca precyzyjne przypisanie konkretnych zadań do konkretnych ram na osi czasu. Jest ona konstruowana całkowicie _a priori_ (statycznie, przed uruchomieniem systemu). W trakcie pracy system jedynie "odtwarza" tę tablicę w nieskończonej pętli.
 ### Przykład praktyczny (Model Ben-Ariego)
 ![[BenAri.png]]

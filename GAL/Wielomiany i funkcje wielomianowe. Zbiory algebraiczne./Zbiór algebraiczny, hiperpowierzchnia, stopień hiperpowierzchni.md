@@ -1,6 +1,7 @@
 Niech $H$ będzie skończenie wymiarową przestrzenią afiniczną nad $K$.
-* **Podzbiór algebraiczny:** Podzbiór $X \subset H$ nazywamy algebraicznym, jeśli istnieją funkcje wielomianowe $f_1, \ldots, f_k$ na przestrzeni $H$ takie, że $X = \{p \in H \mid f_1(p) = 0, \ldots, f_k(p) = 0\}$. Jeżeli w układzie bazowym $p_0 ; \mathcal{A}$ funkcjom $f_1, \ldots, f_k$ odpowiadają wielomiany $F_1, \ldots, F_k$, to mówimy, że w tym układzie bazowym $X$ jest opisywany wielomianami $F_1, \ldots, F_k$ (albo opisywany układem równań $F_1 = 0, \ldots, F_k = 0$).
-	Inaczej mówiąc: Zbiór $X \subset H$ jest algebraiczny, jeśli istnieje wielomian $F$ taki, że $X$ składa się **wyłącznie** z jego miejsc zerowych
+
+* **Podzbiór algebraiczny:** Podzbiór $X \subset H$ nazywamy algebraicznym, jeśli istnieją funkcje wielomianowe $f_1, \ldots, f_k$ na przestrzeni $H$ takie, że $X = \{p \in H \mid f_1(p) = 0, \ldots, f_k(p) = 0\}$. Jeżeli w układzie bazowym $p_0 ; \mathcal{A}$ funkcjom $f_1, \ldots, f_k$ odpowiadają wielomiany $F_1, \ldots, F_k$, to mówimy, że w tym układzie bazowym $X$ jest opisywany wielomianami $F_1, \ldots, F_k$ (albo opisywany układem równań $F_1 = 0, \ldots, F_k = 0$). 
+  Inaczej mówiąc: Zbiór $X \subset H$ jest algebraiczny, jeśli istnieje wielomian $F$ taki, że $X$ składa się **wyłącznie** z jego miejsc zerowych
 
 * **Hiperpowierzchnia:** Podzbiór $X \subset H$ jest hiperpowierzchnią, jeśli istnieje funkcja wielomianowa $f$ na $H$ taka, że $X = \{p \in H \mid f(p) = 0\}$. Mówimy wtedy, że hiperpowierzchnia $X$ jest opisywana przez funkcję $f$. Hiperpowierzchnia to szczególny przypadek podzbioru algebraicznego (definiowany pojedynczym równaniem).
 

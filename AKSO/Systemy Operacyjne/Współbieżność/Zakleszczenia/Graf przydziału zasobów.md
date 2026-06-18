@@ -1,4 +1,3 @@
-
 Do formalnej analizy stanu systemu pod kątem zakleszczeń stosuje się matematyczny model w postaci skierowanego grafu dwudzielnego $G = (V, E)$.
 ### Struktura grafu
 Zbiór wierzchołków $V$ dzieli się na dwa rozłączne podzbiory:

@@ -1,10 +1,8 @@
 Niech $V$ będzie przestrzenią liniową nad ciałem $K$. Funkcję $q : V \to K$ nazywamy **formą kwadratową na przestrzeni** $V$, jeśli istnieje forma dwuliniowa $h : V \times V \to K$ taka, że dla każdego $\alpha \in V$ zachodzi
 $$q(\alpha) = h(\alpha, \alpha)$$
-
 ### Przykłady
 $$q_1((x_1, x_2)) = 2x_1^2 + 3x_1x_2 - 5x_2^2 \quad h_1((x_1, x_2),(y_1,y_2)) = 2x_1y_1+3x_1y_2-5x_2y_2$$
-
-
+	
 ### Obserwacja
 Niech $V$ będzie skończenie wymiarową przestrzenią liniową nad $K$ i niech $(\alpha_1, \ldots, \alpha_n)$ będzie bazą przestrzeni $V$. Następujące warunki są równoważne:
 1. Funkcja $q : V \to K$ jest formą kwadratową na przestrzeni $V$

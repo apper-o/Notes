@@ -44,5 +44,3 @@ Aby zlikwidować szatkowanie przestrzeni, inżynierowie mogą zastosować dwa po
 1. **Defragmentacja (Kompakcja globalna):** Siłowe przesunięcie wszystkich aktywnych procesów w jedną stronę pamięci, tak aby wszystkie małe dziury połączyły się w jeden wielki, ciągły obszar wolny na przeciwległym końcu. Jest to operacja ekstremalnie kosztowna czasowo i **wymaga sprzętowego wsparcia dla dynamicznego wiązania adresów** w czasie wykonania (jeśli adresy zostały fizycznie wkompilowane, procesów nie wolno przesuwać).
 2. **Rezygnacja z ciągłości (Stronicowanie/Segmentacja):** Całkowite odrzucenie paradygmatu przydziału ciągłego i pozwolenie procesowi na zajmowanie pamięci w rozrzuconych fragmentach (zastosowanie stronicowania pamięci), co fizycznie eliminuje problem fragmentacji zewnętrznej.
 
-
-### TO DO: Algorytm Bliźniaków ok. 41:00 Wykład 9

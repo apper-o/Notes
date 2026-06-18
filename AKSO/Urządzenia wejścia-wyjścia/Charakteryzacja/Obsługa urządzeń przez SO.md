@@ -1,4 +1,4 @@
-Celem systemu operacyjnego jest ukrycie przed programistą różnic sprzętowych poprzez stworzenie **ujednoliconego interfejsu dostępu**.
+DMACelem systemu operacyjnego jest ukrycie przed programistą różnic sprzętowych poprzez stworzenie **ujednoliconego interfejsu dostępu**.
 ### Grupowanie i standaryzacja interfejsów
 Zamiast pisać unikalny kod dla każdego urządzenia, system operacyjny przypisuje je do ogólnych kategorii posiadających zdefiniowane interfejsy (API):
 - **Urządzenia blokowe** (swobodny dostęp do bloków danych).

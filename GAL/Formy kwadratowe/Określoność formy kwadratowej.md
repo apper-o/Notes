@@ -1,8 +1,8 @@
 Mówimy, że forma kwadratowa $q : V \to \R$ jest
-1. Dodatnio określona, jeśli $q(\alpha) > 0$ dla każdego $\alpha \in V, \alpha \ne 0$
-2. Ujemnie określona, jeśli $q(\alpha) < 0$ dla każdego $\alpha \in V, \alpha \ne 0$
-3. Dodatnio półokreślona określona, jeśli $q(\alpha) \ge 0$ dla każdego $\alpha \in V, \alpha \ne 0$
-4. Ujemnie półokreślona, jeśli $q(\alpha) \le 0$ dla każdego $\alpha \in V, \alpha \ne 0$
+1. Dodatnio określona, jeśli $q(\alpha) > 0$ dla każdego $\alpha \in V$
+2. Ujemnie określona, jeśli $q(\alpha) < 0$ dla każdego $\alpha \in V$
+3. Dodatnio półokreślona określona, jeśli $q(\alpha) \ge 0$ dla każdego $\alpha \in V$
+4. Ujemnie półokreślona, jeśli $q(\alpha) \le 0$ dla każdego $\alpha \in V$
 5. Nieokreślona jeśli istnieją $\alpha, \beta \in V$ takie, że $q(\alpha) > 0$ oraz $q(\beta) < 0$.
 ### Dla macierzy kwadratowej
 Mówimy, że symetryczna macierz kwadratowa $A \in M_n(\mathbb{R})$ jest

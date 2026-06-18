@@ -21,7 +21,9 @@
         "AKSO/Zarządzanie pamięcią",
         "AKSO/Urządzenia wejścia-wyjścia",
         "AKSO/Pliki, katalogi, dowiązania",
-        "AKSO/AKSO.md"
+        "AKSO/AKSO.md",
+        "AKSO/Egzaminy.md",
+        "AKSO/Egzamin 2.md"
       ],
       "sortOrder": "custom"
     },
@@ -212,12 +214,12 @@
     "AKSO/Pliki, katalogi, dowiązania": {
       "children": [
         "AKSO/Pliki, katalogi, dowiązania/Pliki, katalogi, dowiązania.md",
-        "AKSO/Pliki, katalogi, dowiązania/to do Operacje na plikach i architektura systemów plików.md",
+        "AKSO/Pliki, katalogi, dowiązania/Pojęcia podstawowe - Pliki i systemy plików.md",
         "AKSO/Pliki, katalogi, dowiązania/System plików (File System).md",
-        "AKSO/Pliki, katalogi, dowiązania/Pliki, deskryptor.md",
-        "AKSO/Pliki, katalogi, dowiązania/Deskryptor.md",
+        "AKSO/Pliki, katalogi, dowiązania/Pliki, i-węzły, deskryptor.md",
+        "AKSO/Pliki, katalogi, dowiązania/Deskryptor (szczegółowo).md",
         "AKSO/Pliki, katalogi, dowiązania/Katalogi (Directory System).md",
-        "AKSO/Pliki, katalogi, dowiązania/Dowiązania.md",
+        "AKSO/Pliki, katalogi, dowiązania/Dowiązania (Links).md",
         "AKSO/Pliki, katalogi, dowiązania/Obsługa Wejścia i Wyjścia.md",
         "AKSO/Pliki, katalogi, dowiązania/Mechanizmy blokowania plików (File Locking).md",
         "AKSO/Pliki, katalogi, dowiązania/Współistnienie różnych systemów plików w praktyce, Montowanie.md",
@@ -334,30 +336,48 @@
     "AKSO/Urządzenia wejścia-wyjścia": {
       "children": [
         "AKSO/Urządzenia wejścia-wyjścia/Urządzenia wejścia-wyjścia.md",
-        "AKSO/Urządzenia wejścia-wyjścia/I-O Devices.md",
-        "AKSO/Urządzenia wejścia-wyjścia/Poziomy abstrakcji urządzeń wejścia-wyjścia.md",
-        "AKSO/Urządzenia wejścia-wyjścia/Urządzenia blokowe i znakowe.md",
-        "AKSO/Urządzenia wejścia-wyjścia/Szybkość transmisji danych.md",
-        "AKSO/Urządzenia wejścia-wyjścia/Rodzaje dostępu do urządzeń.md",
-        "AKSO/Urządzenia wejścia-wyjścia/Rodzaj komunikacji (Synchroniczna i Asynchroniczna).md",
-        "AKSO/Urządzenia wejścia-wyjścia/Sposób współdzielenia urządzeń.md",
-        "AKSO/Urządzenia wejścia-wyjścia/Obsługa urządzeń przez SO.md",
-        "AKSO/Urządzenia wejścia-wyjścia/Geometria i parametry dysku (HDD).md",
-        "AKSO/Urządzenia wejścia-wyjścia/Sposoby upakowania danych na nośnikach wirujących.md",
-        "AKSO/Urządzenia wejścia-wyjścia/Adresowanie dysków.md",
-        "AKSO/Urządzenia wejścia-wyjścia/Planowanie dostępu do dysku (I-O Scheduling).md",
-        "AKSO/Urządzenia wejścia-wyjścia/FCFS (First Come First Served).md",
-        "AKSO/Urządzenia wejścia-wyjścia/SSTF (Shortest Seek Time First).md",
-        "AKSO/Urządzenia wejścia-wyjścia/SCAN (Algorytm windy).md",
-        "AKSO/Urządzenia wejścia-wyjścia/C-SCAN (Circular SCAN).md",
-        "AKSO/Urządzenia wejścia-wyjścia/LOOK i C-LOOK.md",
-        "AKSO/Urządzenia wejścia-wyjścia/Kryteria wyboru strategii planowania dysku.md",
-        "AKSO/Urządzenia wejścia-wyjścia/Miejsce szeregowania - SO czy Konroler?.md",
-        "AKSO/Urządzenia wejścia-wyjścia/Formatowanie dysku.md",
-        "AKSO/Urządzenia wejścia-wyjścia/Podłączenie urządzenia z komputerem - Warstwa sprzętowa.md",
-        "AKSO/Urządzenia wejścia-wyjścia/Metody komunikacji procesora z urządzeniami.md",
-        "AKSO/Urządzenia wejścia-wyjścia/Podprogramy obsługi przerwań (ISR).md",
-        "AKSO/Urządzenia wejścia-wyjścia/Pamięć dzielona kanału IO.md"
+        "AKSO/Urządzenia wejścia-wyjścia/Charakteryzacja",
+        "AKSO/Urządzenia wejścia-wyjścia/Dysk HDD",
+        "AKSO/Urządzenia wejścia-wyjścia/Komunikacja"
+      ],
+      "sortOrder": "custom"
+    },
+    "AKSO/Urządzenia wejścia-wyjścia/Charakteryzacja": {
+      "children": [
+        "AKSO/Urządzenia wejścia-wyjścia/Charakteryzacja/I-O Devices.md",
+        "AKSO/Urządzenia wejścia-wyjścia/Charakteryzacja/Poziomy abstrakcji urządzeń wejścia-wyjścia.md",
+        "AKSO/Urządzenia wejścia-wyjścia/Charakteryzacja/Przetwarzanie danych - Urządzenia blokowe i znakowe.md",
+        "AKSO/Urządzenia wejścia-wyjścia/Charakteryzacja/Szybkość transmisji danych.md",
+        "AKSO/Urządzenia wejścia-wyjścia/Charakteryzacja/Rodzaje dostępu do urządzeń.md",
+        "AKSO/Urządzenia wejścia-wyjścia/Charakteryzacja/Rodzaj komunikacji (Synchroniczna i Asynchroniczna).md",
+        "AKSO/Urządzenia wejścia-wyjścia/Charakteryzacja/Sposób współdzielenia urządzeń.md",
+        "AKSO/Urządzenia wejścia-wyjścia/Charakteryzacja/Obsługa urządzeń przez SO.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "AKSO/Urządzenia wejścia-wyjścia/Dysk HDD": {
+      "children": [
+        "AKSO/Urządzenia wejścia-wyjścia/Dysk HDD/Geometria i parametry dysku (HDD).md",
+        "AKSO/Urządzenia wejścia-wyjścia/Dysk HDD/Sposoby upakowania danych na nośnikach wirujących.md",
+        "AKSO/Urządzenia wejścia-wyjścia/Dysk HDD/Adresowanie dysków.md",
+        "AKSO/Urządzenia wejścia-wyjścia/Dysk HDD/Planowanie dostępu do dysku (I-O Scheduling).md",
+        "AKSO/Urządzenia wejścia-wyjścia/Dysk HDD/FCFS (First Come First Served).md",
+        "AKSO/Urządzenia wejścia-wyjścia/Dysk HDD/SSTF (Shortest Seek Time First).md",
+        "AKSO/Urządzenia wejścia-wyjścia/Dysk HDD/SCAN (Algorytm windy).md",
+        "AKSO/Urządzenia wejścia-wyjścia/Dysk HDD/C-SCAN (Circular SCAN).md",
+        "AKSO/Urządzenia wejścia-wyjścia/Dysk HDD/LOOK i C-LOOK.md",
+        "AKSO/Urządzenia wejścia-wyjścia/Dysk HDD/Kryteria wyboru strategii planowania dysku.md",
+        "AKSO/Urządzenia wejścia-wyjścia/Dysk HDD/Miejsce szeregowania - SO czy Konroler?.md",
+        "AKSO/Urządzenia wejścia-wyjścia/Dysk HDD/Formatowanie dysku.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "AKSO/Urządzenia wejścia-wyjścia/Komunikacja": {
+      "children": [
+        "AKSO/Urządzenia wejścia-wyjścia/Komunikacja/Podłączenie urządzenia z komputerem - Warstwa sprzętowa.md",
+        "AKSO/Urządzenia wejścia-wyjścia/Komunikacja/Metody komunikacji procesora z urządzeniami.md",
+        "AKSO/Urządzenia wejścia-wyjścia/Komunikacja/Podprogramy obsługi przerwań (ISR).md",
+        "AKSO/Urządzenia wejścia-wyjścia/Komunikacja/Pamięć dzielona kanału IO.md"
       ],
       "sortOrder": "custom"
     },
@@ -366,9 +386,6 @@
         "AKSO/Zarządzanie pamięcią/Techniki niewirtualne",
         "AKSO/Zarządzanie pamięcią/Techniki wirtualne",
         "AKSO/Zarządzanie pamięcią/Wiązanie adresów pamięci",
-        "AKSO/Zarządzanie pamięcią/Fazy transformacji programu do działającego procesu.md",
-        "AKSO/Zarządzanie pamięcią/Sprzętowy dostęp do pamięci.md",
-        "AKSO/Zarządzanie pamięcią/Zarządca pamięci (Memory Manager).md",
         "AKSO/Zarządzanie pamięcią/Pamięć wirtualna w Linuxie",
         "AKSO/Zarządzanie pamięcią/Zarządzanie pamięcią.md"
       ],
@@ -388,68 +405,71 @@
     },
     "AKSO/Zarządzanie pamięcią/Techniki niewirtualne": {
       "children": [
-        "AKSO/Zarządzanie pamięcią/Techniki niewirtualne/Stronicowanie pamięci (Paging)",
         "AKSO/Zarządzanie pamięcią/Techniki niewirtualne/Brak zarządzania pamięcią (Bezpośredni dostęp).md",
         "AKSO/Zarządzanie pamięcią/Techniki niewirtualne/Pojedynczy obszar pamięci (Single Contiguous Allocation).md",
         "AKSO/Zarządzanie pamięcią/Techniki niewirtualne/Przydział ciągły pamięci (Dynamiczne strefy).md",
         "AKSO/Zarządzanie pamięcią/Techniki niewirtualne/Przydział pamięci - Strefy statyczne (MFT).md",
-        "AKSO/Zarządzanie pamięcią/Techniki niewirtualne/Techniki niewirtualne.md",
-        "AKSO/Zarządzanie pamięcią/Techniki niewirtualne/Wymiana (Swapping).md"
+        "AKSO/Zarządzanie pamięcią/Techniki niewirtualne/Wymiana (Swapping).md",
+        "AKSO/Zarządzanie pamięcią/Techniki niewirtualne/Stronicowanie pamięci (Paging)",
+        "AKSO/Zarządzanie pamięcią/Techniki niewirtualne/Techniki niewirtualne.md"
       ],
       "sortOrder": "custom"
     },
     "AKSO/Zarządzanie pamięcią/Techniki niewirtualne/Stronicowanie pamięci (Paging)": {
       "children": [
+        "AKSO/Zarządzanie pamięcią/Techniki niewirtualne/Stronicowanie pamięci (Paging)/Wstęp.md",
+        "AKSO/Zarządzanie pamięcią/Techniki niewirtualne/Stronicowanie pamięci (Paging)/Translacja adresu w stronicowaniu.md",
+        "AKSO/Zarządzanie pamięcią/Techniki niewirtualne/Stronicowanie pamięci (Paging)/Tablica ramek i tablica stron.md",
+        "AKSO/Zarządzanie pamięcią/Techniki niewirtualne/Stronicowanie pamięci (Paging)/Zalety i problemy ze stronnicowaniem.md",
         "AKSO/Zarządzanie pamięcią/Techniki niewirtualne/Stronicowanie pamięci (Paging)/Bufor translacji adresów (TLB).md",
+        "AKSO/Zarządzanie pamięcią/Techniki niewirtualne/Stronicowanie pamięci (Paging)/Wielopoziomowe tablice stron.md",
         "AKSO/Zarządzanie pamięcią/Techniki niewirtualne/Stronicowanie pamięci (Paging)/Haszowana tablica stron.md",
         "AKSO/Zarządzanie pamięcią/Techniki niewirtualne/Stronicowanie pamięci (Paging)/Odwrotna tablica stron (Inverted Page Table).md",
-        "AKSO/Zarządzanie pamięcią/Techniki niewirtualne/Stronicowanie pamięci (Paging)/Stronicowanie pamięci (Paging).md",
-        "AKSO/Zarządzanie pamięcią/Techniki niewirtualne/Stronicowanie pamięci (Paging)/Tablica ramek i tablica stron.md",
-        "AKSO/Zarządzanie pamięcią/Techniki niewirtualne/Stronicowanie pamięci (Paging)/Translacja adresu w stronicowaniu.md",
-        "AKSO/Zarządzanie pamięcią/Techniki niewirtualne/Stronicowanie pamięci (Paging)/Wielopoziomowe tablice stron.md",
-        "AKSO/Zarządzanie pamięcią/Techniki niewirtualne/Stronicowanie pamięci (Paging)/Wstęp.md",
-        "AKSO/Zarządzanie pamięcią/Techniki niewirtualne/Stronicowanie pamięci (Paging)/Zalety i problemy ze stronnicowaniem.md"
+        "AKSO/Zarządzanie pamięcią/Techniki niewirtualne/Stronicowanie pamięci (Paging)/Stronicowanie pamięci (Paging).md"
       ],
       "sortOrder": "custom"
     },
     "AKSO/Zarządzanie pamięcią/Techniki wirtualne": {
       "children": [
-        "AKSO/Zarządzanie pamięcią/Techniki wirtualne/Algorytmy zastępowania stron",
-        "AKSO/Zarządzanie pamięcią/Techniki wirtualne/Inne techniki wykorzystujące pamięć wirtualną.md",
-        "AKSO/Zarządzanie pamięcią/Techniki wirtualne/Migotanie stron (Thrashing).md",
-        "AKSO/Zarządzanie pamięcią/Techniki wirtualne/Model zbioru roboczego (Working Set Model).md",
         "AKSO/Zarządzanie pamięcią/Techniki wirtualne/Pamięć wirtualna.md",
-        "AKSO/Zarządzanie pamięcią/Techniki wirtualne/Przydział ramek.md",
         "AKSO/Zarządzanie pamięcią/Techniki wirtualne/Stronicowanie na żądanie (Demand Paging).md",
+        "AKSO/Zarządzanie pamięcią/Techniki wirtualne/Algorytmy zastępowania stron",
+        "AKSO/Zarządzanie pamięcią/Techniki wirtualne/Zasięg zastępowania stron (Globalne vs Lokalne).md",
+        "AKSO/Zarządzanie pamięcią/Techniki wirtualne/Przydział ramek.md",
+        "AKSO/Zarządzanie pamięcią/Techniki wirtualne/Migotanie stron (Thrashing).md",
         "AKSO/Zarządzanie pamięcią/Techniki wirtualne/Sztuczki przy wymianie stron.md",
-        "AKSO/Zarządzanie pamięcią/Techniki wirtualne/Techniki wirtualne.md",
-        "AKSO/Zarządzanie pamięcią/Techniki wirtualne/Zasięg zastępowania stron (Globalne vs Lokalne).md"
+        "AKSO/Zarządzanie pamięcią/Techniki wirtualne/Model zbioru roboczego (Working Set Model).md",
+        "AKSO/Zarządzanie pamięcią/Techniki wirtualne/Inne techniki wykorzystujące pamięć wirtualną.md",
+        "AKSO/Zarządzanie pamięcią/Techniki wirtualne/Techniki wirtualne.md"
       ],
       "sortOrder": "custom"
     },
     "AKSO/Zarządzanie pamięcią/Techniki wirtualne/Algorytmy zastępowania stron": {
       "children": [
+        "AKSO/Zarządzanie pamięcią/Techniki wirtualne/Algorytmy zastępowania stron/FIFO.md",
         "AKSO/Zarządzanie pamięcią/Techniki wirtualne/Algorytmy zastępowania stron/Algorytm optymalny (OPT).md",
+        "AKSO/Zarządzanie pamięcią/Techniki wirtualne/Algorytmy zastępowania stron/LRU (Least Recently Used).md",
         "AKSO/Zarządzanie pamięcią/Techniki wirtualne/Algorytmy zastępowania stron/Algorytm WSClock (Working Set Clock).md",
         "AKSO/Zarządzanie pamięcią/Techniki wirtualne/Algorytmy zastępowania stron/Algorytmy zastępowania stron.md",
-        "AKSO/Zarządzanie pamięcią/Techniki wirtualne/Algorytmy zastępowania stron/FIFO.md",
-        "AKSO/Zarządzanie pamięcią/Techniki wirtualne/Algorytmy zastępowania stron/Inne algorytmy wymiany (LFU, MFU).md",
-        "AKSO/Zarządzanie pamięcią/Techniki wirtualne/Algorytmy zastępowania stron/LRU (Least Recently Used).md"
+        "AKSO/Zarządzanie pamięcią/Techniki wirtualne/Algorytmy zastępowania stron/Inne algorytmy wymiany (LFU, MFU).md"
       ],
       "sortOrder": "custom"
     },
     "AKSO/Zarządzanie pamięcią/Wiązanie adresów pamięci": {
       "children": [
-        "AKSO/Zarządzanie pamięcią/Wiązanie adresów pamięci/Programy wielomodułowe",
+        "AKSO/Zarządzanie pamięcią/Wiązanie adresów pamięci/Fazy transformacji programu do działającego procesu.md",
         "AKSO/Zarządzanie pamięcią/Wiązanie adresów pamięci/Programy jednomodułowe.md",
+        "AKSO/Zarządzanie pamięcią/Wiązanie adresów pamięci/Programy wielomodułowe",
+        "AKSO/Zarządzanie pamięcią/Wiązanie adresów pamięci/Zarządca pamięci (Memory Manager).md",
+        "AKSO/Zarządzanie pamięcią/Wiązanie adresów pamięci/Sprzętowy dostęp do pamięci.md",
         "AKSO/Zarządzanie pamięcią/Wiązanie adresów pamięci/Wiązanie adresów pamięci.md"
       ],
       "sortOrder": "custom"
     },
     "AKSO/Zarządzanie pamięcią/Wiązanie adresów pamięci/Programy wielomodułowe": {
       "children": [
-        "AKSO/Zarządzanie pamięcią/Wiązanie adresów pamięci/Programy wielomodułowe/Łączenie dynamiczne (Dynamic Linking).md",
         "AKSO/Zarządzanie pamięcią/Wiązanie adresów pamięci/Programy wielomodułowe/Łączenie statyczne.md",
+        "AKSO/Zarządzanie pamięcią/Wiązanie adresów pamięci/Programy wielomodułowe/Łączenie dynamiczne (Dynamic Linking).md",
         "AKSO/Zarządzanie pamięcią/Wiązanie adresów pamięci/Programy wielomodułowe/Ładowanie dynamiczne.md",
         "AKSO/Zarządzanie pamięcią/Wiązanie adresów pamięci/Programy wielomodułowe/Programy wielomodułowe.md"
       ],
@@ -966,7 +986,7 @@
       "children": [
         "Daily notes/kocham cię..md",
         "Daily notes/11.05.2026.md",
-        "Daily notes/Daily Notes.md"
+        "Daily notes/Daily Notes 16.06.md"
       ],
       "sortOrder": "custom"
     },
@@ -1079,7 +1099,8 @@
         "GAL/Formy kwadratowe/Równoważność form kwadratowych.md",
         "GAL/Formy kwadratowe/Twierdzenie Lagrange'a.md",
         "GAL/Formy kwadratowe/Rząd formy kwadratowej.md",
-        "GAL/Formy kwadratowe/Określoność formy kwadratowej.md"
+        "GAL/Formy kwadratowe/Określoność formy kwadratowej.md",
+        "GAL/Formy kwadratowe/Równoważność form w R i C.md"
       ],
       "sortOrder": "custom"
     },
@@ -1226,7 +1247,7 @@
         "GAL/Przekształcenia samosprzężone. Twierdzenie spektralne/Wektory własne przekształcenia samosprzężonego o różnych wartościach własnych są prostopadłe.md",
         "GAL/Przekształcenia samosprzężone. Twierdzenie spektralne/Twierdzenie o rozkładzie macierzy symetrycznej.md",
         "GAL/Przekształcenia samosprzężone. Twierdzenie spektralne/Twierdzenie spektralne (R).md",
-        "GAL/Przekształcenia samosprzężone. Twierdzenie spektralne/Fakty o macierzach symetrycznych.md"
+        "GAL/Przekształcenia samosprzężone. Twierdzenie spektralne/Wnioski z twierdzenia spektralnego.md"
       ],
       "sortOrder": "custom"
     },
@@ -1354,7 +1375,9 @@
       "children": [
         "GAL/Składanie izometrii/Składanie izometrii.md",
         "GAL/Składanie izometrii/Rozkład izometrii na podprzestrzeniach niezmienniczych.md",
-        "GAL/Składanie izometrii/Odbicie.md"
+        "GAL/Składanie izometrii/Odbicie.md",
+        "GAL/Składanie izometrii/Twierdzenie Cartana.md",
+        "GAL/Składanie izometrii/Klasyfikacja izometrii w R do n.md"
       ],
       "sortOrder": "custom"
     },
@@ -1605,7 +1628,10 @@
         "Images/Pasted image 20260611132824.png",
         "Images/Screencast From 2026-06-12 13-12-48.webm",
         "Images/Pasted image 20260612144721.png",
-        "Images/Pasted image 20260613190300.png"
+        "Images/Pasted image 20260613190300.png",
+        "Images/Pasted image 20260615175408.png",
+        "Images/Pasted image 20260615175612.png",
+        "Images/test.pdf"
       ],
       "sortOrder": "custom"
     },
@@ -1619,7 +1645,8 @@
         "JAiO/Nierozstrzygalność, problem stopu",
         "JAiO/Teoria złożoności",
         "JAiO/Potencjalne rzeczy na egzamin.md",
-        "JAiO/Exam"
+        "JAiO/Exam",
+        "JAiO/Last notes.md"
       ],
       "sortOrder": "custom"
     },

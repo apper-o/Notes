@@ -6,7 +6,6 @@ Klasyczne stronicowanie, choć skutecznie eliminuje fragmentację zewnętrzną, 
 **Rozwiązania (Remedium):**
 - Na problem wydajności: **Bufor translacji adresów (TLB)**.
 - Na problem rozmiaru tablic: Wielopoziomowe tablice stron, haszowane tablice stron oraz odwrotne tablice stron.
-
 # Problem rozmiaru tablicy stron
 Klasyczne, jednopoziomowe stronicowanie napotyka na poważny problem skalowalności ze względu na rozmiar struktury przechowującej odwzorowania adresów.
 Rozważmy architekturę 32-bitową z rozmiarem strony wynoszącym $8 \text{ KiB}$:
@@ -22,8 +21,6 @@ Oprócz samego numeru ramki fizycznej, każdy wpis w tablicy stron przechowuje d
 - **Bit odczytu (Read-only):** Zabezpiecza stronę przed modyfikacją (zapisem).
 - **Bit wykonywalności (Execute):** Oznacza, czy zawartość strony stanowi kod wykonywalny, zapobiegając uruchamianiu złośliwego kodu z obszarów danych.
 - **Bit modyfikacji (Dirty bit):** Sygnalizuje, czy zawartość strony uległa zmianie od momentu załadowania jej do pamięci RAM.
-
-
 ### Stronicowanie – zalety
 Wprowadzenie stronicowania znacząco usprawnia zarządzanie pamięcią operacyjną poprzez eliminację fizycznych ograniczeń przydziału ciągłego. Główne zalety tego rozwiązania to:
 - **Zminimalizowanie fragmentacji wewnętrznej:** Zjawisko to zostaje ograniczone wyłącznie do **ostatniej strony procesu**. Jeśli program potrzebuje pamięci, która nie jest wielokrotnością rozmiaru strony, niewykorzystana przestrzeń (marnowanie pamięci) powstanie tylko na samym końcu ostatniego przydzielonego bloku. Wszystkie wcześniejsze strony są wypełnione w 100%.

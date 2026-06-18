@@ -6,20 +6,20 @@ Architektura izolowanego wejścia-wyjścia zakłada istnienie dwóch całkowicie
 Jest to dominujące podejście we współczesnych architekturach komputerowych. Rejestry sterownika urządzenia są sprzętowo przypisywane (mapowane) do ściśle określonych fizycznych adresów w głównej przestrzeni adresowej pamięci.
 - **Brak dedykowanych rozkazów:** Procesor zapisuje i odczytuje dane z urządzenia dokładnie tak samo, jak ze zwykłego RAM-u, używając standardowych instrukcji (np. `mov`).
 - **Zaleta:** Pozwala na bezpośrednie wykonywanie operacji arytmetyczno-logicznych na rejestrach urządzenia bez konieczności uprzedniego kopiowania ich zawartości do wewnętrznych rejestrów procesora.
-# Programowa obsługa I/O: Odpytywanie (Polling)
+### Programowa obsługa I/O: Odpytywanie (Polling)
 Odpytywanie to najprostsza, w pełni programowa i synchroniczna metoda nadzorowania pracy urządzenia (tzw. _Programmed I/O_).
-### Protokół działania
+##### Protokół działania
 Transmisja jednej porcji danych wymaga ścisłej koordynacji procesora i sterownika:
 1. **Sprawdzanie stanu:** Procesor odczytuje odpowiedni rejestr statusowy (lub port) sterownika i w pętli sprawdza tzw. **bit gotowości** urządzenia.
 2. **Transfer:** Gdy urządzenie (sterownik) ustawia bit gotowości (jest wolne), procesor przesyła dane do rejestru danych sterownika. Następnie procesor ustawia odpowiedni bit w rejestrze sterującym, wydając komendę rozpoczęcia pracy.
 3. **Praca urządzenia:** Sterownik natychmiast czyści bit gotowości (informując procesor: "jestem zajęty") i fizycznie realizuje żądaną operację (np. wysyła bajt na złącze).
 4. **Zakończenie:** Po zrealizowaniu zadania, sterownik ponownie ustawia bit gotowości oraz flagi statusowe określające, czy operacja zakończyła się sukcesem, czy błędem.
-## Efektywność i problem aktywnego czekania (Busy-Waiting)
+##### Efektywność i problem aktywnego czekania (Busy-Waiting)
 Strategia odpytywania z perspektywy wydajności systemu operacyjnego ma krytyczną wadę:
 - Z punktu widzenia procesora (wykonującego miliardy operacji na sekundę), urządzenia mechaniczne lub sieciowe są nieskończenie wolne.
 - Jeśli procesor zaimplementuje odpytywanie za pomocą ciągłej pętli sprawdzającej status (tzw. **aktywne czekanie / busy-waiting**), doprowadzi to do całkowitego zmarnowania milionów cykli zegara procesora. W tym czasie procesor mógłby wykonywać przydziały czasu (time-slices) dla innych procesów użytkownika.
 - **Wniosek:** Odpytywanie jest użyteczne i wydajne **wyłącznie** w przypadku skrajnie szybkich, deterministycznych urządzeń wewnętrznych, których czas obsługi jest porównywalny z narzutem czasowym wywołania przerwania sprzętowego.
-# Asynchroniczna obsługa I/O: Przerwania sprzętowe (Interrupts)
+### Asynchroniczna obsługa I/O: Przerwania sprzętowe (Interrupts)
 Aby wyeliminować problem aktywnego czekania i marnowania cykli procesora, współczesne systemy stosują architekturę opartą na zdarzeniach. Zamiast ciągłego sprawdzania stanu urządzenia, procesor zleca mu zadanie i natychmiast przechodzi do wykonywania instrukcji innych procesów.
 - **Sygnalizacja:** Procesor posiada dedykowaną linię sprzętową. Gdy urządzenie zakończy operację wejścia-wyjścia, jego sterownik wysyła sygnał elektryczny (zgłasza przerwanie).
 - **Obsługa (ISR):** Procesor natychmiast zawiesza wykonywanie bieżącego kodu, zapisuje swój stan i skacze do specjalnej procedury w systemie operacyjnym – tzw. procedury obsługi przerwania (Interrupt Service Routine). Po odebraniu danych, wznawia przerwane zadanie.

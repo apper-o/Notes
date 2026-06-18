@@ -1,0 +1,16 @@
+W systemach uniksowych nazwa pliku nie jest integralną częścią samego pliku (jego i-węzła), lecz jedynie wpisem w katalogu, który wskazuje na odpowiednie metadane. Relację między nazwą tekstową a fizycznym i-węzłem definiuje pojęcie **dowiązania (link)**.
+### Natura dowiązania
+- **Definicja:** Dowiązanie to odniesienie (mapowanie) nazwy pliku umieszczonej w strukturze katalogu do konkretnego obiektu w systemie plików.
+- **Brak unikatowej nazwy:** Ponieważ do jednego, tego samego fizycznego i-węzła może istnieć wiele niezależnych dowiązań (zarówno w tym samym katalogu, jak i w różnych częściach drzewa), **plik nie posiada jednej unikatowej nazwy**. Ta sama zawartość binarnej przestrzeni dyskowej może być zidentyfikowana przez system pod wieloma różnymi etykietami tekstowymi.
+### Dowiązania sztywne (Hard Links)
+Dowiązanie sztywne to bezpośredni wpis w katalogu, który paruje nazwę pliku z konkretnym numerem i-węzła na dysku.
+- **Nierozróżnialność:** Wszystkie dowiązania sztywne wskazujące na ten sam i-węzeł są z perspektywy jądra oraz aplikacji **w pełni równoprawne i nierozróżnialne**. Żadne z nich nie jest "oryginałem" ani "kopią".
+- **Licznik dowiązań (_Reference Count_):** I-węzeł przechowuje licznik określający, ile dowiązań sztywnych do niego celuje.
+    - Wywołanie systemowe `unlink()` (używane przez komendę `rm`) usuwa wpis tekstowy z katalogu i zmniejsza ten licznik o 1.
+    - Fizyczne zwolnienie bloków danych i usunięcie pliku z dysku następuje **wyłącznie wtedy, gdy licznik dowiązań spadnie do zera** (oraz żaden proces nie ma aktualnie otwartego tego pliku).
+- **Ograniczenia:** Dowiązania sztywne nie mogą przekraczać granic systemów plików (muszą znajdować się na tej samej partycji, ponieważ numery i-węzłów są unikalne tylko w obrębie danego wolumenu) oraz, w standardowych warunkach, nie mogą być tworzone dla katalogów (aby zapobiec powstawaniu cykli w grafie).
+### Dowiązania symboliczne (Symbolic Links / Soft Links)
+Dowiązanie symboliczne (tworzone za pomocą `ln -s`) to odrębny, specyficzny plik specjalny, którego i-węzeł zawiera tekstową ścieżkę do innego pliku lub katalogu.
+- **Przezroczystość (Niewidoczność):** Dla większości standardowych programów i wywołań systemowych (np. `open()`, `read()`, `cat`) dowiązania symboliczne są całkowicie przezroczyste (niewidoczne). Jądro systemowe w warstwie VFS automatycznie wykrywa taki plik, pobiera zapisaną w nim ścieżkę i przekierowuje operację na właściwy cel.
+- **Wyjątki operacyjne:** Dowiązania te **nie są** przezroczyste dla wszystkich programów. Istnieją wyspecjalizowane wywołania systemowe dedykowane manipulacji samym dowiązaniem, a nie celem (np. `lstat()` zamiast `stat()`, czy `lchown()`), z których korzystają narzędzia systemowe (np. `ls -l` pokazuje, że obiekt jest linkiem i dokąd prowadzi, a `rm` usuwa samo dowiązanie symboliczne, nie tykając pliku docelowego).
+- **Właściwości:** Mogą bez przeszkód wskazywać na katalogi oraz przekraczać granice fizycznych partycji i systemów plików (ponieważ operują na tekstowych nazwach ścieżek, a nie bezpośrednich numerach i-węzłów). Ich usunięcie nie wpływa na licznik referencji pliku docelowego – usunięcie pliku docelowego pozostawia dowiązanie symboliczne nienaruszone (staje się ono wtedy tzw. dowiązaniem wiszącym / _dangling link_).

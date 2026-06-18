@@ -117,8 +117,7 @@ Niech $n$ oznacza liczbę procesów, a $m$ liczbę typów zasobów w systemie. S
 - `Przydzielone` (macierz $n \times m$): Liczba egzemplarzy zasobów aktualnie wyłączonych z puli i przetrzymywanych przez procesy.
 - `Potrzebne` (macierz $n \times m$): Różnica między maksymalnym zapotrzebowaniem a obecnym przydziałem. Obliczana jako:
     `Potrzebne[p, z] = Maksymalne[p, z] - Przydzielone[p, z]`
-    
-## 2. Algorytm weryfikacji stanu bezpiecznego
+### 2. Algorytm weryfikacji stanu bezpiecznego
 Mechanizm ten bada, czy bieżący (lub symulowany) stan systemu pozwala na wyznaczenie bezpiecznego ciągu procesów.
 1. **Inicjalizacja:** Tworzony jest wektor `Roboczy` (kopia wektora `Dostepne`) oraz tablica logiczna `SkonczylSie` (zainicjalizowana wartościami `false` dla każdego procesu $p \in \{1, \dots, n\}$).
 2. **Wyszukiwanie:** System szuka procesu $p$, który spełnia dwa warunki:
@@ -137,7 +136,6 @@ Gdy proces $p$ zgłasza zapotrzebowanie zdefiniowane wektorem `Zamowienie`, syst
 3. **Symulacja alokacji:** System tymczasowo modyfikuje struktury danych, udając, że zasoby zostały przydzielone:
     - `Dostepne = Dostepne - Zamowienie`
     - `Przydzielone[p] = Przydzielone[p] + Zamowienie`
-        
     - `Potrzebne[p] = Potrzebne[p] - Zamowienie`
 4. **Decyzja:** Na zmodyfikowanych strukturach uruchamiany jest **Algorytm weryfikacji stanu bezpiecznego** (z punktu 2).
     - **Stan bezpieczny:** Symulacja staje się faktem. Zasoby są realnie przydzielane procesowi $p$.

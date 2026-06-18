@@ -1,6 +1,5 @@
 # Deskryptory plików (File Descriptors)
 Deskryptor pliku jest podstawowym mechanizmem, za pomocą którego procesy w systemach uniksowych komunikują się z systemem plików oraz urządzeniami I/O. Stanowi on abstrakcję, która odcina proces od fizycznej lokalizacji danych na dysku.
-
 ### Natura deskryptora
 Deskryptor pliku jest **liczbą całkowitą** (indeksem), która jest unikalna w obrębie danego procesu.
 - **Poziom procesu:** Deskryptor jest obiektem przynależnym do procesu (przechowywanym w jego strukturze PCB).

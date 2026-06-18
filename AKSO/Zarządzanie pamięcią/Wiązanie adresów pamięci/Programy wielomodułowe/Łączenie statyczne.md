@@ -9,7 +9,6 @@ Większość rzeczywistych programów nie powstaje jako pojedynczy, monolityczny
 2. **Program łączący (konsolidator)** analizuje te moduły oraz wskazane **moduły biblioteczne**.
 3. Konsolidator fizycznie scala cały wymagany kod i rozwiązuje adresy wzajemnych odwołań.
 4. Wynikiem jest w pełni "kompletny" **moduł ładowalny** – jeden plik zawierający kod wszystkich potrzebnych modułów.
-
 ### Kluczowe cechy łączenia statycznego
 Zastosowanie tego podejścia determinuje specyficzne właściwości gotowego programu:
 - **Brak narzutu w czasie wykonania:** Jest proste w realizacji i całkowicie autonomiczne – **nie wymaga żadnego wsparcia ze strony systemu operacyjnego** w trakcie działania programu. Cała praca została wykonana przez kompilator i konsolidator.

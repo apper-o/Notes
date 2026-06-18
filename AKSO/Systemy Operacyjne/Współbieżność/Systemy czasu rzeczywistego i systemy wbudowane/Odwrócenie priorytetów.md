@@ -19,3 +19,17 @@ Wykres dowodzi, że czas opóźnienia zadania o najwyższym priorytecie został 
 
 ### Jak się to rozwiązuje?
 Stosuje się specjalne protokoły zarządzania muteksami. Najpopularniejszy to **Protokół Dziedziczenia Priorytetów (Priority Inheritance)**. Działa on tak: w momencie, gdy zadanie Wysokie rozbija się o zamknięte drzwi zasobu, zadanie Niskie (które ma klucz) **tymczasowo "dziedziczy" najwyższy priorytet**. Dzięki temu zadanie Średnie nie jest w stanie go wywłaszczyć. Zadanie Niskie szybko kończy sekcję, oddaje klucz, jego priorytet spada do normy, a zadanie Wysokie natychmiast przejmuje kontrolę. Notatka: [[Dziedziczenie priorytetów]].
+
+### Czym jest sekcja krytyczna?
+**Sekcja krytyczna** (Critical Section) to po prostu fragment kodu programu, w którym następuje bezpośredni dostęp (odczyt lub zapis) do **zasobu współdzielonego**, który nie może być jednocześnie modyfikowany przez inne wątki.
+Zasobem współdzielonym może być zmienna w pamięci globalnej, obiekt, struktura danych, plik na dysku czy fizyczne urządzenie peryferyjne.
+### Dlaczego sekcja krytyczna jest "krytyczna"?
+Głównym zagrożeniem w systemach z szeregowaniem wywłaszczającym jest to, że procesor może przerwać wykonywanie wątku w _dowolnym_ momencie – również w połowie wykonywania sekcji krytycznej. Jeśli do tego dojdzie i inny wątek wejdzie do tej samej sekcji krytycznej, dojdzie do **hazardu (Race Condition)**, co nieuchronnie prowadzi do uszkodzenia danych.
+
+Wyobraź sobie klasyczną sekcję krytyczną operacji na koncie bankowym:
+```Python
+# SEKCJA KRYTYCZNA (wątek może zostać przerwany między krokiem 1 a 2!)
+1. stan_konta = odczytaj_z_bazy()  # np. 100 zł
+2. zapisz_w_bazie(stan_konta - 50) # wypłata
+```
+Jeśli dwa wątki wykonają ten kod jednocześnie bez żadnej ochrony, oba odczytają 100 zł. Pierwszy zapisze 50 zł, a drugi chwilę później... też nadpisze bazę wartością 50 zł (mimo że z konta fizycznie zniknęło 2 razy po 50 zł).
