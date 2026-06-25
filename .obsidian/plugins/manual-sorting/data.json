@@ -2,476 +2,11 @@
   "customOrder": {
     "/": {
       "children": [
-        "AKSO",
         "AM",
-        "GAL",
-        "PO",
-        "JAiO",
         "preamble.sty",
         "Daily notes",
-        "Images"
-      ],
-      "sortOrder": "custom"
-    },
-    "AKSO": {
-      "children": [
-        "AKSO/Assembler i komendy Linuxowe",
-        "AKSO/Architektura Komputerów",
-        "AKSO/Systemy Operacyjne",
-        "AKSO/Zarządzanie pamięcią",
-        "AKSO/Urządzenia wejścia-wyjścia",
-        "AKSO/Pliki, katalogi, dowiązania",
-        "AKSO/AKSO.md",
-        "AKSO/Egzaminy.md",
-        "AKSO/Egzamin 2.md"
-      ],
-      "sortOrder": "custom"
-    },
-    "AKSO/Architektura Komputerów": {
-      "children": [
-        "AKSO/Architektura Komputerów/Pojęcia wstępne",
-        "AKSO/Architektura Komputerów/Architektura Procesorów",
-        "AKSO/Architektura Komputerów/Architektura Komputerów.md"
-      ],
-      "sortOrder": "custom"
-    },
-    "AKSO/Architektura Komputerów/Architektura Procesorów": {
-      "children": [
-        "AKSO/Architektura Komputerów/Architektura Procesorów/Architektura Procesorów.md",
-        "AKSO/Architektura Komputerów/Architektura Procesorów/Architektura Harwardzka.md",
-        "AKSO/Architektura Komputerów/Architektura Procesorów/Architektura von Neumanna.md",
-        "AKSO/Architektura Komputerów/Architektura Procesorów/Zegar (Clock) i taktowanie.md",
-        "AKSO/Architektura Komputerów/Architektura Procesorów/Wąskie gardło von Neumanna (Von Neumann bottleneck).md",
-        "AKSO/Architektura Komputerów/Architektura Procesorów/Arytmetyka procesora",
-        "AKSO/Architektura Komputerów/Architektura Procesorów/CISC vs RISC.md",
-        "AKSO/Architektura Komputerów/Architektura Procesorów/Przetwarzanie potokowe"
-      ],
-      "sortOrder": "custom"
-    },
-    "AKSO/Architektura Komputerów/Architektura Procesorów/Arytmetyka procesora": {
-      "children": [
-        "AKSO/Architektura Komputerów/Architektura Procesorów/Arytmetyka procesora/Arytmetyka procesora.md",
-        "AKSO/Architektura Komputerów/Architektura Procesorów/Arytmetyka procesora/Dlaczego powszechnie używamy kodu U2?.md",
-        "AKSO/Architektura Komputerów/Architektura Procesorów/Arytmetyka procesora/Organizacja bajtów w pamięci (Endianness).md"
-      ],
-      "sortOrder": "custom"
-    },
-    "AKSO/Architektura Komputerów/Architektura Procesorów/Przetwarzanie potokowe": {
-      "children": [
-        "AKSO/Architektura Komputerów/Architektura Procesorów/Przetwarzanie potokowe/Cykl rozkazowy (FDE - Fetch, Decode, Execute).md",
-        "AKSO/Architektura Komputerów/Architektura Procesorów/Przetwarzanie potokowe/Przetwarzanie potokowe (Pipelining).md",
-        "AKSO/Architektura Komputerów/Architektura Procesorów/Przetwarzanie potokowe/Zależności danych typu define-use.md",
-        "AKSO/Architektura Komputerów/Architektura Procesorów/Przetwarzanie potokowe/Zależności danych typu load-use.md",
-        "AKSO/Architektura Komputerów/Architektura Procesorów/Przetwarzanie potokowe/Zależności sterowania.md",
-        "AKSO/Architektura Komputerów/Architektura Procesorów/Przetwarzanie potokowe/Zależności strukturalne zasobów.md",
-        "AKSO/Architektura Komputerów/Architektura Procesorów/Przetwarzanie potokowe/Przetwarzanie wielopotokowe.md",
-        "AKSO/Architektura Komputerów/Architektura Procesorów/Przetwarzanie potokowe/Przykładowe architektury równoległe i metody zrównoleglania.md"
-      ],
-      "sortOrder": "custom"
-    },
-    "AKSO/Architektura Komputerów/Pojęcia wstępne": {
-      "children": [
-        "AKSO/Architektura Komputerów/Pojęcia wstępne/Podstawowe jednostki danych.md",
-        "AKSO/Architektura Komputerów/Pojęcia wstępne/Słowo maszynowe.md",
-        "AKSO/Architektura Komputerów/Pojęcia wstępne/Szyna danych i szyna adresowa.md",
-        "AKSO/Architektura Komputerów/Pojęcia wstępne/Hierarchia pamięci.md",
-        "AKSO/Architektura Komputerów/Pojęcia wstępne/Architektura a organizacja komputera.md",
-        "AKSO/Architektura Komputerów/Pojęcia wstępne/Pojęcia wstępne.md"
-      ],
-      "sortOrder": "custom"
-    },
-    "AKSO/Assembler i komendy Linuxowe": {
-      "children": [
-        "AKSO/Assembler i komendy Linuxowe/fork().md",
-        "AKSO/Assembler i komendy Linuxowe/wait().md",
-        "AKSO/Assembler i komendy Linuxowe/exec().md",
-        "AKSO/Assembler i komendy Linuxowe/exit().md",
-        "AKSO/Assembler i komendy Linuxowe/Application Binary Interface",
-        "AKSO/Assembler i komendy Linuxowe/Wstęp",
-        "AKSO/Assembler i komendy Linuxowe/Zestaw rozkazów",
-        "AKSO/Assembler i komendy Linuxowe/Assembler i komendy Linuxowe.md"
-      ],
-      "sortOrder": "custom"
-    },
-    "AKSO/Assembler i komendy Linuxowe/Application Binary Interface": {
-      "children": [
-        "AKSO/Assembler i komendy Linuxowe/Application Binary Interface/Application Binary Interface.md",
-        "AKSO/Assembler i komendy Linuxowe/Application Binary Interface/Łączenie plików C + Assembly.md",
-        "AKSO/Assembler i komendy Linuxowe/Application Binary Interface/Przekazywanie argumentów.md",
-        "AKSO/Assembler i komendy Linuxowe/Application Binary Interface/Wyrównywanie stosu.md",
-        "AKSO/Assembler i komendy Linuxowe/Application Binary Interface/Zarządzanie rejestrami.md",
-        "AKSO/Assembler i komendy Linuxowe/Application Binary Interface/Zwracanie wartości.md"
-      ],
-      "sortOrder": "custom"
-    },
-    "AKSO/Assembler i komendy Linuxowe/Wstęp": {
-      "children": [
-        "AKSO/Assembler i komendy Linuxowe/Wstęp/Rejestry procesora",
-        "AKSO/Assembler i komendy Linuxowe/Wstęp/Tryby adresowania w x86",
-        "AKSO/Assembler i komendy Linuxowe/Wstęp/Kod maszynowy, a Assembler.md",
-        "AKSO/Assembler i komendy Linuxowe/Wstęp/Konwencje notacyjne.md",
-        "AKSO/Assembler i komendy Linuxowe/Wstęp/Wstęp.md"
-      ],
-      "sortOrder": "custom"
-    },
-    "AKSO/Assembler i komendy Linuxowe/Wstęp/Rejestry procesora": {
-      "children": [
-        "AKSO/Assembler i komendy Linuxowe/Wstęp/Rejestry procesora/Architektura x86",
-        "AKSO/Assembler i komendy Linuxowe/Wstęp/Rejestry procesora/Procesory 8080 i Z80",
-        "AKSO/Assembler i komendy Linuxowe/Wstęp/Rejestry procesora/Rejestry procesora.md"
-      ],
-      "sortOrder": "custom"
-    },
-    "AKSO/Assembler i komendy Linuxowe/Wstęp/Rejestry procesora/Architektura x86": {
-      "children": [
-        "AKSO/Assembler i komendy Linuxowe/Wstęp/Rejestry procesora/Architektura x86/Architektura x86.md",
-        "AKSO/Assembler i komendy Linuxowe/Wstęp/Rejestry procesora/Architektura x86/Główne cechy architektury x86.md",
-        "AKSO/Assembler i komendy Linuxowe/Wstęp/Rejestry procesora/Architektura x86/Nowe rejestry (R8 - R15).md",
-        "AKSO/Assembler i komendy Linuxowe/Wstęp/Rejestry procesora/Architektura x86/Rejestry ogólnego przeznaczenia w trybie 64-bitowym.md",
-        "AKSO/Assembler i komendy Linuxowe/Wstęp/Rejestry procesora/Architektura x86/Rejestry specjalne.md",
-        "AKSO/Assembler i komendy Linuxowe/Wstęp/Rejestry procesora/Architektura x86/Rejestry stanu.md"
-      ],
-      "sortOrder": "custom"
-    },
-    "AKSO/Assembler i komendy Linuxowe/Wstęp/Rejestry procesora/Procesory 8080 i Z80": {
-      "children": [
-        "AKSO/Assembler i komendy Linuxowe/Wstęp/Rejestry procesora/Procesory 8080 i Z80/Procesory 8080 i Z80.md",
-        "AKSO/Assembler i komendy Linuxowe/Wstęp/Rejestry procesora/Procesory 8080 i Z80/Untitled.md"
-      ],
-      "sortOrder": "custom"
-    },
-    "AKSO/Assembler i komendy Linuxowe/Wstęp/Tryby adresowania w x86": {
-      "children": [
-        "AKSO/Assembler i komendy Linuxowe/Wstęp/Tryby adresowania w x86/Tryb bezpośredni (Direct).md",
-        "AKSO/Assembler i komendy Linuxowe/Wstęp/Tryby adresowania w x86/Tryb indeksowany (Indexed).md",
-        "AKSO/Assembler i komendy Linuxowe/Wstęp/Tryby adresowania w x86/Tryb natychmiastowy (Immediate).md",
-        "AKSO/Assembler i komendy Linuxowe/Wstęp/Tryby adresowania w x86/Tryb pośredni (Indirect).md",
-        "AKSO/Assembler i komendy Linuxowe/Wstęp/Tryby adresowania w x86/Tryb pośredni z post lub preinkrementacją rejestrów.md",
-        "AKSO/Assembler i komendy Linuxowe/Wstęp/Tryby adresowania w x86/Tryb rejestrowy (Register).md",
-        "AKSO/Assembler i komendy Linuxowe/Wstęp/Tryby adresowania w x86/Tryb stosowy (Stack).md",
-        "AKSO/Assembler i komendy Linuxowe/Wstęp/Tryby adresowania w x86/Tryby adresowania w x86.md",
-        "AKSO/Assembler i komendy Linuxowe/Wstęp/Tryby adresowania w x86/Względem licznika rozkazów.md"
-      ],
-      "sortOrder": "custom"
-    },
-    "AKSO/Assembler i komendy Linuxowe/Zestaw rozkazów": {
-      "children": [
-        "AKSO/Assembler i komendy Linuxowe/Zestaw rozkazów/Arytmetyka i operacje na bitach",
-        "AKSO/Assembler i komendy Linuxowe/Zestaw rozkazów/Operacje na blokach pamięci",
-        "AKSO/Assembler i komendy Linuxowe/Zestaw rozkazów/Przesyłanie danych i stos",
-        "AKSO/Assembler i komendy Linuxowe/Zestaw rozkazów/Sterowanie przepływem",
-        "AKSO/Assembler i komendy Linuxowe/Zestaw rozkazów/RET.md",
-        "AKSO/Assembler i komendy Linuxowe/Zestaw rozkazów/Zestaw rozkazów.md"
-      ],
-      "sortOrder": "custom"
-    },
-    "AKSO/Assembler i komendy Linuxowe/Zestaw rozkazów/Arytmetyka i operacje na bitach": {
-      "children": [
-        "AKSO/Assembler i komendy Linuxowe/Zestaw rozkazów/Arytmetyka i operacje na bitach/Arytmetyka i operacje na bitach.md",
-        "AKSO/Assembler i komendy Linuxowe/Zestaw rozkazów/Arytmetyka i operacje na bitach/Dodawanie i odejmowanie (ADD, SUB).md",
-        "AKSO/Assembler i komendy Linuxowe/Zestaw rozkazów/Arytmetyka i operacje na bitach/Dodawanie i odejmowanie z przeniesieniem (ADC, SBB).md",
-        "AKSO/Assembler i komendy Linuxowe/Zestaw rozkazów/Arytmetyka i operacje na bitach/Dzielenie (DIV, IDIV).md",
-        "AKSO/Assembler i komendy Linuxowe/Zestaw rozkazów/Arytmetyka i operacje na bitach/Inkrementacja i dekrementacja (INC, DEC).md",
-        "AKSO/Assembler i komendy Linuxowe/Zestaw rozkazów/Arytmetyka i operacje na bitach/main.c",
-        "AKSO/Assembler i komendy Linuxowe/Zestaw rozkazów/Arytmetyka i operacje na bitach/math_128.asm",
-        "AKSO/Assembler i komendy Linuxowe/Zestaw rozkazów/Arytmetyka i operacje na bitach/Mnożenie bez znaku (MUL).md",
-        "AKSO/Assembler i komendy Linuxowe/Zestaw rozkazów/Arytmetyka i operacje na bitach/Mnożenie ze znakiem (IMUL).md",
-        "AKSO/Assembler i komendy Linuxowe/Zestaw rozkazów/Arytmetyka i operacje na bitach/Negowanie (NEG).md",
-        "AKSO/Assembler i komendy Linuxowe/Zestaw rozkazów/Arytmetyka i operacje na bitach/NOT.md",
-        "AKSO/Assembler i komendy Linuxowe/Zestaw rozkazów/Arytmetyka i operacje na bitach/Operacje logiczne (AND, OR, XOR, NOT).md",
-        "AKSO/Assembler i komendy Linuxowe/Zestaw rozkazów/Arytmetyka i operacje na bitach/Przesunięcia bitowe (SHL, SHR, SAR).md"
-      ],
-      "sortOrder": "custom"
-    },
-    "AKSO/Assembler i komendy Linuxowe/Zestaw rozkazów/Operacje na blokach pamięci": {
-      "children": [
-        "AKSO/Assembler i komendy Linuxowe/Zestaw rozkazów/Operacje na blokach pamięci/Operacje łańcuchowe.md",
-        "AKSO/Assembler i komendy Linuxowe/Zestaw rozkazów/Operacje na blokach pamięci/Operacje na blokach pamięci.md"
-      ],
-      "sortOrder": "custom"
-    },
-    "AKSO/Assembler i komendy Linuxowe/Zestaw rozkazów/Przesyłanie danych i stos": {
-      "children": [
-        "AKSO/Assembler i komendy Linuxowe/Zestaw rozkazów/Przesyłanie danych i stos/LEA.md",
-        "AKSO/Assembler i komendy Linuxowe/Zestaw rozkazów/Przesyłanie danych i stos/MOV.md",
-        "AKSO/Assembler i komendy Linuxowe/Zestaw rozkazów/Przesyłanie danych i stos/Przesyłanie danych i stos.md",
-        "AKSO/Assembler i komendy Linuxowe/Zestaw rozkazów/Przesyłanie danych i stos/Przesyłanie danych z konwersją rozmiaru.md",
-        "AKSO/Assembler i komendy Linuxowe/Zestaw rozkazów/Przesyłanie danych i stos/Stos.md"
-      ],
-      "sortOrder": "custom"
-    },
-    "AKSO/Assembler i komendy Linuxowe/Zestaw rozkazów/Sterowanie przepływem": {
-      "children": [
-        "AKSO/Assembler i komendy Linuxowe/Zestaw rozkazów/Sterowanie przepływem/Instrukcje warunkowe.md",
-        "AKSO/Assembler i komendy Linuxowe/Zestaw rozkazów/Sterowanie przepływem/Modyfikacja flag, TEST, CMP.md",
-        "AKSO/Assembler i komendy Linuxowe/Zestaw rozkazów/Sterowanie przepływem/Rotacje bitowe (ROL, ROR, RCL, RCR).md",
-        "AKSO/Assembler i komendy Linuxowe/Zestaw rozkazów/Sterowanie przepływem/Skok bezwarunkowy JMP.md",
-        "AKSO/Assembler i komendy Linuxowe/Zestaw rozkazów/Sterowanie przepływem/Skoki warunkowe.md",
-        "AKSO/Assembler i komendy Linuxowe/Zestaw rozkazów/Sterowanie przepływem/Sterowanie przepływem.md"
-      ],
-      "sortOrder": "custom"
-    },
-    "AKSO/Pliki, katalogi, dowiązania": {
-      "children": [
-        "AKSO/Pliki, katalogi, dowiązania/Pliki, katalogi, dowiązania.md",
-        "AKSO/Pliki, katalogi, dowiązania/Pojęcia podstawowe - Pliki i systemy plików.md",
-        "AKSO/Pliki, katalogi, dowiązania/System plików (File System).md",
-        "AKSO/Pliki, katalogi, dowiązania/Pliki, i-węzły, deskryptor.md",
-        "AKSO/Pliki, katalogi, dowiązania/Deskryptor (szczegółowo).md",
-        "AKSO/Pliki, katalogi, dowiązania/Katalogi (Directory System).md",
-        "AKSO/Pliki, katalogi, dowiązania/Dowiązania (Links).md",
-        "AKSO/Pliki, katalogi, dowiązania/Obsługa Wejścia i Wyjścia.md",
-        "AKSO/Pliki, katalogi, dowiązania/Mechanizmy blokowania plików (File Locking).md",
-        "AKSO/Pliki, katalogi, dowiązania/Współistnienie różnych systemów plików w praktyce, Montowanie.md",
-        "AKSO/Pliki, katalogi, dowiązania/Pliki specjalne w architekturze Unix.md",
-        "AKSO/Pliki, katalogi, dowiązania/VFS (Virtual File System) i montowanie"
-      ],
-      "sortOrder": "custom"
-    },
-    "AKSO/Pliki, katalogi, dowiązania/VFS (Virtual File System) i montowanie": {
-      "children": [
-        "AKSO/Pliki, katalogi, dowiązania/VFS (Virtual File System) i montowanie/Węzeł wirtualny (v-node).md",
-        "AKSO/Pliki, katalogi, dowiązania/VFS (Virtual File System) i montowanie/Łańcuch struktur danych po otwarciu pliku.md",
-        "AKSO/Pliki, katalogi, dowiązania/VFS (Virtual File System) i montowanie/Wirtualny System Plików (Virtual File System – VFS).md",
-        "AKSO/Pliki, katalogi, dowiązania/VFS (Virtual File System) i montowanie/Struktury danych reprezentujące aktywne systemy plików.md",
-        "AKSO/Pliki, katalogi, dowiązania/VFS (Virtual File System) i montowanie/Tablica rozdzielcza (rejestr) wirtualnych systemów plików.md",
-        "AKSO/Pliki, katalogi, dowiązania/VFS (Virtual File System) i montowanie/Proces montowania systemu plików (Mounting).md",
-        "AKSO/Pliki, katalogi, dowiązania/VFS (Virtual File System) i montowanie/Inicjowanie struktury VFS podczas montowania.md",
-        "AKSO/Pliki, katalogi, dowiązania/VFS (Virtual File System) i montowanie/Analiza nazw ścieżkowych (Pathname Resolution).md"
-      ],
-      "sortOrder": "custom"
-    },
-    "AKSO/Systemy Operacyjne": {
-      "children": [
-        "AKSO/Systemy Operacyjne/Systemy rozproszone, wbudowane, czasu rzeczywistego.md",
-        "AKSO/Systemy Operacyjne/Początki SO",
-        "AKSO/Systemy Operacyjne/Systemy Operacyjne.md",
-        "AKSO/Systemy Operacyjne/Współbieżność"
-      ],
-      "sortOrder": "custom"
-    },
-    "AKSO/Systemy Operacyjne/Początki SO": {
-      "children": [
-        "AKSO/Systemy Operacyjne/Początki SO/Ewolucja systemów operacyjnych.md",
-        "AKSO/Systemy Operacyjne/Początki SO/Spooling w SO i Scheduler.md",
-        "AKSO/Systemy Operacyjne/Początki SO/Wieloprogramowość (Multiprogramming).md",
-        "AKSO/Systemy Operacyjne/Początki SO/Wielozadaniowość (Time-Sharing).md"
-      ],
-      "sortOrder": "custom"
-    },
-    "AKSO/Systemy Operacyjne/Współbieżność": {
-      "children": [
-        "AKSO/Systemy Operacyjne/Współbieżność/Podstawowe pojęcia związane z współbieżnością.md",
-        "AKSO/Systemy Operacyjne/Współbieżność/Składowe procesu",
-        "AKSO/Systemy Operacyjne/Współbieżność/Współbieżność.md",
-        "AKSO/Systemy Operacyjne/Współbieżność/Tablica procesów, PCB.md",
-        "AKSO/Systemy Operacyjne/Współbieżność/Realizacja przełączania kontekstu.md",
-        "AKSO/Systemy Operacyjne/Współbieżność/Przerwania, wektor przerwań.md",
-        "AKSO/Systemy Operacyjne/Współbieżność/Operacje wejścia i wyjścia, DMA.md",
-        "AKSO/Systemy Operacyjne/Współbieżność/Stany procesów, kolejki procesów.md",
-        "AKSO/Systemy Operacyjne/Współbieżność/Ochrona zasobów w SO.md",
-        "AKSO/Systemy Operacyjne/Współbieżność/Cykl faz procesora i operacji wejścia-wyjścia (CPU & IO Bursts).md",
-        "AKSO/Systemy Operacyjne/Współbieżność/Klasyfikacja procesów (CPU-bound vs IO-bound).md",
-        "AKSO/Systemy Operacyjne/Współbieżność/Architektura szeregowania procesów.md",
-        "AKSO/Systemy Operacyjne/Współbieżność/Semafory i monitory.md",
-        "AKSO/Systemy Operacyjne/Współbieżność/Ekspedytor (Dispatcher).md",
-        "AKSO/Systemy Operacyjne/Współbieżność/Miary wykorzystania systemu.md",
-        "AKSO/Systemy Operacyjne/Współbieżność/Algorytmy szeregujące",
-        "AKSO/Systemy Operacyjne/Współbieżność/Systemy czasu rzeczywistego i systemy wbudowane",
-        "AKSO/Systemy Operacyjne/Współbieżność/Zakleszczenia"
-      ],
-      "sortOrder": "custom"
-    },
-    "AKSO/Systemy Operacyjne/Współbieżność/Algorytmy szeregujące": {
-      "children": [
-        "AKSO/Systemy Operacyjne/Współbieżność/Algorytmy szeregujące/Algorytmy szeregujące.md",
-        "AKSO/Systemy Operacyjne/Współbieżność/Algorytmy szeregujące/Klasy i cele algorytmów szeregujących.md",
-        "AKSO/Systemy Operacyjne/Współbieżność/Algorytmy szeregujące/Algorytm FCFS (First-Come, First-Served).md",
-        "AKSO/Systemy Operacyjne/Współbieżność/Algorytmy szeregujące/Algorytm SJF (Shortest Job First).md",
-        "AKSO/Systemy Operacyjne/Współbieżność/Algorytmy szeregujące/Algorytm SRTF (Shortest Remaining Time First).md",
-        "AKSO/Systemy Operacyjne/Współbieżność/Algorytmy szeregujące/Szeregowanie priorytetowe (Priority Scheduling).md",
-        "AKSO/Systemy Operacyjne/Współbieżność/Algorytmy szeregujące/Szeregowanie rotacyjne (Round-Robin).md",
-        "AKSO/Systemy Operacyjne/Współbieżność/Algorytmy szeregujące/Szeregowanie wielopoziomowe (MQ).md",
-        "AKSO/Systemy Operacyjne/Współbieżność/Algorytmy szeregujące/Szeregowanie ze sprzężeniem zwrotnym (MLFQ).md",
-        "AKSO/Systemy Operacyjne/Współbieżność/Algorytmy szeregujące/Szeregowanie loteryjne.md",
-        "AKSO/Systemy Operacyjne/Współbieżność/Algorytmy szeregujące/Szeregowanie w Linuksie.md",
-        "AKSO/Systemy Operacyjne/Współbieżność/Algorytmy szeregujące/Szeregowanie w MINIX-ie.md"
-      ],
-      "sortOrder": "custom"
-    },
-    "AKSO/Systemy Operacyjne/Współbieżność/Składowe procesu": {
-      "children": [
-        "AKSO/Systemy Operacyjne/Współbieżność/Składowe procesu/Składowe procesu.md",
-        "AKSO/Systemy Operacyjne/Współbieżność/Składowe procesu/Przestrzeń adresowa procesu.md",
-        "AKSO/Systemy Operacyjne/Współbieżność/Składowe procesu/Zbiór rejestrów.md",
-        "AKSO/Systemy Operacyjne/Współbieżność/Składowe procesu/Inne składowe.md"
-      ],
-      "sortOrder": "custom"
-    },
-    "AKSO/Systemy Operacyjne/Współbieżność/Systemy czasu rzeczywistego i systemy wbudowane": {
-      "children": [
-        "AKSO/Systemy Operacyjne/Współbieżność/Systemy czasu rzeczywistego i systemy wbudowane/Systemy czasu rzeczywistego i systemy wbudowane.md",
-        "AKSO/Systemy Operacyjne/Współbieżność/Systemy czasu rzeczywistego i systemy wbudowane/Definicje, parametry procesów, klasyfikacje.md",
-        "AKSO/Systemy Operacyjne/Współbieżność/Systemy czasu rzeczywistego i systemy wbudowane/Szeregowanie synchroniczne.md",
-        "AKSO/Systemy Operacyjne/Współbieżność/Systemy czasu rzeczywistego i systemy wbudowane/Szeregowanie asynchroniczne.md",
-        "AKSO/Systemy Operacyjne/Współbieżność/Systemy czasu rzeczywistego i systemy wbudowane/Odwrócenie priorytetów.md",
-        "AKSO/Systemy Operacyjne/Współbieżność/Systemy czasu rzeczywistego i systemy wbudowane/Dziedziczenie priorytetów.md",
-        "AKSO/Systemy Operacyjne/Współbieżność/Systemy czasu rzeczywistego i systemy wbudowane/Sensowność i optymalność algorytmów szeregoania RTOS.md"
-      ],
-      "sortOrder": "custom"
-    },
-    "AKSO/Systemy Operacyjne/Współbieżność/Zakleszczenia": {
-      "children": [
-        "AKSO/Systemy Operacyjne/Współbieżność/Zakleszczenia/Zakleszczenia.md",
-        "AKSO/Systemy Operacyjne/Współbieżność/Zakleszczenia/Definicja zakelszczeń (Deadlocks).md",
-        "AKSO/Systemy Operacyjne/Współbieżność/Zakleszczenia/Graf przydziału zasobów.md",
-        "AKSO/Systemy Operacyjne/Współbieżność/Zakleszczenia/Zapobieganie zakleszczeniom.md",
-        "AKSO/Systemy Operacyjne/Współbieżność/Zakleszczenia/Unikanie zakleszczeń - stany bezpieczne.md",
-        "AKSO/Systemy Operacyjne/Współbieżność/Zakleszczenia/Algorytm bankiera.md",
-        "AKSO/Systemy Operacyjne/Współbieżność/Zakleszczenia/Wykrywanie zakleszczeń.md",
-        "AKSO/Systemy Operacyjne/Współbieżność/Zakleszczenia/Usuwanie zakleszczeń.md"
-      ],
-      "sortOrder": "custom"
-    },
-    "AKSO/Urządzenia wejścia-wyjścia": {
-      "children": [
-        "AKSO/Urządzenia wejścia-wyjścia/Urządzenia wejścia-wyjścia.md",
-        "AKSO/Urządzenia wejścia-wyjścia/Charakteryzacja",
-        "AKSO/Urządzenia wejścia-wyjścia/Dysk HDD",
-        "AKSO/Urządzenia wejścia-wyjścia/Komunikacja"
-      ],
-      "sortOrder": "custom"
-    },
-    "AKSO/Urządzenia wejścia-wyjścia/Charakteryzacja": {
-      "children": [
-        "AKSO/Urządzenia wejścia-wyjścia/Charakteryzacja/I-O Devices.md",
-        "AKSO/Urządzenia wejścia-wyjścia/Charakteryzacja/Poziomy abstrakcji urządzeń wejścia-wyjścia.md",
-        "AKSO/Urządzenia wejścia-wyjścia/Charakteryzacja/Przetwarzanie danych - Urządzenia blokowe i znakowe.md",
-        "AKSO/Urządzenia wejścia-wyjścia/Charakteryzacja/Szybkość transmisji danych.md",
-        "AKSO/Urządzenia wejścia-wyjścia/Charakteryzacja/Rodzaje dostępu do urządzeń.md",
-        "AKSO/Urządzenia wejścia-wyjścia/Charakteryzacja/Rodzaj komunikacji (Synchroniczna i Asynchroniczna).md",
-        "AKSO/Urządzenia wejścia-wyjścia/Charakteryzacja/Sposób współdzielenia urządzeń.md",
-        "AKSO/Urządzenia wejścia-wyjścia/Charakteryzacja/Obsługa urządzeń przez SO.md"
-      ],
-      "sortOrder": "custom"
-    },
-    "AKSO/Urządzenia wejścia-wyjścia/Dysk HDD": {
-      "children": [
-        "AKSO/Urządzenia wejścia-wyjścia/Dysk HDD/Geometria i parametry dysku (HDD).md",
-        "AKSO/Urządzenia wejścia-wyjścia/Dysk HDD/Sposoby upakowania danych na nośnikach wirujących.md",
-        "AKSO/Urządzenia wejścia-wyjścia/Dysk HDD/Adresowanie dysków.md",
-        "AKSO/Urządzenia wejścia-wyjścia/Dysk HDD/Planowanie dostępu do dysku (I-O Scheduling).md",
-        "AKSO/Urządzenia wejścia-wyjścia/Dysk HDD/FCFS (First Come First Served).md",
-        "AKSO/Urządzenia wejścia-wyjścia/Dysk HDD/SSTF (Shortest Seek Time First).md",
-        "AKSO/Urządzenia wejścia-wyjścia/Dysk HDD/SCAN (Algorytm windy).md",
-        "AKSO/Urządzenia wejścia-wyjścia/Dysk HDD/C-SCAN (Circular SCAN).md",
-        "AKSO/Urządzenia wejścia-wyjścia/Dysk HDD/LOOK i C-LOOK.md",
-        "AKSO/Urządzenia wejścia-wyjścia/Dysk HDD/Kryteria wyboru strategii planowania dysku.md",
-        "AKSO/Urządzenia wejścia-wyjścia/Dysk HDD/Miejsce szeregowania - SO czy Konroler?.md",
-        "AKSO/Urządzenia wejścia-wyjścia/Dysk HDD/Formatowanie dysku.md"
-      ],
-      "sortOrder": "custom"
-    },
-    "AKSO/Urządzenia wejścia-wyjścia/Komunikacja": {
-      "children": [
-        "AKSO/Urządzenia wejścia-wyjścia/Komunikacja/Podłączenie urządzenia z komputerem - Warstwa sprzętowa.md",
-        "AKSO/Urządzenia wejścia-wyjścia/Komunikacja/Metody komunikacji procesora z urządzeniami.md",
-        "AKSO/Urządzenia wejścia-wyjścia/Komunikacja/Podprogramy obsługi przerwań (ISR).md",
-        "AKSO/Urządzenia wejścia-wyjścia/Komunikacja/Pamięć dzielona kanału IO.md"
-      ],
-      "sortOrder": "custom"
-    },
-    "AKSO/Zarządzanie pamięcią": {
-      "children": [
-        "AKSO/Zarządzanie pamięcią/Techniki niewirtualne",
-        "AKSO/Zarządzanie pamięcią/Techniki wirtualne",
-        "AKSO/Zarządzanie pamięcią/Wiązanie adresów pamięci",
-        "AKSO/Zarządzanie pamięcią/Pamięć wirtualna w Linuxie",
-        "AKSO/Zarządzanie pamięcią/Zarządzanie pamięcią.md"
-      ],
-      "sortOrder": "custom"
-    },
-    "AKSO/Zarządzanie pamięcią/Pamięć wirtualna w Linuxie": {
-      "children": [
-        "AKSO/Zarządzanie pamięcią/Pamięć wirtualna w Linuxie/Pamięć wirtualna w Linuxie.md",
-        "AKSO/Zarządzanie pamięcią/Pamięć wirtualna w Linuxie/Hierarchia struktur.md",
-        "AKSO/Zarządzanie pamięcią/Pamięć wirtualna w Linuxie/Węzły (Nodes).md",
-        "AKSO/Zarządzanie pamięcią/Pamięć wirtualna w Linuxie/Strefy (Zones).md",
-        "AKSO/Zarządzanie pamięcią/Pamięć wirtualna w Linuxie/Ramki (Frames).md",
-        "AKSO/Zarządzanie pamięcią/Pamięć wirtualna w Linuxie/Wielopoziomowe tablice stron (Linux).md",
-        "AKSO/Zarządzanie pamięcią/Pamięć wirtualna w Linuxie/Wirtualna przestrzeń adresowa.md"
-      ],
-      "sortOrder": "custom"
-    },
-    "AKSO/Zarządzanie pamięcią/Techniki niewirtualne": {
-      "children": [
-        "AKSO/Zarządzanie pamięcią/Techniki niewirtualne/Brak zarządzania pamięcią (Bezpośredni dostęp).md",
-        "AKSO/Zarządzanie pamięcią/Techniki niewirtualne/Pojedynczy obszar pamięci (Single Contiguous Allocation).md",
-        "AKSO/Zarządzanie pamięcią/Techniki niewirtualne/Przydział ciągły pamięci (Dynamiczne strefy).md",
-        "AKSO/Zarządzanie pamięcią/Techniki niewirtualne/Przydział pamięci - Strefy statyczne (MFT).md",
-        "AKSO/Zarządzanie pamięcią/Techniki niewirtualne/Wymiana (Swapping).md",
-        "AKSO/Zarządzanie pamięcią/Techniki niewirtualne/Stronicowanie pamięci (Paging)",
-        "AKSO/Zarządzanie pamięcią/Techniki niewirtualne/Techniki niewirtualne.md"
-      ],
-      "sortOrder": "custom"
-    },
-    "AKSO/Zarządzanie pamięcią/Techniki niewirtualne/Stronicowanie pamięci (Paging)": {
-      "children": [
-        "AKSO/Zarządzanie pamięcią/Techniki niewirtualne/Stronicowanie pamięci (Paging)/Wstęp.md",
-        "AKSO/Zarządzanie pamięcią/Techniki niewirtualne/Stronicowanie pamięci (Paging)/Translacja adresu w stronicowaniu.md",
-        "AKSO/Zarządzanie pamięcią/Techniki niewirtualne/Stronicowanie pamięci (Paging)/Tablica ramek i tablica stron.md",
-        "AKSO/Zarządzanie pamięcią/Techniki niewirtualne/Stronicowanie pamięci (Paging)/Zalety i problemy ze stronnicowaniem.md",
-        "AKSO/Zarządzanie pamięcią/Techniki niewirtualne/Stronicowanie pamięci (Paging)/Bufor translacji adresów (TLB).md",
-        "AKSO/Zarządzanie pamięcią/Techniki niewirtualne/Stronicowanie pamięci (Paging)/Wielopoziomowe tablice stron.md",
-        "AKSO/Zarządzanie pamięcią/Techniki niewirtualne/Stronicowanie pamięci (Paging)/Haszowana tablica stron.md",
-        "AKSO/Zarządzanie pamięcią/Techniki niewirtualne/Stronicowanie pamięci (Paging)/Odwrotna tablica stron (Inverted Page Table).md",
-        "AKSO/Zarządzanie pamięcią/Techniki niewirtualne/Stronicowanie pamięci (Paging)/Stronicowanie pamięci (Paging).md"
-      ],
-      "sortOrder": "custom"
-    },
-    "AKSO/Zarządzanie pamięcią/Techniki wirtualne": {
-      "children": [
-        "AKSO/Zarządzanie pamięcią/Techniki wirtualne/Pamięć wirtualna.md",
-        "AKSO/Zarządzanie pamięcią/Techniki wirtualne/Stronicowanie na żądanie (Demand Paging).md",
-        "AKSO/Zarządzanie pamięcią/Techniki wirtualne/Algorytmy zastępowania stron",
-        "AKSO/Zarządzanie pamięcią/Techniki wirtualne/Zasięg zastępowania stron (Globalne vs Lokalne).md",
-        "AKSO/Zarządzanie pamięcią/Techniki wirtualne/Przydział ramek.md",
-        "AKSO/Zarządzanie pamięcią/Techniki wirtualne/Migotanie stron (Thrashing).md",
-        "AKSO/Zarządzanie pamięcią/Techniki wirtualne/Sztuczki przy wymianie stron.md",
-        "AKSO/Zarządzanie pamięcią/Techniki wirtualne/Model zbioru roboczego (Working Set Model).md",
-        "AKSO/Zarządzanie pamięcią/Techniki wirtualne/Inne techniki wykorzystujące pamięć wirtualną.md",
-        "AKSO/Zarządzanie pamięcią/Techniki wirtualne/Techniki wirtualne.md"
-      ],
-      "sortOrder": "custom"
-    },
-    "AKSO/Zarządzanie pamięcią/Techniki wirtualne/Algorytmy zastępowania stron": {
-      "children": [
-        "AKSO/Zarządzanie pamięcią/Techniki wirtualne/Algorytmy zastępowania stron/FIFO.md",
-        "AKSO/Zarządzanie pamięcią/Techniki wirtualne/Algorytmy zastępowania stron/Algorytm optymalny (OPT).md",
-        "AKSO/Zarządzanie pamięcią/Techniki wirtualne/Algorytmy zastępowania stron/LRU (Least Recently Used).md",
-        "AKSO/Zarządzanie pamięcią/Techniki wirtualne/Algorytmy zastępowania stron/Algorytm WSClock (Working Set Clock).md",
-        "AKSO/Zarządzanie pamięcią/Techniki wirtualne/Algorytmy zastępowania stron/Algorytmy zastępowania stron.md",
-        "AKSO/Zarządzanie pamięcią/Techniki wirtualne/Algorytmy zastępowania stron/Inne algorytmy wymiany (LFU, MFU).md"
-      ],
-      "sortOrder": "custom"
-    },
-    "AKSO/Zarządzanie pamięcią/Wiązanie adresów pamięci": {
-      "children": [
-        "AKSO/Zarządzanie pamięcią/Wiązanie adresów pamięci/Fazy transformacji programu do działającego procesu.md",
-        "AKSO/Zarządzanie pamięcią/Wiązanie adresów pamięci/Programy jednomodułowe.md",
-        "AKSO/Zarządzanie pamięcią/Wiązanie adresów pamięci/Programy wielomodułowe",
-        "AKSO/Zarządzanie pamięcią/Wiązanie adresów pamięci/Zarządca pamięci (Memory Manager).md",
-        "AKSO/Zarządzanie pamięcią/Wiązanie adresów pamięci/Sprzętowy dostęp do pamięci.md",
-        "AKSO/Zarządzanie pamięcią/Wiązanie adresów pamięci/Wiązanie adresów pamięci.md"
-      ],
-      "sortOrder": "custom"
-    },
-    "AKSO/Zarządzanie pamięcią/Wiązanie adresów pamięci/Programy wielomodułowe": {
-      "children": [
-        "AKSO/Zarządzanie pamięcią/Wiązanie adresów pamięci/Programy wielomodułowe/Łączenie statyczne.md",
-        "AKSO/Zarządzanie pamięcią/Wiązanie adresów pamięci/Programy wielomodułowe/Łączenie dynamiczne (Dynamic Linking).md",
-        "AKSO/Zarządzanie pamięcią/Wiązanie adresów pamięci/Programy wielomodułowe/Ładowanie dynamiczne.md",
-        "AKSO/Zarządzanie pamięcią/Wiązanie adresów pamięci/Programy wielomodułowe/Programy wielomodułowe.md"
+        "Images",
+        "Archive"
       ],
       "sortOrder": "custom"
     },
@@ -645,8 +180,8 @@
     },
     "AM/Exam": {
       "children": [
-        "AM/Exam/Przed egzaminem.md",
-        "AM/Exam/Zasadnicze twierdzenie algebry.md"
+        "AM/Exam/Ustne prep.md",
+        "AM/Exam/Wybrane dowody do powtórzenia.md"
       ],
       "sortOrder": "custom"
     },
@@ -982,491 +517,1326 @@
       ],
       "sortOrder": "custom"
     },
+    "Archive": {
+      "children": [
+        "Archive/AKSO",
+        "Archive/GAL",
+        "Archive/PO",
+        "Archive/JAiO"
+      ],
+      "sortOrder": "custom"
+    },
+    "Archive/AKSO": {
+      "children": [
+        "Archive/AKSO/Assembler i komendy Linuxowe",
+        "Archive/AKSO/Architektura Komputerów",
+        "Archive/AKSO/Systemy Operacyjne",
+        "Archive/AKSO/Zarządzanie pamięcią",
+        "Archive/AKSO/Urządzenia wejścia-wyjścia",
+        "Archive/AKSO/Pliki, katalogi, dowiązania",
+        "Archive/AKSO/AKSO.md",
+        "Archive/AKSO/Egzaminy.md",
+        "Archive/AKSO/Egzamin 2.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "Archive/AKSO/Architektura Komputerów": {
+      "children": [
+        "Archive/AKSO/Architektura Komputerów/Pojęcia wstępne",
+        "Archive/AKSO/Architektura Komputerów/Architektura Procesorów",
+        "Archive/AKSO/Architektura Komputerów/Architektura Komputerów.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "Archive/AKSO/Architektura Komputerów/Architektura Procesorów": {
+      "children": [
+        "Archive/AKSO/Architektura Komputerów/Architektura Procesorów/Architektura Procesorów.md",
+        "Archive/AKSO/Architektura Komputerów/Architektura Procesorów/Architektura Harwardzka.md",
+        "Archive/AKSO/Architektura Komputerów/Architektura Procesorów/Architektura von Neumanna.md",
+        "Archive/AKSO/Architektura Komputerów/Architektura Procesorów/Zegar (Clock) i taktowanie.md",
+        "Archive/AKSO/Architektura Komputerów/Architektura Procesorów/Wąskie gardło von Neumanna (Von Neumann bottleneck).md",
+        "Archive/AKSO/Architektura Komputerów/Architektura Procesorów/Arytmetyka procesora",
+        "Archive/AKSO/Architektura Komputerów/Architektura Procesorów/CISC vs RISC.md",
+        "Archive/AKSO/Architektura Komputerów/Architektura Procesorów/Przetwarzanie potokowe"
+      ],
+      "sortOrder": "custom"
+    },
+    "Archive/AKSO/Architektura Komputerów/Architektura Procesorów/Arytmetyka procesora": {
+      "children": [
+        "Archive/AKSO/Architektura Komputerów/Architektura Procesorów/Arytmetyka procesora/Arytmetyka procesora.md",
+        "Archive/AKSO/Architektura Komputerów/Architektura Procesorów/Arytmetyka procesora/Dlaczego powszechnie używamy kodu U2?.md",
+        "Archive/AKSO/Architektura Komputerów/Architektura Procesorów/Arytmetyka procesora/Organizacja bajtów w pamięci (Endianness).md"
+      ],
+      "sortOrder": "custom"
+    },
+    "Archive/AKSO/Architektura Komputerów/Architektura Procesorów/Przetwarzanie potokowe": {
+      "children": [
+        "Archive/AKSO/Architektura Komputerów/Architektura Procesorów/Przetwarzanie potokowe/Cykl rozkazowy (FDE - Fetch, Decode, Execute).md",
+        "Archive/AKSO/Architektura Komputerów/Architektura Procesorów/Przetwarzanie potokowe/Przetwarzanie potokowe (Pipelining).md",
+        "Archive/AKSO/Architektura Komputerów/Architektura Procesorów/Przetwarzanie potokowe/Zależności danych typu define-use.md",
+        "Archive/AKSO/Architektura Komputerów/Architektura Procesorów/Przetwarzanie potokowe/Zależności danych typu load-use.md",
+        "Archive/AKSO/Architektura Komputerów/Architektura Procesorów/Przetwarzanie potokowe/Zależności sterowania.md",
+        "Archive/AKSO/Architektura Komputerów/Architektura Procesorów/Przetwarzanie potokowe/Zależności strukturalne zasobów.md",
+        "Archive/AKSO/Architektura Komputerów/Architektura Procesorów/Przetwarzanie potokowe/Przetwarzanie wielopotokowe.md",
+        "Archive/AKSO/Architektura Komputerów/Architektura Procesorów/Przetwarzanie potokowe/Przykładowe architektury równoległe i metody zrównoleglania.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "Archive/AKSO/Architektura Komputerów/Pojęcia wstępne": {
+      "children": [
+        "Archive/AKSO/Architektura Komputerów/Pojęcia wstępne/Podstawowe jednostki danych.md",
+        "Archive/AKSO/Architektura Komputerów/Pojęcia wstępne/Słowo maszynowe.md",
+        "Archive/AKSO/Architektura Komputerów/Pojęcia wstępne/Szyna danych i szyna adresowa.md",
+        "Archive/AKSO/Architektura Komputerów/Pojęcia wstępne/Hierarchia pamięci.md",
+        "Archive/AKSO/Architektura Komputerów/Pojęcia wstępne/Architektura a organizacja komputera.md",
+        "Archive/AKSO/Architektura Komputerów/Pojęcia wstępne/Pojęcia wstępne.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "Archive/AKSO/Assembler i komendy Linuxowe": {
+      "children": [
+        "Archive/AKSO/Assembler i komendy Linuxowe/fork().md",
+        "Archive/AKSO/Assembler i komendy Linuxowe/wait().md",
+        "Archive/AKSO/Assembler i komendy Linuxowe/exec().md",
+        "Archive/AKSO/Assembler i komendy Linuxowe/exit().md",
+        "Archive/AKSO/Assembler i komendy Linuxowe/Application Binary Interface",
+        "Archive/AKSO/Assembler i komendy Linuxowe/Wstęp",
+        "Archive/AKSO/Assembler i komendy Linuxowe/Zestaw rozkazów",
+        "Archive/AKSO/Assembler i komendy Linuxowe/Assembler i komendy Linuxowe.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "Archive/AKSO/Assembler i komendy Linuxowe/Application Binary Interface": {
+      "children": [
+        "Archive/AKSO/Assembler i komendy Linuxowe/Application Binary Interface/Application Binary Interface.md",
+        "Archive/AKSO/Assembler i komendy Linuxowe/Application Binary Interface/Łączenie plików C + Assembly.md",
+        "Archive/AKSO/Assembler i komendy Linuxowe/Application Binary Interface/Przekazywanie argumentów.md",
+        "Archive/AKSO/Assembler i komendy Linuxowe/Application Binary Interface/Wyrównywanie stosu.md",
+        "Archive/AKSO/Assembler i komendy Linuxowe/Application Binary Interface/Zarządzanie rejestrami.md",
+        "Archive/AKSO/Assembler i komendy Linuxowe/Application Binary Interface/Zwracanie wartości.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "Archive/AKSO/Assembler i komendy Linuxowe/Wstęp": {
+      "children": [
+        "Archive/AKSO/Assembler i komendy Linuxowe/Wstęp/Rejestry procesora",
+        "Archive/AKSO/Assembler i komendy Linuxowe/Wstęp/Tryby adresowania w x86",
+        "Archive/AKSO/Assembler i komendy Linuxowe/Wstęp/Kod maszynowy, a Assembler.md",
+        "Archive/AKSO/Assembler i komendy Linuxowe/Wstęp/Konwencje notacyjne.md",
+        "Archive/AKSO/Assembler i komendy Linuxowe/Wstęp/Wstęp.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "Archive/AKSO/Assembler i komendy Linuxowe/Wstęp/Rejestry procesora": {
+      "children": [
+        "Archive/AKSO/Assembler i komendy Linuxowe/Wstęp/Rejestry procesora/Architektura x86",
+        "Archive/AKSO/Assembler i komendy Linuxowe/Wstęp/Rejestry procesora/Procesory 8080 i Z80",
+        "Archive/AKSO/Assembler i komendy Linuxowe/Wstęp/Rejestry procesora/Rejestry procesora.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "Archive/AKSO/Assembler i komendy Linuxowe/Wstęp/Rejestry procesora/Architektura x86": {
+      "children": [
+        "Archive/AKSO/Assembler i komendy Linuxowe/Wstęp/Rejestry procesora/Architektura x86/Architektura x86.md",
+        "Archive/AKSO/Assembler i komendy Linuxowe/Wstęp/Rejestry procesora/Architektura x86/Główne cechy architektury x86.md",
+        "Archive/AKSO/Assembler i komendy Linuxowe/Wstęp/Rejestry procesora/Architektura x86/Nowe rejestry (R8 - R15).md",
+        "Archive/AKSO/Assembler i komendy Linuxowe/Wstęp/Rejestry procesora/Architektura x86/Rejestry ogólnego przeznaczenia w trybie 64-bitowym.md",
+        "Archive/AKSO/Assembler i komendy Linuxowe/Wstęp/Rejestry procesora/Architektura x86/Rejestry specjalne.md",
+        "Archive/AKSO/Assembler i komendy Linuxowe/Wstęp/Rejestry procesora/Architektura x86/Rejestry stanu.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "Archive/AKSO/Assembler i komendy Linuxowe/Wstęp/Rejestry procesora/Procesory 8080 i Z80": {
+      "children": [
+        "Archive/AKSO/Assembler i komendy Linuxowe/Wstęp/Rejestry procesora/Procesory 8080 i Z80/Procesory 8080 i Z80.md",
+        "Archive/AKSO/Assembler i komendy Linuxowe/Wstęp/Rejestry procesora/Procesory 8080 i Z80/Untitled.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "Archive/AKSO/Assembler i komendy Linuxowe/Wstęp/Tryby adresowania w x86": {
+      "children": [
+        "Archive/AKSO/Assembler i komendy Linuxowe/Wstęp/Tryby adresowania w x86/Tryb bezpośredni (Direct).md",
+        "Archive/AKSO/Assembler i komendy Linuxowe/Wstęp/Tryby adresowania w x86/Tryb indeksowany (Indexed).md",
+        "Archive/AKSO/Assembler i komendy Linuxowe/Wstęp/Tryby adresowania w x86/Tryb natychmiastowy (Immediate).md",
+        "Archive/AKSO/Assembler i komendy Linuxowe/Wstęp/Tryby adresowania w x86/Tryb pośredni (Indirect).md",
+        "Archive/AKSO/Assembler i komendy Linuxowe/Wstęp/Tryby adresowania w x86/Tryb pośredni z post lub preinkrementacją rejestrów.md",
+        "Archive/AKSO/Assembler i komendy Linuxowe/Wstęp/Tryby adresowania w x86/Tryb rejestrowy (Register).md",
+        "Archive/AKSO/Assembler i komendy Linuxowe/Wstęp/Tryby adresowania w x86/Tryb stosowy (Stack).md",
+        "Archive/AKSO/Assembler i komendy Linuxowe/Wstęp/Tryby adresowania w x86/Tryby adresowania w x86.md",
+        "Archive/AKSO/Assembler i komendy Linuxowe/Wstęp/Tryby adresowania w x86/Względem licznika rozkazów.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "Archive/AKSO/Assembler i komendy Linuxowe/Zestaw rozkazów": {
+      "children": [
+        "Archive/AKSO/Assembler i komendy Linuxowe/Zestaw rozkazów/Arytmetyka i operacje na bitach",
+        "Archive/AKSO/Assembler i komendy Linuxowe/Zestaw rozkazów/Operacje na blokach pamięci",
+        "Archive/AKSO/Assembler i komendy Linuxowe/Zestaw rozkazów/Przesyłanie danych i stos",
+        "Archive/AKSO/Assembler i komendy Linuxowe/Zestaw rozkazów/Sterowanie przepływem",
+        "Archive/AKSO/Assembler i komendy Linuxowe/Zestaw rozkazów/RET.md",
+        "Archive/AKSO/Assembler i komendy Linuxowe/Zestaw rozkazów/Zestaw rozkazów.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "Archive/AKSO/Assembler i komendy Linuxowe/Zestaw rozkazów/Arytmetyka i operacje na bitach": {
+      "children": [
+        "Archive/AKSO/Assembler i komendy Linuxowe/Zestaw rozkazów/Arytmetyka i operacje na bitach/Arytmetyka i operacje na bitach.md",
+        "Archive/AKSO/Assembler i komendy Linuxowe/Zestaw rozkazów/Arytmetyka i operacje na bitach/Dodawanie i odejmowanie (ADD, SUB).md",
+        "Archive/AKSO/Assembler i komendy Linuxowe/Zestaw rozkazów/Arytmetyka i operacje na bitach/Dodawanie i odejmowanie z przeniesieniem (ADC, SBB).md",
+        "Archive/AKSO/Assembler i komendy Linuxowe/Zestaw rozkazów/Arytmetyka i operacje na bitach/Dzielenie (DIV, IDIV).md",
+        "Archive/AKSO/Assembler i komendy Linuxowe/Zestaw rozkazów/Arytmetyka i operacje na bitach/Inkrementacja i dekrementacja (INC, DEC).md",
+        "Archive/AKSO/Assembler i komendy Linuxowe/Zestaw rozkazów/Arytmetyka i operacje na bitach/main.c",
+        "Archive/AKSO/Assembler i komendy Linuxowe/Zestaw rozkazów/Arytmetyka i operacje na bitach/math_128.asm",
+        "Archive/AKSO/Assembler i komendy Linuxowe/Zestaw rozkazów/Arytmetyka i operacje na bitach/Mnożenie bez znaku (MUL).md",
+        "Archive/AKSO/Assembler i komendy Linuxowe/Zestaw rozkazów/Arytmetyka i operacje na bitach/Mnożenie ze znakiem (IMUL).md",
+        "Archive/AKSO/Assembler i komendy Linuxowe/Zestaw rozkazów/Arytmetyka i operacje na bitach/Negowanie (NEG).md",
+        "Archive/AKSO/Assembler i komendy Linuxowe/Zestaw rozkazów/Arytmetyka i operacje na bitach/NOT.md",
+        "Archive/AKSO/Assembler i komendy Linuxowe/Zestaw rozkazów/Arytmetyka i operacje na bitach/Operacje logiczne (AND, OR, XOR, NOT).md",
+        "Archive/AKSO/Assembler i komendy Linuxowe/Zestaw rozkazów/Arytmetyka i operacje na bitach/Przesunięcia bitowe (SHL, SHR, SAR).md"
+      ],
+      "sortOrder": "custom"
+    },
+    "Archive/AKSO/Assembler i komendy Linuxowe/Zestaw rozkazów/Operacje na blokach pamięci": {
+      "children": [
+        "Archive/AKSO/Assembler i komendy Linuxowe/Zestaw rozkazów/Operacje na blokach pamięci/Operacje łańcuchowe.md",
+        "Archive/AKSO/Assembler i komendy Linuxowe/Zestaw rozkazów/Operacje na blokach pamięci/Operacje na blokach pamięci.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "Archive/AKSO/Assembler i komendy Linuxowe/Zestaw rozkazów/Przesyłanie danych i stos": {
+      "children": [
+        "Archive/AKSO/Assembler i komendy Linuxowe/Zestaw rozkazów/Przesyłanie danych i stos/LEA.md",
+        "Archive/AKSO/Assembler i komendy Linuxowe/Zestaw rozkazów/Przesyłanie danych i stos/MOV.md",
+        "Archive/AKSO/Assembler i komendy Linuxowe/Zestaw rozkazów/Przesyłanie danych i stos/Przesyłanie danych i stos.md",
+        "Archive/AKSO/Assembler i komendy Linuxowe/Zestaw rozkazów/Przesyłanie danych i stos/Przesyłanie danych z konwersją rozmiaru.md",
+        "Archive/AKSO/Assembler i komendy Linuxowe/Zestaw rozkazów/Przesyłanie danych i stos/Stos.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "Archive/AKSO/Assembler i komendy Linuxowe/Zestaw rozkazów/Sterowanie przepływem": {
+      "children": [
+        "Archive/AKSO/Assembler i komendy Linuxowe/Zestaw rozkazów/Sterowanie przepływem/Instrukcje warunkowe.md",
+        "Archive/AKSO/Assembler i komendy Linuxowe/Zestaw rozkazów/Sterowanie przepływem/Modyfikacja flag, TEST, CMP.md",
+        "Archive/AKSO/Assembler i komendy Linuxowe/Zestaw rozkazów/Sterowanie przepływem/Rotacje bitowe (ROL, ROR, RCL, RCR).md",
+        "Archive/AKSO/Assembler i komendy Linuxowe/Zestaw rozkazów/Sterowanie przepływem/Skok bezwarunkowy JMP.md",
+        "Archive/AKSO/Assembler i komendy Linuxowe/Zestaw rozkazów/Sterowanie przepływem/Skoki warunkowe.md",
+        "Archive/AKSO/Assembler i komendy Linuxowe/Zestaw rozkazów/Sterowanie przepływem/Sterowanie przepływem.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "Archive/AKSO/Pliki, katalogi, dowiązania": {
+      "children": [
+        "Archive/AKSO/Pliki, katalogi, dowiązania/Pliki, katalogi, dowiązania.md",
+        "Archive/AKSO/Pliki, katalogi, dowiązania/Pojęcia podstawowe - Pliki i systemy plików.md",
+        "Archive/AKSO/Pliki, katalogi, dowiązania/System plików (File System).md",
+        "Archive/AKSO/Pliki, katalogi, dowiązania/Pliki, i-węzły, deskryptor.md",
+        "Archive/AKSO/Pliki, katalogi, dowiązania/Deskryptor (szczegółowo).md",
+        "Archive/AKSO/Pliki, katalogi, dowiązania/Katalogi (Directory System).md",
+        "Archive/AKSO/Pliki, katalogi, dowiązania/Dowiązania (Links).md",
+        "Archive/AKSO/Pliki, katalogi, dowiązania/Obsługa Wejścia i Wyjścia.md",
+        "Archive/AKSO/Pliki, katalogi, dowiązania/Mechanizmy blokowania plików (File Locking).md",
+        "Archive/AKSO/Pliki, katalogi, dowiązania/Współistnienie różnych systemów plików w praktyce, Montowanie.md",
+        "Archive/AKSO/Pliki, katalogi, dowiązania/Pliki specjalne w architekturze Unix.md",
+        "Archive/AKSO/Pliki, katalogi, dowiązania/VFS (Virtual File System) i montowanie"
+      ],
+      "sortOrder": "custom"
+    },
+    "Archive/AKSO/Pliki, katalogi, dowiązania/VFS (Virtual File System) i montowanie": {
+      "children": [
+        "Archive/AKSO/Pliki, katalogi, dowiązania/VFS (Virtual File System) i montowanie/Węzeł wirtualny (v-node).md",
+        "Archive/AKSO/Pliki, katalogi, dowiązania/VFS (Virtual File System) i montowanie/Łańcuch struktur danych po otwarciu pliku.md",
+        "Archive/AKSO/Pliki, katalogi, dowiązania/VFS (Virtual File System) i montowanie/Wirtualny System Plików (Virtual File System – VFS).md",
+        "Archive/AKSO/Pliki, katalogi, dowiązania/VFS (Virtual File System) i montowanie/Struktury danych reprezentujące aktywne systemy plików.md",
+        "Archive/AKSO/Pliki, katalogi, dowiązania/VFS (Virtual File System) i montowanie/Tablica rozdzielcza (rejestr) wirtualnych systemów plików.md",
+        "Archive/AKSO/Pliki, katalogi, dowiązania/VFS (Virtual File System) i montowanie/Proces montowania systemu plików (Mounting).md",
+        "Archive/AKSO/Pliki, katalogi, dowiązania/VFS (Virtual File System) i montowanie/Inicjowanie struktury VFS podczas montowania.md",
+        "Archive/AKSO/Pliki, katalogi, dowiązania/VFS (Virtual File System) i montowanie/Analiza nazw ścieżkowych (Pathname Resolution).md"
+      ],
+      "sortOrder": "custom"
+    },
+    "Archive/AKSO/Systemy Operacyjne": {
+      "children": [
+        "Archive/AKSO/Systemy Operacyjne/Systemy rozproszone, wbudowane, czasu rzeczywistego.md",
+        "Archive/AKSO/Systemy Operacyjne/Początki SO",
+        "Archive/AKSO/Systemy Operacyjne/Systemy Operacyjne.md",
+        "Archive/AKSO/Systemy Operacyjne/Współbieżność"
+      ],
+      "sortOrder": "custom"
+    },
+    "Archive/AKSO/Systemy Operacyjne/Początki SO": {
+      "children": [
+        "Archive/AKSO/Systemy Operacyjne/Początki SO/Ewolucja systemów operacyjnych.md",
+        "Archive/AKSO/Systemy Operacyjne/Początki SO/Spooling w SO i Scheduler.md",
+        "Archive/AKSO/Systemy Operacyjne/Początki SO/Wieloprogramowość (Multiprogramming).md",
+        "Archive/AKSO/Systemy Operacyjne/Początki SO/Wielozadaniowość (Time-Sharing).md"
+      ],
+      "sortOrder": "custom"
+    },
+    "Archive/AKSO/Systemy Operacyjne/Współbieżność": {
+      "children": [
+        "Archive/AKSO/Systemy Operacyjne/Współbieżność/Podstawowe pojęcia związane z współbieżnością.md",
+        "Archive/AKSO/Systemy Operacyjne/Współbieżność/Składowe procesu",
+        "Archive/AKSO/Systemy Operacyjne/Współbieżność/Współbieżność.md",
+        "Archive/AKSO/Systemy Operacyjne/Współbieżność/Tablica procesów, PCB.md",
+        "Archive/AKSO/Systemy Operacyjne/Współbieżność/Realizacja przełączania kontekstu.md",
+        "Archive/AKSO/Systemy Operacyjne/Współbieżność/Przerwania, wektor przerwań.md",
+        "Archive/AKSO/Systemy Operacyjne/Współbieżność/Operacje wejścia i wyjścia, DMA.md",
+        "Archive/AKSO/Systemy Operacyjne/Współbieżność/Stany procesów, kolejki procesów.md",
+        "Archive/AKSO/Systemy Operacyjne/Współbieżność/Ochrona zasobów w SO.md",
+        "Archive/AKSO/Systemy Operacyjne/Współbieżność/Cykl faz procesora i operacji wejścia-wyjścia (CPU & IO Bursts).md",
+        "Archive/AKSO/Systemy Operacyjne/Współbieżność/Klasyfikacja procesów (CPU-bound vs IO-bound).md",
+        "Archive/AKSO/Systemy Operacyjne/Współbieżność/Architektura szeregowania procesów.md",
+        "Archive/AKSO/Systemy Operacyjne/Współbieżność/Semafory i monitory.md",
+        "Archive/AKSO/Systemy Operacyjne/Współbieżność/Ekspedytor (Dispatcher).md",
+        "Archive/AKSO/Systemy Operacyjne/Współbieżność/Miary wykorzystania systemu.md",
+        "Archive/AKSO/Systemy Operacyjne/Współbieżność/Algorytmy szeregujące",
+        "Archive/AKSO/Systemy Operacyjne/Współbieżność/Systemy czasu rzeczywistego i systemy wbudowane",
+        "Archive/AKSO/Systemy Operacyjne/Współbieżność/Zakleszczenia"
+      ],
+      "sortOrder": "custom"
+    },
+    "Archive/AKSO/Systemy Operacyjne/Współbieżność/Algorytmy szeregujące": {
+      "children": [
+        "Archive/AKSO/Systemy Operacyjne/Współbieżność/Algorytmy szeregujące/Algorytmy szeregujące.md",
+        "Archive/AKSO/Systemy Operacyjne/Współbieżność/Algorytmy szeregujące/Klasy i cele algorytmów szeregujących.md",
+        "Archive/AKSO/Systemy Operacyjne/Współbieżność/Algorytmy szeregujące/Algorytm FCFS (First-Come, First-Served).md",
+        "Archive/AKSO/Systemy Operacyjne/Współbieżność/Algorytmy szeregujące/Algorytm SJF (Shortest Job First).md",
+        "Archive/AKSO/Systemy Operacyjne/Współbieżność/Algorytmy szeregujące/Algorytm SRTF (Shortest Remaining Time First).md",
+        "Archive/AKSO/Systemy Operacyjne/Współbieżność/Algorytmy szeregujące/Szeregowanie priorytetowe (Priority Scheduling).md",
+        "Archive/AKSO/Systemy Operacyjne/Współbieżność/Algorytmy szeregujące/Szeregowanie rotacyjne (Round-Robin).md",
+        "Archive/AKSO/Systemy Operacyjne/Współbieżność/Algorytmy szeregujące/Szeregowanie wielopoziomowe (MQ).md",
+        "Archive/AKSO/Systemy Operacyjne/Współbieżność/Algorytmy szeregujące/Szeregowanie ze sprzężeniem zwrotnym (MLFQ).md",
+        "Archive/AKSO/Systemy Operacyjne/Współbieżność/Algorytmy szeregujące/Szeregowanie loteryjne.md",
+        "Archive/AKSO/Systemy Operacyjne/Współbieżność/Algorytmy szeregujące/Szeregowanie w Linuksie.md",
+        "Archive/AKSO/Systemy Operacyjne/Współbieżność/Algorytmy szeregujące/Szeregowanie w MINIX-ie.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "Archive/AKSO/Systemy Operacyjne/Współbieżność/Składowe procesu": {
+      "children": [
+        "Archive/AKSO/Systemy Operacyjne/Współbieżność/Składowe procesu/Składowe procesu.md",
+        "Archive/AKSO/Systemy Operacyjne/Współbieżność/Składowe procesu/Przestrzeń adresowa procesu.md",
+        "Archive/AKSO/Systemy Operacyjne/Współbieżność/Składowe procesu/Zbiór rejestrów.md",
+        "Archive/AKSO/Systemy Operacyjne/Współbieżność/Składowe procesu/Inne składowe.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "Archive/AKSO/Systemy Operacyjne/Współbieżność/Systemy czasu rzeczywistego i systemy wbudowane": {
+      "children": [
+        "Archive/AKSO/Systemy Operacyjne/Współbieżność/Systemy czasu rzeczywistego i systemy wbudowane/Systemy czasu rzeczywistego i systemy wbudowane.md",
+        "Archive/AKSO/Systemy Operacyjne/Współbieżność/Systemy czasu rzeczywistego i systemy wbudowane/Definicje, parametry procesów, klasyfikacje.md",
+        "Archive/AKSO/Systemy Operacyjne/Współbieżność/Systemy czasu rzeczywistego i systemy wbudowane/Szeregowanie synchroniczne.md",
+        "Archive/AKSO/Systemy Operacyjne/Współbieżność/Systemy czasu rzeczywistego i systemy wbudowane/Szeregowanie asynchroniczne.md",
+        "Archive/AKSO/Systemy Operacyjne/Współbieżność/Systemy czasu rzeczywistego i systemy wbudowane/Odwrócenie priorytetów.md",
+        "Archive/AKSO/Systemy Operacyjne/Współbieżność/Systemy czasu rzeczywistego i systemy wbudowane/Dziedziczenie priorytetów.md",
+        "Archive/AKSO/Systemy Operacyjne/Współbieżność/Systemy czasu rzeczywistego i systemy wbudowane/Sensowność i optymalność algorytmów szeregoania RTOS.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "Archive/AKSO/Systemy Operacyjne/Współbieżność/Zakleszczenia": {
+      "children": [
+        "Archive/AKSO/Systemy Operacyjne/Współbieżność/Zakleszczenia/Zakleszczenia.md",
+        "Archive/AKSO/Systemy Operacyjne/Współbieżność/Zakleszczenia/Definicja zakelszczeń (Deadlocks).md",
+        "Archive/AKSO/Systemy Operacyjne/Współbieżność/Zakleszczenia/Graf przydziału zasobów.md",
+        "Archive/AKSO/Systemy Operacyjne/Współbieżność/Zakleszczenia/Zapobieganie zakleszczeniom.md",
+        "Archive/AKSO/Systemy Operacyjne/Współbieżność/Zakleszczenia/Unikanie zakleszczeń - stany bezpieczne.md",
+        "Archive/AKSO/Systemy Operacyjne/Współbieżność/Zakleszczenia/Algorytm bankiera.md",
+        "Archive/AKSO/Systemy Operacyjne/Współbieżność/Zakleszczenia/Wykrywanie zakleszczeń.md",
+        "Archive/AKSO/Systemy Operacyjne/Współbieżność/Zakleszczenia/Usuwanie zakleszczeń.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "Archive/AKSO/Urządzenia wejścia-wyjścia": {
+      "children": [
+        "Archive/AKSO/Urządzenia wejścia-wyjścia/Urządzenia wejścia-wyjścia.md",
+        "Archive/AKSO/Urządzenia wejścia-wyjścia/Charakteryzacja",
+        "Archive/AKSO/Urządzenia wejścia-wyjścia/Dysk HDD",
+        "Archive/AKSO/Urządzenia wejścia-wyjścia/Komunikacja"
+      ],
+      "sortOrder": "custom"
+    },
+    "Archive/AKSO/Urządzenia wejścia-wyjścia/Charakteryzacja": {
+      "children": [
+        "Archive/AKSO/Urządzenia wejścia-wyjścia/Charakteryzacja/I-O Devices.md",
+        "Archive/AKSO/Urządzenia wejścia-wyjścia/Charakteryzacja/Poziomy abstrakcji urządzeń wejścia-wyjścia.md",
+        "Archive/AKSO/Urządzenia wejścia-wyjścia/Charakteryzacja/Przetwarzanie danych - Urządzenia blokowe i znakowe.md",
+        "Archive/AKSO/Urządzenia wejścia-wyjścia/Charakteryzacja/Szybkość transmisji danych.md",
+        "Archive/AKSO/Urządzenia wejścia-wyjścia/Charakteryzacja/Rodzaje dostępu do urządzeń.md",
+        "Archive/AKSO/Urządzenia wejścia-wyjścia/Charakteryzacja/Rodzaj komunikacji (Synchroniczna i Asynchroniczna).md",
+        "Archive/AKSO/Urządzenia wejścia-wyjścia/Charakteryzacja/Sposób współdzielenia urządzeń.md",
+        "Archive/AKSO/Urządzenia wejścia-wyjścia/Charakteryzacja/Obsługa urządzeń przez SO.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "Archive/AKSO/Urządzenia wejścia-wyjścia/Dysk HDD": {
+      "children": [
+        "Archive/AKSO/Urządzenia wejścia-wyjścia/Dysk HDD/Geometria i parametry dysku (HDD).md",
+        "Archive/AKSO/Urządzenia wejścia-wyjścia/Dysk HDD/Sposoby upakowania danych na nośnikach wirujących.md",
+        "Archive/AKSO/Urządzenia wejścia-wyjścia/Dysk HDD/Adresowanie dysków.md",
+        "Archive/AKSO/Urządzenia wejścia-wyjścia/Dysk HDD/Planowanie dostępu do dysku (I-O Scheduling).md",
+        "Archive/AKSO/Urządzenia wejścia-wyjścia/Dysk HDD/FCFS (First Come First Served).md",
+        "Archive/AKSO/Urządzenia wejścia-wyjścia/Dysk HDD/SSTF (Shortest Seek Time First).md",
+        "Archive/AKSO/Urządzenia wejścia-wyjścia/Dysk HDD/SCAN (Algorytm windy).md",
+        "Archive/AKSO/Urządzenia wejścia-wyjścia/Dysk HDD/C-SCAN (Circular SCAN).md",
+        "Archive/AKSO/Urządzenia wejścia-wyjścia/Dysk HDD/LOOK i C-LOOK.md",
+        "Archive/AKSO/Urządzenia wejścia-wyjścia/Dysk HDD/Kryteria wyboru strategii planowania dysku.md",
+        "Archive/AKSO/Urządzenia wejścia-wyjścia/Dysk HDD/Miejsce szeregowania - SO czy Konroler?.md",
+        "Archive/AKSO/Urządzenia wejścia-wyjścia/Dysk HDD/Formatowanie dysku.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "Archive/AKSO/Urządzenia wejścia-wyjścia/Komunikacja": {
+      "children": [
+        "Archive/AKSO/Urządzenia wejścia-wyjścia/Komunikacja/Podłączenie urządzenia z komputerem - Warstwa sprzętowa.md",
+        "Archive/AKSO/Urządzenia wejścia-wyjścia/Komunikacja/Metody komunikacji procesora z urządzeniami.md",
+        "Archive/AKSO/Urządzenia wejścia-wyjścia/Komunikacja/Podprogramy obsługi przerwań (ISR).md",
+        "Archive/AKSO/Urządzenia wejścia-wyjścia/Komunikacja/Pamięć dzielona kanału IO.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "Archive/AKSO/Zarządzanie pamięcią": {
+      "children": [
+        "Archive/AKSO/Zarządzanie pamięcią/Techniki niewirtualne",
+        "Archive/AKSO/Zarządzanie pamięcią/Techniki wirtualne",
+        "Archive/AKSO/Zarządzanie pamięcią/Wiązanie adresów pamięci",
+        "Archive/AKSO/Zarządzanie pamięcią/Pamięć wirtualna w Linuxie",
+        "Archive/AKSO/Zarządzanie pamięcią/Zarządzanie pamięcią.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "Archive/AKSO/Zarządzanie pamięcią/Pamięć wirtualna w Linuxie": {
+      "children": [
+        "Archive/AKSO/Zarządzanie pamięcią/Pamięć wirtualna w Linuxie/Pamięć wirtualna w Linuxie.md",
+        "Archive/AKSO/Zarządzanie pamięcią/Pamięć wirtualna w Linuxie/Hierarchia struktur.md",
+        "Archive/AKSO/Zarządzanie pamięcią/Pamięć wirtualna w Linuxie/Węzły (Nodes).md",
+        "Archive/AKSO/Zarządzanie pamięcią/Pamięć wirtualna w Linuxie/Strefy (Zones).md",
+        "Archive/AKSO/Zarządzanie pamięcią/Pamięć wirtualna w Linuxie/Ramki (Frames).md",
+        "Archive/AKSO/Zarządzanie pamięcią/Pamięć wirtualna w Linuxie/Wielopoziomowe tablice stron (Linux).md",
+        "Archive/AKSO/Zarządzanie pamięcią/Pamięć wirtualna w Linuxie/Wirtualna przestrzeń adresowa.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "Archive/AKSO/Zarządzanie pamięcią/Techniki niewirtualne": {
+      "children": [
+        "Archive/AKSO/Zarządzanie pamięcią/Techniki niewirtualne/Brak zarządzania pamięcią (Bezpośredni dostęp).md",
+        "Archive/AKSO/Zarządzanie pamięcią/Techniki niewirtualne/Pojedynczy obszar pamięci (Single Contiguous Allocation).md",
+        "Archive/AKSO/Zarządzanie pamięcią/Techniki niewirtualne/Przydział ciągły pamięci (Dynamiczne strefy).md",
+        "Archive/AKSO/Zarządzanie pamięcią/Techniki niewirtualne/Przydział pamięci - Strefy statyczne (MFT).md",
+        "Archive/AKSO/Zarządzanie pamięcią/Techniki niewirtualne/Wymiana (Swapping).md",
+        "Archive/AKSO/Zarządzanie pamięcią/Techniki niewirtualne/Stronicowanie pamięci (Paging)",
+        "Archive/AKSO/Zarządzanie pamięcią/Techniki niewirtualne/Techniki niewirtualne.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "Archive/AKSO/Zarządzanie pamięcią/Techniki niewirtualne/Stronicowanie pamięci (Paging)": {
+      "children": [
+        "Archive/AKSO/Zarządzanie pamięcią/Techniki niewirtualne/Stronicowanie pamięci (Paging)/Wstęp.md",
+        "Archive/AKSO/Zarządzanie pamięcią/Techniki niewirtualne/Stronicowanie pamięci (Paging)/Translacja adresu w stronicowaniu.md",
+        "Archive/AKSO/Zarządzanie pamięcią/Techniki niewirtualne/Stronicowanie pamięci (Paging)/Tablica ramek i tablica stron.md",
+        "Archive/AKSO/Zarządzanie pamięcią/Techniki niewirtualne/Stronicowanie pamięci (Paging)/Zalety i problemy ze stronnicowaniem.md",
+        "Archive/AKSO/Zarządzanie pamięcią/Techniki niewirtualne/Stronicowanie pamięci (Paging)/Bufor translacji adresów (TLB).md",
+        "Archive/AKSO/Zarządzanie pamięcią/Techniki niewirtualne/Stronicowanie pamięci (Paging)/Wielopoziomowe tablice stron.md",
+        "Archive/AKSO/Zarządzanie pamięcią/Techniki niewirtualne/Stronicowanie pamięci (Paging)/Haszowana tablica stron.md",
+        "Archive/AKSO/Zarządzanie pamięcią/Techniki niewirtualne/Stronicowanie pamięci (Paging)/Odwrotna tablica stron (Inverted Page Table).md",
+        "Archive/AKSO/Zarządzanie pamięcią/Techniki niewirtualne/Stronicowanie pamięci (Paging)/Stronicowanie pamięci (Paging).md"
+      ],
+      "sortOrder": "custom"
+    },
+    "Archive/AKSO/Zarządzanie pamięcią/Techniki wirtualne": {
+      "children": [
+        "Archive/AKSO/Zarządzanie pamięcią/Techniki wirtualne/Pamięć wirtualna.md",
+        "Archive/AKSO/Zarządzanie pamięcią/Techniki wirtualne/Stronicowanie na żądanie (Demand Paging).md",
+        "Archive/AKSO/Zarządzanie pamięcią/Techniki wirtualne/Algorytmy zastępowania stron",
+        "Archive/AKSO/Zarządzanie pamięcią/Techniki wirtualne/Zasięg zastępowania stron (Globalne vs Lokalne).md",
+        "Archive/AKSO/Zarządzanie pamięcią/Techniki wirtualne/Przydział ramek.md",
+        "Archive/AKSO/Zarządzanie pamięcią/Techniki wirtualne/Migotanie stron (Thrashing).md",
+        "Archive/AKSO/Zarządzanie pamięcią/Techniki wirtualne/Sztuczki przy wymianie stron.md",
+        "Archive/AKSO/Zarządzanie pamięcią/Techniki wirtualne/Model zbioru roboczego (Working Set Model).md",
+        "Archive/AKSO/Zarządzanie pamięcią/Techniki wirtualne/Inne techniki wykorzystujące pamięć wirtualną.md",
+        "Archive/AKSO/Zarządzanie pamięcią/Techniki wirtualne/Techniki wirtualne.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "Archive/AKSO/Zarządzanie pamięcią/Techniki wirtualne/Algorytmy zastępowania stron": {
+      "children": [
+        "Archive/AKSO/Zarządzanie pamięcią/Techniki wirtualne/Algorytmy zastępowania stron/FIFO.md",
+        "Archive/AKSO/Zarządzanie pamięcią/Techniki wirtualne/Algorytmy zastępowania stron/Algorytm optymalny (OPT).md",
+        "Archive/AKSO/Zarządzanie pamięcią/Techniki wirtualne/Algorytmy zastępowania stron/LRU (Least Recently Used).md",
+        "Archive/AKSO/Zarządzanie pamięcią/Techniki wirtualne/Algorytmy zastępowania stron/Algorytm WSClock (Working Set Clock).md",
+        "Archive/AKSO/Zarządzanie pamięcią/Techniki wirtualne/Algorytmy zastępowania stron/Algorytmy zastępowania stron.md",
+        "Archive/AKSO/Zarządzanie pamięcią/Techniki wirtualne/Algorytmy zastępowania stron/Inne algorytmy wymiany (LFU, MFU).md"
+      ],
+      "sortOrder": "custom"
+    },
+    "Archive/AKSO/Zarządzanie pamięcią/Wiązanie adresów pamięci": {
+      "children": [
+        "Archive/AKSO/Zarządzanie pamięcią/Wiązanie adresów pamięci/Fazy transformacji programu do działającego procesu.md",
+        "Archive/AKSO/Zarządzanie pamięcią/Wiązanie adresów pamięci/Programy jednomodułowe.md",
+        "Archive/AKSO/Zarządzanie pamięcią/Wiązanie adresów pamięci/Programy wielomodułowe",
+        "Archive/AKSO/Zarządzanie pamięcią/Wiązanie adresów pamięci/Zarządca pamięci (Memory Manager).md",
+        "Archive/AKSO/Zarządzanie pamięcią/Wiązanie adresów pamięci/Sprzętowy dostęp do pamięci.md",
+        "Archive/AKSO/Zarządzanie pamięcią/Wiązanie adresów pamięci/Wiązanie adresów pamięci.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "Archive/AKSO/Zarządzanie pamięcią/Wiązanie adresów pamięci/Programy wielomodułowe": {
+      "children": [
+        "Archive/AKSO/Zarządzanie pamięcią/Wiązanie adresów pamięci/Programy wielomodułowe/Łączenie statyczne.md",
+        "Archive/AKSO/Zarządzanie pamięcią/Wiązanie adresów pamięci/Programy wielomodułowe/Łączenie dynamiczne (Dynamic Linking).md",
+        "Archive/AKSO/Zarządzanie pamięcią/Wiązanie adresów pamięci/Programy wielomodułowe/Ładowanie dynamiczne.md",
+        "Archive/AKSO/Zarządzanie pamięcią/Wiązanie adresów pamięci/Programy wielomodułowe/Programy wielomodułowe.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "Archive/GAL": {
+      "children": [
+        "Archive/GAL/Macierz odwrotna algorytm.md",
+        "Archive/GAL/Algorytm Euklidesa dla wielomianów.md",
+        "Archive/GAL/Twierdzenie Kroneckera-Capellego",
+        "Archive/GAL/Macierz odwrotna",
+        "Archive/GAL/Wyznacznik",
+        "Archive/GAL/Endomorfizm, macierze podobne",
+        "Archive/GAL/Wartości własne endomorfizmu, wielomian charakterystyczny",
+        "Archive/GAL/Diagonalizowalność",
+        "Archive/GAL/Twierdzenie Jordana, baza Jordana",
+        "Archive/GAL/Twierdzenie Cayleya-Hamiltona",
+        "Archive/GAL/Przestrzenie afiniczne",
+        "Archive/GAL/Przekształcenia afiniczne",
+        "Archive/GAL/Formy dwuliniowe, iloczyn skalarny",
+        "Archive/GAL/Prostopadłość",
+        "Archive/GAL/Rzut prostopadły i ortogonalizacja",
+        "Archive/GAL/Macierze form dwuliniowych. Kryterium Sylvestera",
+        "Archive/GAL/Przestrzenie euklidesowe afiniczne",
+        "Archive/GAL/Macierz Grama. Miara k-wymiarowa",
+        "Archive/GAL/Orientacja i iloczyn wektorowy",
+        "Archive/GAL/Izometrie liniowe i afiniczne. Macierze ortogonalne",
+        "Archive/GAL/GAL.md",
+        "Archive/GAL/Składanie izometrii",
+        "Archive/GAL/Przekształcenia samosprzężone. Twierdzenie spektralne",
+        "Archive/GAL/Iloczyn hermitowski. Przestrzenie i przekształcenia unitarne",
+        "Archive/GAL/Przestrzenie dwuliniowe i ich bazy prostopadłe",
+        "Archive/GAL/Kongruentność macierzy rzeczywistych i zespolonych",
+        "Archive/GAL/Formy kwadratowe",
+        "Archive/GAL/Wielomiany i funkcje wielomianowe. Zbiory algebraiczne.",
+        "Archive/GAL/Hiperpowierzchnie stopnia 2",
+        "Archive/GAL/Ustny",
+        "Archive/GAL/Ustne.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "Archive/GAL/Diagonalizowalność": {
+      "children": [
+        "Archive/GAL/Diagonalizowalność/Definicje",
+        "Archive/GAL/Diagonalizowalność/Liniowa niezależność wektorów własnych z różnych przestrzeni własnych",
+        "Archive/GAL/Diagonalizowalność/Charakteryzacja endomorfizmów diagonalizowalnych.md",
+        "Archive/GAL/Diagonalizowalność/Diagonalizowalność.md",
+        "Archive/GAL/Diagonalizowalność/Krotność algebraiczna i geometryczna.md",
+        "Archive/GAL/Diagonalizowalność/Potęgowanie macierzy diagonalizowalnych.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "Archive/GAL/Diagonalizowalność/Definicje": {
+      "children": [
+        "Archive/GAL/Diagonalizowalność/Definicje/Definicje.md",
+        "Archive/GAL/Diagonalizowalność/Definicje/Endomorfizm diagonalizowalny.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "Archive/GAL/Diagonalizowalność/Liniowa niezależność wektorów własnych z różnych przestrzeni własnych": {
+      "children": [
+        "Archive/GAL/Diagonalizowalność/Liniowa niezależność wektorów własnych z różnych przestrzeni własnych/Liniowa niezależność wektorów własnych z różnych przestrzeni własnych.md",
+        "Archive/GAL/Diagonalizowalność/Liniowa niezależność wektorów własnych z różnych przestrzeni własnych/Wniosek.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "Archive/GAL/Endomorfizm, macierze podobne": {
+      "children": [
+        "Archive/GAL/Endomorfizm, macierze podobne/Definicje",
+        "Archive/GAL/Endomorfizm, macierze podobne/Własności podobieństwa",
+        "Archive/GAL/Endomorfizm, macierze podobne/Endomorfizm, macierze podobne.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "Archive/GAL/Endomorfizm, macierze podobne/Definicje": {
+      "children": [
+        "Archive/GAL/Endomorfizm, macierze podobne/Definicje/Definicje.md",
+        "Archive/GAL/Endomorfizm, macierze podobne/Definicje/Endomorfizm.md",
+        "Archive/GAL/Endomorfizm, macierze podobne/Definicje/Macierze podobne.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "Archive/GAL/Endomorfizm, macierze podobne/Własności podobieństwa": {
+      "children": [
+        "Archive/GAL/Endomorfizm, macierze podobne/Własności podobieństwa/Geometria klas podobieństwa.md",
+        "Archive/GAL/Endomorfizm, macierze podobne/Własności podobieństwa/Niezmienniki podobieństwa.md",
+        "Archive/GAL/Endomorfizm, macierze podobne/Własności podobieństwa/Podobieństwo a bazy macierzy przekształcenia.md",
+        "Archive/GAL/Endomorfizm, macierze podobne/Własności podobieństwa/Podobieństwo jako relacja równoważności.md",
+        "Archive/GAL/Endomorfizm, macierze podobne/Własności podobieństwa/Własności podobieństwa.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "Archive/GAL/Formy dwuliniowe, iloczyn skalarny": {
+      "children": [
+        "Archive/GAL/Formy dwuliniowe, iloczyn skalarny/Forma dwuliniowa.md",
+        "Archive/GAL/Formy dwuliniowe, iloczyn skalarny/Formy dwuliniowe, iloczyn skalarny.md",
+        "Archive/GAL/Formy dwuliniowe, iloczyn skalarny/Iloczyn skalarny.md",
+        "Archive/GAL/Formy dwuliniowe, iloczyn skalarny/Kąt między wektorami.md",
+        "Archive/GAL/Formy dwuliniowe, iloczyn skalarny/Przestrzeń euklidesowa, norma wektora.md",
+        "Archive/GAL/Formy dwuliniowe, iloczyn skalarny/Uogólnienia przykładowych nierówności.md",
+        "Archive/GAL/Formy dwuliniowe, iloczyn skalarny/Wzór na formę dwuliniową.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "Archive/GAL/Formy kwadratowe": {
+      "children": [
+        "Archive/GAL/Formy kwadratowe/Formy kwadratowe.md",
+        "Archive/GAL/Formy kwadratowe/Definicja formy kwadratowej.md",
+        "Archive/GAL/Formy kwadratowe/Wnioski o formach kwadratowych.md",
+        "Archive/GAL/Formy kwadratowe/Postać diagonalna formy kwadratowej.md",
+        "Archive/GAL/Formy kwadratowe/Jednoznaczność formy kwadratowej.md",
+        "Archive/GAL/Formy kwadratowe/Fakty o macierzy formy kwadratowej.md",
+        "Archive/GAL/Formy kwadratowe/Sposoby na diagonalizajcę formy kwadratowej.md",
+        "Archive/GAL/Formy kwadratowe/Równoważność form kwadratowych.md",
+        "Archive/GAL/Formy kwadratowe/Twierdzenie Lagrange'a.md",
+        "Archive/GAL/Formy kwadratowe/Rząd formy kwadratowej.md",
+        "Archive/GAL/Formy kwadratowe/Określoność formy kwadratowej.md",
+        "Archive/GAL/Formy kwadratowe/Równoważność form w R i C.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "Archive/GAL/Hiperpowierzchnie stopnia 2": {
+      "children": [
+        "Archive/GAL/Hiperpowierzchnie stopnia 2/Hiperpowierzchnie stopnia 2.md",
+        "Archive/GAL/Hiperpowierzchnie stopnia 2/Hiperpłaszyzna.md",
+        "Archive/GAL/Hiperpowierzchnie stopnia 2/Wyznaczanie wielomianów stopnia 2.md",
+        "Archive/GAL/Hiperpowierzchnie stopnia 2/Zamiana bazy.md",
+        "Archive/GAL/Hiperpowierzchnie stopnia 2/Rząd funkcji wielomianowej.md",
+        "Archive/GAL/Hiperpowierzchnie stopnia 2/Twierdzenie.md",
+        "Archive/GAL/Hiperpowierzchnie stopnia 2/Hiperpowierzchnia właściwa.md",
+        "Archive/GAL/Hiperpowierzchnie stopnia 2/Klasyfikacja właściwych hiperpowierzchni (krzywych) stopnia 2 w R2.md",
+        "Archive/GAL/Hiperpowierzchnie stopnia 2/Klasyfikacja właściwych hiperpowierzchni stopnia 2 w 3D R.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "Archive/GAL/Iloczyn hermitowski. Przestrzenie i przekształcenia unitarne": {
+      "children": [
+        "Archive/GAL/Iloczyn hermitowski. Przestrzenie i przekształcenia unitarne/Iloczyn hermitowski. Przestrzenie i przekształcenia unitarne.md",
+        "Archive/GAL/Iloczyn hermitowski. Przestrzenie i przekształcenia unitarne/Forma półtoraliniowa, iloczyn hermitowski, przestrzeń unitarna.md",
+        "Archive/GAL/Iloczyn hermitowski. Przestrzenie i przekształcenia unitarne/Wzór na formę półtoraliniową.md",
+        "Archive/GAL/Iloczyn hermitowski. Przestrzenie i przekształcenia unitarne/Wektory prostopadłe (C).md",
+        "Archive/GAL/Iloczyn hermitowski. Przestrzenie i przekształcenia unitarne/Układ prostopadły.md",
+        "Archive/GAL/Iloczyn hermitowski. Przestrzenie i przekształcenia unitarne/Norma.md",
+        "Archive/GAL/Iloczyn hermitowski. Przestrzenie i przekształcenia unitarne/Uogólnienie znanych nierówności w przestrzeni z iloczynem hermitowskim.md",
+        "Archive/GAL/Iloczyn hermitowski. Przestrzenie i przekształcenia unitarne/Sprzężenie hermitowskie i macierz hermitowska.md",
+        "Archive/GAL/Iloczyn hermitowski. Przestrzenie i przekształcenia unitarne/Endomorfizm samosprzężony.md",
+        "Archive/GAL/Iloczyn hermitowski. Przestrzenie i przekształcenia unitarne/Przekształcenia unitarne i macierz unitarna.md",
+        "Archive/GAL/Iloczyn hermitowski. Przestrzenie i przekształcenia unitarne/Wartości własne endomorfizmu unitarnego.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "Archive/GAL/Izometrie liniowe i afiniczne. Macierze ortogonalne": {
+      "children": [
+        "Archive/GAL/Izometrie liniowe i afiniczne. Macierze ortogonalne/Izometrie liniowe i afiniczne. Macierze ortogonalne.md",
+        "Archive/GAL/Izometrie liniowe i afiniczne. Macierze ortogonalne/Zachowanie iloczynu i długości wektorów.md",
+        "Archive/GAL/Izometrie liniowe i afiniczne. Macierze ortogonalne/Izometria przestrzeni euklidesowej.md",
+        "Archive/GAL/Izometrie liniowe i afiniczne. Macierze ortogonalne/Obrót wokół podprzestrzeni prostopadłej.md",
+        "Archive/GAL/Izometrie liniowe i afiniczne. Macierze ortogonalne/Izometria a bazy ortonormalne.md",
+        "Archive/GAL/Izometrie liniowe i afiniczne. Macierze ortogonalne/Macierz ortogonalna.md",
+        "Archive/GAL/Izometrie liniowe i afiniczne. Macierze ortogonalne/Izometrie w 2D i 3D.md",
+        "Archive/GAL/Izometrie liniowe i afiniczne. Macierze ortogonalne/Wyznacznik izometrii i wartości własne.md",
+        "Archive/GAL/Izometrie liniowe i afiniczne. Macierze ortogonalne/Izometria przestrzeni euklidesowej afinicznej.md",
+        "Archive/GAL/Izometrie liniowe i afiniczne. Macierze ortogonalne/Macierz pochodnej izometrii afinicznej.md",
+        "Archive/GAL/Izometrie liniowe i afiniczne. Macierze ortogonalne/Zachowywanie odległości punktów.md",
+        "Archive/GAL/Izometrie liniowe i afiniczne. Macierze ortogonalne/Twierdzenie Mazura-Ulama.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "Archive/GAL/Kongruentność macierzy rzeczywistych i zespolonych": {
+      "children": [
+        "Archive/GAL/Kongruentność macierzy rzeczywistych i zespolonych/Kongruentność macierzy rzeczywistych i zespolonych.md",
+        "Archive/GAL/Kongruentność macierzy rzeczywistych i zespolonych/Kanoniczna postać macierzy formy dwuliniowej symetrycznej.md",
+        "Archive/GAL/Kongruentność macierzy rzeczywistych i zespolonych/Twierdzenie Sylvestera o bezwładności (inercji).md",
+        "Archive/GAL/Kongruentność macierzy rzeczywistych i zespolonych/Sygnatura rzeczywistej formy dwuliniowej.md",
+        "Archive/GAL/Kongruentność macierzy rzeczywistych i zespolonych/Wniosek o kongruencji macierzy rzeczywistych.md",
+        "Archive/GAL/Kongruentność macierzy rzeczywistych i zespolonych/Twierdzenie Jacobiego.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "Archive/GAL/Macierz Grama. Miara k-wymiarowa": {
+      "children": [
+        "Archive/GAL/Macierz Grama. Miara k-wymiarowa/Definicja macierzy Grama.md",
+        "Archive/GAL/Macierz Grama. Miara k-wymiarowa/Iloczyn pola podstawy i wysokości.md",
+        "Archive/GAL/Macierz Grama. Miara k-wymiarowa/Macierz Grama. Miara k-wymiarowa.md",
+        "Archive/GAL/Macierz Grama. Miara k-wymiarowa/Miara n-wymiarowa.md",
+        "Archive/GAL/Macierz Grama. Miara k-wymiarowa/Objętość równoległościanu przy endomorfizmie liniowym.md",
+        "Archive/GAL/Macierz Grama. Miara k-wymiarowa/Operacje elementarne a wyznacznik Grama.md",
+        "Archive/GAL/Macierz Grama. Miara k-wymiarowa/Równoległościan w przestrzeni afinicznej.md",
+        "Archive/GAL/Macierz Grama. Miara k-wymiarowa/Sympleks.md",
+        "Archive/GAL/Macierz Grama. Miara k-wymiarowa/Wyliczanie iloczynu skalarnego za pomocą macierzy Grama, W jest kwadratem.md",
+        "Archive/GAL/Macierz Grama. Miara k-wymiarowa/Wyznacznik macierzy Grama a liniowa niezależność.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "Archive/GAL/Macierz odwrotna": {
+      "children": [
+        "Archive/GAL/Macierz odwrotna/Algorytm  wyznaczania macierzy odwrotnej.md",
+        "Archive/GAL/Macierz odwrotna/Macierz odwrotna.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "Archive/GAL/Macierze form dwuliniowych. Kryterium Sylvestera": {
+      "children": [
+        "Archive/GAL/Macierze form dwuliniowych. Kryterium Sylvestera/Kryterium Sylvestera",
+        "Archive/GAL/Macierze form dwuliniowych. Kryterium Sylvestera/Definicja macierzy formy.md",
+        "Archive/GAL/Macierze form dwuliniowych. Kryterium Sylvestera/Fakty o macierzach kongruentnych.md",
+        "Archive/GAL/Macierze form dwuliniowych. Kryterium Sylvestera/Iloczyn skalarny a macierz formy.md",
+        "Archive/GAL/Macierze form dwuliniowych. Kryterium Sylvestera/Macierze form dwuliniowych. Kryterium Sylvestera.md",
+        "Archive/GAL/Macierze form dwuliniowych. Kryterium Sylvestera/Macierze kongruentne.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "Archive/GAL/Macierze form dwuliniowych. Kryterium Sylvestera/Kryterium Sylvestera": {
+      "children": [
+        "Archive/GAL/Macierze form dwuliniowych. Kryterium Sylvestera/Kryterium Sylvestera/Główne minory wiodące macierzy kwadratowej.md",
+        "Archive/GAL/Macierze form dwuliniowych. Kryterium Sylvestera/Kryterium Sylvestera/Kryterium Sylvestera.md",
+        "Archive/GAL/Macierze form dwuliniowych. Kryterium Sylvestera/Kryterium Sylvestera/Macierz symetryczna.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "Archive/GAL/Orientacja i iloczyn wektorowy": {
+      "children": [
+        "Archive/GAL/Orientacja i iloczyn wektorowy/Bazy zgodnie i przeciwnie zorientowane.md",
+        "Archive/GAL/Orientacja i iloczyn wektorowy/Orientacja.md",
+        "Archive/GAL/Orientacja i iloczyn wektorowy/Automorfizmy zachowujące orientację.md",
+        "Archive/GAL/Orientacja i iloczyn wektorowy/Iloczyn wektorowy.md",
+        "Archive/GAL/Orientacja i iloczyn wektorowy/Orientacja i iloczyn wektorowy.md",
+        "Archive/GAL/Orientacja i iloczyn wektorowy/Iloczyn wektorowy w przestrzeni trójwymiarowej euklidesowej liniowej.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "Archive/GAL/Prostopadłość": {
+      "children": [
+        "Archive/GAL/Prostopadłość/Fakty o przestrzeniach prostopadłych.md",
+        "Archive/GAL/Prostopadłość/Istnienie bazy prostopadłej.md",
+        "Archive/GAL/Prostopadłość/Liniowa niezależność układu prostopadłego.md",
+        "Archive/GAL/Prostopadłość/Prostopadłość.md",
+        "Archive/GAL/Prostopadłość/Układ prostopadły, baza ortogonalna.md",
+        "Archive/GAL/Prostopadłość/Wektor prostopadły do bazy należy do dopełnienia przestrzeni.md",
+        "Archive/GAL/Prostopadłość/Wektory prostopadłe, dopełnienie ortogonalne podzbioru.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "Archive/GAL/Przekształcenia afiniczne": {
+      "children": [
+        "Archive/GAL/Przekształcenia afiniczne/Definicja przekształcenia afinicznego.md",
+        "Archive/GAL/Przekształcenia afiniczne/Izomorfizm afiniczny.md",
+        "Archive/GAL/Przekształcenia afiniczne/Jednoznaczność przekształcenia afinicznego na bazie punktowej.md",
+        "Archive/GAL/Przekształcenia afiniczne/Klasy przekształceń afinicznych.md",
+        "Archive/GAL/Przekształcenia afiniczne/Przekształcenia afiniczne.md",
+        "Archive/GAL/Przekształcenia afiniczne/Przykłady przekształceń afinicznych.md",
+        "Archive/GAL/Przekształcenia afiniczne/Wzór na przekształcenie afiniczne.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "Archive/GAL/Przekształcenia samosprzężone. Twierdzenie spektralne": {
+      "children": [
+        "Archive/GAL/Przekształcenia samosprzężone. Twierdzenie spektralne/Przekształcenia samosprzężone. Twierdzenie spektralne.md",
+        "Archive/GAL/Przekształcenia samosprzężone. Twierdzenie spektralne/Endomorfizm samosprzężony.md",
+        "Archive/GAL/Przekształcenia samosprzężone. Twierdzenie spektralne/Macierze endomorfizmów samosprzężonych.md",
+        "Archive/GAL/Przekształcenia samosprzężone. Twierdzenie spektralne/Dopełnienie podprzestrzeni phi-niezmienniczej jest phi-niezmiennicze.md",
+        "Archive/GAL/Przekształcenia samosprzężone. Twierdzenie spektralne/Wektory własne przekształcenia samosprzężonego o różnych wartościach własnych są prostopadłe.md",
+        "Archive/GAL/Przekształcenia samosprzężone. Twierdzenie spektralne/Twierdzenie o rozkładzie macierzy symetrycznej.md",
+        "Archive/GAL/Przekształcenia samosprzężone. Twierdzenie spektralne/Twierdzenie spektralne (R).md",
+        "Archive/GAL/Przekształcenia samosprzężone. Twierdzenie spektralne/Wnioski z twierdzenia spektralnego.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "Archive/GAL/Przestrzenie afiniczne": {
+      "children": [
+        "Archive/GAL/Przestrzenie afiniczne/Definicje",
+        "Archive/GAL/Przestrzenie afiniczne/Afiniczna niezależność, bazy punktowe i układy bazowe",
+        "Archive/GAL/Przestrzenie afiniczne/Kombinacje afiniczne",
+        "Archive/GAL/Przestrzenie afiniczne/Wymiar przecięcia przestrzeni afinicznych",
+        "Archive/GAL/Przestrzenie afiniczne/Przestrzenie afiniczne.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "Archive/GAL/Przestrzenie afiniczne/Afiniczna niezależność, bazy punktowe i układy bazowe": {
+      "children": [
+        "Archive/GAL/Przestrzenie afiniczne/Afiniczna niezależność, bazy punktowe i układy bazowe/Definicje",
+        "Archive/GAL/Przestrzenie afiniczne/Afiniczna niezależność, bazy punktowe i układy bazowe/Afiniczna niezależność, bazy punktowe i układy bazowe.md",
+        "Archive/GAL/Przestrzenie afiniczne/Afiniczna niezależność, bazy punktowe i układy bazowe/Alternatywne definicje dla przestrzeni afinicznych.md",
+        "Archive/GAL/Przestrzenie afiniczne/Afiniczna niezależność, bazy punktowe i układy bazowe/Fakty o bazie punktowej.md",
+        "Archive/GAL/Przestrzenie afiniczne/Afiniczna niezależność, bazy punktowe i układy bazowe/Przestrzeń styczna, a kombinacja afiniczna.md",
+        "Archive/GAL/Przestrzenie afiniczne/Afiniczna niezależność, bazy punktowe i układy bazowe/Relacja między liniową, a afiniczną niezależnością.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "Archive/GAL/Przestrzenie afiniczne/Afiniczna niezależność, bazy punktowe i układy bazowe/Definicje": {
+      "children": [
+        "Archive/GAL/Przestrzenie afiniczne/Afiniczna niezależność, bazy punktowe i układy bazowe/Definicje/Układ afinicznie zależny i niezależny.md",
+        "Archive/GAL/Przestrzenie afiniczne/Afiniczna niezależność, bazy punktowe i układy bazowe/Definicje/Baza punktowa.md",
+        "Archive/GAL/Przestrzenie afiniczne/Afiniczna niezależność, bazy punktowe i układy bazowe/Definicje/Definicje.md",
+        "Archive/GAL/Przestrzenie afiniczne/Afiniczna niezależność, bazy punktowe i układy bazowe/Definicje/Układ bazowy.md",
+        "Archive/GAL/Przestrzenie afiniczne/Afiniczna niezależność, bazy punktowe i układy bazowe/Definicje/Współrzędne barycentryczne.md",
+        "Archive/GAL/Przestrzenie afiniczne/Afiniczna niezależność, bazy punktowe i układy bazowe/Definicje/Wymiar przestrzeni afinicznej, proste, płaszczyzny.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "Archive/GAL/Przestrzenie afiniczne/Definicje": {
+      "children": [
+        "Archive/GAL/Przestrzenie afiniczne/Definicje/Wektor łączący.md",
+        "Archive/GAL/Przestrzenie afiniczne/Definicje/Przestrzeń afiniczna, punkt.md",
+        "Archive/GAL/Przestrzenie afiniczne/Definicje/Podprzestrzeń styczna, równoległość.md",
+        "Archive/GAL/Przestrzenie afiniczne/Definicje/Warstwa podprzestrzeni",
+        "Archive/GAL/Przestrzenie afiniczne/Definicje/Definicje.md",
+        "Archive/GAL/Przestrzenie afiniczne/Definicje/Podprzestrzeń przestrzeni afinicznej.md",
+        "Archive/GAL/Przestrzenie afiniczne/Definicje/Podprzestrzeń rozpięta na układzie punktów.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "Archive/GAL/Przestrzenie afiniczne/Definicje/Warstwa podprzestrzeni": {
+      "children": [
+        "Archive/GAL/Przestrzenie afiniczne/Definicje/Warstwa podprzestrzeni/Fakty o warstwach podprzestrzeni.md",
+        "Archive/GAL/Przestrzenie afiniczne/Definicje/Warstwa podprzestrzeni/Rozwiązanie układu równań liniowych, a warstwa podprzestrzeni.md",
+        "Archive/GAL/Przestrzenie afiniczne/Definicje/Warstwa podprzestrzeni/Warstwa podprzestrzeni.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "Archive/GAL/Przestrzenie afiniczne/Kombinacje afiniczne": {
+      "children": [
+        "Archive/GAL/Przestrzenie afiniczne/Kombinacje afiniczne/Definicje",
+        "Archive/GAL/Przestrzenie afiniczne/Kombinacje afiniczne/Kombinacja afiniczna z kombinacji afinicznej.md",
+        "Archive/GAL/Przestrzenie afiniczne/Kombinacje afiniczne/Kombinacje afiniczne.md",
+        "Archive/GAL/Przestrzenie afiniczne/Kombinacje afiniczne/Wektor w kombinacji wtw. gdy wektor łączący w kombinacji.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "Archive/GAL/Przestrzenie afiniczne/Kombinacje afiniczne/Definicje": {
+      "children": [
+        "Archive/GAL/Przestrzenie afiniczne/Kombinacje afiniczne/Definicje/Definicje.md",
+        "Archive/GAL/Przestrzenie afiniczne/Kombinacje afiniczne/Definicje/Kombinacja afiniczna.md",
+        "Archive/GAL/Przestrzenie afiniczne/Kombinacje afiniczne/Definicje/Podzbiór zamknięty ze względu na kombinacje afiniczne..md"
+      ],
+      "sortOrder": "custom"
+    },
+    "Archive/GAL/Przestrzenie afiniczne/Wymiar przecięcia przestrzeni afinicznych": {
+      "children": [
+        "Archive/GAL/Przestrzenie afiniczne/Wymiar przecięcia przestrzeni afinicznych/Formuła Grassmanna w przestrzeniach afinicznych.md",
+        "Archive/GAL/Przestrzenie afiniczne/Wymiar przecięcia przestrzeni afinicznych/Suma podprzestrzeni afinicznych.md",
+        "Archive/GAL/Przestrzenie afiniczne/Wymiar przecięcia przestrzeni afinicznych/Warunek niepustości przekroju.md",
+        "Archive/GAL/Przestrzenie afiniczne/Wymiar przecięcia przestrzeni afinicznych/Wymiar przecięcia przestrzeni afinicznych.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "Archive/GAL/Przestrzenie dwuliniowe i ich bazy prostopadłe": {
+      "children": [
+        "Archive/GAL/Przestrzenie dwuliniowe i ich bazy prostopadłe/Przestrzenie dwuliniowe i ich bazy prostopadłe.md",
+        "Archive/GAL/Przestrzenie dwuliniowe i ich bazy prostopadłe/Obserwacja o relacji kongruencji.md",
+        "Archive/GAL/Przestrzenie dwuliniowe i ich bazy prostopadłe/Przestrzeń dwuliniowa.md",
+        "Archive/GAL/Przestrzenie dwuliniowe i ich bazy prostopadłe/Wektory prostopadłe i izotropowe.md",
+        "Archive/GAL/Przestrzenie dwuliniowe i ich bazy prostopadłe/Przestrzeń i forma nieosobliwa, całkowicie zdegenerowana.md",
+        "Archive/GAL/Przestrzenie dwuliniowe i ich bazy prostopadłe/Rząd przestrzeni i kilka faktów.md",
+        "Archive/GAL/Przestrzenie dwuliniowe i ich bazy prostopadłe/Twierdzenie o podprzestrzeni nieosobliwej.md",
+        "Archive/GAL/Przestrzenie dwuliniowe i ich bazy prostopadłe/Układ prostopadły wektorów nieizotropowych jest liniowo niezależny.md",
+        "Archive/GAL/Przestrzenie dwuliniowe i ich bazy prostopadłe/Twierdzenie o bazie prostopadłej formy dwuliniowej.md",
+        "Archive/GAL/Przestrzenie dwuliniowe i ich bazy prostopadłe/Wyznaczanie bazy prostopadłej nad ciałem charakterystyki różnej od 2.md",
+        "Archive/GAL/Przestrzenie dwuliniowe i ich bazy prostopadłe/Dopełnienie układu prostopadłego wektorów nieizotropowych do bazy ortogonalnej.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "Archive/GAL/Przestrzenie euklidesowe afiniczne": {
+      "children": [
+        "Archive/GAL/Przestrzenie euklidesowe afiniczne/Definicja przestrzeni euklidesowej afinicznej.md",
+        "Archive/GAL/Przestrzenie euklidesowe afiniczne/Obserwacja o wspólnej prostopadłej.md",
+        "Archive/GAL/Przestrzenie euklidesowe afiniczne/Odległość podzbiorów przestrzeni afinicznej.md",
+        "Archive/GAL/Przestrzenie euklidesowe afiniczne/Odległość punktu od podprzestrzeni.md",
+        "Archive/GAL/Przestrzenie euklidesowe afiniczne/Odległość punktu od przestrzeni afinicznej.md",
+        "Archive/GAL/Przestrzenie euklidesowe afiniczne/Prostopadły układ bazowy.md",
+        "Archive/GAL/Przestrzenie euklidesowe afiniczne/Przestrzenie euklidesowe afiniczne.md",
+        "Archive/GAL/Przestrzenie euklidesowe afiniczne/Rzut i symetria prostopadła (afiniczna).md"
+      ],
+      "sortOrder": "custom"
+    },
+    "Archive/GAL/Rzut prostopadły i ortogonalizacja": {
+      "children": [
+        "Archive/GAL/Rzut prostopadły i ortogonalizacja/Interpretacja rzutu prostopadłego.md",
+        "Archive/GAL/Rzut prostopadły i ortogonalizacja/Istnienie bazy ortonormalnej.md",
+        "Archive/GAL/Rzut prostopadły i ortogonalizacja/Obserwacja o rozkładzie wektora.md",
+        "Archive/GAL/Rzut prostopadły i ortogonalizacja/Ortogonalizacja Grama-Schmidta.md",
+        "Archive/GAL/Rzut prostopadły i ortogonalizacja/Rzut i symetria prostopadła.md",
+        "Archive/GAL/Rzut prostopadły i ortogonalizacja/Rzut prostopadły i ortogonalizacja.md",
+        "Archive/GAL/Rzut prostopadły i ortogonalizacja/Układ ortonormalny.md",
+        "Archive/GAL/Rzut prostopadły i ortogonalizacja/Współrzędne wektora w bazie prostopadłej.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "Archive/GAL/Składanie izometrii": {
+      "children": [
+        "Archive/GAL/Składanie izometrii/Składanie izometrii.md",
+        "Archive/GAL/Składanie izometrii/Rozkład izometrii na podprzestrzeniach niezmienniczych.md",
+        "Archive/GAL/Składanie izometrii/Odbicie.md",
+        "Archive/GAL/Składanie izometrii/Twierdzenie Cartana.md",
+        "Archive/GAL/Składanie izometrii/Klasyfikacja izometrii w R do n.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "Archive/GAL/Twierdzenie Cayleya-Hamiltona": {
+      "children": [
+        "Archive/GAL/Twierdzenie Cayleya-Hamiltona/Cayley-Hamilton.md",
+        "Archive/GAL/Twierdzenie Cayleya-Hamiltona/Twierdzenie Cayleya-Hamiltona.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "Archive/GAL/Twierdzenie Jordana, baza Jordana": {
+      "children": [
+        "Archive/GAL/Twierdzenie Jordana, baza Jordana/Definicje",
+        "Archive/GAL/Twierdzenie Jordana, baza Jordana/Inna definicja podobieństwa.md",
+        "Archive/GAL/Twierdzenie Jordana, baza Jordana/Macierze o tych samych postaciach Jordana.md",
+        "Archive/GAL/Twierdzenie Jordana, baza Jordana/Metoda wyznaczania bazy Jordana.md",
+        "Archive/GAL/Twierdzenie Jordana, baza Jordana/Sztuczka z przejściem do rozszerzenia ciała.md",
+        "Archive/GAL/Twierdzenie Jordana, baza Jordana/Twierdzenie Jordana.md",
+        "Archive/GAL/Twierdzenie Jordana, baza Jordana/Twierdzenie Jordana, baza Jordana.md",
+        "Archive/GAL/Twierdzenie Jordana, baza Jordana/Twierdzenie o ilości klatek o danym rozmiarze.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "Archive/GAL/Twierdzenie Jordana, baza Jordana/Definicje": {
+      "children": [
+        "Archive/GAL/Twierdzenie Jordana, baza Jordana/Definicje/Definicje.md",
+        "Archive/GAL/Twierdzenie Jordana, baza Jordana/Definicje/Klatka Jordana.md",
+        "Archive/GAL/Twierdzenie Jordana, baza Jordana/Definicje/Macierz w postaci Jordana.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "Archive/GAL/Twierdzenie Kroneckera-Capellego": {
+      "children": [
+        "Archive/GAL/Twierdzenie Kroneckera-Capellego/Kronecker - Capelli.md",
+        "Archive/GAL/Twierdzenie Kroneckera-Capellego/Twierdzenie Kroneckera-Capellego.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "Archive/GAL/Ustny": {
+      "children": [
+        "Archive/GAL/Ustny/Dział 1 Endomorfizmy, wektory własne i diagonalizacja (Część 1).md",
+        "Archive/GAL/Ustny/Dział 2 Przestrzenie afiniczne.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "Archive/GAL/Wartości własne endomorfizmu, wielomian charakterystyczny": {
+      "children": [
+        "Archive/GAL/Wartości własne endomorfizmu, wielomian charakterystyczny/Definicje",
+        "Archive/GAL/Wartości własne endomorfizmu, wielomian charakterystyczny/Fakty o wielomianie charakterystycznym",
+        "Archive/GAL/Wartości własne endomorfizmu, wielomian charakterystyczny/Wartości własne endomorfizmu, wielomian charakterystyczny.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "Archive/GAL/Wartości własne endomorfizmu, wielomian charakterystyczny/Definicje": {
+      "children": [
+        "Archive/GAL/Wartości własne endomorfizmu, wielomian charakterystyczny/Definicje/Definicje.md",
+        "Archive/GAL/Wartości własne endomorfizmu, wielomian charakterystyczny/Definicje/Podprzestrzeń własna endomorfizmu.md",
+        "Archive/GAL/Wartości własne endomorfizmu, wielomian charakterystyczny/Definicje/Wektor własny, wartość własna.md",
+        "Archive/GAL/Wartości własne endomorfizmu, wielomian charakterystyczny/Definicje/Wielomian charakterystyczny.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "Archive/GAL/Wartości własne endomorfizmu, wielomian charakterystyczny/Fakty o wielomianie charakterystycznym": {
+      "children": [
+        "Archive/GAL/Wartości własne endomorfizmu, wielomian charakterystyczny/Fakty o wielomianie charakterystycznym/Fakty o wielomianie charakterystycznym.md",
+        "Archive/GAL/Wartości własne endomorfizmu, wielomian charakterystyczny/Fakty o wielomianie charakterystycznym/Rozwinięcie wielomianu charakterystycznego.md",
+        "Archive/GAL/Wartości własne endomorfizmu, wielomian charakterystyczny/Fakty o wielomianie charakterystycznym/Wartość własna wtw. pierwiastek wielomianu charakterystycznego.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "Archive/GAL/Wielomiany i funkcje wielomianowe. Zbiory algebraiczne.": {
+      "children": [
+        "Archive/GAL/Wielomiany i funkcje wielomianowe. Zbiory algebraiczne./Wielomiany i funkcje wielomianowe. Zbiory algebraiczne..md",
+        "Archive/GAL/Wielomiany i funkcje wielomianowe. Zbiory algebraiczne./Wielomian od n (przemiennych) zmiennych.md",
+        "Archive/GAL/Wielomiany i funkcje wielomianowe. Zbiory algebraiczne./Funkcja wielomianowa.md",
+        "Archive/GAL/Wielomiany i funkcje wielomianowe. Zbiory algebraiczne./Zbiór algebraiczny, hiperpowierzchnia, stopień hiperpowierzchni.md",
+        "Archive/GAL/Wielomiany i funkcje wielomianowe. Zbiory algebraiczne./Każdy zbiór algebraiczny w przestrzeni afinicznej nad ciałem R jest hiperpowierzchnią.md",
+        "Archive/GAL/Wielomiany i funkcje wielomianowe. Zbiory algebraiczne./Afiniczny izomorfizm hiperpowierzchni, typ afiniczny hiperpowierzchni.md",
+        "Archive/GAL/Wielomiany i funkcje wielomianowe. Zbiory algebraiczne./Fakt o afinizmie izomorficznym.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "Archive/GAL/Wyznacznik": {
+      "children": [
+        "Archive/GAL/Wyznacznik/Macierz stowarzyszona.md",
+        "Archive/GAL/Wyznacznik/Metoda Sarrusa dla macierz 3x3.md",
+        "Archive/GAL/Wyznacznik/Rozwinięcie Laplace'a.md",
+        "Archive/GAL/Wyznacznik/Wyznacznik.md",
+        "Archive/GAL/Wyznacznik/Wyznacznik a macierz odwracalna.md",
+        "Archive/GAL/Wyznacznik/Wyznacznik a operacje elementarne.md",
+        "Archive/GAL/Wyznacznik/Wyznacznik a układ równań.md",
+        "Archive/GAL/Wyznacznik/Wyznacznik macierzy transponowanej.md",
+        "Archive/GAL/Wyznacznik/Wyznacznik macierzy trójkątnych.md",
+        "Archive/GAL/Wyznacznik/Wzór Cauchy'ego.md",
+        "Archive/GAL/Wyznacznik/Wzór permutacyjny.md",
+        "Archive/GAL/Wyznacznik/Wzory Cramera.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "Archive/JAiO": {
+      "children": [
+        "Archive/JAiO/Podstawowe pojęcia",
+        "Archive/JAiO/Języki regularne",
+        "Archive/JAiO/Języki bezkontekstowe",
+        "Archive/JAiO/Maszyna Turinga",
+        "Archive/JAiO/JAiO.md",
+        "Archive/JAiO/Nierozstrzygalność, problem stopu",
+        "Archive/JAiO/Teoria złożoności",
+        "Archive/JAiO/Potencjalne rzeczy na egzamin.md",
+        "Archive/JAiO/Exam",
+        "Archive/JAiO/Last notes.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "Archive/JAiO/Exam": {
+      "children": [
+        "Archive/JAiO/Exam/Regularne.md",
+        "Archive/JAiO/Exam/Bezkontekstowe.md",
+        "Archive/JAiO/Exam/Bezkontekstowe przykłady.md",
+        "Archive/JAiO/Exam/Redukcje i dopełnienia.md",
+        "Archive/JAiO/Exam/NP problemy.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "Archive/JAiO/Języki bezkontekstowe": {
+      "children": [
+        "Archive/JAiO/Języki bezkontekstowe/Definicje",
+        "Archive/JAiO/Języki bezkontekstowe/Automaty ze stosem",
+        "Archive/JAiO/Języki bezkontekstowe/Operacje na językach bezkontekstowych",
+        "Archive/JAiO/Języki bezkontekstowe/Twierdzenia",
+        "Archive/JAiO/Języki bezkontekstowe/Języki bezkontekstowe.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "Archive/JAiO/Języki bezkontekstowe/Automaty ze stosem": {
+      "children": [
+        "Archive/JAiO/Języki bezkontekstowe/Automaty ze stosem/Definicje",
+        "Archive/JAiO/Języki bezkontekstowe/Automaty ze stosem/Automaty ze stosem.md",
+        "Archive/JAiO/Języki bezkontekstowe/Automaty ze stosem/DCFL < CFL.md",
+        "Archive/JAiO/Języki bezkontekstowe/Automaty ze stosem/Gramatyki bezkontekstowa a automat ze stosem.md",
+        "Archive/JAiO/Języki bezkontekstowe/Automaty ze stosem/Lemat o PDA z 1 stanem.md",
+        "Archive/JAiO/Języki bezkontekstowe/Automaty ze stosem/Suma i przecięcie w DCFL.md",
+        "Archive/JAiO/Języki bezkontekstowe/Automaty ze stosem/Własności deterministycznych automatów ze stosem.md",
+        "Archive/JAiO/Języki bezkontekstowe/Automaty ze stosem/Zamkniętość DCFL na dopełnienia.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "Archive/JAiO/Języki bezkontekstowe/Automaty ze stosem/Definicje": {
+      "children": [
+        "Archive/JAiO/Języki bezkontekstowe/Automaty ze stosem/Definicje/Automaty ze stosem akceptujące przez pusty stos.md",
+        "Archive/JAiO/Języki bezkontekstowe/Automaty ze stosem/Definicje/Definicja automatu ze stosem.md",
+        "Archive/JAiO/Języki bezkontekstowe/Automaty ze stosem/Definicje/Definicje.md",
+        "Archive/JAiO/Języki bezkontekstowe/Automaty ze stosem/Definicje/Deterministyczne automaty ze stosem.md",
+        "Archive/JAiO/Języki bezkontekstowe/Automaty ze stosem/Definicje/Konfiguracje.md",
+        "Archive/JAiO/Języki bezkontekstowe/Automaty ze stosem/Definicje/Tranzycje.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "Archive/JAiO/Języki bezkontekstowe/Definicje": {
+      "children": [
+        "Archive/JAiO/Języki bezkontekstowe/Definicje/Gramatyki bezkontekstowe",
+        "Archive/JAiO/Języki bezkontekstowe/Definicje/Definicje.md",
+        "Archive/JAiO/Języki bezkontekstowe/Definicje/Drzewo parsowania.md",
+        "Archive/JAiO/Języki bezkontekstowe/Definicje/Język bezkontekstowy (język gramatyki).md",
+        "Archive/JAiO/Języki bezkontekstowe/Definicje/Nieefektywne produkcje.md",
+        "Archive/JAiO/Języki bezkontekstowe/Definicje/Plon drzewa.md",
+        "Archive/JAiO/Języki bezkontekstowe/Definicje/Postać normalna Chomskyego.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "Archive/JAiO/Języki bezkontekstowe/Definicje/Gramatyki bezkontekstowe": {
+      "children": [
+        "Archive/JAiO/Języki bezkontekstowe/Definicje/Gramatyki bezkontekstowe/Gramatyki bezkontekstowe.md",
+        "Archive/JAiO/Języki bezkontekstowe/Definicje/Gramatyki bezkontekstowe/Przykłady.md",
+        "Archive/JAiO/Języki bezkontekstowe/Definicje/Gramatyki bezkontekstowe/Symbol startowy.md",
+        "Archive/JAiO/Języki bezkontekstowe/Definicje/Gramatyki bezkontekstowe/Zbiór nieterminali.md",
+        "Archive/JAiO/Języki bezkontekstowe/Definicje/Gramatyki bezkontekstowe/Zbiór produkcji.md",
+        "Archive/JAiO/Języki bezkontekstowe/Definicje/Gramatyki bezkontekstowe/Zbiór terminali.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "Archive/JAiO/Języki bezkontekstowe/Operacje na językach bezkontekstowych": {
+      "children": [
+        "Archive/JAiO/Języki bezkontekstowe/Operacje na językach bezkontekstowych/Operacje nie zachowujące bezkontekstowości",
+        "Archive/JAiO/Języki bezkontekstowe/Operacje na językach bezkontekstowych/Operacje zachowujące bezkontekstowość",
+        "Archive/JAiO/Języki bezkontekstowe/Operacje na językach bezkontekstowych/Operacje na językach bezkontekstowych.md",
+        "Archive/JAiO/Języki bezkontekstowe/Operacje na językach bezkontekstowych/Regularny jest bezkontekstowy.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "Archive/JAiO/Języki bezkontekstowe/Operacje na językach bezkontekstowych/Operacje nie zachowujące bezkontekstowości": {
+      "children": [
+        "Archive/JAiO/Języki bezkontekstowe/Operacje na językach bezkontekstowych/Operacje nie zachowujące bezkontekstowości/Dopełnienie.md",
+        "Archive/JAiO/Języki bezkontekstowe/Operacje na językach bezkontekstowych/Operacje nie zachowujące bezkontekstowości/Operacje nie zachowujące bezkontekstowości.md",
+        "Archive/JAiO/Języki bezkontekstowe/Operacje na językach bezkontekstowych/Operacje nie zachowujące bezkontekstowości/Przecięcie.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "Archive/JAiO/Języki bezkontekstowe/Operacje na językach bezkontekstowych/Operacje zachowujące bezkontekstowość": {
+      "children": [
+        "Archive/JAiO/Języki bezkontekstowe/Operacje na językach bezkontekstowych/Operacje zachowujące bezkontekstowość/Gwiazdka Kleene'go.md",
+        "Archive/JAiO/Języki bezkontekstowe/Operacje na językach bezkontekstowych/Operacje zachowujące bezkontekstowość/Konkatenacja.md",
+        "Archive/JAiO/Języki bezkontekstowe/Operacje na językach bezkontekstowych/Operacje zachowujące bezkontekstowość/Odwrócenie.md",
+        "Archive/JAiO/Języki bezkontekstowe/Operacje na językach bezkontekstowych/Operacje zachowujące bezkontekstowość/Operacje zachowujące bezkontekstowość.md",
+        "Archive/JAiO/Języki bezkontekstowe/Operacje na językach bezkontekstowych/Operacje zachowujące bezkontekstowość/Podstawienia.md",
+        "Archive/JAiO/Języki bezkontekstowe/Operacje na językach bezkontekstowych/Operacje zachowujące bezkontekstowość/Przecięcie z regularnym.md",
+        "Archive/JAiO/Języki bezkontekstowe/Operacje na językach bezkontekstowych/Operacje zachowujące bezkontekstowość/Suma.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "Archive/JAiO/Języki bezkontekstowe/Twierdzenia": {
+      "children": [
+        "Archive/JAiO/Języki bezkontekstowe/Twierdzenia/Lemat o pompowaniu",
+        "Archive/JAiO/Języki bezkontekstowe/Twierdzenia/Lemat Ogdena",
+        "Archive/JAiO/Języki bezkontekstowe/Twierdzenia/Lemat o gramatyce bez nieefektywnych produkcji.md",
+        "Archive/JAiO/Języki bezkontekstowe/Twierdzenia/Twierdzenia.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "Archive/JAiO/Języki bezkontekstowe/Twierdzenia/Lemat o pompowaniu": {
+      "children": [
+        "Archive/JAiO/Języki bezkontekstowe/Twierdzenia/Lemat o pompowaniu/Lemat o pompowaniu.md",
+        "Archive/JAiO/Języki bezkontekstowe/Twierdzenia/Lemat o pompowaniu/Przykłady.md",
+        "Archive/JAiO/Języki bezkontekstowe/Twierdzenia/Lemat o pompowaniu/Wzmocniony lemat o pompowaniu.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "Archive/JAiO/Języki bezkontekstowe/Twierdzenia/Lemat Ogdena": {
+      "children": [
+        "Archive/JAiO/Języki bezkontekstowe/Twierdzenia/Lemat Ogdena/Lemat Ogdena.md",
+        "Archive/JAiO/Języki bezkontekstowe/Twierdzenia/Lemat Ogdena/Przykład.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "Archive/JAiO/Języki regularne": {
+      "children": [
+        "Archive/JAiO/Języki regularne/Definicja.md",
+        "Archive/JAiO/Języki regularne/Automat niedeterministyczny.md",
+        "Archive/JAiO/Języki regularne/Automat deterministyczny.md",
+        "Archive/JAiO/Języki regularne/Automaty z epsilon-przejściami.md",
+        "Archive/JAiO/Języki regularne/Języki regularne.md",
+        "Archive/JAiO/Języki regularne/Równoważność języków regularnych, NFA i DFA.md",
+        "Archive/JAiO/Języki regularne/Podstawowe własności języków regularnych.md",
+        "Archive/JAiO/Języki regularne/Nietrywialne własności języków regularnych.md",
+        "Archive/JAiO/Języki regularne/Lemat o pompowaniu.md",
+        "Archive/JAiO/Języki regularne/Minimalizacja"
+      ],
+      "sortOrder": "custom"
+    },
+    "Archive/JAiO/Języki regularne/Minimalizacja": {
+      "children": [
+        "Archive/JAiO/Języki regularne/Minimalizacja/Relacja Myhilla-Nerodego.md",
+        "Archive/JAiO/Języki regularne/Minimalizacja/Automat syntaktyczny (minimalny).md",
+        "Archive/JAiO/Języki regularne/Minimalizacja/Lemat automat syntaktyczny to zupełny DFA.md",
+        "Archive/JAiO/Języki regularne/Minimalizacja/Lemat automat syntaktyczny jest ilorazem DFA.md",
+        "Archive/JAiO/Języki regularne/Minimalizacja/Twierdzenie Myhila-Nerode'a.md",
+        "Archive/JAiO/Języki regularne/Minimalizacja/Algorytmy minimalizujące.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "Archive/JAiO/Maszyna Turinga": {
+      "children": [
+        "Archive/JAiO/Maszyna Turinga/Wariant deterministyczny jednotaśmowy",
+        "Archive/JAiO/Maszyna Turinga/Wielotaśmowe MT",
+        "Archive/JAiO/Maszyna Turinga/Niedeterministyczna maszyna Turinga",
+        "Archive/JAiO/Maszyna Turinga/Języki obliczalne i częściowo obliczalne",
+        "Archive/JAiO/Maszyna Turinga/Maszyna Turinga.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "Archive/JAiO/Maszyna Turinga/Języki obliczalne i częściowo obliczalne": {
+      "children": [
+        "Archive/JAiO/Maszyna Turinga/Języki obliczalne i częściowo obliczalne/Języki obliczalne i częściowo obliczalne.md",
+        "Archive/JAiO/Maszyna Turinga/Języki obliczalne i częściowo obliczalne/Definicje.md",
+        "Archive/JAiO/Maszyna Turinga/Języki obliczalne i częściowo obliczalne/Twierdzenia o obliczalności.md",
+        "Archive/JAiO/Maszyna Turinga/Języki obliczalne i częściowo obliczalne/Języki nieobliczalne.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "Archive/JAiO/Maszyna Turinga/Niedeterministyczna maszyna Turinga": {
+      "children": [
+        "Archive/JAiO/Maszyna Turinga/Niedeterministyczna maszyna Turinga/Niedeterministyczna maszyna Turinga.md",
+        "Archive/JAiO/Maszyna Turinga/Niedeterministyczna maszyna Turinga/Definicja.md",
+        "Archive/JAiO/Maszyna Turinga/Niedeterministyczna maszyna Turinga/Równoważność deterministycznych i niedeterministycznych MT.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "Archive/JAiO/Maszyna Turinga/Wariant deterministyczny jednotaśmowy": {
+      "children": [
+        "Archive/JAiO/Maszyna Turinga/Wariant deterministyczny jednotaśmowy/Wariant deterministyczny jednotaśmowy.md",
+        "Archive/JAiO/Maszyna Turinga/Wariant deterministyczny jednotaśmowy/Definicja wariantu deterministycznego jednotaśmowego.md",
+        "Archive/JAiO/Maszyna Turinga/Wariant deterministyczny jednotaśmowy/Konfiguracja maszyny.md",
+        "Archive/JAiO/Maszyna Turinga/Wariant deterministyczny jednotaśmowy/Bieg, wynik, terminowanie.md",
+        "Archive/JAiO/Maszyna Turinga/Wariant deterministyczny jednotaśmowy/Języki częściowo obliczalne.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "Archive/JAiO/Maszyna Turinga/Wielotaśmowe MT": {
+      "children": [
+        "Archive/JAiO/Maszyna Turinga/Wielotaśmowe MT/Wielotaśmowe MT.md",
+        "Archive/JAiO/Maszyna Turinga/Wielotaśmowe MT/Wielotaśmowa maszyna Turinga.md",
+        "Archive/JAiO/Maszyna Turinga/Wielotaśmowe MT/Równoważność MT jednotaśmowych i wielotaśmowych.md",
+        "Archive/JAiO/Maszyna Turinga/Wielotaśmowe MT/Uniwersalna Maszyna Turinga.md",
+        "Archive/JAiO/Maszyna Turinga/Wielotaśmowe MT/Enumeratory.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "Archive/JAiO/Nierozstrzygalność, problem stopu": {
+      "children": [
+        "Archive/JAiO/Nierozstrzygalność, problem stopu/Nierozstrzygalność, problem stopu.md",
+        "Archive/JAiO/Nierozstrzygalność, problem stopu/Kod maszyny Turinga.md",
+        "Archive/JAiO/Nierozstrzygalność, problem stopu/Podstawowa terminologia teorii obliczeń.md",
+        "Archive/JAiO/Nierozstrzygalność, problem stopu/Problem stopu.md",
+        "Archive/JAiO/Nierozstrzygalność, problem stopu/Redukcja obliczalna.md",
+        "Archive/JAiO/Nierozstrzygalność, problem stopu/Problem stopu na pustym wejściu.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "Archive/JAiO/Podstawowe pojęcia": {
+      "children": [
+        "Archive/JAiO/Podstawowe pojęcia/Podstawowe pojęcia.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "Archive/JAiO/Teoria złożoności": {
+      "children": [
+        "Archive/JAiO/Teoria złożoności/Czas i pamięć.md",
+        "Archive/JAiO/Teoria złożoności/Podstawowe klasy zlożoności.md",
+        "Archive/JAiO/Teoria złożoności/Główne klasy złożoności.md",
+        "Archive/JAiO/Teoria złożoności/Redukcja wielomianowa.md",
+        "Archive/JAiO/Teoria złożoności/Trudność i NP-zupełność.md",
+        "Archive/JAiO/Teoria złożoności/Dowód NP-zupełności SAT.md",
+        "Archive/JAiO/Teoria złożoności/Klasa co-NP.md",
+        "Archive/JAiO/Teoria złożoności/Klasa PSPACE i Twierdzenie Savitcha.md",
+        "Archive/JAiO/Teoria złożoności/Języki kontekstowe i Maszyny Liniowo Ograniczone.md",
+        "Archive/JAiO/Teoria złożoności/Teoria złożoności.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "Archive/PO": {
+      "children": [
+        "Archive/PO/Java OOP"
+      ],
+      "sortOrder": "custom"
+    },
+    "Archive/PO/Java OOP": {
+      "children": [
+        "Archive/PO/Java OOP/Dziedziczenie",
+        "Archive/PO/Java OOP/Hermetyzacja",
+        "Archive/PO/Java OOP/Abstract i Interface",
+        "Archive/PO/Java OOP/Inne",
+        "Archive/PO/Java OOP/Java OOP.md",
+        "Archive/PO/Java OOP/Klasy i obiekty",
+        "Archive/PO/Java OOP/Organizacja i struktura kodu",
+        "Archive/PO/Java OOP/Wyjątki (Exceptions)",
+        "Archive/PO/Java OOP/Generics",
+        "Archive/PO/Java OOP/Kolekcje (Collections)",
+        "Archive/PO/Java OOP/Lambda function.md",
+        "Archive/PO/Java OOP/Wzorce projektowe.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "Archive/PO/Java OOP/Abstract i Interface": {
+      "children": [
+        "Archive/PO/Java OOP/Abstract i Interface/Abstract i Interface.md",
+        "Archive/PO/Java OOP/Abstract i Interface/Abstract methods.md",
+        "Archive/PO/Java OOP/Abstract i Interface/Interface.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "Archive/PO/Java OOP/Dziedziczenie": {
+      "children": [
+        "Archive/PO/Java OOP/Dziedziczenie/Dziedziczenie (Inheritance).md",
+        "Archive/PO/Java OOP/Dziedziczenie/Dziedziczenie.md",
+        "Archive/PO/Java OOP/Dziedziczenie/Klasa Object.md",
+        "Archive/PO/Java OOP/Dziedziczenie/Polimorfizm.md",
+        "Archive/PO/Java OOP/Dziedziczenie/Przesłanianie Metod (Method Overriding).md",
+        "Archive/PO/Java OOP/Dziedziczenie/Super.md",
+        "Archive/PO/Java OOP/Dziedziczenie/Typy referencyjne, Upcasting i Downcasting.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "Archive/PO/Java OOP/Generics": {
+      "children": [
+        "Archive/PO/Java OOP/Generics/Generics.md",
+        "Archive/PO/Java OOP/Generics/Klasy Opakowujące (Wrapper Classes).md",
+        "Archive/PO/Java OOP/Generics/Programowanie Generyczne (Generics).md",
+        "Archive/PO/Java OOP/Generics/Typy Generyczne a klasa Object.md",
+        "Archive/PO/Java OOP/Generics/Inne ważne zagadnienia.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "Archive/PO/Java OOP/Hermetyzacja": {
+      "children": [
+        "Archive/PO/Java OOP/Hermetyzacja/Getters & Setters.md",
+        "Archive/PO/Java OOP/Hermetyzacja/Hermetyzacja.md",
+        "Archive/PO/Java OOP/Hermetyzacja/Modyfikatory Dostępu (Access modifiers).md",
+        "Archive/PO/Java OOP/Hermetyzacja/Static.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "Archive/PO/Java OOP/Inne": {
+      "children": [
+        "Archive/PO/Java OOP/Inne/Adnotacje (Annotatnions).md",
+        "Archive/PO/Java OOP/Inne/Inne przydatne informacje.md",
+        "Archive/PO/Java OOP/Inne/Inne.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "Archive/PO/Java OOP/Klasy i obiekty": {
+      "children": [
+        "Archive/PO/Java OOP/Klasy i obiekty/Klasy i obiekty.md",
+        "Archive/PO/Java OOP/Klasy i obiekty/Konstruktory (Constructors).md",
+        "Archive/PO/Java OOP/Klasy i obiekty/Metody (Methods).md",
+        "Archive/PO/Java OOP/Klasy i obiekty/Typy wyliczeniowe - enum.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "Archive/PO/Java OOP/Kolekcje (Collections)": {
+      "children": [
+        "Archive/PO/Java OOP/Kolekcje (Collections)/Kolekcje (Collections).md",
+        "Archive/PO/Java OOP/Kolekcje (Collections)/Java Collections Framework.md",
+        "Archive/PO/Java OOP/Kolekcje (Collections)/Trochę dokładniej o kolekcjach.md",
+        "Archive/PO/Java OOP/Kolekcje (Collections)/Hierarchia dziedziczenia.md",
+        "Archive/PO/Java OOP/Kolekcje (Collections)/Stack.md",
+        "Archive/PO/Java OOP/Kolekcje (Collections)/ArrayList.md",
+        "Archive/PO/Java OOP/Kolekcje (Collections)/List.md",
+        "Archive/PO/Java OOP/Kolekcje (Collections)/Set.md",
+        "Archive/PO/Java OOP/Kolekcje (Collections)/Mapa.md",
+        "Archive/PO/Java OOP/Kolekcje (Collections)/Comparable.md",
+        "Archive/PO/Java OOP/Kolekcje (Collections)/Comparator.md"
+      ],
+      "sortOrder": "custom"
+    },
+    "Archive/PO/Java OOP/Organizacja i struktura kodu": {
+      "children": [
+        "Archive/PO/Java OOP/Organizacja i struktura kodu/Moduły (Modules).md",
+        "Archive/PO/Java OOP/Organizacja i struktura kodu/Organizacja i struktura kodu.md",
+        "Archive/PO/Java OOP/Organizacja i struktura kodu/Pakiety (Packages).md"
+      ],
+      "sortOrder": "custom"
+    },
+    "Archive/PO/Java OOP/Wyjątki (Exceptions)": {
+      "children": [
+        "Archive/PO/Java OOP/Wyjątki (Exceptions)/Hierarchia wyjątków.md",
+        "Archive/PO/Java OOP/Wyjątki (Exceptions)/Tworzenie wyjątków.md",
+        "Archive/PO/Java OOP/Wyjątki (Exceptions)/Obsługa Wyjątków - try-catch-finally.md",
+        "Archive/PO/Java OOP/Wyjątki (Exceptions)/Rzucanie wyjątków (thorw i thorws).md",
+        "Archive/PO/Java OOP/Wyjątki (Exceptions)/NullPointerException.md",
+        "Archive/PO/Java OOP/Wyjątki (Exceptions)/Wyjątki (Exceptions).md",
+        "Archive/PO/Java OOP/Wyjątki (Exceptions)/try-with-resources.md"
+      ],
+      "sortOrder": "custom"
+    },
     "Daily notes": {
       "children": [
         "Daily notes/kocham cię..md",
         "Daily notes/11.05.2026.md",
         "Daily notes/Daily Notes 16.06.md"
-      ],
-      "sortOrder": "custom"
-    },
-    "GAL": {
-      "children": [
-        "GAL/Macierz odwrotna algorytm.md",
-        "GAL/Algorytm Euklidesa dla wielomianów.md",
-        "GAL/Twierdzenie Kroneckera-Capellego",
-        "GAL/Macierz odwrotna",
-        "GAL/Wyznacznik",
-        "GAL/Endomorfizm, macierze podobne",
-        "GAL/Wartości własne endomorfizmu, wielomian charakterystyczny",
-        "GAL/Diagonalizowalność",
-        "GAL/Twierdzenie Jordana, baza Jordana",
-        "GAL/Twierdzenie Cayleya-Hamiltona",
-        "GAL/Przestrzenie afiniczne",
-        "GAL/Przekształcenia afiniczne",
-        "GAL/Formy dwuliniowe, iloczyn skalarny",
-        "GAL/Prostopadłość",
-        "GAL/Rzut prostopadły i ortogonalizacja",
-        "GAL/Macierze form dwuliniowych. Kryterium Sylvestera",
-        "GAL/Przestrzenie euklidesowe afiniczne",
-        "GAL/Macierz Grama. Miara k-wymiarowa",
-        "GAL/Orientacja i iloczyn wektorowy",
-        "GAL/Izometrie liniowe i afiniczne. Macierze ortogonalne",
-        "GAL/GAL.md",
-        "GAL/Składanie izometrii",
-        "GAL/Przekształcenia samosprzężone. Twierdzenie spektralne",
-        "GAL/Iloczyn hermitowski. Przestrzenie i przekształcenia unitarne",
-        "GAL/Przestrzenie dwuliniowe i ich bazy prostopadłe",
-        "GAL/Kongruentność macierzy rzeczywistych i zespolonych",
-        "GAL/Formy kwadratowe",
-        "GAL/Wielomiany i funkcje wielomianowe. Zbiory algebraiczne.",
-        "GAL/Hiperpowierzchnie stopnia 2"
-      ],
-      "sortOrder": "custom"
-    },
-    "GAL/Diagonalizowalność": {
-      "children": [
-        "GAL/Diagonalizowalność/Definicje",
-        "GAL/Diagonalizowalność/Liniowa niezależność wektorów własnych z różnych przestrzeni własnych",
-        "GAL/Diagonalizowalność/Charakteryzacja endomorfizmów diagonalizowalnych.md",
-        "GAL/Diagonalizowalność/Diagonalizowalność.md",
-        "GAL/Diagonalizowalność/Krotność algebraiczna i geometryczna.md",
-        "GAL/Diagonalizowalność/Potęgowanie macierzy diagonalizowalnych.md"
-      ],
-      "sortOrder": "custom"
-    },
-    "GAL/Diagonalizowalność/Definicje": {
-      "children": [
-        "GAL/Diagonalizowalność/Definicje/Definicje.md",
-        "GAL/Diagonalizowalność/Definicje/Endomorfizm diagonalizowalny.md"
-      ],
-      "sortOrder": "custom"
-    },
-    "GAL/Diagonalizowalność/Liniowa niezależność wektorów własnych z różnych przestrzeni własnych": {
-      "children": [
-        "GAL/Diagonalizowalność/Liniowa niezależność wektorów własnych z różnych przestrzeni własnych/Liniowa niezależność wektorów własnych z różnych przestrzeni własnych.md",
-        "GAL/Diagonalizowalność/Liniowa niezależność wektorów własnych z różnych przestrzeni własnych/Wniosek.md"
-      ],
-      "sortOrder": "custom"
-    },
-    "GAL/Endomorfizm, macierze podobne": {
-      "children": [
-        "GAL/Endomorfizm, macierze podobne/Definicje",
-        "GAL/Endomorfizm, macierze podobne/Własności podobieństwa",
-        "GAL/Endomorfizm, macierze podobne/Endomorfizm, macierze podobne.md"
-      ],
-      "sortOrder": "custom"
-    },
-    "GAL/Endomorfizm, macierze podobne/Definicje": {
-      "children": [
-        "GAL/Endomorfizm, macierze podobne/Definicje/Definicje.md",
-        "GAL/Endomorfizm, macierze podobne/Definicje/Endomorfizm.md",
-        "GAL/Endomorfizm, macierze podobne/Definicje/Macierze podobne.md"
-      ],
-      "sortOrder": "custom"
-    },
-    "GAL/Endomorfizm, macierze podobne/Własności podobieństwa": {
-      "children": [
-        "GAL/Endomorfizm, macierze podobne/Własności podobieństwa/Geometria klas podobieństwa.md",
-        "GAL/Endomorfizm, macierze podobne/Własności podobieństwa/Niezmienniki podobieństwa.md",
-        "GAL/Endomorfizm, macierze podobne/Własności podobieństwa/Podobieństwo a bazy macierzy przekształcenia.md",
-        "GAL/Endomorfizm, macierze podobne/Własności podobieństwa/Podobieństwo jako relacja równoważności.md",
-        "GAL/Endomorfizm, macierze podobne/Własności podobieństwa/Własności podobieństwa.md"
-      ],
-      "sortOrder": "custom"
-    },
-    "GAL/Formy dwuliniowe, iloczyn skalarny": {
-      "children": [
-        "GAL/Formy dwuliniowe, iloczyn skalarny/Forma dwuliniowa.md",
-        "GAL/Formy dwuliniowe, iloczyn skalarny/Formy dwuliniowe, iloczyn skalarny.md",
-        "GAL/Formy dwuliniowe, iloczyn skalarny/Iloczyn skalarny.md",
-        "GAL/Formy dwuliniowe, iloczyn skalarny/Kąt między wektorami.md",
-        "GAL/Formy dwuliniowe, iloczyn skalarny/Przestrzeń euklidesowa, norma wektora.md",
-        "GAL/Formy dwuliniowe, iloczyn skalarny/Uogólnienia przykładowych nierówności.md",
-        "GAL/Formy dwuliniowe, iloczyn skalarny/Wzór na formę dwuliniową.md"
-      ],
-      "sortOrder": "custom"
-    },
-    "GAL/Formy kwadratowe": {
-      "children": [
-        "GAL/Formy kwadratowe/Formy kwadratowe.md",
-        "GAL/Formy kwadratowe/Definicja formy kwadratowej.md",
-        "GAL/Formy kwadratowe/Wnioski o formach kwadratowych.md",
-        "GAL/Formy kwadratowe/Postać diagonalna formy kwadratowej.md",
-        "GAL/Formy kwadratowe/Jednoznaczność formy kwadratowej.md",
-        "GAL/Formy kwadratowe/Fakty o macierzy formy kwadratowej.md",
-        "GAL/Formy kwadratowe/Sposoby na diagonalizajcę formy kwadratowej.md",
-        "GAL/Formy kwadratowe/Równoważność form kwadratowych.md",
-        "GAL/Formy kwadratowe/Twierdzenie Lagrange'a.md",
-        "GAL/Formy kwadratowe/Rząd formy kwadratowej.md",
-        "GAL/Formy kwadratowe/Określoność formy kwadratowej.md",
-        "GAL/Formy kwadratowe/Równoważność form w R i C.md"
-      ],
-      "sortOrder": "custom"
-    },
-    "GAL/Hiperpowierzchnie stopnia 2": {
-      "children": [
-        "GAL/Hiperpowierzchnie stopnia 2/Hiperpowierzchnie stopnia 2.md",
-        "GAL/Hiperpowierzchnie stopnia 2/Hiperpłaszyzna.md",
-        "GAL/Hiperpowierzchnie stopnia 2/Wyznaczanie wielomianów stopnia 2.md",
-        "GAL/Hiperpowierzchnie stopnia 2/Zamiana bazy.md",
-        "GAL/Hiperpowierzchnie stopnia 2/Rząd funkcji wielomianowej.md",
-        "GAL/Hiperpowierzchnie stopnia 2/Twierdzenie.md",
-        "GAL/Hiperpowierzchnie stopnia 2/Hiperpowierzchnia właściwa.md",
-        "GAL/Hiperpowierzchnie stopnia 2/Klasyfikacja właściwych hiperpowierzchni (krzywych) stopnia 2 w R2.md",
-        "GAL/Hiperpowierzchnie stopnia 2/Klasyfikacja właściwych hiperpowierzchni stopnia 2 w 3D R.md"
-      ],
-      "sortOrder": "custom"
-    },
-    "GAL/Iloczyn hermitowski. Przestrzenie i przekształcenia unitarne": {
-      "children": [
-        "GAL/Iloczyn hermitowski. Przestrzenie i przekształcenia unitarne/Iloczyn hermitowski. Przestrzenie i przekształcenia unitarne.md",
-        "GAL/Iloczyn hermitowski. Przestrzenie i przekształcenia unitarne/Forma półtoraliniowa, iloczyn hermitowski, przestrzeń unitarna.md",
-        "GAL/Iloczyn hermitowski. Przestrzenie i przekształcenia unitarne/Wzór na formę półtoraliniową.md",
-        "GAL/Iloczyn hermitowski. Przestrzenie i przekształcenia unitarne/Wektory prostopadłe (C).md",
-        "GAL/Iloczyn hermitowski. Przestrzenie i przekształcenia unitarne/Układ prostopadły.md",
-        "GAL/Iloczyn hermitowski. Przestrzenie i przekształcenia unitarne/Norma.md",
-        "GAL/Iloczyn hermitowski. Przestrzenie i przekształcenia unitarne/Uogólnienie znanych nierówności w przestrzeni z iloczynem hermitowskim.md",
-        "GAL/Iloczyn hermitowski. Przestrzenie i przekształcenia unitarne/Sprzężenie hermitowskie i macierz hermitowska.md",
-        "GAL/Iloczyn hermitowski. Przestrzenie i przekształcenia unitarne/Endomorfizm samosprzężony.md",
-        "GAL/Iloczyn hermitowski. Przestrzenie i przekształcenia unitarne/Przekształcenia unitarne i macierz unitarna.md",
-        "GAL/Iloczyn hermitowski. Przestrzenie i przekształcenia unitarne/Wartości własne endomorfizmu unitarnego.md"
-      ],
-      "sortOrder": "custom"
-    },
-    "GAL/Izometrie liniowe i afiniczne. Macierze ortogonalne": {
-      "children": [
-        "GAL/Izometrie liniowe i afiniczne. Macierze ortogonalne/Izometrie liniowe i afiniczne. Macierze ortogonalne.md",
-        "GAL/Izometrie liniowe i afiniczne. Macierze ortogonalne/Zachowanie iloczynu i długości wektorów.md",
-        "GAL/Izometrie liniowe i afiniczne. Macierze ortogonalne/Izometria przestrzeni euklidesowej.md",
-        "GAL/Izometrie liniowe i afiniczne. Macierze ortogonalne/Obrót wokół podprzestrzeni prostopadłej.md",
-        "GAL/Izometrie liniowe i afiniczne. Macierze ortogonalne/Izometria a bazy ortonormalne.md",
-        "GAL/Izometrie liniowe i afiniczne. Macierze ortogonalne/Macierz ortogonalna.md",
-        "GAL/Izometrie liniowe i afiniczne. Macierze ortogonalne/Izometrie w 2D i 3D.md",
-        "GAL/Izometrie liniowe i afiniczne. Macierze ortogonalne/Wyznacznik izometrii i wartości własne.md",
-        "GAL/Izometrie liniowe i afiniczne. Macierze ortogonalne/Izometria przestrzeni euklidesowej afinicznej.md",
-        "GAL/Izometrie liniowe i afiniczne. Macierze ortogonalne/Macierz pochodnej izometrii afinicznej.md",
-        "GAL/Izometrie liniowe i afiniczne. Macierze ortogonalne/Zachowywanie odległości punktów.md",
-        "GAL/Izometrie liniowe i afiniczne. Macierze ortogonalne/Twierdzenie Mazura-Ulama.md"
-      ],
-      "sortOrder": "custom"
-    },
-    "GAL/Kongruentność macierzy rzeczywistych i zespolonych": {
-      "children": [
-        "GAL/Kongruentność macierzy rzeczywistych i zespolonych/Kongruentność macierzy rzeczywistych i zespolonych.md",
-        "GAL/Kongruentność macierzy rzeczywistych i zespolonych/Kanoniczna postać macierzy formy dwuliniowej symetrycznej.md",
-        "GAL/Kongruentność macierzy rzeczywistych i zespolonych/Twierdzenie Sylvestera o bezwładności (inercji).md",
-        "GAL/Kongruentność macierzy rzeczywistych i zespolonych/Sygnatura rzeczywistej formy dwuliniowej.md",
-        "GAL/Kongruentność macierzy rzeczywistych i zespolonych/Wniosek o kongruencji macierzy rzeczywistych.md",
-        "GAL/Kongruentność macierzy rzeczywistych i zespolonych/Twierdzenie Jacobiego.md"
-      ],
-      "sortOrder": "custom"
-    },
-    "GAL/Macierz Grama. Miara k-wymiarowa": {
-      "children": [
-        "GAL/Macierz Grama. Miara k-wymiarowa/Definicja macierzy Grama.md",
-        "GAL/Macierz Grama. Miara k-wymiarowa/Iloczyn pola podstawy i wysokości.md",
-        "GAL/Macierz Grama. Miara k-wymiarowa/Macierz Grama. Miara k-wymiarowa.md",
-        "GAL/Macierz Grama. Miara k-wymiarowa/Miara n-wymiarowa.md",
-        "GAL/Macierz Grama. Miara k-wymiarowa/Objętość równoległościanu przy endomorfizmie liniowym.md",
-        "GAL/Macierz Grama. Miara k-wymiarowa/Operacje elementarne a wyznacznik Grama.md",
-        "GAL/Macierz Grama. Miara k-wymiarowa/Równoległościan w przestrzeni afinicznej.md",
-        "GAL/Macierz Grama. Miara k-wymiarowa/Sympleks.md",
-        "GAL/Macierz Grama. Miara k-wymiarowa/Wyliczanie iloczynu skalarnego za pomocą macierzy Grama, W jest kwadratem.md",
-        "GAL/Macierz Grama. Miara k-wymiarowa/Wyznacznik macierzy Grama a liniowa niezależność.md"
-      ],
-      "sortOrder": "custom"
-    },
-    "GAL/Macierz odwrotna": {
-      "children": [
-        "GAL/Macierz odwrotna/Algorytm  wyznaczania macierzy odwrotnej.md",
-        "GAL/Macierz odwrotna/Macierz odwrotna.md"
-      ],
-      "sortOrder": "custom"
-    },
-    "GAL/Macierze form dwuliniowych. Kryterium Sylvestera": {
-      "children": [
-        "GAL/Macierze form dwuliniowych. Kryterium Sylvestera/Kryterium Sylvestera",
-        "GAL/Macierze form dwuliniowych. Kryterium Sylvestera/Definicja macierzy formy.md",
-        "GAL/Macierze form dwuliniowych. Kryterium Sylvestera/Fakty o macierzach kongruentnych.md",
-        "GAL/Macierze form dwuliniowych. Kryterium Sylvestera/Iloczyn skalarny a macierz formy.md",
-        "GAL/Macierze form dwuliniowych. Kryterium Sylvestera/Macierze form dwuliniowych. Kryterium Sylvestera.md",
-        "GAL/Macierze form dwuliniowych. Kryterium Sylvestera/Macierze kongruentne.md"
-      ],
-      "sortOrder": "custom"
-    },
-    "GAL/Macierze form dwuliniowych. Kryterium Sylvestera/Kryterium Sylvestera": {
-      "children": [
-        "GAL/Macierze form dwuliniowych. Kryterium Sylvestera/Kryterium Sylvestera/Główne minory wiodące macierzy kwadratowej.md",
-        "GAL/Macierze form dwuliniowych. Kryterium Sylvestera/Kryterium Sylvestera/Kryterium Sylvestera.md",
-        "GAL/Macierze form dwuliniowych. Kryterium Sylvestera/Kryterium Sylvestera/Macierz symetryczna.md"
-      ],
-      "sortOrder": "custom"
-    },
-    "GAL/Orientacja i iloczyn wektorowy": {
-      "children": [
-        "GAL/Orientacja i iloczyn wektorowy/Bazy zgodnie i przeciwnie zorientowane.md",
-        "GAL/Orientacja i iloczyn wektorowy/Orientacja.md",
-        "GAL/Orientacja i iloczyn wektorowy/Automorfizmy zachowujące orientację.md",
-        "GAL/Orientacja i iloczyn wektorowy/Iloczyn wektorowy.md",
-        "GAL/Orientacja i iloczyn wektorowy/Orientacja i iloczyn wektorowy.md",
-        "GAL/Orientacja i iloczyn wektorowy/Iloczyn wektorowy w przestrzeni trójwymiarowej euklidesowej liniowej.md"
-      ],
-      "sortOrder": "custom"
-    },
-    "GAL/Prostopadłość": {
-      "children": [
-        "GAL/Prostopadłość/Fakty o przestrzeniach prostopadłych.md",
-        "GAL/Prostopadłość/Istnienie bazy prostopadłej.md",
-        "GAL/Prostopadłość/Liniowa niezależność układu prostopadłego.md",
-        "GAL/Prostopadłość/Prostopadłość.md",
-        "GAL/Prostopadłość/Układ prostopadły, baza ortogonalna.md",
-        "GAL/Prostopadłość/Wektor prostopadły do bazy należy do dopełnienia przestrzeni.md",
-        "GAL/Prostopadłość/Wektory prostopadłe, dopełnienie ortogonalne podzbioru.md"
-      ],
-      "sortOrder": "custom"
-    },
-    "GAL/Przekształcenia afiniczne": {
-      "children": [
-        "GAL/Przekształcenia afiniczne/Definicja przekształcenia afinicznego.md",
-        "GAL/Przekształcenia afiniczne/Izomorfizm afiniczny.md",
-        "GAL/Przekształcenia afiniczne/Jednoznaczność przekształcenia afinicznego na bazie punktowej.md",
-        "GAL/Przekształcenia afiniczne/Klasy przekształceń afinicznych.md",
-        "GAL/Przekształcenia afiniczne/Przekształcenia afiniczne.md",
-        "GAL/Przekształcenia afiniczne/Przykłady przekształceń afinicznych.md",
-        "GAL/Przekształcenia afiniczne/Wzór na przekształcenie afiniczne.md"
-      ],
-      "sortOrder": "custom"
-    },
-    "GAL/Przekształcenia samosprzężone. Twierdzenie spektralne": {
-      "children": [
-        "GAL/Przekształcenia samosprzężone. Twierdzenie spektralne/Przekształcenia samosprzężone. Twierdzenie spektralne.md",
-        "GAL/Przekształcenia samosprzężone. Twierdzenie spektralne/Endomorfizm samosprzężony.md",
-        "GAL/Przekształcenia samosprzężone. Twierdzenie spektralne/Macierze endomorfizmów samosprzężonych.md",
-        "GAL/Przekształcenia samosprzężone. Twierdzenie spektralne/Dopełnienie podprzestrzeni phi-niezmienniczej jest phi-niezmiennicze.md",
-        "GAL/Przekształcenia samosprzężone. Twierdzenie spektralne/Wektory własne przekształcenia samosprzężonego o różnych wartościach własnych są prostopadłe.md",
-        "GAL/Przekształcenia samosprzężone. Twierdzenie spektralne/Twierdzenie o rozkładzie macierzy symetrycznej.md",
-        "GAL/Przekształcenia samosprzężone. Twierdzenie spektralne/Twierdzenie spektralne (R).md",
-        "GAL/Przekształcenia samosprzężone. Twierdzenie spektralne/Wnioski z twierdzenia spektralnego.md"
-      ],
-      "sortOrder": "custom"
-    },
-    "GAL/Przestrzenie afiniczne": {
-      "children": [
-        "GAL/Przestrzenie afiniczne/Afiniczna niezależność, bazy punktowe i układy bazowe",
-        "GAL/Przestrzenie afiniczne/Definicje",
-        "GAL/Przestrzenie afiniczne/Kombinacje afiniczne",
-        "GAL/Przestrzenie afiniczne/Wymiar przecięcia przestrzeni afinicznych",
-        "GAL/Przestrzenie afiniczne/Przestrzenie afiniczne.md"
-      ],
-      "sortOrder": "custom"
-    },
-    "GAL/Przestrzenie afiniczne/Afiniczna niezależność, bazy punktowe i układy bazowe": {
-      "children": [
-        "GAL/Przestrzenie afiniczne/Afiniczna niezależność, bazy punktowe i układy bazowe/Definicje",
-        "GAL/Przestrzenie afiniczne/Afiniczna niezależność, bazy punktowe i układy bazowe/Afiniczna niezależność, bazy punktowe i układy bazowe.md",
-        "GAL/Przestrzenie afiniczne/Afiniczna niezależność, bazy punktowe i układy bazowe/Alternatywne definicje dla przestrzeni afinicznych.md",
-        "GAL/Przestrzenie afiniczne/Afiniczna niezależność, bazy punktowe i układy bazowe/Fakty o bazie punktowej.md",
-        "GAL/Przestrzenie afiniczne/Afiniczna niezależność, bazy punktowe i układy bazowe/Przestrzeń styczna, a kombinacja afiniczna.md",
-        "GAL/Przestrzenie afiniczne/Afiniczna niezależność, bazy punktowe i układy bazowe/Relacja między liniową, a afiniczną niezależnością.md"
-      ],
-      "sortOrder": "custom"
-    },
-    "GAL/Przestrzenie afiniczne/Afiniczna niezależność, bazy punktowe i układy bazowe/Definicje": {
-      "children": [
-        "GAL/Przestrzenie afiniczne/Afiniczna niezależność, bazy punktowe i układy bazowe/Definicje/Baza punktowa.md",
-        "GAL/Przestrzenie afiniczne/Afiniczna niezależność, bazy punktowe i układy bazowe/Definicje/Definicje.md",
-        "GAL/Przestrzenie afiniczne/Afiniczna niezależność, bazy punktowe i układy bazowe/Definicje/Układ afinicznie zależny i niezależny.md",
-        "GAL/Przestrzenie afiniczne/Afiniczna niezależność, bazy punktowe i układy bazowe/Definicje/Układ bazowy.md",
-        "GAL/Przestrzenie afiniczne/Afiniczna niezależność, bazy punktowe i układy bazowe/Definicje/Współrzędne barycentryczne.md",
-        "GAL/Przestrzenie afiniczne/Afiniczna niezależność, bazy punktowe i układy bazowe/Definicje/Wymiar przestrzeni afinicznej, proste, płaszczyzny.md"
-      ],
-      "sortOrder": "custom"
-    },
-    "GAL/Przestrzenie afiniczne/Definicje": {
-      "children": [
-        "GAL/Przestrzenie afiniczne/Definicje/Warstwa podprzestrzeni",
-        "GAL/Przestrzenie afiniczne/Definicje/Definicje.md",
-        "GAL/Przestrzenie afiniczne/Definicje/Podprzestrzeń przestrzeni afinicznej.md",
-        "GAL/Przestrzenie afiniczne/Definicje/Podprzestrzeń rozpięta na układzie punktów.md",
-        "GAL/Przestrzenie afiniczne/Definicje/Podprzestrzeń styczna, równoległość.md",
-        "GAL/Przestrzenie afiniczne/Definicje/Przestrzeń afiniczna, punkt.md",
-        "GAL/Przestrzenie afiniczne/Definicje/Wektor łączący.md"
-      ],
-      "sortOrder": "custom"
-    },
-    "GAL/Przestrzenie afiniczne/Definicje/Warstwa podprzestrzeni": {
-      "children": [
-        "GAL/Przestrzenie afiniczne/Definicje/Warstwa podprzestrzeni/Fakty o warstwach podprzestrzeni.md",
-        "GAL/Przestrzenie afiniczne/Definicje/Warstwa podprzestrzeni/Rozwiązanie układu równań liniowych, a warstwa podprzestrzeni.md",
-        "GAL/Przestrzenie afiniczne/Definicje/Warstwa podprzestrzeni/Warstwa podprzestrzeni.md"
-      ],
-      "sortOrder": "custom"
-    },
-    "GAL/Przestrzenie afiniczne/Kombinacje afiniczne": {
-      "children": [
-        "GAL/Przestrzenie afiniczne/Kombinacje afiniczne/Definicje",
-        "GAL/Przestrzenie afiniczne/Kombinacje afiniczne/Kombinacja afiniczna z kombinacji afinicznej.md",
-        "GAL/Przestrzenie afiniczne/Kombinacje afiniczne/Kombinacje afiniczne.md",
-        "GAL/Przestrzenie afiniczne/Kombinacje afiniczne/Wektor w kombinacji wtw. gdy wektor łączący w kombinacji.md"
-      ],
-      "sortOrder": "custom"
-    },
-    "GAL/Przestrzenie afiniczne/Kombinacje afiniczne/Definicje": {
-      "children": [
-        "GAL/Przestrzenie afiniczne/Kombinacje afiniczne/Definicje/Definicje.md",
-        "GAL/Przestrzenie afiniczne/Kombinacje afiniczne/Definicje/Kombinacja afiniczna.md",
-        "GAL/Przestrzenie afiniczne/Kombinacje afiniczne/Definicje/Podzbiór zamknięty ze względu na kombinacje afiniczne..md"
-      ],
-      "sortOrder": "custom"
-    },
-    "GAL/Przestrzenie afiniczne/Wymiar przecięcia przestrzeni afinicznych": {
-      "children": [
-        "GAL/Przestrzenie afiniczne/Wymiar przecięcia przestrzeni afinicznych/Formuła Grassmanna w przestrzeniach afinicznych.md",
-        "GAL/Przestrzenie afiniczne/Wymiar przecięcia przestrzeni afinicznych/Suma podprzestrzeni afinicznych.md",
-        "GAL/Przestrzenie afiniczne/Wymiar przecięcia przestrzeni afinicznych/Warunek niepustości przekroju.md",
-        "GAL/Przestrzenie afiniczne/Wymiar przecięcia przestrzeni afinicznych/Wymiar przecięcia przestrzeni afinicznych.md"
-      ],
-      "sortOrder": "custom"
-    },
-    "GAL/Przestrzenie dwuliniowe i ich bazy prostopadłe": {
-      "children": [
-        "GAL/Przestrzenie dwuliniowe i ich bazy prostopadłe/Przestrzenie dwuliniowe i ich bazy prostopadłe.md",
-        "GAL/Przestrzenie dwuliniowe i ich bazy prostopadłe/Obserwacja o relacji kongruencji.md",
-        "GAL/Przestrzenie dwuliniowe i ich bazy prostopadłe/Przestrzeń dwuliniowa.md",
-        "GAL/Przestrzenie dwuliniowe i ich bazy prostopadłe/Wektory prostopadłe i izotropowe.md",
-        "GAL/Przestrzenie dwuliniowe i ich bazy prostopadłe/Przestrzeń i forma nieosobliwa, całkowicie zdegenerowana.md",
-        "GAL/Przestrzenie dwuliniowe i ich bazy prostopadłe/Rząd przestrzeni i kilka faktów.md",
-        "GAL/Przestrzenie dwuliniowe i ich bazy prostopadłe/Twierdzenie o podprzestrzeni nieosobliwej.md",
-        "GAL/Przestrzenie dwuliniowe i ich bazy prostopadłe/Układ prostopadły wektorów nieizotropowych jest liniowo niezależny.md",
-        "GAL/Przestrzenie dwuliniowe i ich bazy prostopadłe/Twierdzenie o bazie prostopadłej formy dwuliniowej.md",
-        "GAL/Przestrzenie dwuliniowe i ich bazy prostopadłe/Wyznaczanie bazy prostopadłej nad ciałem charakterystyki różnej od 2.md",
-        "GAL/Przestrzenie dwuliniowe i ich bazy prostopadłe/Dopełnienie układu prostopadłego wektorów nieizotropowych do bazy ortogonalnej.md"
-      ],
-      "sortOrder": "custom"
-    },
-    "GAL/Przestrzenie euklidesowe afiniczne": {
-      "children": [
-        "GAL/Przestrzenie euklidesowe afiniczne/Definicja przestrzeni euklidesowej afinicznej.md",
-        "GAL/Przestrzenie euklidesowe afiniczne/Obserwacja o wspólnej prostopadłej.md",
-        "GAL/Przestrzenie euklidesowe afiniczne/Odległość podzbiorów przestrzeni afinicznej.md",
-        "GAL/Przestrzenie euklidesowe afiniczne/Odległość punktu od podprzestrzeni.md",
-        "GAL/Przestrzenie euklidesowe afiniczne/Odległość punktu od przestrzeni afinicznej.md",
-        "GAL/Przestrzenie euklidesowe afiniczne/Prostopadły układ bazowy.md",
-        "GAL/Przestrzenie euklidesowe afiniczne/Przestrzenie euklidesowe afiniczne.md",
-        "GAL/Przestrzenie euklidesowe afiniczne/Rzut i symetria prostopadła (afiniczna).md"
-      ],
-      "sortOrder": "custom"
-    },
-    "GAL/Rzut prostopadły i ortogonalizacja": {
-      "children": [
-        "GAL/Rzut prostopadły i ortogonalizacja/Interpretacja rzutu prostopadłego.md",
-        "GAL/Rzut prostopadły i ortogonalizacja/Istnienie bazy ortonormalnej.md",
-        "GAL/Rzut prostopadły i ortogonalizacja/Obserwacja o rozkładzie wektora.md",
-        "GAL/Rzut prostopadły i ortogonalizacja/Ortogonalizacja Grama-Schmidta.md",
-        "GAL/Rzut prostopadły i ortogonalizacja/Rzut i symetria prostopadła.md",
-        "GAL/Rzut prostopadły i ortogonalizacja/Rzut prostopadły i ortogonalizacja.md",
-        "GAL/Rzut prostopadły i ortogonalizacja/Układ ortonormalny.md",
-        "GAL/Rzut prostopadły i ortogonalizacja/Współrzędne wektora w bazie prostopadłej.md"
-      ],
-      "sortOrder": "custom"
-    },
-    "GAL/Składanie izometrii": {
-      "children": [
-        "GAL/Składanie izometrii/Składanie izometrii.md",
-        "GAL/Składanie izometrii/Rozkład izometrii na podprzestrzeniach niezmienniczych.md",
-        "GAL/Składanie izometrii/Odbicie.md",
-        "GAL/Składanie izometrii/Twierdzenie Cartana.md",
-        "GAL/Składanie izometrii/Klasyfikacja izometrii w R do n.md"
-      ],
-      "sortOrder": "custom"
-    },
-    "GAL/Twierdzenie Cayleya-Hamiltona": {
-      "children": [
-        "GAL/Twierdzenie Cayleya-Hamiltona/Cayley-Hamilton.md",
-        "GAL/Twierdzenie Cayleya-Hamiltona/Twierdzenie Cayleya-Hamiltona.md"
-      ],
-      "sortOrder": "custom"
-    },
-    "GAL/Twierdzenie Jordana, baza Jordana": {
-      "children": [
-        "GAL/Twierdzenie Jordana, baza Jordana/Definicje",
-        "GAL/Twierdzenie Jordana, baza Jordana/Inna definicja podobieństwa.md",
-        "GAL/Twierdzenie Jordana, baza Jordana/Macierze o tych samych postaciach Jordana.md",
-        "GAL/Twierdzenie Jordana, baza Jordana/Metoda wyznaczania bazy Jordana.md",
-        "GAL/Twierdzenie Jordana, baza Jordana/Sztuczka z przejściem do rozszerzenia ciała.md",
-        "GAL/Twierdzenie Jordana, baza Jordana/Twierdzenie Jordana.md",
-        "GAL/Twierdzenie Jordana, baza Jordana/Twierdzenie Jordana, baza Jordana.md",
-        "GAL/Twierdzenie Jordana, baza Jordana/Twierdzenie o ilości klatek o danym rozmiarze.md"
-      ],
-      "sortOrder": "custom"
-    },
-    "GAL/Twierdzenie Jordana, baza Jordana/Definicje": {
-      "children": [
-        "GAL/Twierdzenie Jordana, baza Jordana/Definicje/Definicje.md",
-        "GAL/Twierdzenie Jordana, baza Jordana/Definicje/Klatka Jordana.md",
-        "GAL/Twierdzenie Jordana, baza Jordana/Definicje/Macierz w postaci Jordana.md"
-      ],
-      "sortOrder": "custom"
-    },
-    "GAL/Twierdzenie Kroneckera-Capellego": {
-      "children": [
-        "GAL/Twierdzenie Kroneckera-Capellego/Kronecker - Capelli.md",
-        "GAL/Twierdzenie Kroneckera-Capellego/Twierdzenie Kroneckera-Capellego.md"
-      ],
-      "sortOrder": "custom"
-    },
-    "GAL/Wartości własne endomorfizmu, wielomian charakterystyczny": {
-      "children": [
-        "GAL/Wartości własne endomorfizmu, wielomian charakterystyczny/Definicje",
-        "GAL/Wartości własne endomorfizmu, wielomian charakterystyczny/Fakty o wielomianie charakterystycznym",
-        "GAL/Wartości własne endomorfizmu, wielomian charakterystyczny/Wartości własne endomorfizmu, wielomian charakterystyczny.md"
-      ],
-      "sortOrder": "custom"
-    },
-    "GAL/Wartości własne endomorfizmu, wielomian charakterystyczny/Definicje": {
-      "children": [
-        "GAL/Wartości własne endomorfizmu, wielomian charakterystyczny/Definicje/Definicje.md",
-        "GAL/Wartości własne endomorfizmu, wielomian charakterystyczny/Definicje/Podprzestrzeń własna endomorfizmu.md",
-        "GAL/Wartości własne endomorfizmu, wielomian charakterystyczny/Definicje/Wektor własny, wartość własna.md",
-        "GAL/Wartości własne endomorfizmu, wielomian charakterystyczny/Definicje/Wielomian charakterystyczny.md"
-      ],
-      "sortOrder": "custom"
-    },
-    "GAL/Wartości własne endomorfizmu, wielomian charakterystyczny/Fakty o wielomianie charakterystycznym": {
-      "children": [
-        "GAL/Wartości własne endomorfizmu, wielomian charakterystyczny/Fakty o wielomianie charakterystycznym/Fakty o wielomianie charakterystycznym.md",
-        "GAL/Wartości własne endomorfizmu, wielomian charakterystyczny/Fakty o wielomianie charakterystycznym/Rozwinięcie wielomianu charakterystycznego.md",
-        "GAL/Wartości własne endomorfizmu, wielomian charakterystyczny/Fakty o wielomianie charakterystycznym/Wartość własna wtw. pierwiastek wielomianu charakterystycznego.md"
-      ],
-      "sortOrder": "custom"
-    },
-    "GAL/Wielomiany i funkcje wielomianowe. Zbiory algebraiczne.": {
-      "children": [
-        "GAL/Wielomiany i funkcje wielomianowe. Zbiory algebraiczne./Wielomiany i funkcje wielomianowe. Zbiory algebraiczne..md",
-        "GAL/Wielomiany i funkcje wielomianowe. Zbiory algebraiczne./Wielomian od n (przemiennych) zmiennych.md",
-        "GAL/Wielomiany i funkcje wielomianowe. Zbiory algebraiczne./Funkcja wielomianowa.md",
-        "GAL/Wielomiany i funkcje wielomianowe. Zbiory algebraiczne./Zbiór algebraiczny, hiperpowierzchnia, stopień hiperpowierzchni.md",
-        "GAL/Wielomiany i funkcje wielomianowe. Zbiory algebraiczne./Każdy zbiór algebraiczny w przestrzeni afinicznej nad ciałem R jest hiperpowierzchnią.md",
-        "GAL/Wielomiany i funkcje wielomianowe. Zbiory algebraiczne./Afiniczny izomorfizm hiperpowierzchni, typ afiniczny hiperpowierzchni.md",
-        "GAL/Wielomiany i funkcje wielomianowe. Zbiory algebraiczne./Fakt o afinizmie izomorficznym.md"
-      ],
-      "sortOrder": "custom"
-    },
-    "GAL/Wyznacznik": {
-      "children": [
-        "GAL/Wyznacznik/Macierz stowarzyszona.md",
-        "GAL/Wyznacznik/Metoda Sarrusa dla macierz 3x3.md",
-        "GAL/Wyznacznik/Rozwinięcie Laplace'a.md",
-        "GAL/Wyznacznik/Wyznacznik.md",
-        "GAL/Wyznacznik/Wyznacznik a macierz odwracalna.md",
-        "GAL/Wyznacznik/Wyznacznik a operacje elementarne.md",
-        "GAL/Wyznacznik/Wyznacznik a układ równań.md",
-        "GAL/Wyznacznik/Wyznacznik macierzy transponowanej.md",
-        "GAL/Wyznacznik/Wyznacznik macierzy trójkątnych.md",
-        "GAL/Wyznacznik/Wzór Cauchy'ego.md",
-        "GAL/Wyznacznik/Wzór permutacyjny.md",
-        "GAL/Wyznacznik/Wzory Cramera.md"
       ],
       "sortOrder": "custom"
     },
@@ -1631,362 +2001,13 @@
         "Images/Pasted image 20260613190300.png",
         "Images/Pasted image 20260615175408.png",
         "Images/Pasted image 20260615175612.png",
-        "Images/test.pdf"
-      ],
-      "sortOrder": "custom"
-    },
-    "JAiO": {
-      "children": [
-        "JAiO/Podstawowe pojęcia",
-        "JAiO/Języki regularne",
-        "JAiO/Języki bezkontekstowe",
-        "JAiO/Maszyna Turinga",
-        "JAiO/JAiO.md",
-        "JAiO/Nierozstrzygalność, problem stopu",
-        "JAiO/Teoria złożoności",
-        "JAiO/Potencjalne rzeczy na egzamin.md",
-        "JAiO/Exam",
-        "JAiO/Last notes.md"
-      ],
-      "sortOrder": "custom"
-    },
-    "JAiO/Exam": {
-      "children": [
-        "JAiO/Exam/Regularne.md",
-        "JAiO/Exam/Bezkontekstowe.md",
-        "JAiO/Exam/Bezkontekstowe przykłady.md",
-        "JAiO/Exam/Redukcje i dopełnienia.md",
-        "JAiO/Exam/NP problemy.md"
-      ],
-      "sortOrder": "custom"
-    },
-    "JAiO/Języki bezkontekstowe": {
-      "children": [
-        "JAiO/Języki bezkontekstowe/Definicje",
-        "JAiO/Języki bezkontekstowe/Automaty ze stosem",
-        "JAiO/Języki bezkontekstowe/Operacje na językach bezkontekstowych",
-        "JAiO/Języki bezkontekstowe/Twierdzenia",
-        "JAiO/Języki bezkontekstowe/Języki bezkontekstowe.md"
-      ],
-      "sortOrder": "custom"
-    },
-    "JAiO/Języki bezkontekstowe/Automaty ze stosem": {
-      "children": [
-        "JAiO/Języki bezkontekstowe/Automaty ze stosem/Definicje",
-        "JAiO/Języki bezkontekstowe/Automaty ze stosem/Automaty ze stosem.md",
-        "JAiO/Języki bezkontekstowe/Automaty ze stosem/DCFL < CFL.md",
-        "JAiO/Języki bezkontekstowe/Automaty ze stosem/Gramatyki bezkontekstowa a automat ze stosem.md",
-        "JAiO/Języki bezkontekstowe/Automaty ze stosem/Lemat o PDA z 1 stanem.md",
-        "JAiO/Języki bezkontekstowe/Automaty ze stosem/Suma i przecięcie w DCFL.md",
-        "JAiO/Języki bezkontekstowe/Automaty ze stosem/Własności deterministycznych automatów ze stosem.md",
-        "JAiO/Języki bezkontekstowe/Automaty ze stosem/Zamkniętość DCFL na dopełnienia.md"
-      ],
-      "sortOrder": "custom"
-    },
-    "JAiO/Języki bezkontekstowe/Automaty ze stosem/Definicje": {
-      "children": [
-        "JAiO/Języki bezkontekstowe/Automaty ze stosem/Definicje/Automaty ze stosem akceptujące przez pusty stos.md",
-        "JAiO/Języki bezkontekstowe/Automaty ze stosem/Definicje/Definicja automatu ze stosem.md",
-        "JAiO/Języki bezkontekstowe/Automaty ze stosem/Definicje/Definicje.md",
-        "JAiO/Języki bezkontekstowe/Automaty ze stosem/Definicje/Deterministyczne automaty ze stosem.md",
-        "JAiO/Języki bezkontekstowe/Automaty ze stosem/Definicje/Konfiguracje.md",
-        "JAiO/Języki bezkontekstowe/Automaty ze stosem/Definicje/Tranzycje.md"
-      ],
-      "sortOrder": "custom"
-    },
-    "JAiO/Języki bezkontekstowe/Definicje": {
-      "children": [
-        "JAiO/Języki bezkontekstowe/Definicje/Gramatyki bezkontekstowe",
-        "JAiO/Języki bezkontekstowe/Definicje/Definicje.md",
-        "JAiO/Języki bezkontekstowe/Definicje/Drzewo parsowania.md",
-        "JAiO/Języki bezkontekstowe/Definicje/Język bezkontekstowy (język gramatyki).md",
-        "JAiO/Języki bezkontekstowe/Definicje/Nieefektywne produkcje.md",
-        "JAiO/Języki bezkontekstowe/Definicje/Plon drzewa.md",
-        "JAiO/Języki bezkontekstowe/Definicje/Postać normalna Chomskyego.md"
-      ],
-      "sortOrder": "custom"
-    },
-    "JAiO/Języki bezkontekstowe/Definicje/Gramatyki bezkontekstowe": {
-      "children": [
-        "JAiO/Języki bezkontekstowe/Definicje/Gramatyki bezkontekstowe/Gramatyki bezkontekstowe.md",
-        "JAiO/Języki bezkontekstowe/Definicje/Gramatyki bezkontekstowe/Przykłady.md",
-        "JAiO/Języki bezkontekstowe/Definicje/Gramatyki bezkontekstowe/Symbol startowy.md",
-        "JAiO/Języki bezkontekstowe/Definicje/Gramatyki bezkontekstowe/Zbiór nieterminali.md",
-        "JAiO/Języki bezkontekstowe/Definicje/Gramatyki bezkontekstowe/Zbiór produkcji.md",
-        "JAiO/Języki bezkontekstowe/Definicje/Gramatyki bezkontekstowe/Zbiór terminali.md"
-      ],
-      "sortOrder": "custom"
-    },
-    "JAiO/Języki bezkontekstowe/Operacje na językach bezkontekstowych": {
-      "children": [
-        "JAiO/Języki bezkontekstowe/Operacje na językach bezkontekstowych/Operacje nie zachowujące bezkontekstowości",
-        "JAiO/Języki bezkontekstowe/Operacje na językach bezkontekstowych/Operacje zachowujące bezkontekstowość",
-        "JAiO/Języki bezkontekstowe/Operacje na językach bezkontekstowych/Operacje na językach bezkontekstowych.md",
-        "JAiO/Języki bezkontekstowe/Operacje na językach bezkontekstowych/Regularny jest bezkontekstowy.md"
-      ],
-      "sortOrder": "custom"
-    },
-    "JAiO/Języki bezkontekstowe/Operacje na językach bezkontekstowych/Operacje nie zachowujące bezkontekstowości": {
-      "children": [
-        "JAiO/Języki bezkontekstowe/Operacje na językach bezkontekstowych/Operacje nie zachowujące bezkontekstowości/Dopełnienie.md",
-        "JAiO/Języki bezkontekstowe/Operacje na językach bezkontekstowych/Operacje nie zachowujące bezkontekstowości/Operacje nie zachowujące bezkontekstowości.md",
-        "JAiO/Języki bezkontekstowe/Operacje na językach bezkontekstowych/Operacje nie zachowujące bezkontekstowości/Przecięcie.md"
-      ],
-      "sortOrder": "custom"
-    },
-    "JAiO/Języki bezkontekstowe/Operacje na językach bezkontekstowych/Operacje zachowujące bezkontekstowość": {
-      "children": [
-        "JAiO/Języki bezkontekstowe/Operacje na językach bezkontekstowych/Operacje zachowujące bezkontekstowość/Gwiazdka Kleene'go.md",
-        "JAiO/Języki bezkontekstowe/Operacje na językach bezkontekstowych/Operacje zachowujące bezkontekstowość/Konkatenacja.md",
-        "JAiO/Języki bezkontekstowe/Operacje na językach bezkontekstowych/Operacje zachowujące bezkontekstowość/Odwrócenie.md",
-        "JAiO/Języki bezkontekstowe/Operacje na językach bezkontekstowych/Operacje zachowujące bezkontekstowość/Operacje zachowujące bezkontekstowość.md",
-        "JAiO/Języki bezkontekstowe/Operacje na językach bezkontekstowych/Operacje zachowujące bezkontekstowość/Podstawienia.md",
-        "JAiO/Języki bezkontekstowe/Operacje na językach bezkontekstowych/Operacje zachowujące bezkontekstowość/Przecięcie z regularnym.md",
-        "JAiO/Języki bezkontekstowe/Operacje na językach bezkontekstowych/Operacje zachowujące bezkontekstowość/Suma.md"
-      ],
-      "sortOrder": "custom"
-    },
-    "JAiO/Języki bezkontekstowe/Twierdzenia": {
-      "children": [
-        "JAiO/Języki bezkontekstowe/Twierdzenia/Lemat o pompowaniu",
-        "JAiO/Języki bezkontekstowe/Twierdzenia/Lemat Ogdena",
-        "JAiO/Języki bezkontekstowe/Twierdzenia/Lemat o gramatyce bez nieefektywnych produkcji.md",
-        "JAiO/Języki bezkontekstowe/Twierdzenia/Twierdzenia.md"
-      ],
-      "sortOrder": "custom"
-    },
-    "JAiO/Języki bezkontekstowe/Twierdzenia/Lemat o pompowaniu": {
-      "children": [
-        "JAiO/Języki bezkontekstowe/Twierdzenia/Lemat o pompowaniu/Lemat o pompowaniu.md",
-        "JAiO/Języki bezkontekstowe/Twierdzenia/Lemat o pompowaniu/Przykłady.md",
-        "JAiO/Języki bezkontekstowe/Twierdzenia/Lemat o pompowaniu/Wzmocniony lemat o pompowaniu.md"
-      ],
-      "sortOrder": "custom"
-    },
-    "JAiO/Języki bezkontekstowe/Twierdzenia/Lemat Ogdena": {
-      "children": [
-        "JAiO/Języki bezkontekstowe/Twierdzenia/Lemat Ogdena/Lemat Ogdena.md",
-        "JAiO/Języki bezkontekstowe/Twierdzenia/Lemat Ogdena/Przykład.md"
-      ],
-      "sortOrder": "custom"
-    },
-    "JAiO/Języki regularne": {
-      "children": [
-        "JAiO/Języki regularne/Definicja.md",
-        "JAiO/Języki regularne/Automat niedeterministyczny.md",
-        "JAiO/Języki regularne/Automat deterministyczny.md",
-        "JAiO/Języki regularne/Automaty z epsilon-przejściami.md",
-        "JAiO/Języki regularne/Języki regularne.md",
-        "JAiO/Języki regularne/Równoważność języków regularnych, NFA i DFA.md",
-        "JAiO/Języki regularne/Podstawowe własności języków regularnych.md",
-        "JAiO/Języki regularne/Nietrywialne własności języków regularnych.md",
-        "JAiO/Języki regularne/Lemat o pompowaniu.md",
-        "JAiO/Języki regularne/Minimalizacja"
-      ],
-      "sortOrder": "custom"
-    },
-    "JAiO/Języki regularne/Minimalizacja": {
-      "children": [
-        "JAiO/Języki regularne/Minimalizacja/Relacja Myhilla-Nerodego.md",
-        "JAiO/Języki regularne/Minimalizacja/Automat syntaktyczny (minimalny).md",
-        "JAiO/Języki regularne/Minimalizacja/Lemat automat syntaktyczny to zupełny DFA.md",
-        "JAiO/Języki regularne/Minimalizacja/Lemat automat syntaktyczny jest ilorazem DFA.md",
-        "JAiO/Języki regularne/Minimalizacja/Twierdzenie Myhila-Nerode'a.md",
-        "JAiO/Języki regularne/Minimalizacja/Algorytmy minimalizujące.md"
-      ],
-      "sortOrder": "custom"
-    },
-    "JAiO/Maszyna Turinga": {
-      "children": [
-        "JAiO/Maszyna Turinga/Wariant deterministyczny jednotaśmowy",
-        "JAiO/Maszyna Turinga/Wielotaśmowe MT",
-        "JAiO/Maszyna Turinga/Niedeterministyczna maszyna Turinga",
-        "JAiO/Maszyna Turinga/Języki obliczalne i częściowo obliczalne",
-        "JAiO/Maszyna Turinga/Maszyna Turinga.md"
-      ],
-      "sortOrder": "custom"
-    },
-    "JAiO/Maszyna Turinga/Języki obliczalne i częściowo obliczalne": {
-      "children": [
-        "JAiO/Maszyna Turinga/Języki obliczalne i częściowo obliczalne/Języki obliczalne i częściowo obliczalne.md",
-        "JAiO/Maszyna Turinga/Języki obliczalne i częściowo obliczalne/Definicje.md",
-        "JAiO/Maszyna Turinga/Języki obliczalne i częściowo obliczalne/Twierdzenia o obliczalności.md",
-        "JAiO/Maszyna Turinga/Języki obliczalne i częściowo obliczalne/Języki nieobliczalne.md"
-      ],
-      "sortOrder": "custom"
-    },
-    "JAiO/Maszyna Turinga/Niedeterministyczna maszyna Turinga": {
-      "children": [
-        "JAiO/Maszyna Turinga/Niedeterministyczna maszyna Turinga/Niedeterministyczna maszyna Turinga.md",
-        "JAiO/Maszyna Turinga/Niedeterministyczna maszyna Turinga/Definicja.md",
-        "JAiO/Maszyna Turinga/Niedeterministyczna maszyna Turinga/Równoważność deterministycznych i niedeterministycznych MT.md"
-      ],
-      "sortOrder": "custom"
-    },
-    "JAiO/Maszyna Turinga/Wariant deterministyczny jednotaśmowy": {
-      "children": [
-        "JAiO/Maszyna Turinga/Wariant deterministyczny jednotaśmowy/Wariant deterministyczny jednotaśmowy.md",
-        "JAiO/Maszyna Turinga/Wariant deterministyczny jednotaśmowy/Definicja wariantu deterministycznego jednotaśmowego.md",
-        "JAiO/Maszyna Turinga/Wariant deterministyczny jednotaśmowy/Konfiguracja maszyny.md",
-        "JAiO/Maszyna Turinga/Wariant deterministyczny jednotaśmowy/Bieg, wynik, terminowanie.md",
-        "JAiO/Maszyna Turinga/Wariant deterministyczny jednotaśmowy/Języki częściowo obliczalne.md"
-      ],
-      "sortOrder": "custom"
-    },
-    "JAiO/Maszyna Turinga/Wielotaśmowe MT": {
-      "children": [
-        "JAiO/Maszyna Turinga/Wielotaśmowe MT/Wielotaśmowe MT.md",
-        "JAiO/Maszyna Turinga/Wielotaśmowe MT/Wielotaśmowa maszyna Turinga.md",
-        "JAiO/Maszyna Turinga/Wielotaśmowe MT/Równoważność MT jednotaśmowych i wielotaśmowych.md",
-        "JAiO/Maszyna Turinga/Wielotaśmowe MT/Uniwersalna Maszyna Turinga.md",
-        "JAiO/Maszyna Turinga/Wielotaśmowe MT/Enumeratory.md"
-      ],
-      "sortOrder": "custom"
-    },
-    "JAiO/Nierozstrzygalność, problem stopu": {
-      "children": [
-        "JAiO/Nierozstrzygalność, problem stopu/Nierozstrzygalność, problem stopu.md",
-        "JAiO/Nierozstrzygalność, problem stopu/Kod maszyny Turinga.md",
-        "JAiO/Nierozstrzygalność, problem stopu/Podstawowa terminologia teorii obliczeń.md",
-        "JAiO/Nierozstrzygalność, problem stopu/Problem stopu.md",
-        "JAiO/Nierozstrzygalność, problem stopu/Redukcja obliczalna.md",
-        "JAiO/Nierozstrzygalność, problem stopu/Problem stopu na pustym wejściu.md"
-      ],
-      "sortOrder": "custom"
-    },
-    "JAiO/Podstawowe pojęcia": {
-      "children": [
-        "JAiO/Podstawowe pojęcia/Podstawowe pojęcia.md"
-      ],
-      "sortOrder": "custom"
-    },
-    "JAiO/Teoria złożoności": {
-      "children": [
-        "JAiO/Teoria złożoności/Czas i pamięć.md",
-        "JAiO/Teoria złożoności/Podstawowe klasy zlożoności.md",
-        "JAiO/Teoria złożoności/Główne klasy złożoności.md",
-        "JAiO/Teoria złożoności/Redukcja wielomianowa.md",
-        "JAiO/Teoria złożoności/Trudność i NP-zupełność.md",
-        "JAiO/Teoria złożoności/Dowód NP-zupełności SAT.md",
-        "JAiO/Teoria złożoności/Klasa co-NP.md",
-        "JAiO/Teoria złożoności/Klasa PSPACE i Twierdzenie Savitcha.md",
-        "JAiO/Teoria złożoności/Języki kontekstowe i Maszyny Liniowo Ograniczone.md",
-        "JAiO/Teoria złożoności/Teoria złożoności.md"
-      ],
-      "sortOrder": "custom"
-    },
-    "PO": {
-      "children": [
-        "PO/Java OOP"
-      ],
-      "sortOrder": "custom"
-    },
-    "PO/Java OOP": {
-      "children": [
-        "PO/Java OOP/Dziedziczenie",
-        "PO/Java OOP/Hermetyzacja",
-        "PO/Java OOP/Abstract i Interface",
-        "PO/Java OOP/Inne",
-        "PO/Java OOP/Java OOP.md",
-        "PO/Java OOP/Klasy i obiekty",
-        "PO/Java OOP/Organizacja i struktura kodu",
-        "PO/Java OOP/Wyjątki (Exceptions)",
-        "PO/Java OOP/Generics",
-        "PO/Java OOP/Kolekcje (Collections)",
-        "PO/Java OOP/Lambda function.md",
-        "PO/Java OOP/Wzorce projektowe.md"
-      ],
-      "sortOrder": "custom"
-    },
-    "PO/Java OOP/Abstract i Interface": {
-      "children": [
-        "PO/Java OOP/Abstract i Interface/Abstract i Interface.md",
-        "PO/Java OOP/Abstract i Interface/Abstract methods.md",
-        "PO/Java OOP/Abstract i Interface/Interface.md"
-      ],
-      "sortOrder": "custom"
-    },
-    "PO/Java OOP/Dziedziczenie": {
-      "children": [
-        "PO/Java OOP/Dziedziczenie/Dziedziczenie (Inheritance).md",
-        "PO/Java OOP/Dziedziczenie/Dziedziczenie.md",
-        "PO/Java OOP/Dziedziczenie/Klasa Object.md",
-        "PO/Java OOP/Dziedziczenie/Polimorfizm.md",
-        "PO/Java OOP/Dziedziczenie/Przesłanianie Metod (Method Overriding).md",
-        "PO/Java OOP/Dziedziczenie/Super.md",
-        "PO/Java OOP/Dziedziczenie/Typy referencyjne, Upcasting i Downcasting.md"
-      ],
-      "sortOrder": "custom"
-    },
-    "PO/Java OOP/Generics": {
-      "children": [
-        "PO/Java OOP/Generics/Generics.md",
-        "PO/Java OOP/Generics/Klasy Opakowujące (Wrapper Classes).md",
-        "PO/Java OOP/Generics/Programowanie Generyczne (Generics).md",
-        "PO/Java OOP/Generics/Typy Generyczne a klasa Object.md",
-        "PO/Java OOP/Generics/Inne ważne zagadnienia.md"
-      ],
-      "sortOrder": "custom"
-    },
-    "PO/Java OOP/Hermetyzacja": {
-      "children": [
-        "PO/Java OOP/Hermetyzacja/Getters & Setters.md",
-        "PO/Java OOP/Hermetyzacja/Hermetyzacja.md",
-        "PO/Java OOP/Hermetyzacja/Modyfikatory Dostępu (Access modifiers).md",
-        "PO/Java OOP/Hermetyzacja/Static.md"
-      ],
-      "sortOrder": "custom"
-    },
-    "PO/Java OOP/Inne": {
-      "children": [
-        "PO/Java OOP/Inne/Adnotacje (Annotatnions).md",
-        "PO/Java OOP/Inne/Inne przydatne informacje.md",
-        "PO/Java OOP/Inne/Inne.md"
-      ],
-      "sortOrder": "custom"
-    },
-    "PO/Java OOP/Klasy i obiekty": {
-      "children": [
-        "PO/Java OOP/Klasy i obiekty/Klasy i obiekty.md",
-        "PO/Java OOP/Klasy i obiekty/Konstruktory (Constructors).md",
-        "PO/Java OOP/Klasy i obiekty/Metody (Methods).md",
-        "PO/Java OOP/Klasy i obiekty/Typy wyliczeniowe - enum.md"
-      ],
-      "sortOrder": "custom"
-    },
-    "PO/Java OOP/Kolekcje (Collections)": {
-      "children": [
-        "PO/Java OOP/Kolekcje (Collections)/Kolekcje (Collections).md",
-        "PO/Java OOP/Kolekcje (Collections)/Java Collections Framework.md",
-        "PO/Java OOP/Kolekcje (Collections)/Trochę dokładniej o kolekcjach.md",
-        "PO/Java OOP/Kolekcje (Collections)/Hierarchia dziedziczenia.md",
-        "PO/Java OOP/Kolekcje (Collections)/Stack.md",
-        "PO/Java OOP/Kolekcje (Collections)/ArrayList.md",
-        "PO/Java OOP/Kolekcje (Collections)/List.md",
-        "PO/Java OOP/Kolekcje (Collections)/Set.md",
-        "PO/Java OOP/Kolekcje (Collections)/Mapa.md",
-        "PO/Java OOP/Kolekcje (Collections)/Comparable.md",
-        "PO/Java OOP/Kolekcje (Collections)/Comparator.md"
-      ],
-      "sortOrder": "custom"
-    },
-    "PO/Java OOP/Organizacja i struktura kodu": {
-      "children": [
-        "PO/Java OOP/Organizacja i struktura kodu/Moduły (Modules).md",
-        "PO/Java OOP/Organizacja i struktura kodu/Organizacja i struktura kodu.md",
-        "PO/Java OOP/Organizacja i struktura kodu/Pakiety (Packages).md"
-      ],
-      "sortOrder": "custom"
-    },
-    "PO/Java OOP/Wyjątki (Exceptions)": {
-      "children": [
-        "PO/Java OOP/Wyjątki (Exceptions)/Hierarchia wyjątków.md",
-        "PO/Java OOP/Wyjątki (Exceptions)/Tworzenie wyjątków.md",
-        "PO/Java OOP/Wyjątki (Exceptions)/Obsługa Wyjątków - try-catch-finally.md",
-        "PO/Java OOP/Wyjątki (Exceptions)/Rzucanie wyjątków (thorw i thorws).md",
-        "PO/Java OOP/Wyjątki (Exceptions)/NullPointerException.md",
-        "PO/Java OOP/Wyjątki (Exceptions)/Wyjątki (Exceptions).md",
-        "PO/Java OOP/Wyjątki (Exceptions)/try-with-resources.md"
+        "Images/test.pdf",
+        "Images/testakso.pdf",
+        "Images/Pasted image 20260620185242.png",
+        "Images/Pasted image 20260620185250.png",
+        "Images/Pasted image 20260620185331.png",
+        "Images/Pasted image 20260620185347.png",
+        "Images/Pasted image 20260620185641.png"
       ],
       "sortOrder": "custom"
     }
