@@ -18,3 +18,30 @@ System operacyjny **nie uczestniczy w samej translacji** pojedynczych adresów w
 ### Rola Sprzętu – Jednostka MMU (Wykonawca)
 Sama operacja translacji (odczyt, podstawienie, wygenerowanie nowego adresu) jest **w całości procesem sprzętowym**. Wykonuje ją wbudowana w procesor jednostka zarządzania pamięcią (MMU – _Memory Management Unit_). Działa ona niezależnie od SO, zapewniając maksymalną, sprzętową szybkość przy każdym pojedynczym odwołaniu do pamięci.
 
+
+
+# Podział
+
+**1. System Operacyjny (Oprogramowanie / Zarządca)**
+
+Działa asynchronicznie, jako "strateg", przygotowując struktury danych dla sprzętu.
+
+- **Zarządzanie pamięcią fizyczną:** Śledzi listę wolnych i zajętych ramek w pamięci RAM.
+- **Tworzenie mapy (Tablicy Stron):** Przydziela pamięć dla nowo uruchomionego procesu i wypełnia jego tablicę stron poprawnymi odwzorowaniami ($s \rightarrow r$).
+- **Przełączanie kontekstu (Context Switch):** Zapisuje adres bazowy tablicy stron aktywnego procesu do dedykowanego rejestru sprzętowego procesora (np. PTBR - _Page Table Base Register_). Jest to instrukcja dla sprzętu, gdzie szukać mapy.
+- **Obsługa wyjątków (Page Fault):** Wybudza się tylko wtedy, gdy sprzęt zgłosi błąd braku strony. Odszukuje brakującą stronę na dysku, kopiuje ją do wolnej ramki w RAM, aktualizuje tablicę stron i instruuje procesor, aby powtórzył przerwaną instrukcję.
+
+**2. Jednostka MMU (Sprzęt / Wykonawca)**
+
+Działa synchronicznie w czasie rzeczywistym. Realizuje operację w całości sprzętowo, z pominięciem procesów oprogramowania, przy każdym pojedynczym dostępie do pamięci.
+
+- **Przechwycenie adresu:** Odbiera adres logiczny wygenerowany przez rdzeń procesora (CPU).
+    
+- **Dekodowanie:** Wydziela z adresu ciąg bitów odpowiadający numerowi strony ($s$) oraz ciąg odpowiadający przesunięciu ($o$).
+    
+- **Translacja (Odczyt z mapy):** Wykorzystuje wskaźnik PTBR dostarczony wcześniej przez System Operacyjny, aby sprzętowo odszukać wpis dla strony $s$ w tablicy stron. Z wpisu tego odczytuje numer przypisanej ramki fizycznej ($r$).
+    
+- **Synteza:** Formuje docelowy adres fizyczny. Bity numeru strony ($s$) są podmieniane na bity numeru ramki ($r$). Bity przesunięcia ($o$) pozostają nietknięte.
+    
+- **Emisja na szynę:** Gotowy adres sprzętowy jest przesyłany bezpośrednio do kontrolera pamięci RAM, który dokonuje ostatecznego odczytu lub zapisu pod wskazanym fizycznym adresem.
+    

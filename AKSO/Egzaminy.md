@@ -69,19 +69,14 @@ Architektura zestawu instrukcji (ISA) ma diametralne znaczenie dla efektywności
 - **Architektura RISC:** Jest naturalnie przystosowana do potokowania. Charakteryzuje się:
     
     - Stałą długością instrukcji (łatwe pobieranie i dekodowanie – IF/ID).
-        
     - Architekturą typu _Load/Store_ (dostęp do pamięci MEM realizują wyłącznie dedykowane instrukcje ładowania/zapisu, reszta operuje na rejestrach w etapie EX).
-        
     - Prostymi, jednocyklowymi operacjami.
-        
+
 - **Architektura CISC:** Wykazuje znacznie większe trudności przy potokowaniu z powodu:
     
     - Zmiennej długości instrukcji (trudno przewidzieć, gdzie kończy się jedna instrukcja w etapie IF).
-        
     - Instrukcji o zmiennej liczbie cykli wykonania oraz możliwości operowania bezpośrednio na pamięci (np. dodanie wartości z pamięci do rejestru wymaga etapów MEM i EX w splecionych konfiguracjach).
-        
     - _Rozwiązanie:_ Współczesne procesory CISC (np. x86) w etapie dekodowania (ID) sprzętowo tłumaczą złożone instrukcje CISC na wewnętrzne, proste mikrooperacje ($\mu$-ops), które są następnie przetwarzane w potoku w sposób zbliżony do RISC.
-        
 
 ### **Problemy w potokowaniu (Hazards) i metody ich rozwiązywania**
 
