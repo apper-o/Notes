@@ -1,0 +1,7 @@
+Następujące warunki są równoważne
+1. Zbiór $F \subset \R^N$ jest domknięty
+2. Dla każdego ciągu $(x_j) \subset F$, który jest zbieżny, zachodzi warunek $x = \lim x_j \in F$
+
+*Dowód.* Obie implikacje przez zaprzeczenie.
+$(1) \Rightarrow (2)$ Załóżmy, że $F$ domknięty, ale warunek $(2)$ nie zachodzi. Istnieje wtedy ciąg $(\mathbf x_j) \subset F$, który jest zbieżny do punktu $\mathbf x \in \Omega = \R^n \setminus F$. Z definicji zbioru domkniętego wynika, że $\Omega$ jest zbiorem otwartym, czyli dla pewnego $r > 0$ kula $B(\mathbf x, r)$ jest zawarta w $\Omega$ (i oczywiście nie ma punktów wspólnych ze zbiorem $F = \R^n \setminus \Omega$). Jednak $\| \mathbf x_j - \mathbf x \| \to 0$, a więc $\| \mathbf x_j - x \| < r$ dla wszystkich dostatecznie dużych $j$, czyli $x_j \in B(\mathbf x, r)$, a więc sprzeczność, bo $\mathbf x_j \notin F$.
+$(2) \Rightarrow (1)$ Załóżmy, że $(2)$, ale $F$ nie jest domknięty. Wówczas zbiór $\Omega = \R^n \setminus F$ nie jest otwarty. Niech $\mathbf x \in \Omega$ będzie punktem takim, że dla każdego $j \in \N$ kula $B(\mathbf x, 1/j)$ zawiera pewien punkt $\mathbf x_j \notin \Omega$, czyli punkt $\mathbf x_j \in F$. Wtedy $\| \mathbf x_j - \mathbf x\| < 1 / j$, a więc $F \ni \mathbf x_j \to \mathbf x \in \Omega = \R^n \setminus F$, czyli sprzeczność.

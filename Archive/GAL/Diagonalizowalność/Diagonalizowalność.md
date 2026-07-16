@@ -1,5 +1,0 @@
-[[Archive/GAL/Diagonalizowalność/Definicje/Definicje|Definicje]]
-[[Liniowa niezależność wektorów własnych z różnych przestrzeni własnych]]
-[[Krotność algebraiczna i geometryczna]]
-[[Charakteryzacja endomorfizmów diagonalizowalnych]]
-[[Potęgowanie macierzy diagonalizowalnych]]

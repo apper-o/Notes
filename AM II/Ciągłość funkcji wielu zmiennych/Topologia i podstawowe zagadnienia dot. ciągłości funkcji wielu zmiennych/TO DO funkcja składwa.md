@@ -1,0 +1,1 @@
+Jeśli $f = (f_1, \ldots, f_m)$ jest funkcją kilku zmiennych to funkcje $f_i$ dla $i = 1, \ldots, m$ nazywamy funkcją składową

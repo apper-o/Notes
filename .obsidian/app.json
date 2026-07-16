@@ -1,9 +1,9 @@
 {
   "alwaysUpdateLinks": true,
   "newFileLocation": "current",
-  "attachmentFolderPath": "Images",
+  "attachmentFolderPath": "Other/Images",
   "openBehavior": "",
   "readableLineLength": true,
   "showLineNumber": false,
-  "showInlineTitle": true
+  "showInlineTitle": false
 }
