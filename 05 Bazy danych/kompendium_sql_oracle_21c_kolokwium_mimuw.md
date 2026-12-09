@@ -15,9 +15,8 @@
 
 ---
 
-## 1. SQL*Plus i konfiguracja środowiska
-
-Uruchamianie klienta z historią poleceń (strzałki, `CTRL-R`, `TAB`):
+### 1. SQL*Plus i konfiguracja środowiska
+Uruchamianie klienta z historią poleceń:
 ```bash
 rlwrap -ir sqlplus
 ```
@@ -41,28 +40,23 @@ Przydatne komendy SQL*Plus:
 | `HOST <komenda>;` | Uruchamia komendę powłoki (powrót: `exit` lub `CTRL-D`) |
 | `ROLLBACK;` / `COMMIT;` | Wycofuje / zatwierdza zmiany DML (używaj `ROLLBACK` po testowych `INSERT`-ach) |
 
-> **UWAGA przed oddaniem pliku:** Na środowisku sprawdzającym `SQLBLANKLINES` jest domyślnie wyłączone. W finalnym pliku `.sql` **nie zostawiaj pustych linii wewnątrz pojedynczego zapytania** i przetestuj cały plik od zera w świeżej sesji (`@rozwiazanie.sql`).
-
 ---
 
 ## 2. Specyfika dialektu Oracle 21c (Pułapki składniowe)
 
-| Konstrukcja | Standard / Postgres | **Oracle 21c (POPRAWNIE)** |
-| :--- | :--- | :--- |
-| Alias tabeli w `FROM` | `FROM emp AS e` | `FROM emp e` (**ZAKAZ** używania `AS` dla tabel!) |
-| Alias kolumny w `SELECT` | `SELECT sal AS pensja` | `SELECT sal AS pensja` (`AS` dozwolone i zalecane) |
-| Rekurencyjne CTE | `WITH RECURSIVE t AS (...)` | `WITH t(k1, k2) AS (...)` (**BEZ** słowa `RECURSIVE`, **WYMAGANA** lista kolumn!) |
-| Różnica zbiorów | `EXCEPT` | `MINUS` |
-| Limit wierszy | `LIMIT 5` | `FETCH FIRST 5 ROWS ONLY` (lub `WITH TIES`) |
-| `SELECT` bez tabeli | `SELECT 1 + 1;` | `SELECT 1 + 1 FROM DUAL;` |
-| Sortowanie `NULL` | `DESC` -> `NULL` na końcu (Postgres) | `DESC` -> **`NULL` NA POCZĄTKU!** Zawsze pisz `DESC NULLS LAST` |
-| Pusty napis `''` | Napis o długości 0 | **Traktowany jak `NULL`!** (`'' IS NULL` to `TRUE`) |
-| Literał daty | `'2026-05-01'` | `DATE '2026-05-01'` lub `TO_DATE('2026-05-01', 'YYYY-MM-DD')` |
-| Konkatenacja napisów | `CONCAT(a, b, c)` | `a \|\| b \|\| c` (`CONCAT` w Oracle przyjmuje tylko 2 argumenty) |
+| Konstrukcja          | Standard / Postgres         | **Oracle 21c (POPRAWNIE)**                                                        |
+| :------------------- | :-------------------------- | :-------------------------------------------------------------------------------- |
+| Rekurencyjne CTE     | `WITH RECURSIVE t AS (...)` | `WITH t(k1, k2) AS (...)` (**BEZ** słowa `RECURSIVE`, **WYMAGANA** lista kolumn!) |
+| Różnica zbiorów      | `EXCEPT`                    | `MINUS`                                                                           |
+| Limit wierszy        | `LIMIT 5`                   | `FETCH FIRST 5 ROWS ONLY` (lub `WITH TIES`)                                       |
+| `SELECT` bez tabeli  | `SELECT 1 + 1;`             | `SELECT 1 + 1 FROM DUAL;`                                                         |
+| Pusty napis `''`     | Napis o długości 0          | **Traktowany jak `NULL`!** (`'' IS NULL` to `TRUE`)                               |
+| Literał daty         | `'2026-05-01'`              | `DATE '2026-05-01'` lub `TO_DATE('2026-05-01', 'YYYY-MM-DD')`                     |
+| Konkatenacja napisów | `CONCAT(a, b, c)`           | `a \|\| b \|\| c` (`CONCAT` w Oracle przyjmuje tylko 2 argumenty)                 |
 
 ---
 
-## 3. Podstawy, DML, DDL i funkcje wbudowane
+### 3. Podstawy, DML, DDL i funkcje wbudowane
 
 ### Operacje DML
 ```sql
@@ -85,7 +79,7 @@ DELETE FROM emp WHERE sal > 2460;
 * `DATE` – data **wraz z godziną, minutą i sekundą**.
 * `LONG` – bardzo długi napis (nie liczba całkowita!).
 
-### Funkcje na datach (kluczowe na kolokwium!)
+### Funkcje na datach
 W Oracle **odejmowanie dwóch dat (`DATE - DATE`) zwraca liczbę dni** (typ `NUMBER`, może być ułamkowy, jeśli daty mają różne godziny).
 ```sql
 -- Różnica w dniach (np. czas rozwiązania zagadki + 1 dzień)
@@ -107,7 +101,6 @@ SELECT EXTRACT(YEAR FROM hiredate) FROM emp;
 ```sql
 -- Zwraca pierwszy argument niebędący NULL-em
 COALESCE(premia, 0)
-NVL(premia, 0) -- specyficzne dla Oracle, preferuj standardowe COALESCE
 
 -- Zwraca NULL, jeśli a = b (niezbędne do ochrony przed dzieleniem przez 0!)
 suma / NULLIF(liczba, 0)
@@ -149,7 +142,6 @@ LPAD(s, docelowa_dlugosc, ' ') -- dopełnienie z lewej (np. wcięcia w drzewie)
 * `LEFT [OUTER] JOIN` – wszystkie wiersze z lewej + dopasowania z prawej (lub `NULL`).
 * `RIGHT [OUTER] JOIN` – symetrycznie dla prawej.
 * `FULL [OUTER] JOIN` – wszystkie wiersze z obu tabel.
-* `NATURAL JOIN` – **UNIKAJ!** Łączy niejawnie po wszystkich kolumnach o tej samej nazwie (częste błędy logiczne i problemy z optymalizatorem Oracle).
 
 ---
 
@@ -159,16 +151,6 @@ LPAD(s, docelowa_dlugosc, ' ') -- dopełnienie z lewej (np. wcięcia w drzewie)
 * `EXISTS (SELECT 1 FROM ...)` / `NOT EXISTS (...)` – odporne na `NULL`, wspierają zwarcie logiczne (zatrzymują się na pierwszym dopasowaniu).
 * `x >= ALL (SELECT y FROM ...)` – prawdziwe, jeśli `x >= y` dla każdego `y` (uwaga: jeśli podzapytanie zawiera `NULL`, wynik to `UNKNOWN`; jeśli podzapytanie jest puste, wynik to `TRUE`).
 * `x > ANY (SELECT y FROM ...)` – prawdziwe, jeśli istnieje `y` spełniający warunek.
-* `LATERAL` (Oracle 12c+) – pozwala podzapytaniu w `FROM` odwoływać się do kolumn z tabel wymienionych wcześniej w `FROM`:
-  ```sql
-  SELECT d.nazwa, top_p.nazwisko
-  FROM dzial d
-  OUTER APPLY ( -- odpowiednik LEFT JOIN LATERAL (...) ON TRUE
-      SELECT p.nazwisko FROM pracownik p
-      WHERE p.id_dzialu = d.id_dzialu
-      ORDER BY p.pensja DESC FETCH FIRST 1 ROW ONLY
-  ) top_p;
-  ```
 
 ### Operacje zbiorowe
 Wymagają tej samej liczby kolumn i zgodnych typów:
@@ -207,7 +189,6 @@ Kolejność logiczna wykonywania zapytania:
 ---
 
 ## 7. Funkcje okienkowe (Window Functions)
-
 Nie redukują liczby wierszy. Składnia:
 ```sql
 funkcja(...) OVER (
@@ -217,22 +198,115 @@ funkcja(...) OVER (
 )
 ```
 
-### Rodziny funkcji
-1. **Rankingowe** (wymagają `ORDER BY`):
-   * `ROW_NUMBER()` – unikalne numery `1, 2, 3, 4` (deterministyczne tylko z unikalnym `ORDER BY`).
-   * `RANK()` – remisy mają ten sam numer, powstają luki: `1, 2, 2, 4`.
-   * `DENSE_RANK()` – remisy mają ten sam numer, brak luk: `1, 2, 2, 3`.
-2. **Nawigacyjne** (wymagają `ORDER BY`):
-   * `LAG(kol, offset, default)` – wartość z wiersza `offset` pozycji wcześniej (domyślnie `1, NULL`).
-   * `LEAD(kol, offset, default)` – wartość z wiersza `offset` pozycji później.
-   * `FIRST_VALUE(kol)` / `LAST_VALUE(kol)` – uwaga: `LAST_VALUE` wymaga ramki `ROWS BETWEEN UNBOUNDED PRECEDING AND UNBOUNDED FOLLOWING`!
-3. **Agregujące**: `SUM`, `AVG`, `COUNT`, `MIN`, `MAX` z klauzulą `OVER (...)`.
+### Rodziny funkcji okienkowych (Oracle 21c)
+1. **Rankingowe** (wymagają `ORDER BY`, **bez** ramki `ROWS`/`RANGE`):
+   - `ROW_NUMBER()` – unikalne numery `1, 2, 3, 4` (deterministyczne tylko z unikalnym `ORDER BY`).
+   - `RANK()` – remisy mają ten sam numer, powstają luki: `1, 2, 2, 4`.
+   - `DENSE_RANK()` – remisy mają ten sam numer, brak luk: `1, 2, 2, 3`.
+   - `NTILE(n)` – dzieli partycję na `n` możliwie równych grup (`1..n`).
+   - *Pułapka Oracle:* przy `ORDER BY kol DESC` wartości `NULL` idą na początek — dopisuj `NULLS LAST`.
+Z
+1. **Nawigacyjne / analityczne** (wymagają `ORDER BY`; obsługują `IGNORE NULLS`):
+   - `LAG(kol, offset, default)` – wartość z wiersza `offset` pozycji wcześniej (domyślnie `1, NULL`, **bez** ramki).
+   - `LEAD(kol, offset, default)` – wartość z wiersza `offset` pozycji później (**bez** ramki).
+   - `FIRST_VALUE(kol)` / `LAST_VALUE(kol)` / `NTH_VALUE(kol, n)` – działają na **ramce**; `LAST_VALUE` i `NTH_VALUE` wymagają jawnego `ROWS BETWEEN UNBOUNDED PRECEDING AND UNBOUNDED FOLLOWING`!
 
-### Pułapka ramek: `ROWS` vs `RANGE`
-* Jeśli w `OVER (...)` podasz `ORDER BY` bez jawnej ramki, Oracle stosuje domyślnie **`RANGE BETWEEN UNBOUNDED PRECEDING AND CURRENT ROW`** — przy remisach sumuje **wszystkie zremisowane wiersze naraz**!
-* Do sum prefiksowych / kroczących zawsze pisz jawnie:
-  `ROWS BETWEEN UNBOUNDED PRECEDING AND CURRENT ROW`
-* Inne granice: `n PRECEDING`, `n FOLLOWING`, `CURRENT ROW`, `UNBOUNDED FOLLOWING`.
+3. **Dystrybucji** (wymagają `ORDER BY`, **bez** ramki):
+   - `PERCENT_RANK()` – `(rank - 1) / (n - 1)`.
+   - `CUME_DIST()` – odsetek wierszy o wartości `<=` bieżącej.
+
+4. **Agregujące:** `SUM`, `AVG`, `COUNT`, `MIN`, `MAX` z `OVER (...)`:
+   - Bez `ORDER BY` – agregat całej partycji (domyślna ramka: cała partycja).
+   - Z `ORDER BY` – agregat kroczący (domyślna ramka to `RANGE` — przy remisach sumuje je łącznie; do sum prefiksowych zawsze pisz jawnie `ROWS BETWEEN UNBOUNDED PRECEDING AND CURRENT ROW`).
+
+##### 1. Składowe klauzuli `OVER`
+
+###### `PARTITION BY kol1, kol2` — podział na partycje
+
+- Dzieli zbiór wejściowy na rozłączne podzbiory o identycznych wartościach `(kol1, kol2)`, zachowując wszystkie wiersze.
+    
+- Granica partycji jest szczelna — obliczenia dla jednej partycji nigdy nie sięgają do innej.
+    
+- Brak `PARTITION BY` traktuje całą tabelę (po filtrach `WHERE`) jako jedną partycję.
+    
+- Wszystkie wiersze z `NULL` w kolumnie partycjonującej trafiają do jednej wspólnej partycji (tak jak w `GROUP BY`).
+    
+
+###### `ORDER BY kol3 DESC NULLS LAST` — porządek wewnątrz partycji
+
+- Ustala kolejność przetwarzania wyłącznie **wewnątrz każdej partycji**; nie gwarantuje kolejności wynikowej całego zapytania (do tego służy końcowe `ORDER BY`).
+    
+- Opcjonalne dla funkcji agregujących, ale **obowiązkowe** dla funkcji rankingowych, nawigacyjnych i dystrybucji.
+    
+- **Pułapka Oracle (`DESC NULLS LAST`):** w Oracle `NULL` jest traktowany przy sortowaniu jako większy od dowolnej wartości, więc przy `DESC` trafia domyślnie na początek (`NULLS FIRST`) — bez `NULLS LAST` rekordy z `NULL` zajmą 1. miejsce w rankingu.
+    
+- **Determinizm:** przy możliwych remisach (dla `ROW_NUMBER`, `LAG`, `LEAD`, sum kroczących z `ROWS`) dodaj klucz unikalny jako drugie kryterium, np. `ORDER BY pensja DESC NULLS LAST, id_prac ASC`.
+    
+
+###### `ROWS | RANGE BETWEEN <start> AND <koniec>` — ramka okna (_Window Frame_)
+
+Precyzuje, które wiersze bieżącej partycji wchodzą do obliczenia dla `CURRENT ROW`. W Oracle ramkę można stosować **wyłącznie** dla funkcji agregujących oraz `FIRST_VALUE`, `LAST_VALUE` i `NTH_VALUE` (gdy obecne jest `ORDER BY`). Klauzula `GROUPS` ze standardu SQL nie jest obsługiwana w Oracle 21c.
+
+  
+
+Dozwolone granice `<start>` i `<koniec>`:
+
+- `UNBOUNDED PRECEDING` — od pierwszego wiersza partycji
+    
+- `n PRECEDING` — $n$ wierszy (`ROWS`) lub jednostek wartości (`RANGE`) przed bieżącym
+    
+- `CURRENT ROW` — wiersz bieżący
+    
+- `n FOLLOWING` — $n$ wierszy / jednostek za bieżącym
+    
+- `UNBOUNDED FOLLOWING` — do ostatniego wiersza partycji
+    
+
+|**Cecha**|**ROWS (ramka fizyczna)**|**RANGE (ramka logiczna / wartościowa)**|
+|---|---|---|
+|**Jednostka**|Fizyczna liczba wierszy względem `CURRENT ROW`.|Wartość kolumny z `ORDER BY` (przedział `[val - n, val + n]`).|
+|**Remisy w `ORDER BY`**|Każdy wiersz traktowany osobno.|Wszystkie wiersze z tą samą wartością są obejmowane **łącznie**.|
+|**Ograniczenia `ORDER BY`**|Dowolna liczba kolumn i typów.|Przy `n PRECEDING`/`n FOLLOWING` wymaga **dokładnie jednej** kolumny liczbowej lub daty (`DATE`/`INTERVAL`).|
+|**Typowe użycie**|Sumy kroczące (_running totals_), średnie ruchome z $k$ rekordów, `LAST_VALUE`.|Agregacja po przedziale czasu (`RANGE BETWEEN INTERVAL '7' DAY PRECEDING AND CURRENT ROW`).|
+
+
+**Pułapki domyślnej ramki:**
+1. **Brak `ORDER BY`:** domyślna ramka to cała partycja (`ROWS BETWEEN UNBOUNDED PRECEDING AND UNBOUNDED FOLLOWING`).
+2. **Obecne `ORDER BY`, brak jawnej ramki:** Oracle narzuca domyślnie **`RANGE BETWEEN UNBOUNDED PRECEDING AND CURRENT ROW`**:
+    - _Błędna suma krocząca przy remisach:_ dla `(100, 200, 200, 300)` zapis `SUM(x) OVER (ORDER BY x)` zwróci `(100, 500, 500, 800)` zamiast `(100, 300, 500, 800)`. Do sum prefiksowych zawsze pisz jawnie `ROWS BETWEEN UNBOUNDED PRECEDING AND CURRENT ROW`.
+    - _Niedziałające `LAST_VALUE` / `NTH_VALUE`:_ domyślna ramka kończy się na `CURRENT ROW`, więc wymaga jawnego `ROWS BETWEEN UNBOUNDED PRECEDING AND UNBOUNDED FOLLOWING`.
+        
+
+###### 3. Przykład działania (`ROWS` vs `RANGE` vs `LAST_VALUE`)
+Dane w partycji: `(A: 100), (B: 200), (C: 200), (D: NULL)`.
+
+```SQL
+SELECT id,
+       kwota,
+       SUM(kwota) OVER (
+           ORDER BY kwota ASC NULLS LAST
+           ROWS BETWEEN UNBOUNDED PRECEDING AND CURRENT ROW
+       ) AS suma_rows,
+       SUM(kwota) OVER (
+           ORDER BY kwota ASC NULLS LAST
+           RANGE BETWEEN UNBOUNDED PRECEDING AND CURRENT ROW
+       ) AS suma_range,
+       LAST_VALUE(kwota) OVER (
+           ORDER BY kwota ASC NULLS LAST
+           ROWS BETWEEN UNBOUNDED PRECEDING AND UNBOUNDED FOLLOWING
+       ) AS ostatnia_w_partycji
+FROM dane;
+```
+
+|**id**|**kwota**|**suma_rows**|**suma_range**|**ostatnia_w_partycji**|
+|---|---|---|---|---|
+|A|100|100|100|`NULL`|
+|B|200|300|**500** _(B+C razem)_|`NULL`|
+|C|200|500|**500**|`NULL`|
+|D|`NULL`|500 _(SUM ignoruje NULL)_|500|`NULL`|
+
+_(Aby w `ostatnia_w_partycji` pominąć `NULL` i otrzymać `200`, w Oracle użyj `LAST_VALUE(kwota) IGNORE NULLS OVER (...)`)_.
+
 
 > **Uwaga:** Funkcji okienkowej nie można użyć bezpośrednio w `WHERE` ani `GROUP BY`. Zawsze owiń zapytanie w CTE (`WITH`) i filtruj w zapytaniu zewnętrznym.
 
