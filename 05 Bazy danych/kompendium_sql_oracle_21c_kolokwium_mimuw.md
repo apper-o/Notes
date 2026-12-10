@@ -12,7 +12,7 @@
 8. [Rekurencja (WITH oraz CONNECT BY)](#8-rekurencja-with-oraz-connect-by)
 9. [Katalog wzorców kolokwialnych (Gotowe szablony)](#9-katalog-wzorców-kolokwialnych-gotowe-szablony)
 10. [Optymalność i plany wykonania (1 pkt za styl/wydajność)](#10-optymalność-i-plany-wykonania-1-pkt-za-stylwydajność)
-
+11. [Funkcje operujące na datach w Oracle (Oracle 21c)](#11-Funkcje operujące na datach w Oracle (Oracle 21c))
 ---
 
 ### 1. SQL*Plus i konfiguracja środowiska
@@ -561,3 +561,183 @@ SELECT * FROM TABLE(DBMS_XPLAN.DISPLAY());
 3. **Wczesne filtrowanie:** odrzucaj niepotrzebne wiersze (`WHERE id_dzialu IS NOT NULL`, `WHERE solved IS NOT NULL`) jak najwcześniej w pierwszym CTE, przed `GROUP BY` i funkcjami okienkowymi.
 4. **Czerwone flagi w planie:** unikaj niezamierzonych `MERGE JOIN CARTESIAN` oraz podzapytań skorelowanych w `SELECT` (zastępuj przez `LEFT JOIN` lub okno).
 5. **Czytelność:** rozbijaj logikę na nazwane CTE (`WITH`), używaj jawnych aliasów `AS` dla kolumn (zgodnych ze specyfikacją zadania!) oraz kwalifikuj kolumny aliasami tabel (`e.sal`).
+
+
+
+
+## Funkcje operujące na datach w Oracle (Oracle 21c)
+
+### 1. Typy dat i bezpieczne literały
+
+- `DATE` — przechowuje datę **wraz z czasem z dokładnością do sekundy** (`YYYY-MM-DD HH24:MI:SS`), nawet jeśli klient wyświetla sam dzień.
+    
+- `TIMESTAMP[(p)]` — rozszerzenie `DATE` o ułamki sekund (domyślnie `p = 6`).
+    
+- `INTERVAL DAY TO SECOND` / `INTERVAL YEAR TO MONTH` — przedziały czasowe (do ramek `RANGE` i arytmetyki dat).
+    
+
+**Bezpieczne literały ANSI (niezależne od `NLS_DATE_FORMAT` i `NLS_LANGUAGE`):**
+
+
+```sql
+DATE '2024-03-15'
+TIMESTAMP '2024-03-15 14:30:00'
+INTERVAL '7' DAY
+INTERVAL '2' HOUR
+INTERVAL '1-6' YEAR TO MONTH
+```
+
+Unikaj gołych napisów typu `'17-DEC-80'`, ponieważ ich parsowanie zależy od ustawień regionalnych sesji (`NLS_LANGUAGE`, `NLS_DATE_FORMAT`).
+
+  
+
+### 2. Bieżąca data i czas
+
+|**Funkcja**|**Zwracany typ**|**Opis**|
+|---|---|---|
+|`SYSDATE`|`DATE`|Bieżąca data i czas serwera bazy danych.|
+|`CURRENT_DATE`|`DATE`|Bieżąca data i czas w strefie czasowej sesji użytkownika.|
+|`SYSTIMESTAMP`|`TIMESTAMP WITH TIME ZONE`|Bieżący czas serwera z ułamkami sekund i strefą.|
+|`CURRENT_TIMESTAMP`|`TIMESTAMP WITH TIME ZONE`|Bieżący czas sesji z ułamkami sekund i strefą.|
+
+_(Do wyliczeń skalarnych bez tabeli używaj `FROM DUAL`, np. `SELECT SYSDATE FROM DUAL;`)_.
+
+  
+
+### 3. Arytmetyka na datach (`DATE`)
+
+- `data1 - data2` — zwraca różnicę w **dniach** jako `NUMBER` (z częścią ułamkową dla godzin/minut/sekund). Przykład czasu trwania włącznie z dniem początkowym: `(solved - received) + 1`. Uwaga: `TIMESTAMP - TIMESTAMP` zwraca `INTERVAL DAY TO SECOND`, a nie `NUMBER`.
+    
+- `data + n` / `data - n` — dodaje lub odejmuje `n` dni (`+ 1/24` = +1 godzina, `+ 1/1440` = +1 minuta, `+ 1/86400` = +1 sekunda).
+    
+- `data + INTERVAL '7' DAY` / `data - INTERVAL '3' HOUR` — dodanie lub odjęcie interwału.
+    
+- **Pułapka `INTERVAL '1' MONTH`:** wyrażenie `DATE '2024-01-31' + INTERVAL '1' MONTH` kończy się błędem **`ORA-01839`** (nie istnieje 31 lutego). Do miesięcy zawsze używaj `ADD_MONTHS`.
+    
+
+### 4. Konwersje i formatowanie (`TO_DATE`, `TO_CHAR`, `TO_TIMESTAMP`)
+
+```sql
+TO_DATE('2001-09-11 14:30', 'YYYY-MM-DD HH24:MI')
+TO_CHAR(hiredate, 'YYYY-MM-DD HH24:MI:SS')
+TO_CHAR(DATE '2001-09-11', 'FMDAY', 'NLS_DATE_LANGUAGE=AMERICAN') -- 'TUESDAY'
+```
+
+|**Maska**|**Znaczenie**|**Uwagi / pułapki**|
+|---|---|---|
+|`YYYY` / `IYYY`|4-cyfrowy rok / rok ISO|Preferuj `YYYY` zamiast `YY`/`RR`.|
+|`MM`|Miesiąc (`01`–`12`)|Nie mylić z minutami (`MI`).|
+|`MON` / `MONTH`|Skrót / pełna nazwa miesiąca|`MONTH` dopełnia spacjami; prefiks `FM` (`FMMONTH`) usuwa spacje.|
+|`DD` / `DDD`|Dzień miesiąca (`01`–`31`) / roku (`001`–`366`)|—|
+|`D` / `DY` / `DAY`|Numer (`1`–`7`) / skrót / nazwa dnia tygodnia|`D` zależy od `NLS_TERRITORY`; `DAY` dopełnia spacjami (używaj `FMDAY`).|
+|`IW` / `Q`|Tydzień roku ISO (`01`–`53`) / kwartał (`1`–`4`)|`IW` jest niezależny od ustawień regionalnych.|
+|`HH24` / `HH12`|Godzina (`00`–`23`) / (`01`–`12` z `AM`/`PM`)|Preferuj `HH24`.|
+|`MI` / `SS`|Minuty (`00`–`59`) / sekundy (`00`–`59`)|Minuty to `MI`, nie `MM`.|
+
+### 5. Wyciąganie składowych (`EXTRACT`)
+
+```sql
+SELECT EXTRACT(YEAR FROM hiredate)  AS rok,
+       EXTRACT(MONTH FROM hiredate) AS miesiac,
+       EXTRACT(DAY FROM hiredate)   AS dzien
+FROM emp;
+```
+
+- Zwraca typ `NUMBER` (wygodniejsze do porównań numerycznych niż `TO_CHAR`).
+    
+- **Pułapka Oracle:** dla typu `DATE` funkcja `EXTRACT` obsługuje **wyłącznie** `YEAR`, `MONTH`, `DAY` — próba `EXTRACT(HOUR FROM sysdate)` zgłasza błąd **`ORA-30076`**. Aby wyciągnąć godzinę, minutę lub sekundę z `DATE`, użyj `EXTRACT(HOUR FROM CAST(hiredate AS TIMESTAMP))` albo `TO_NUMBER(TO_CHAR(hiredate, 'HH24'))`.
+    
+
+### 6. Obcinanie i zaokrąglanie (`TRUNC`, `ROUND`)
+
+|**Wyrażenie**|**Wynik**|**Typowe zastosowanie**|
+|---|---|---|
+|`TRUNC(data)`|Ta sama data z godziną `00:00:00`|Grupowanie po dniu, gdy `DATE` ma różne godziny.|
+|`TRUNC(data, 'MM')`|1. dzień miesiąca (`00:00:00`)|Agregacja miesięczna (zachowuje typ `DATE` i sortowanie).|
+|`TRUNC(data, 'YYYY')`|1 stycznia danego roku (`00:00:00`)|Agregacja roczna.|
+|`TRUNC(data, 'Q')`|1. dzień kwartału (`00:00:00`)|Agregacja kwartalna.|
+|`TRUNC(data, 'IW')`|Poniedziałek tygodnia ISO (`00:00:00`)|Agregacja tygodniowa niezależna od `NLS_TERRITORY`.|
+|`ROUND(data, 'MM')`|Zaokrąglenie do najbliższego 1. dnia miesiąca|Od 16. dnia miesiąca zaokrągla w górę.|
+
+### 7. Funkcje kalendarzowe
+
+- `ADD_MONTHS(data, n)` — dodaje/odejmuje `n` miesięcy z bezpieczną obsługą końców miesięcy (`ADD_MONTHS(DATE '2024-01-31', 1)` $\rightarrow$ `2024-02-29`).
+    
+- `MONTHS_BETWEEN(data1, data2)` — liczba miesięcy między `data1` a `data2` (dodatnia dla `data1 > data2`; całkowita, gdy ten sam dzień miesiąca lub oba to ostatnie dni miesiąca).
+    
+- `LAST_DAY(data)` — ostatni dzień miesiąca dla podanej daty (zachowuje godzinę).
+    
+- `NEXT_DAY(data, 'MONDAY')` — pierwsza data **ściśle po** `data` przypadająca na wskazany dzień tygodnia (zależy od `NLS_DATE_LANGUAGE`).
+    
+
+### 8. Idiomy egzaminacyjne na datach
+
+**1. Filtrowanie po roku/dniu bez gubienia godzin i bez blokowania indeksu:**
+
+  
+```sql
+-- ŹLE (ucina rekordy z 31 grudnia po 00:00:00):
+WHERE hiredate BETWEEN DATE '1982-01-01' AND DATE '1982-12-31'
+
+-- ŹLE wydajnościowo (blokuje indeks na hiredate):
+WHERE TO_CHAR(hiredate, 'YYYY') = '1982'
+
+-- DOBRZE (poprawne dla dowolnych godzin + używa indeksu):
+WHERE hiredate >= DATE '1982-01-01'
+  AND hiredate <  DATE '1983-01-01'
+```
+
+**2. Nakładanie się przedziałów `[s1, e1]` i `[s2, e2]` (z otwartym końcem `NULL`):**
+
+```sql
+WHERE p1.data_start <= COALESCE(p2.data_koniec, DATE '9999-12-31')
+  AND p2.data_start <= COALESCE(p1.data_koniec, DATE '9999-12-31')
+```
+
+**3. Najdłuższy ciąg kolejnych dni (_Gaps & Islands_):**
+
+```sql
+-- Dla zbioru unikalnych par (gracz, dzien), gdzie dzien = TRUNC(data):
+WITH wyspy AS (
+    SELECT gracz,
+           dzien,
+           dzien - ROW_NUMBER() OVER (PARTITION BY gracz ORDER BY dzien) AS grupa
+    FROM unikalne_dni
+)
+SELECT gracz,
+       COUNT(*) AS dlugosc_ciagu,
+       MIN(dzien) AS od_dnia,
+       MAX(dzien) AS do_dnia
+FROM wyspy
+GROUP BY gracz, grupa;
+```
+
+**4. Generowanie serii dat (kalendarza) bez tabeli:**
+
+```sql
+-- Wariant A (CONNECT BY):
+SELECT DATE '2024-01-01' + LEVEL - 1 AS dzien
+FROM DUAL
+CONNECT BY LEVEL <= (DATE '2024-01-31' - DATE '2024-01-01' + 1);
+
+-- Wariant B (rekurencyjne WITH):
+WITH dni (d) AS (
+    SELECT DATE '2024-01-01' FROM DUAL
+    UNION ALL
+    SELECT d + 1 FROM dni WHERE d < DATE '2024-01-31'
+)
+SELECT d FROM dni;
+```
+
+**5. Przesuwne okno czasowe w funkcjach okienkowych (`RANGE`):**
+
+```sql
+SUM(kwota) OVER (
+    PARTITION BY id_klienta
+    ORDER BY data_transakcji
+    RANGE BETWEEN INTERVAL '6' DAY PRECEDING AND CURRENT ROW
+)
+-- Równoważnie dla kolumny typu DATE: RANGE BETWEEN 6 PRECEDING AND CURRENT ROW
+```
+
+(Źródło idiomów:).
